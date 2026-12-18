@@ -1,0 +1,61 @@
+The following is a diff from the previous accessibility tree for Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 210-220, 225-226, 228-230, 232, 234-235, 237, 265-268
+~0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Secondary Actions: Raise, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~					207 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
++							270 container
++								271 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
++								272 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								273 pop-up button Show organizations
++								274 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								275 pop-up button Show organization projects
++								276 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								277 pop-up button Show project branches
++								278 button Connect
++								279 pop-up button Feedback
++								280 pop-up button Search...
++								281 button Help
++								282 button Advisor Center
++								283 button SQL Editor
++								284 button AI Assistant
++								285 pop-up button IMULABUK
++									286 image IMULABUK
++										287 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
++										288 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
++										289 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
++										290 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++										291 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
++										292 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
++										293 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
++										294 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
++										295 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
++										296 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++											297 link Passkeys BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
++									298 heading Auth Hooks, Value: 1
++										299 text Auth Hooks
++									300 text Customize your authentication flow
++									301 link Docs, Value: supabase.com/docs/guides/auth/auth-hooks
++									302 heading Hooks, Value: 2
++										303 text Hooks
++									304 pop-up button Add hook
++									305 image
++									306 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									307 text field (disabled) Schema, Help: imulab_staging_controls
++									308 button Copy
++									309 text Function
++									310 text field (disabled) Function, Help: deny_auth_email
++									311 button Copy
++									312 image
++									313 text ENABLED
++									314 pop-up button Open actions for Send Email hook
++							315 container
++								316 button Close banner
++								317 text PREVIEW
++								318 text User growth
++								319 text Track how your user base is trending.
++								320 container
++									321 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
++								322 text Explorer & Notebooks
++								323 text New unified workspace for querying data and chatting with Assistant.
++								324 button Enable Explorer
+The focused UI element is 207 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

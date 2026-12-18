@@ -1,0 +1,39 @@
+/* Full, resting textile forms. Only transforms and opacity change during interaction. */
+.imu-demo.imu-at-home{height:min(900px,100svh);min-height:650px;display:flex;flex-direction:column}
+.imu-at-home .imu-header,.imu-at-home .imu-nav,.imu-at-home .imu-footer{flex-shrink:0}
+.imu-at-home .imu-view{flex:1;min-height:0;display:flex;flex-direction:column}
+.imu-demo .imu-home{flex:1;display:flex;flex-direction:column;background:radial-gradient(ellipse at 34% 89%,#8b6d4824,transparent 44%)}
+.imu-demo .imu-home-meta{width:100%;flex-shrink:0}
+.imu-demo .imu-stage{width:min(100%,510px,calc((100svh - 310px)/1.08));aspect-ratio:1/1.08;margin:auto;flex-shrink:0;isolation:isolate}
+.imu-demo .imu-stage::after{left:4%;right:23%;bottom:0;height:9%;filter:none;background:radial-gradient(ellipse,#000c 0%,#0007 36%,transparent 70%);z-index:0}
+.imu-demo .imu-layer{top:calc(var(--i)*16%);height:35%;z-index:calc(6 - var(--i));cursor:grab;outline-offset:-2px}
+.imu-demo .imu-layer:hover,.imu-demo .imu-layer:focus-visible,.imu-demo .imu-layer.imu-dragging{z-index:calc(6 - var(--i))}
+.imu-demo .imu-layer.imu-dragging{cursor:grabbing}
+.imu-demo .imu-pebble{width:77%;left:-1%;aspect-ratio:793/var(--slice-h);filter:none;transform:translate3d(0,0,0);transform-origin:50% 55%;transition:none;backface-visibility:hidden}
+.imu-demo .imu-layer:hover .imu-pebble,.imu-demo .imu-layer:focus-visible .imu-pebble,.imu-demo .imu-layer.imu-dragging .imu-pebble{filter:none;transform:translate3d(0,0,0);transition:none}
+.imu-demo .imu-cutout{inset:0;overflow:hidden;filter:drop-shadow(0 4px 3px #0007)}
+.imu-demo .imu-sprite{width:100%!important;height:100%!important;object-fit:fill;transform:none}
+.imu-demo .imu-contact{position:absolute;left:10%;right:5%;bottom:-2%;height:13%;background:radial-gradient(ellipse,#0009,transparent 68%);transform-origin:50% 50%;pointer-events:none}
+.imu-demo .imu-layer-label{top:70%;left:79%;font-size:clamp(9px,1.2vw,12px);letter-spacing:.09em}
+/* Each hit area covers the exposed face, not the hidden part behind its neighbour. */
+.imu-demo .imu-layer:first-of-type{height:34%}
+.imu-demo .imu-layer:not(:first-of-type){top:calc(18% + var(--i)*16%);height:16%}
+.imu-demo .imu-layer:not(:first-of-type) .imu-pebble{top:-112.5%}
+.imu-demo .imu-layer:not(:first-of-type) .imu-layer-label{top:50%}
+.imu-demo .imu-layer-label{pointer-events:auto}
+.imu-demo .imu-plan-entry{flex-shrink:0;position:relative;z-index:8;margin-top:10px}
+.imu-demo .imu-hint{flex-shrink:0;margin-top:13px}
+.imu-demo .imu-portal{contain:layout paint;pointer-events:auto}
+.imu-demo .imu-traveller{transform-origin:50% 55%;will-change:transform,opacity}
+.imu-demo .imu-traveller .imu-pebble{inset:0;width:100%;height:100%;transform:none!important;filter:none}
+.imu-demo .imu-traveller .imu-cutout{filter:none}
+.imu-demo .imu-portal-room{position:absolute;inset:0;opacity:0;overflow:hidden;background:#151210;transform-origin:50% 40%;will-change:transform,opacity}
+.imu-demo .imu-portal-room>img{display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:fill}
+.imu-demo .imu-portal-room .imu-dye{opacity:.55}
+.imu-demo .imu-portal-room{z-index:10}
+.imu-demo .imu-traveller{z-index:1}
+.imu-demo .imu-portal-shade{will-change:opacity}
+.imu-demo[data-art=loading] .imu-hint{opacity:.65}
+@media(max-width:600px){.imu-demo .imu-layer-label{left:79%;font-size:9px;letter-spacing:.065em}.imu-demo .imu-pebble{left:-1%;width:77%}.imu-demo .imu-stage{margin:14px auto auto}.imu-demo .imu-home{padding-top:17px;padding-bottom:19px}}
+@media(max-width:360px){.imu-demo .imu-layer-label{left:76%;font-size:8px;letter-spacing:.04em}.imu-demo .imu-plan-entry{font-size:16px;gap:10px;padding-left:17px;padding-right:17px}.imu-demo .imu-entry-mark{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.imu-demo .imu-pebble{transform:none!important}}

@@ -1,0 +1,15 @@
+✔ TL independent: PUBLIC read on unrelated application data fails safely without session mutation (751.701875ms)
+✔ TL independent: PUBLIC security-definer data path fails safely without session mutation (736.97625ms)
+✔ TL independent: future PUBLIC relation grants fails safely without session mutation (743.092333ms)
+✔ TL independent: indirect SET ROLE from runtime fails safely without session mutation (743.380166ms)
+✔ TL independent: PUBLIC CREATE on provider schema fails safely without session mutation (744.382416ms)
+✔ TL independent: unreviewed additional bridge caller fails safely without session mutation (766.896792ms)
+✔ TL independent: loss of bypass privilege fails safely without session mutation (760.72975ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5294.3995

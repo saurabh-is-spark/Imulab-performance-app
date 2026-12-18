@@ -1,0 +1,16 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "sourceCommit": "3aa0ef62cfbafb55ee442413fce7d6e28763577e",
+  "activatedAt": "2026-10-10T11:38:30.956Z",
+  "observedAt": "2026-10-10T11:38:56.438Z",
+  "enabled": true,
+  "verification": "post-activation-exact-source-and-acl",
+  "verifySqlSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+  "hookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+  "result": "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF",
+  "evidence": [
+    "session-hook-enabled-run9-2026-10-10.txt",
+    "session-hook-verify-run9-2026-10-10.txt"
+  ],
+  "tokenIssuanceProven": false
+}

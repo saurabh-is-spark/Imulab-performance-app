@@ -1,0 +1,22 @@
+✔ invalid production origins fail before provider construction or Metro rewriting (147.487417ms)
+✔ missing/unknown mode or provider never defaults to mock (42.920417ms)
+✔ explicit demo mock/hybrid are selectable; missing HTTP/hybrid URL fails (25.450375ms)
+✔ HTTP login rejection/outage never uses mock credentials, even with __DEV__ (96.581834ms)
+✔ 403 lookup, list and partner roster remain errors rather than synthetic or empty success (5.737625ms)
+✔ all client HTTP user projections omit credentials and normalize null avatars (5.808333ms)
+✔ explicit demo mock login/lookup/list also project safe users (25.63225ms)
+✔ real user/roster routes deny absent, forged and demo tokens without a store read (1.133083ms)
+✔ production EAS profile selects strict HTTP and build config rejects demo override (1.139292ms)
+✔ WEAR hold suppresses stale Garmin observations, links, flags and healthy sync without reseeding (40.051041ms)
+✔ WEAR mock rejects arbitrary-code lifecycle calls before changing records (29.461083ms)
+✔ WEAR HTTP rejects lifecycle calls before fetch and filters stale server success (23.727125ms)
+✔ WEAR hybrid preserves 401/403/503/outage and never invokes mock fallback (20.533916ms)
+✔ WEAR direct cycle facade throws unavailable before URL access or network (4.091708ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 632.031792

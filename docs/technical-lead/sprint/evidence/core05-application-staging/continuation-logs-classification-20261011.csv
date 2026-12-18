@@ -1,0 +1,4 @@
+authentication_error,circuit_breaker,eauthquery,expired,id,invalid_secret,password_authentication_failed,proof,role,sasl,signature,sqlstate_28p01,state,timestamp,wrong_password
+0,0,0,0,2868e8f8-ac07-453f-b159-ed3a88914e3f,0,1,0,imulab_session_runtime,0,0,0,auth_scram_final_wait,2026-10-11T21:47:03.513676,0
+0,0,0,0,8b08571e-2136-43f0-b97b-acb3d9107663,0,1,0,imulab_session_runtime,0,0,1,,2026-10-11T21:47:04.014324,0
+0,0,0,0,6657bfdc-bdee-43a2-be72-ecf16cb87f65,0,1,0,imulab_session_runtime,0,0,1,connecting,2026-10-11T21:47:04.014452,0

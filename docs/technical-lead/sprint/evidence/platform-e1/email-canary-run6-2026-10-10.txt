@@ -1,0 +1,502 @@
+Window: "Unified Logs | imulab-staging | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), Secondary Actions: Raise, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=4249561e-01e2-4ea5-ba84-e543b53ec371
+	1 container Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=4249561e-01e2-4ea5-ba84-e543b53ec371
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Placeholder: Ask Google or type a URL, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=4249561e-01e2-4ea5-ba84-e543b53ec371
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging verification group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Unified Logs | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=4249561e-01e2-4ea5-ba84-e543b53ec371
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 text Logs
+								71 text BETA
+								72 button Reset
+								73 text NEW
+								74 button Dismiss banner
+								75 heading Introducing unified logs, Value: 3
+									76 text Introducing unified logs
+								77 button More information
+								78 container
+									79 button Time Range
+									80 container Time Range
+										81 pop-up button Last 60 minutes
+									82 button Log Type
+									83 button 1
+									84 container Log Type
+										85 image
+										86 text field (settable) Search
+										87 container
+											88 Tick box API Gateway Expand 47, Value: 0
+											89 container
+												90 text API Gateway
+												91 button Expand
+												92 text 47
+											93 Tick box Postgres Expand 161, Value: 0
+											94 container
+												95 text Postgres
+												96 button Expand
+												97 text 161
+											98 Tick box PostgREST 560, Value: 0
+											99 container
+												100 text PostgREST 560
+											101 Tick box Auth 18, Value: 1
+												102 image
+											103 container
+												104 text Auth 18
+											105 Tick box Storage 11, Value: 0
+											106 container
+												107 text Storage 11
+											108 Tick box Edge Function 0, Value: 0
+											109 container
+												110 text Edge Function 0
+											111 Tick box Realtime 0, Value: 0
+											112 container
+												113 text Realtime 0
+											114 Tick box Supavisor 0, Value: 0
+											115 container
+												116 text Supavisor 0
+											117 Tick box PgBouncer 483, Value: 0
+											118 container
+												119 text PgBouncer 483
+											120 Tick box Compute 0, Value: 0
+											121 container
+												122 text Compute 0
+									123 button Level
+									124 container Level
+										125 container
+											126 Tick box Success 2xx 12, Value: 0
+											127 text Success 2xx 12
+										128 container
+											129 Tick box Warning 4xx 6, Value: 0
+											130 text Warning 4xx 6
+										131 container
+											132 Tick box Error 5xx 0, Value: 0
+											133 text Error 5xx 0
+									134 button User
+									135 button Status
+									136 button Method
+									137 button Pathname
+									138 image
+									139 image
+									140 image
+									141 image
+									142 heading Capture your logs, Value: 3
+										143 text Capture your logs
+									144 text Send logs to your preferred observability or storage platform.
+									145 link Go to Log Drains, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/log-drains
+								146 splitter 28.35
+								147 button Hide filters
+								148 container
+									149 image
+									150 image
+									151 button Change property from Log Type
+									152 text field (settable) Operator for Log Type, Value: =
+									153 text field (settable) Value for Log Type, Value: auth
+									154 button Remove Log Type filter
+									155 text field (settable) Add more filters...
+								156 button Refresh logs
+								157 combo box (settable)
+								158 pop-up button Download logs
+								159 button Live
+								160 container
+									161 container
+										162 text 08:54 09:01 09:08 09:15 09:22 09:29 09:36 09:43 09:51
+									163 pop-up button
+								164 container
+									165 container
+										166 table
+											167 row
+												168 column header
+												169 column header
+													170 text DATE
+												171 column header
+												172 column header
+												173 column header
+													174 text METHOD
+												175 column header
+													176 text PATHNAME
+											177 row
+												178 cell
+													179 Tick box Select log, Value: 1
+														180 image
+												181 cell
+													182 text 10 Oct 26 09:51:24
+												183 cell
+													184 image auth
+												185 cell
+													186 text 403
+												187 cell
+													188 text POST
+												189 cell
+													190 text /invite
+											191 row
+												192 cell
+													193 Tick box Select log, Value: 0
+												194 cell
+													195 text 10 Oct 26 09:51:24
+												196 cell
+													197 image auth
+												198 cell
+													199 text 403
+												200 cell
+													201 text POST
+												202 cell
+													203 text /invite
+											204 row
+												205 cell
+													206 Tick box Select log, Value: 0
+												207 cell
+													208 text 10 Oct 26 09:50:51
+												209 cell
+													210 image auth
+												211 cell
+													212 text 200
+												213 cell
+													214 text GET
+												215 cell
+													216 text /admin/custom-providers
+											217 row
+												218 cell
+													219 Tick box Select log, Value: 0
+												220 cell
+													221 text 10 Oct 26 09:46:52
+												222 cell
+													223 image auth
+												224 cell
+													225 text 200
+												226 cell
+													227 text GET
+												228 cell
+													229 text /admin/custom-providers
+											230 row
+												231 cell
+													232 Tick box Select log, Value: 0
+												233 cell
+													234 text 10 Oct 26 09:45:14
+												235 cell
+													236 image auth
+												237 cell
+													238 text 200
+												239 cell
+													240 text POST
+												241 cell
+													242 text /admin/users
+											243 row
+												244 cell
+													245 Tick box Select log, Value: 0
+												246 cell
+													247 text 10 Oct 26 09:44:19
+												248 cell
+													249 image auth
+												250 cell
+													251 text 200
+												252 cell
+													253 text POST
+												254 cell
+													255 text /admin/users
+											256 row
+												257 cell
+													258 Tick box Select log, Value: 0
+												259 cell
+													260 text 10 Oct 26 09:36:11
+												261 cell
+													262 image auth
+												263 cell
+													264 text 403
+												265 cell
+													266 text POST
+												267 cell
+													268 text /invite
+											269 row
+												270 cell
+													271 Tick box Select log, Value: 0
+												272 cell
+													273 text 10 Oct 26 09:36:11
+												274 cell
+													275 image auth
+												276 cell
+													277 text 403
+												278 cell
+													279 text POST
+												280 cell
+													281 text /invite
+											282 row
+												283 cell
+													284 Tick box Select log, Value: 0
+												285 cell
+													286 text 10 Oct 26 09:35:30
+												287 cell
+													288 image auth
+												289 cell
+													290 text 200
+												291 cell
+													292 text GET
+												293 cell
+													294 text /admin/custom-providers
+											295 row
+												296 cell
+													297 Tick box Select log, Value: 0
+												298 cell
+													299 text 10 Oct 26 09:29:48
+												300 cell
+													301 image auth
+												302 cell
+													303 text 200
+												304 cell
+													305 text POST
+												306 cell
+													307 text /admin/users
+											308 row
+												309 cell
+													310 Tick box Select log, Value: 0
+												311 cell
+													312 text 10 Oct 26 09:26:13
+												313 cell
+													314 image auth
+												315 cell
+													316 text 200
+												317 cell
+													318 text POST
+												319 cell
+													320 text /admin/users
+											321 row
+												322 cell
+													323 Tick box Select log, Value: 0
+												324 cell
+													325 text 10 Oct 26 09:22:54
+												326 cell
+													327 image auth
+												328 cell
+													329 text 200
+												330 cell
+													331 text PUT
+												332 cell
+													333 text /admin/users/66815a9e-65ef-433b-8edd-94d8722f162b
+											334 row
+												335 cell
+													336 Tick box Select log, Value: 0
+												337 cell
+													338 text 10 Oct 26 09:22:31
+												339 cell
+													340 image auth
+												341 cell
+													342 text 200
+												343 cell
+													344 text PUT
+												345 cell
+													346 text /admin/users/3f675df1-2401-4d2d-901c-b377260243fa
+											347 row
+												348 cell
+													349 Tick box Select log, Value: 0
+												350 cell
+													351 text 10 Oct 26 09:05:44
+												352 cell
+													353 image auth
+												354 cell
+													355 text 200
+												356 cell
+													357 text GET
+												358 cell
+													359 text /admin/custom-providers
+											360 row
+												361 cell
+													362 Tick box Select log, Value: 0
+												363 cell
+													364 text 10 Oct 26 09:01:51
+												365 cell
+													366 image auth
+												367 cell
+													368 text 403
+												369 cell
+													370 text POST
+												371 cell
+													372 text /invite
+											373 row
+												374 cell
+													375 Tick box Select log, Value: 0
+												376 cell
+													377 text 10 Oct 26 09:01:51
+												378 cell
+													379 image auth
+												380 cell
+													381 text 403
+												382 cell
+													383 text POST
+												384 cell
+													385 text /invite
+											386 row
+												387 cell
+													388 Tick box Select log, Value: 0
+												389 cell
+													390 text 10 Oct 26 08:59:16
+												391 cell
+													392 image auth
+												393 cell
+													394 text 200
+												395 cell
+													396 text GET
+												397 cell
+													398 text /admin/custom-providers
+											399 row
+												400 cell
+													401 Tick box Select log, Value: 0
+												402 cell
+													403 text 10 Oct 26 08:55:11
+												404 cell
+													405 image auth
+												406 cell
+													407 text 200
+												408 cell
+													409 text GET
+												410 cell
+													411 text /admin/custom-providers
+											412 row
+												413 cell 0-5
+													414 container
+														415 text No more data to load ( 18 of 18 rows)
+									416 splitter 47.276
+									417 container 403: Email delivery is disabled in synthetic staging.
+										418 text 403: EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.
+									419 button Copy selected logs
+									420 button Explain with AI
+									421 button (disabled) Previous log
+									422 button Next log
+									423 pop-up button
+									424 button Clear selection
+									425 tab group
+										426 tab (selected) Overview, Value: 1
+										427 tab (settable, integer) Raw JSON, Value: 0
+									428 container Overview
+										429 container
+											430 image
+											431 text Request started 10/10/2026, 09:51:24
+										432 button Network
+										433 container
+											434 pop-up button Host db-rmypuzdijophgopiyixy
+											435 pop-up button Method POST
+											436 pop-up button Path /invite
+											437 pop-up button Client —
+										438 button Authentication
+										439 container
+											440 pop-up button Log ID 4249561e-01e2-4ea5-ba84-e543b53ec371
+											441 pop-up button Status 403
+											442 pop-up button Auth Path /invite
+											443 pop-up button Referer http://localhost:3000
+									444 text ⇧↑ ⇧↓ Extend selection
+							445 container
+								446 button Close banner
+								447 text PREVIEW
+								448 text User growth
+								449 text Track how your user base is trending.
+								450 container
+									451 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								452 text Explorer & Notebooks
+								453 text New unified workspace for querying data and chatting with Assistant.
+								454 button Enable Explorer
+							455 text Unified Logs | imulab-staging | IMULAB Staging | Supabase
+			456 pop-up button Tab search
+			457 container
+				458 tab group
+					459 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					460 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					461 tab (settable, boolean) Users | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 391 MB, Value: off
+					462 tab (settable, boolean) Google Docs, Value: off
+					463 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					464 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					465 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					466 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					467 tab (selected, settable, boolean) Unified Logs | imulab-staging | IMULAB Staging | Supabase - Memory usage - 466 MB, Value: on
+						468 button Close
+					469 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+					470 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 512 MB, Value: off
+					471 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 395 MB, Value: off
+					472 tab (settable, boolean) IMU LAB | Admin - Memory usage - 141 MB, Value: off
+					473 tab (settable, boolean) Advertise in ChatGPT | OpenAI Ads, Value: off
+					474 tab (settable, boolean) Research David Stalker, Value: off
+					475 tab (settable, boolean) Implement Multiagent App Build, Value: off
+					476 tab (settable, boolean) David Meeting Plan, Value: off
+					477 tab (settable, boolean) Mind Map (1).svg, Value: off
+					478 tab group  group 🔎 IMULAB bounded identity proof – 1 Tab, •  Users | Authentication | imulab-staging | IMUL… – Expanded
+					479 tab (settable, boolean) Value: off, Users | Authentication | imulab-staging | IMULAB Staging | Supabase – Part of group 🔎 IMULAB bounded identity proof - Memory usage - 280 MB
+					480 tab (settable, boolean) Discord | #general | Imulab - Memory usage - 328 MB, Value: off
+					481 tab (settable, boolean) Branches · imulabAdminSupport/imulab-backend - Memory usage - 198 MB, Value: off
+					482 tab (settable, boolean) imulabAdminSupport/imulab-admin - Memory usage - 350 MB, Value: off
+			483 button New tab
+			484 button Open Gemini in Chrome
+	485 close button
+	486 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	487 minimise button
+488 menu bar
+	489 Chrome
+	490 File
+	491 Edit
+	492 View
+	493 History
+	494 Bookmarks
+	495 Profiles
+	496 Tab
+	497 Window
+	498 Help
+
+The focused UI element is 177 row

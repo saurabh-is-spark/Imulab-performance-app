@@ -1,0 +1,31 @@
+{
+  "observedAtUtc": "2026-10-28T09:45:04.092632+00:00",
+  "runId": "763f30af-7d0c-49b7-b901-812dd088b952",
+  "result": "FAILED_BEFORE_PRIVATE_INPUT",
+  "managedApplicationDispatched": false,
+  "credentialReads": 0,
+  "runLedgerClaimAbsent": true,
+  "launcherRetired": true,
+  "diagnosedCause": "Launcher cd exports OLDPWD after first env -i; accepted checkHost rejects unapproved environment name with CLEAN_STARTUP_REQUIRED. Main operator maps this to PROOF_FAILED.",
+  "correction": "Reset to env -i PATH=/usr/bin:/bin immediately before node, after cd. Retain checkHost unchanged.",
+  "localCorrectedPreinputChecks": "HOST_GUARD, APPROVAL_FILE_READ, SOURCE_INSPECTION, APPROVAL_VALIDATION and TERMINAL all pass in a real PTY; diagnostic cannot claim or dispatch.",
+  "hookDisabled": true,
+  "providerSessions": 0,
+  "applicationSessions": 0,
+  "restrictedConnections": 0,
+  "restrictedRolesDisabled": true,
+  "inventoryUnchangedExceptTimestamp": true,
+  "conditionalRecoveryNeeded": false,
+  "qaReview": "ACCEPTED_LAUNCHER_CORRECTION_ONLY",
+  "receipts": {
+    "result.json": "83d8a2af35554def18a5f9ad2580bce85c4eec8de19a3ecaa0a6ae254af6a406",
+    "launcher.sh": "f9d1d6537463c8b8742796e0e2f20ce9b7361913aea757328c4e757842097c8f",
+    "launcher-before-diagnostic.json": "b53b74aac6d8354ac926c54daebf2adcb3ac073a771791f869855a8644665da0",
+    "launcher-after-diagnostic.json": "013b82d09d9f57eca22ab26e0f755904dd32eba83c275ee8235939599438d396",
+    "installation-after.json": "787a80c9beddf4e486fb7915619ceff12a46274f808501378f2d6083c9abcf54",
+    "hook-verification-after.json": "d44562a72f4574a455cecee528e313aab935b2036e0de7a70bdff7f4a756b226",
+    "identity-inventory-after.json": "9002020609926b454359b0824cc700acda1e4d2a8d333b3523dd5e6ce06196d0",
+    "hook-disabled-after.json": "f9d757b68da6bb531a13109d2286d3432579cc30d6feebe5e2d9c2e919f15ef0"
+  },
+  "qaEvidence": "qa-launcher-review.json"
+}

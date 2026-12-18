@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "core-application-operator-preflight-v1",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAtMs": 1793122265231,
+  "receipts": {
+    "hooks-before.json": "2644e1225a4fc0f135084b3114139c2f656bcddc6f5891c8a8543290554659dc",
+    "signup-before.json": "89e2a593d9f5d851d79c3945282e08961f5510359ec5919ac1b2f2e8e6376331",
+    "data-api-before.json": "596da6e45c5a64f14fa6071b6611d383731435c36d07b8ad730c6e46df52c0ca",
+    "installation-before.json": "e6ca41d9fd346b4e40ac43e95ad7c4d09483c8848078c43b7984d44f9e008139",
+    "hook-verification-before.json": "ee6f33b41398ef7e34ddeaf50cbc9d728605addf9e54d2af60f6d0c756c907ac",
+    "identity-inventory-before.json": "a7e077c6ed475c63e8d8fd9a1602120ce00660d9acb6f510198254be0dff73ba",
+    "inventory-before-parsed.json": "08805fac5ece7df3861043e0246bd643309e74134f700dcf691bd83f355e0d62",
+    "hook-enabled.json": "4a10240386164d8118a617cbcb17393ee8550da5fec10c47e9a0a3c2b96b70f8",
+    "local-preflight.json": "eb072fc767536e6be22fc3224e746fc51df8701672121a9a4001b533fe66742b"
+  },
+  "manualSqlSubmissions": 3,
+  "hookSaveSubmissions": 1,
+  "signupDisabled": true,
+  "emailDenialEnabled": true,
+  "dataApiDisabled": true,
+  "initialProviderSessions": 0,
+  "initialApplicationSessions": 0,
+  "baselineMatchesLastAcceptedInventoryExceptTimestamp": true,
+  "restrictedRolesInitiallyDisabled": true,
+  "reviewedSourceUnchanged": true,
+  "noRunClaimBeforeIssuance": true,
+  "userReadiness": "User explicitly approved one run and confirmed both passwords ready on 27 October 2026.",
+  "authorizationContext": "Explicit answer: Approve one run; both passwords ready. Question call_14dcd21cda6047978d0332b14f393088 covers the exact 21 October prepared operation including temporary hook/runtime login and bounded conditional A-only cleanup.",
+  "approvedBy": "user:2026-10-27:application-session",
+  "cleanupPackage": "Reviewed recovery 310f6ad0 with independent QA 4b29c358; conditional recovery remains held."
+}

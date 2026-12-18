@@ -1,0 +1,9 @@
+{
+  "sourceThread": "01a0b53e-0376-7561-83cc-0799b9378026",
+  "sourcePath": "/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/docs/release/PLATFORM_E1_POOLER_AUTH_EVIDENCE_REVIEW.md",
+  "preservedFile": "qa-pooler-review-interrupted-20261012.md",
+  "sha256": "c957ae0f76d24262759c2f370567a108a5f34b3f054edc0462eebb9047fc8854",
+  "state": "INTERRUPTED_DRAFT_NOT_FINAL_ACCEPTANCE",
+  "reason": "QA turn ended at account usage limit before completing direct-only assessment or commit",
+  "limitation": "Draft says successful reachability is unavailable; superseded by later saved TCP/TLS receipts. QA has not completed review of those receipts/direct-only proposal."
+}

@@ -1,0 +1,15 @@
+{
+  "observedAt": "2026-10-21T12:04:16.868163+00:00",
+  "scope": "local routing table only; no DNS, connection or provider request",
+  "results": {
+    "-inet": {
+      "status": 71,
+      "defaultRouteReported": false
+    },
+    "-inet6": {
+      "status": 71,
+      "defaultRouteReported": false
+    }
+  },
+  "historicalFailureCause": "NOT_PROVEN"
+}

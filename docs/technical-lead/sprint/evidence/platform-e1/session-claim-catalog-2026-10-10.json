@@ -1,0 +1,295 @@
+{
+  "source": "Authenticated dashboard, read-only catalog SQL; CSV export",
+  "query": "checks/staging-session-claim-catalog.sql",
+  "querySha256": "094433bb591ad3888b0c81c1abce0015c5719e21d1bc6000fbe24d3bd5023470",
+  "csvSha256": "947c02d164c8a64d2243bfa9ecfe46c67c8d87b6c6836918ebd8d13e9a8cbc42",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "catalog": {
+    "roles": [
+      {
+        "rolname": "anon",
+        "rolsuper": false,
+        "rolinherit": true,
+        "rolcanlogin": false,
+        "rolcreatedb": false,
+        "rolbypassrls": false,
+        "rolcreaterole": false
+      },
+      {
+        "rolname": "authenticated",
+        "rolsuper": false,
+        "rolinherit": true,
+        "rolcanlogin": false,
+        "rolcreatedb": false,
+        "rolbypassrls": false,
+        "rolcreaterole": false
+      },
+      {
+        "rolname": "authenticator",
+        "rolsuper": false,
+        "rolinherit": false,
+        "rolcanlogin": true,
+        "rolcreatedb": false,
+        "rolbypassrls": false,
+        "rolcreaterole": false
+      },
+      {
+        "rolname": "postgres",
+        "rolsuper": false,
+        "rolinherit": true,
+        "rolcanlogin": true,
+        "rolcreatedb": true,
+        "rolbypassrls": true,
+        "rolcreaterole": true
+      },
+      {
+        "rolname": "service_role",
+        "rolsuper": false,
+        "rolinherit": true,
+        "rolcanlogin": false,
+        "rolcreatedb": false,
+        "rolbypassrls": true,
+        "rolcreaterole": false
+      },
+      {
+        "rolname": "supabase_admin",
+        "rolsuper": true,
+        "rolinherit": true,
+        "rolcanlogin": true,
+        "rolcreatedb": true,
+        "rolbypassrls": true,
+        "rolcreaterole": true
+      },
+      {
+        "rolname": "supabase_auth_admin",
+        "rolsuper": false,
+        "rolinherit": false,
+        "rolcanlogin": true,
+        "rolcreatedb": false,
+        "rolbypassrls": false,
+        "rolcreaterole": true
+      }
+    ],
+    "source": {
+      "rls": true,
+      "kind": "r",
+      "policies": 0,
+      "force_rls": false,
+      "persistence": "p",
+      "table_owner": "supabase_auth_admin",
+      "schema_owner": "supabase_admin"
+    },
+    "columns": [
+      {
+        "type": "timestamp with time zone",
+        "attname": "created_at",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": ""
+      },
+      {
+        "type": "uuid",
+        "attname": "id",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": ""
+      },
+      {
+        "type": "uuid",
+        "attname": "user_id",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": ""
+      }
+    ],
+    "indexes": [
+      {
+        "indkey": "1",
+        "indisready": true,
+        "indisvalid": true,
+        "indisunique": true,
+        "indnkeyatts": 1,
+        "no_predicate": true,
+        "no_expression": true
+      },
+      {
+        "indkey": "2 3",
+        "indisready": true,
+        "indisvalid": true,
+        "indisunique": false,
+        "indnkeyatts": 2,
+        "no_predicate": true,
+        "no_expression": true
+      },
+      {
+        "indkey": "2",
+        "indisready": true,
+        "indisvalid": true,
+        "indisunique": false,
+        "indnkeyatts": 1,
+        "no_predicate": true,
+        "no_expression": true
+      },
+      {
+        "indkey": "7",
+        "indisready": true,
+        "indisvalid": true,
+        "indisunique": false,
+        "indnkeyatts": 1,
+        "no_predicate": true,
+        "no_expression": true
+      },
+      {
+        "indkey": "12",
+        "indisready": true,
+        "indisvalid": true,
+        "indisunique": false,
+        "indnkeyatts": 1,
+        "no_predicate": true,
+        "no_expression": true
+      }
+    ],
+    "operator": "postgres",
+    "role_edges": [
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "anon",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "authenticated",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "authenticator",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "pg_create_subscription",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "pg_monitor",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "pg_read_all_data",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "pg_signal_backend",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": true,
+        "granted_role": "service_role",
+        "inherit_option": true
+      },
+      {
+        "set_option": true,
+        "member_role": "postgres",
+        "admin_option": false,
+        "granted_role": "supabase_privileged_role",
+        "inherit_option": true
+      }
+    ],
+    "observed_at": "2026-10-10T10:20:03.176287+00:00",
+    "session_user": "postgres",
+    "server_version": "170006",
+    "operator_defaults": [
+      {
+        "type": "f",
+        "grantee": "anon",
+        "grantor": "postgres",
+        "namespace": "public",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "namespace": "public",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "postgres",
+        "grantor": "postgres",
+        "namespace": "public",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "service_role",
+        "grantor": "postgres",
+        "namespace": "public",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "anon",
+        "grantor": "postgres",
+        "namespace": "storage",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "authenticated",
+        "grantor": "postgres",
+        "namespace": "storage",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "postgres",
+        "grantor": "postgres",
+        "namespace": "storage",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      },
+      {
+        "type": "f",
+        "grantee": "service_role",
+        "grantor": "postgres",
+        "namespace": "storage",
+        "is_grantable": false,
+        "privilege_type": "EXECUTE"
+      }
+    ],
+    "auth_existing_reads": {
+      "id": true,
+      "user_id": true,
+      "created_at": true,
+      "schema_usage": true
+    },
+    "candidate_schema_absent": true
+  }
+}

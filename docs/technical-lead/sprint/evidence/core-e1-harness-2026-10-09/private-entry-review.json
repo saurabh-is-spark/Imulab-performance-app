@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "tl-private-entry-review-v1",
+  "recordedAt": "2026-10-09T20:17:07.571Z",
+  "sourceCommits": [
+    "ff97a4664b1ce5f9834f2bfe7fd7340277d3317d",
+    "6d654fb15cc8c3cdacb772104058c3644fa59bf7"
+  ],
+  "integrationCommits": [
+    "2f4f1f8d119423af05c9c969b773d27f1ea0c98c",
+    "e14b8cd7c38ac4e6298dccd29d00b2b5554b728f"
+  ],
+  "acceptance": "ACCEPTED_FOR_TEST_TOOL_INTEGRATION_ONLY",
+  "files": [
+    {
+      "path": "imulab-backend/test/core/platform-e1/terminal-input.mjs",
+      "sha256": "2ae4afc830d4c3f8f0a72bb2d25607f8a3d439355a50b7a299a23ba083939b6a"
+    },
+    {
+      "path": "imulab-backend/test/core/platform-e1/launcher.test.mjs",
+      "sha256": "48503fb31356fb757905fb4aab912a9005d5581457b23fe645131a2773c4c67e"
+    },
+    {
+      "path": "imulab-backend/test/core/platform-e1/LAUNCHER.md",
+      "sha256": "41b9145776d89d841490450c443affa3f43a5bd00b8f859e32a5b1b2e9d315d4"
+    }
+  ],
+  "checks": {
+    "ownership": "PASS: three CORE-owned granted files",
+    "sourceIdentity": "PASS: byte-identical to reviewed corrected source",
+    "initialIntegrationTests": {
+      "passed": 27,
+      "failed": 0,
+      "evidence": "docs/technical-lead/sprint/evidence/core-e1-harness-2026-10-09/private-entry-integration-tests.txt",
+      "sha256": "9d586c17149b7c38cbc49285850a27ddec49cc51fbe52dd51e38bc2b86be1b2e"
+    },
+    "correctedLauncherTests": {
+      "passed": 15,
+      "failed": 0,
+      "evidence": "docs/technical-lead/sprint/evidence/core-e1-harness-2026-10-09/private-entry-correction-tests.txt",
+      "sha256": "24001ed99a592f6c1c859b128efddf0ed1734d69253aca84a778922ad1dd5c3d"
+    }
+  },
+  "independentReview": {
+    "reviewer": "lifecycle_readiness subagent, independent of CORE implementation",
+    "result": "No production-path defect found. One PTY timeout test scheduling race identified and closed by the two-line parent-readiness handshake. Accepted for test-tool integration after TL focused tests.",
+    "scope": "Source review only; not registered QA managed lifecycle acceptance"
+  },
+  "security": {
+    "enteredValuesHidden": true,
+    "staticStepMessagesOnly": true,
+    "perFieldLimitSeconds": 120,
+    "totalInputLimitSeconds": 420,
+    "oneUseApprovalUnchanged": true,
+    "finalFreshnessChecksUnchanged": true,
+    "managedCalls": 0
+  },
+  "nextAction": "Wait for operator readiness, then collect fresh actual managed receipts and issue new exact-source approval. Never reuse or reset consumed run2.",
+  "core05Accepted": false
+}

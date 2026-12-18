@@ -1,0 +1,12 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAt": "2026-10-10T08:55:43.471Z",
+  "eventAt": "2026-10-10T08:53:39Z",
+  "logId": "15c20d12-fb49-457a-b6ab-fdda1b198d0d",
+  "title": "Session not found",
+  "status": 403,
+  "authPath": "/user",
+  "source": "Actual Supabase Auth log UI after managed run6",
+  "textSha256": "fc2f44e7fd28c5aa93dc881af3bb67d0c9bed1636a279dfca8e50d15c99fc000",
+  "scope": "Latest cleanup-related online rejection; not a captured HTTP response body or proof of every skipped logout assertion"
+}

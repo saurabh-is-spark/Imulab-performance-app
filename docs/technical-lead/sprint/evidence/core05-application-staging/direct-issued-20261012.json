@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "core-application-binding-issued-v1",
+  "runId": "5ab11197-73b8-4dff-8ea2-5f3954b9a302",
+  "requestId": "079e261b-2a44-42cc-bc3d-57411937e1df",
+  "approvalSha256": "8ac0555ed99e77e05ffe5b66d14e98c5c6c99873bb79daa439a55acf98e79e54",
+  "configurationSha256": "202683b0efbee36fa3dbeb72ca0a5c19a88a200fd26aa5205469d43b3bd46873",
+  "mappingSha256": "c9c9f8cda39f60a4485c0f25f0fa6c6a9d9057d6ec4675181b3f21180c871081",
+  "issuedAt": "2026-10-12T07:02:05.422Z",
+  "expiresAt": "2026-10-12T07:17:05.422Z",
+  "source": {
+    "commit": "66b0d7536b2dc29b1d00ccb6dd3d3986742c4863",
+    "filesSha256": "08be7cd1e241f257b63b70806e8b92b2fa5ae02bae3f600f84f9907d5c650362",
+    "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+    "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "nodeVersion": "v24.13.0"
+  },
+  "approvalPath": "/private/tmp/imulab-staging-check-5ab11197/approval.json",
+  "launcherPath": "/private/tmp/imulab-staging-check-5ab11197/start.sh",
+  "launcherSha256": "3d0a040391480d6c9688a819f5402c57f384f9ad5a68ce0b33f365990a668965",
+  "resultPath": "/private/tmp/imulab-staging-check-5ab11197/result.json",
+  "state": "ISSUED_NOT_STARTED",
+  "managedCalls": 0,
+  "authorization": "User explicitly approved one execution of the 12 October direct staging proposal with the specified pins and run 5ab11197-73b8-4dff-8ea2-5f3954b9a302, then confirmed ready for private database-owner-password entry. No automatic retry, wider change or new paid resource."
+}

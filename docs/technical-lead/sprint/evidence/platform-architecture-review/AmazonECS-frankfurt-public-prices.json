@@ -1,0 +1,59 @@
+{
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonECS/current/eu-central-1/index.json",
+  "retrievedOn": "2026-10-01",
+  "publicationDate": "2026-09-11T12:44:25Z",
+  "service": "AmazonECS",
+  "region": "eu-central-1",
+  "rates": [
+    {
+      "sku": "CVZB3RCF48N5AH4A",
+      "attributes": {
+        "servicecode": "AmazonECS",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "tenancy": "Shared",
+        "usagetype": "EUC1-Fargate-vCPU-Hours:perCPU",
+        "operation": "",
+        "cputype": "perCPU",
+        "regionCode": "eu-central-1",
+        "servicename": "Amazon Elastic Container Service"
+      },
+      "unit": "hours",
+      "usd": "0.0465600000",
+      "description": "AWS Fargate - vCPU - EU (Frankfurt)"
+    },
+    {
+      "sku": "X7HM34A7GZK89N7Y",
+      "attributes": {
+        "servicecode": "AmazonECS",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "tenancy": "Shared",
+        "usagetype": "EUC1-Fargate-GB-Hours",
+        "operation": "",
+        "memorytype": "perGB",
+        "regionCode": "eu-central-1",
+        "servicename": "Amazon Elastic Container Service"
+      },
+      "unit": "hours",
+      "usd": "0.0051100000",
+      "description": "AWS Fargate - Memory - EU (Frankfurt)"
+    },
+    {
+      "sku": "Q3WGFYP8WG25VEJS",
+      "attributes": {
+        "servicecode": "AmazonECS",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "usagetype": "EUC1-Fargate-EphemeralStorage-GB-Hours",
+        "operation": "",
+        "regionCode": "eu-central-1",
+        "servicename": "Amazon Elastic Container Service",
+        "storagetype": "default"
+      },
+      "unit": "GB-Hours",
+      "usd": "0.0001320000",
+      "description": "AWS Fargate - Ephemeral Storage - EU (Frankfurt)"
+    }
+  ]
+}

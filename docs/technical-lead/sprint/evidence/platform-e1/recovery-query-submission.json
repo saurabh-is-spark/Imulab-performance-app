@@ -1,0 +1,18 @@
+{
+  "observedAt": "2026-10-02T09:08:43Z",
+  "recipient": "Supabase support / Sales enquiry",
+  "source": "PLATFORM_SUPABASE_RECOVERY_QUERY.md",
+  "status": "SUBMITTED_UI_CONFIRMED",
+  "confirmationHeading": "Support request sent",
+  "confirmationText": "Your ticket has been logged for imulab-staging . We'll reach out at hello@imulab.co .",
+  "organization": "jmqomwigqnlmtjjvqwot",
+  "project": "rmypuzdijophgopiyixy",
+  "severity": "Low",
+  "attachments": [],
+  "projectDiagnosticAccessGranted": false,
+  "secretsShared": false,
+  "purchaseOrConfigurationChangeRequested": false,
+  "quoteReceived": false,
+  "replyDestination": "hello@imulab.co",
+  "scope": "Approved E2/E3/E4 supported topology and operations quotation; separate from CORE05 session bridge inquiry"
+}

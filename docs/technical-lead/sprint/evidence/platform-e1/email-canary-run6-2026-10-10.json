@@ -1,0 +1,11 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "eventAt": "2026-10-10T08:51:24Z",
+  "observedAt": "2026-10-10T08:52:04.655Z",
+  "submittedAt": "2026-10-10T08:51:23.912Z",
+  "source": "Actual Supabase Auth log UI",
+  "logId": "4249561e-01e2-4ea5-ba84-e543b53ec371",
+  "textSha256": "934cf31332db7bb752519053edfefd0bd2a46796e4242aabcb404c024b2caab5",
+  "outcome": "403 Email delivery is disabled in synthetic staging.",
+  "scope": "One reserved synthetic canary; two log entries. Bounded hook-path no-delivery evidence; existing reviewed constant-denial body remains the basis; not SMTP audit."
+}

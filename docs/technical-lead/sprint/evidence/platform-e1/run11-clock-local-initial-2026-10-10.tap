@@ -1,0 +1,149 @@
+✔ anchor diagnostic: UUID before missing claim (11.889125ms)
+✔ anchor diagnostic: missing (1.386667ms)
+✔ anchor diagnostic: null (0.90025ms)
+✔ anchor diagnostic: arbitrary string (0.645042ms)
+✔ anchor diagnostic: negative fraction before negative (0.60075ms)
+✔ anchor diagnostic: unsafe integer before future (0.627125ms)
+✔ anchor diagnostic: negative (1.216417ms)
+✖ anchor collector: one millisecond after local clock is diagnostic, never source/runtime acceptance (1.212084ms)
+✖ anchor collector: after both independent clocks is diagnostic, never source/runtime acceptance (0.813708ms)
+✖ anchor collector: after issuance second only is diagnostic, never source/runtime acceptance (0.800584ms)
+✔ anchor diagnostic: accepted boundary zero adds no diagnostic (0.784708ms)
+✔ anchor diagnostic: accepted boundary equal to validator clock adds no diagnostic (0.650292ms)
+✔ anchor diagnostic: accepted boundary equal to issuance-second end adds no diagnostic (0.614541ms)
+✔ anchor diagnostic: earlier subject rejection gets no anchor subtype (0.49625ms)
+✔ anchor diagnostic: other modes bypass anchor checks without extra clock reads (3.968833ms)
+✔ session-anchor: fixed window, canonical digests, stable refresh, normal cleanup only (11.153542ms)
+✔ session-anchor: distinct sessions may share an original millisecond (2.551875ms)
+✔ session-anchor: invalid original-ms undefined denies and cleans known issuance (0.720042ms)
+✔ session-anchor: invalid original-ms null denies and cleans known issuance (0.567417ms)
+✔ session-anchor: invalid original-ms 1900000000000 denies and cleans known issuance (0.593208ms)
+✔ session-anchor: invalid original-ms -1 denies and cleans known issuance (0.717291ms)
+✔ session-anchor: invalid original-ms 1.5 denies and cleans known issuance (0.741833ms)
+✔ session-anchor: invalid original-ms 9007199254740992 denies and cleans known issuance (0.584167ms)
+✔ session-anchor: clock disagreement collection still requires separate source proof and cleans all sessions (1.610541ms)
+✖ session-anchor: diagnostic collection does not relax ordinary JWT temporal validation (4.730125ms)
+✔ session-anchor: refresh original-ms conflict fails without a second login or logout experiment (1.432875ms)
+✔ session-anchor: signed subject mismatch denies (1.388375ms)
+✔ session-anchor: signed session mismatch denies (2.403333ms)
+✔ session-anchor: signed malformed-session mismatch denies (0.635792ms)
+✔ session-anchor: window cancel still cleans up and requires independent inventory (1.277125ms)
+✔ session-anchor: window failure still cleans up and requires independent inventory (1.0935ms)
+✔ session-anchor: failed cleanup remains reconciliation-required (1.225459ms)
+✔ session-anchor: no hook proof or managed timing injection cannot reach transport (0.36075ms)
+✔ session-anchor: managed branch waits exactly 45 seconds using virtual timers, never a local callback (6.503875ms)
+✔ session-anchor: launcher consumes the existing non-secret bundle and three hidden inputs (1.0815ms)
+✖ session-anchor: source pins match the changed probe and unchanged reviewed hook verification (2.172667ms)
+✔ session-anchor: hook receipt must be fresh, source-bound, enabled and exact reviewed verification (2.505709ms)
+✔ session-anchor: managed transport retains fixed HTTPS origin, route and 32-request ceiling (3.10175ms)
+✔ session-anchor: previous modes keep their original schedules and no extra receipts/window (5.245542ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 34
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 109.110792
+
+✖ failing tests:
+
+test at imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:75:4
+✖ anchor collector: one millisecond after local clock is diagnostic, never source/runtime acceptance (1.212084ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 1900000002000
+  - 1900000005000
+             ^
+  
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:86:10)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1900000002000,
+    expected: 1900000005000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:75:4
+✖ anchor collector: after both independent clocks is diagnostic, never source/runtime acceptance (0.813708ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 1900000002000
+  - 1900000005000
+             ^
+  
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:86:10)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1900000002000,
+    expected: 1900000005000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:75:4
+✖ anchor collector: after issuance second only is diagnostic, never source/runtime acceptance (0.800584ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 1900000002000
+  - 1900000005000
+             ^
+  
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:86:10)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1900000002000,
+    expected: 1900000005000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:161:1
+✖ session-anchor: diagnostic collection does not relax ordinary JWT temporal validation (4.730125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'OBSERVED_NOT_ACCEPTED'
+  - 'BLOCKED'
+  
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:170:12)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'OBSERVED_NOT_ACCEPTED',
+    expected: 'BLOCKED',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:299:1
+✖ session-anchor: source pins match the changed probe and unchanged reviewed hook verification (2.172667ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(operator.includes(`hashes.harnessSha256 !== "${manifest().harnessSha256}"`))
+  
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:302:10)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

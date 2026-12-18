@@ -1,0 +1,209 @@
+{
+  "source": "660278a99d0515951fa9d03fa0fa1422e9299753",
+  "blobsScanned": 2207,
+  "bytesScanned": 35049531,
+  "findings": [
+    {
+      "blob": "0286f53d2c0ccbd271be4068b62ea38fd1444f66",
+      "path": "docs/technical-lead/sprint/checks/backend-health.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 18,
+      "matchHash": "4b2bc8c805b262dff6ea46eef05ce3e276d659ddade9305bffc2147117ddbc23"
+    },
+    {
+      "blob": "9aa8022ff7eda9cbe3214344097245aeb0765fab",
+      "path": "imulab-backend/test/core/persistence/repository.test.mjs",
+      "kind": "database-url",
+      "syntheticMarker": true,
+      "line": 438,
+      "matchHash": "41dca1b259dc626bf24c2c8bd78092a9b0c1d5e0bd1578a32eacb39ba9eb876f"
+    },
+    {
+      "blob": "38aa54fdd6f3864dccfdabdf137957fe9627664f",
+      "path": "imulab-backend/test/core/platform-e1/launcher.test.mjs",
+      "kind": "provider-secret",
+      "syntheticMarker": true,
+      "line": 38,
+      "matchHash": "c55ff91e3fefa16a2ab2cc258ab034ad1d48e640741fa353ee9c36fe2dc4b701"
+    },
+    {
+      "blob": "3dc6523b84684510b62b71d3b02fae39be1f459f",
+      "path": "imulab-backend/test/core/platform-e1/operator.test.mjs",
+      "kind": "provider-secret",
+      "syntheticMarker": true,
+      "line": 93,
+      "matchHash": "fd3a73e66260d1292ea091c196bbf9ca4985879d53aa206e440276931613b74a"
+    },
+    {
+      "blob": "7511b7c576ccd2ed2fb5e5381c976d2fc9bd748c",
+      "path": "imulab-backend/test/core/platform-e1/probe.test.mjs",
+      "kind": "provider-secret",
+      "syntheticMarker": true,
+      "line": 64,
+      "matchHash": "fd3a73e66260d1292ea091c196bbf9ca4985879d53aa206e440276931613b74a"
+    },
+    {
+      "blob": "527470528cd4cdbfd9481d063034689c06d3b01b",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 24,
+      "matchHash": "603f4737a0cf201b19904275ee9455b14b59c2c747c4032fbca12e272c831165"
+    },
+    {
+      "blob": "527470528cd4cdbfd9481d063034689c06d3b01b",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 136,
+      "matchHash": "5036c04dce5c928418ce2fe8608367380c25ffe7cb6f53f87f8488a64eb61a30"
+    },
+    {
+      "blob": "745a8f4959f6d888bb6553fc49a450ea420bf272",
+      "path": "imulab-backend/test/core/sessions/application-install/worker-diagnostics-fixture.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 13,
+      "matchHash": "7ec2498686f62147cb1979e39e16bf0704ccf1ac5a4b03e43a354c4f55d18cd9"
+    },
+    {
+      "blob": "f34deff270c800a87181468e3ea67da799ce14ac",
+      "path": "imulab-backend/test/core/sessions/application-install/worker-diagnostics.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 13,
+      "matchHash": "7ec2498686f62147cb1979e39e16bf0704ccf1ac5a4b03e43a354c4f55d18cd9"
+    },
+    {
+      "blob": "e73219e7da6ceb38681c48c200f898a6997c9dfb",
+      "path": "imulab-backend/test/core/sessions/sessionClock.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 10,
+      "matchHash": "a8bbd1ff23071ccaac283539cbdb8741a1748490f4e55351473769d5ccb2631a"
+    },
+    {
+      "blob": "616b49b49a059bd59de1bbfca66abc7d9dff430c",
+      "path": "imulab-backend/test/lab/configured-auth.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 9,
+      "matchHash": "80cba81a0acfe66e0c53aaaaa21a6b8567085bf46468670da98cc21838fa943d"
+    },
+    {
+      "blob": "0b9067bde446492f42c56ed2b0850080311b4d7d",
+      "path": "imulab-backend/test/wearables/wear-02/fixtures.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": false,
+      "line": 278,
+      "matchHash": "14079263f593dc2a9cd015cb96e23b3c545e7546e23f315b1001066e84d87aa8"
+    },
+    {
+      "blob": "45e65ef4b2b65298048f99b8cab6b99e843a3886",
+      "path": "tests/security/harness.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 29,
+      "matchHash": "3aa09326310ba754f21eed9813f3db98c6b3b03d6191306d8e1bc81ea15eba14"
+    },
+    {
+      "blob": "ae04f95670ab84f606566eb2f359601311c5502a",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 24,
+      "matchHash": "603f4737a0cf201b19904275ee9455b14b59c2c747c4032fbca12e272c831165"
+    },
+    {
+      "blob": "ae04f95670ab84f606566eb2f359601311c5502a",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 136,
+      "matchHash": "5036c04dce5c928418ce2fe8608367380c25ffe7cb6f53f87f8488a64eb61a30"
+    },
+    {
+      "blob": "03252a51c42c81abc5caa778b691abc524ee4253",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 24,
+      "matchHash": "603f4737a0cf201b19904275ee9455b14b59c2c747c4032fbca12e272c831165"
+    },
+    {
+      "blob": "03252a51c42c81abc5caa778b691abc524ee4253",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 133,
+      "matchHash": "5036c04dce5c928418ce2fe8608367380c25ffe7cb6f53f87f8488a64eb61a30"
+    },
+    {
+      "blob": "eb8ec9f9551add1f8c76733ea79c092a0f6598f4",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 24,
+      "matchHash": "603f4737a0cf201b19904275ee9455b14b59c2c747c4032fbca12e272c831165"
+    },
+    {
+      "blob": "eb8ec9f9551add1f8c76733ea79c092a0f6598f4",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 133,
+      "matchHash": "5036c04dce5c928418ce2fe8608367380c25ffe7cb6f53f87f8488a64eb61a30"
+    },
+    {
+      "blob": "70df1e39ebea5cb759684e0602d90732a9e31941",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 24,
+      "matchHash": "603f4737a0cf201b19904275ee9455b14b59c2c747c4032fbca12e272c831165"
+    },
+    {
+      "blob": "70df1e39ebea5cb759684e0602d90732a9e31941",
+      "path": "imulab-backend/test/core/sessions/application-install/binding.test.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 133,
+      "matchHash": "5036c04dce5c928418ce2fe8608367380c25ffe7cb6f53f87f8488a64eb61a30"
+    },
+    {
+      "blob": "59f2737aca898a348cf6ec233df93be8be867573",
+      "path": "imulab-backend/test/core/persistence/repository.test.mjs",
+      "kind": "database-url",
+      "syntheticMarker": true,
+      "line": 436,
+      "matchHash": "41dca1b259dc626bf24c2c8bd78092a9b0c1d5e0bd1578a32eacb39ba9eb876f"
+    },
+    {
+      "blob": "599c580b8183673f85ff5d54f0e919cf702054e7",
+      "path": "imulab-backend/test/core/platform-e1/probe.test.mjs",
+      "kind": "provider-secret",
+      "syntheticMarker": true,
+      "line": 64,
+      "matchHash": "fd3a73e66260d1292ea091c196bbf9ca4985879d53aa206e440276931613b74a"
+    },
+    {
+      "blob": "8adaa0d019468187c6623e3da33d7b83d073db0e",
+      "path": "imulab-backend/test/core/persistence/repository.test.mjs",
+      "kind": "database-url",
+      "syntheticMarker": true,
+      "line": 426,
+      "matchHash": "41dca1b259dc626bf24c2c8bd78092a9b0c1d5e0bd1578a32eacb39ba9eb876f"
+    },
+    {
+      "blob": "d7d9d7ab174048f51be1741d50f9e1770e88fb0b",
+      "path": "tests/security/harness.mjs",
+      "kind": "lab-key-assignment",
+      "syntheticMarker": true,
+      "line": 29,
+      "matchHash": "3aa09326310ba754f21eed9813f3db98c6b3b03d6191306d8e1bc81ea15eba14"
+    }
+  ],
+  "scope": "reachable integration history; pattern scan, not a guarantee against all secret formats",
+  "review": "All 25 pattern matches reviewed as synthetic fixtures or the non-credential enum reauthorization_required. No actual credential found by these patterns; no blanket guarantee for all formats."
+}

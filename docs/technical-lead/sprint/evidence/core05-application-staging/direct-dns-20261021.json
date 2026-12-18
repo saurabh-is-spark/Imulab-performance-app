@@ -1,0 +1,9 @@
+{
+  "observedAtUtc": "2026-10-21T16:20:42.172Z",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "purpose": "One AAAA query using the current DNS configuration, no socket or authentication",
+  "queries": 1,
+  "authenticationAttempts": 0,
+  "status": "RESOLVED",
+  "ipv6RecordCount": 1
+}

@@ -1,0 +1,15 @@
+{
+  "observedAtUtc": "2026-10-28T09:34:41.029395+00:00",
+  "sourceCommit": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+  "workingTreeClean": true,
+  "runIdsUnclaimed": [
+    "763f30af-7d0c-49b7-b901-812dd088b952",
+    "82d4db25-89af-44e7-8b26-56b9e1c45fcb",
+    "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2"
+  ],
+  "actualSourceInspectionExitCode": 0,
+  "allReviewedPinsMatch": true,
+  "networkEvidenceReused": "direct-tls-20261027.json",
+  "runtimeTestsRepeated": 0,
+  "managedApplicationAttempts": 0
+}

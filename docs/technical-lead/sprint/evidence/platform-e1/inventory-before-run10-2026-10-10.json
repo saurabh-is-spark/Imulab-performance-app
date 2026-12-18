@@ -1,0 +1,76 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "querySha256": "04b242367f58c956fa98e1e94a4c757770d67e1025856b74f2da4bfa47dd9c4a",
+  "capturedAt": "2026-10-10T17:47:01.646Z",
+  "rows": [
+    {
+      "alias": "A",
+      "operator": "postgres",
+      "subjects": [
+        {
+          "subject": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+          "banned_until": null,
+          "email_confirmed": true
+        }
+      ],
+      "user_count": 1,
+      "observed_at": "2026-10-10T17:46:49.932075+00:00",
+      "session_row_count": 0,
+      "identity_row_count": 1
+    },
+    {
+      "alias": "B",
+      "operator": "postgres",
+      "subjects": [
+        {
+          "subject": "df80f9df-efc7-4500-99af-b558ce200f65",
+          "banned_until": null,
+          "email_confirmed": true
+        }
+      ],
+      "user_count": 1,
+      "observed_at": "2026-10-10T17:46:49.932075+00:00",
+      "session_row_count": 0,
+      "identity_row_count": 1
+    },
+    {
+      "alias": "canary",
+      "operator": "postgres",
+      "subjects": [],
+      "user_count": 0,
+      "observed_at": "2026-10-10T17:46:49.932075+00:00",
+      "session_row_count": 0,
+      "identity_row_count": 0
+    },
+    {
+      "alias": "priorA",
+      "operator": "postgres",
+      "subjects": [
+        {
+          "subject": "877d91bc-055f-4be0-b1aa-b8f6ea21dd4a",
+          "banned_until": null,
+          "email_confirmed": true
+        }
+      ],
+      "user_count": 1,
+      "observed_at": "2026-10-10T17:46:49.932075+00:00",
+      "session_row_count": 0,
+      "identity_row_count": 1
+    },
+    {
+      "alias": "priorB",
+      "operator": "postgres",
+      "subjects": [
+        {
+          "subject": "7072de1c-eb1f-442c-bd3f-756a769777ec",
+          "banned_until": null,
+          "email_confirmed": true
+        }
+      ],
+      "user_count": 1,
+      "observed_at": "2026-10-10T17:46:49.932075+00:00",
+      "session_row_count": 0,
+      "identity_row_count": 1
+    }
+  ]
+}

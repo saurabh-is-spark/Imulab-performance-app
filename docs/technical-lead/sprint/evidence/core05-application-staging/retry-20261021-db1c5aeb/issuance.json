@@ -1,0 +1,21 @@
+{
+  "runId": "db1c5aeb-896e-4c27-81ad-47c59b0be87a",
+  "issuedAtMs": 1792584565190,
+  "expiresAtMs": 1792585465190,
+  "approvalPath": "/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/evidence/core05-application-staging/retry-20261021-db1c5aeb/application-approval.json",
+  "approvalSha256": "114bed52e61e3162c3e157f0a31af65ec72c6801896883cd4b88b2227fd0961d",
+  "launcherPath": "/private/tmp/imulab-app-check-db1c5aeb/start.sh",
+  "launcherSha256": "25fbe8b512edd408b14fe3785405b0360ad8b0bd69ea2146a0181c9651ca00e2",
+  "resultPath": "/private/tmp/imulab-app-check-db1c5aeb/result.json",
+  "source": {
+    "commit": "52aac715a63956ce5583935868731257f54cfc1d",
+    "filesSha256": "a502f0400a2c1db1f01dbdb99551133c6a269a21d718f3b9342dbcb9fd1fe820",
+    "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+    "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "nodeVersion": "v24.13.0",
+    "packageSha256": "aff8f9d92bc940fc82532781ace17379d9b56c4bbe513e35394609f681150283",
+    "configurationSha256": "202683b0efbee36fa3dbeb72ca0a5c19a88a200fd26aa5205469d43b3bd46873",
+    "contractSha256": "741994ba3c88d95074ca99158b8e5744f3123efef9fc54d467f1fc9bfffe5962"
+  },
+  "conditionalRecoveryRunId": "8f0a74d3-568d-4f7b-bd01-8addff3fcdb5"
+}

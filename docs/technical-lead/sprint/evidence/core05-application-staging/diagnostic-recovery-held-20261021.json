@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "core-application-recovery-approval-v1",
+  "scope": "RESERVED_A_PROVIDER_RECOVERY_ONLY",
+  "runId": "ee926bc9-3b90-44c9-8479-6e18fbff6999",
+  "issuedAtMs": null,
+  "expiresAtMs": null,
+  "source": {
+    "commit": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+    "filesSha256": "487d7ae9309632e9ea3e3205fba377f7e4e4f8b13e006e8b94576dfe8b76f483",
+    "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+    "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "nodeVersion": "v24.13.0",
+    "packageSha256": "e6f889cedbbcda2cf909dfbd8c234a9d39b3f3b836d785db421975e70eac67b1",
+    "configurationSha256": "202683b0efbee36fa3dbeb72ca0a5c19a88a200fd26aa5205469d43b3bd46873",
+    "contractSha256": "741994ba3c88d95074ca99158b8e5744f3123efef9fc54d467f1fc9bfffe5962",
+    "recoverySha256": "62959c143c2bc885fbacef050d2456069e7d6445d9a19b6211c17a0d6a5393bb"
+  },
+  "caps": {
+    "workMs": 30000,
+    "https": 5,
+    "login": 1,
+    "jwks": 1,
+    "currentUser": 1,
+    "globalLogout": 1,
+    "denial": 1
+  },
+  "primary": {
+    "runId": "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2",
+    "sourceCommit": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+    "approvalSha256": null,
+    "failure": null,
+    "resultSha256": null
+  },
+  "evidenceSha256": null,
+  "approvedBy": null
+}

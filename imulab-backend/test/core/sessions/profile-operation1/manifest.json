@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "profile-operation1-v1",
+  "target": {
+    "projectRef": "rmypuzdijophgopiyixy",
+    "environment": "staging"
+  },
+  "migration4Sha256": "7d2733db47798b359886ae8f940263d9e4550ee798345df054ea5b1b02047692",
+  "installSqlSha256": "95c1e1bd620a4c13106c9b94d1afbb9ba5030a86f58756a8ff4b1548045a95f4",
+  "verifySqlSha256": "0d2cb2502b7594bcb3d4b470c3713243147027c2a3bc2434e3d60a3b5662c37a",
+  "rollbackSqlSha256": "42677282b3873dfacb534b0b4062f9a77b66ee616c865e5d81e09cfb86bf3074",
+  "generatorSha256": "6cf8368194e57755b2fecaa15a08051e4695b017aac5a6f585c43f5741dc7621"
+}

@@ -1,0 +1,9 @@
+~0 standard window Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), Secondary Actions: Raise, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=94342ad4-06f5-4d5f-8c64-f3bb6372e100
+~	1 container Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=94342ad4-06f5-4d5f-8c64-f3bb6372e100
++													904 text 10 Oct 26 10:41:12
++													917 text 10 Oct 26 10:41:12
++									1544 container Email delivery is disabled in synthetic staging.
++										1545 text EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.
++											1558 text Request started 10/10/2026, 10:41:12
++											1567 pop-up button Log ID 94342ad4-06f5-4d5f-8c64-f3bb6372e100
++											1568 pop-up button Status 403

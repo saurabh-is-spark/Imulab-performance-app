@@ -1,0 +1,9 @@
+{
+  "observedAtUtc": "2026-10-28T09:51:32.347319+00:00",
+  "runId": "fe2b156e-4ce0-4d75-bf5b-401107739016",
+  "state": "CONSUMED_NO_AUTOMATIC_RETRY",
+  "launcherRetired": true,
+  "resultPreserved": true,
+  "resultSha256": "92e797729d514fa3b5697f805d446d387f777c0ec976e9c840ccc1324fb4b2d1",
+  "cleanupState": "INDEPENDENT_QA_RECONCILED"
+}

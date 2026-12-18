@@ -1,0 +1,1 @@
+$ node node_modules/eslint/bin/eslint.js . --no-cache --format json --output-file /tmp/imulab-tl-final-qa/lint-full.json

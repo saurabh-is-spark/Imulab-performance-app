@@ -1,0 +1,90 @@
+✔ empty, whitespace, JSON primitives and the exact byte limit remain valid (2.965375ms)
+✔ streamed limit counts UTF-8 bytes, not characters or chunks (1.262292ms)
+✔ already decoded and non-byte streams cannot obscure wire-byte limits (0.412084ms)
+✔ known oversize fails before reading; malformed and misleading lengths fail (0.926042ms)
+✔ malformed JSON and malformed UTF-8 never expose parser detail (0.4245ms)
+✔ only bounded internal configuration is accepted; headers cannot raise limits (0.380625ms)
+✔ absolute deadline ends a drip stream and bounds teardown without an end event (1082.511542ms)
+✔ success, stream errors and premature close clear read timers and listeners (1.228ms)
+✖ actual HTTP exact/chunked controls and 413/400 denials recover with unique correlation (4.692292ms)
+✖ actual HTTP stalled, slow and too-short declared bodies reach an absolute deadline (1.929584ms)
+✖ actual HTTP client abort settles the read without effects or leaked sockets (0.213041ms)
+✖ actual parser and handler failures omit sensitive detail from responses and logs (0.25775ms)
+✖ legacy caller masking remains explicit pending the TL router adapter (0.173542ms)
+✔ safe response helpers avoid repeat writes and never trust inbound correlation (0.360208ms)
+✔ duplicate parser failures produce one safe response and clear their close timer (0.185375ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 10
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1145.932875
+
+✖ failing tests:
+
+test at imulab-backend/test/core/request-bounds/request-bounds.test.mjs:215:1
+✖ actual HTTP exact/chunked controls and 413/400 denials recover with unique correlation (4.692292ms)
+  Error: listen EPERM: operation not permitted 127.0.0.1
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at node:net:2206:7
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '127.0.0.1'
+  }
+
+test at imulab-backend/test/core/request-bounds/request-bounds.test.mjs:234:1
+✖ actual HTTP stalled, slow and too-short declared bodies reach an absolute deadline (1.929584ms)
+  Error: listen EPERM: operation not permitted 127.0.0.1
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at node:net:2206:7
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '127.0.0.1'
+  }
+
+test at imulab-backend/test/core/request-bounds/request-bounds.test.mjs:252:1
+✖ actual HTTP client abort settles the read without effects or leaked sockets (0.213041ms)
+  Error: listen EPERM: operation not permitted 127.0.0.1
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at node:net:2206:7
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '127.0.0.1'
+  }
+
+test at imulab-backend/test/core/request-bounds/request-bounds.test.mjs:265:1
+✖ actual parser and handler failures omit sensitive detail from responses and logs (0.25775ms)
+  Error: listen EPERM: operation not permitted 127.0.0.1
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at node:net:2206:7
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '127.0.0.1'
+  }
+
+test at imulab-backend/test/core/request-bounds/request-bounds.test.mjs:301:1
+✖ legacy caller masking remains explicit pending the TL router adapter (0.173542ms)
+  Error: listen EPERM: operation not permitted 127.0.0.1
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at node:net:2206:7
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '127.0.0.1'
+  }

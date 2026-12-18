@@ -1,0 +1,141 @@
+{
+  "candidate": "14f5c87e15ce87b1e374425cb25f791c37617cfb",
+  "generatedAt": "2026-10-09T10:13:05.937Z",
+  "evidenceClass": "local_injected",
+  "node": "v24.13.0",
+  "status": "NEEDS_FIX_BEFORE_MANAGED_RELEASE",
+  "results": [
+    {
+      "id": "QA-E1-CONTROLS-AND-REDACTION",
+      "observations": {
+        "modes": [
+          {
+            "mode": "observe",
+            "status": "OBSERVED_NOT_ACCEPTED",
+            "transportCalls": 16,
+            "syntheticResidual": 0
+          },
+          {
+            "mode": "logout-local",
+            "status": "OBSERVED_NOT_ACCEPTED",
+            "transportCalls": 22,
+            "syntheticResidual": 0
+          },
+          {
+            "mode": "logout-global",
+            "status": "OBSERVED_NOT_ACCEPTED",
+            "transportCalls": 22,
+            "syntheticResidual": 0
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-EVERY-PREFLIGHT-GATE",
+      "observations": {
+        "blockedGates": [
+          "projectReviewed",
+          "signupDisabled",
+          "dataApiDisabled",
+          "noEmailCanaryPassed",
+          "protectedBindingsReviewed",
+          "fixtureAllowlistReviewed",
+          "cleanupApproved"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-FIXED-ORIGIN-AND-SECRET-ERRORS",
+      "observations": {
+        "originVariantsBlocked": 4,
+        "resolverErrorRedacted": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-IDENTITY-ISOLATION",
+      "observations": {
+        "conflictingEmailAndSubjectBlocked": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-SOURCE-COMMIT-TYPE-LEAK",
+      "observations": {
+        "status": "OBSERVED_NOT_ACCEPTED",
+        "transportCalls": 16,
+        "syntheticPrivateValueDisclosed": true,
+        "scope": "Programmatic config object; not a remotely exploitable JSON-only input or real credential"
+      },
+      "status": "NEEDS_FIX",
+      "failure": "Coercible sourceCommit object leaks its private JSON representation"
+    },
+    {
+      "id": "QA-E1-UNEXPECTED-REFRESH-MUTATION",
+      "observations": {
+        "status": "BLOCKED",
+        "reason": "EXPECTED_REVOCATION_NOT_OBSERVED",
+        "cleanup": "ACKNOWLEDGED_NOT_INVENTORIED",
+        "syntheticResidual": 1,
+        "scope": "In-memory provider deliberately issues an unexpected new session on the negative refresh probe"
+      },
+      "status": "NEEDS_FIX",
+      "failure": "Successful unexpected refresh leaves an untracked session but cleanup claims acknowledgement"
+    },
+    {
+      "id": "QA-E1-CLEANUP-INVALID-TOKEN-IS-NOT-REVOCATION",
+      "observations": {
+        "status": "OBSERVED_NOT_ACCEPTED",
+        "cleanup": "ACKNOWLEDGED_NOT_INVENTORIED",
+        "syntheticResidual": 3,
+        "scope": "Provider rejects cleanup bearer authentication without deleting synthetic sessions"
+      },
+      "status": "NEEDS_FIX",
+      "failure": "Invalid bearer responses do not acknowledge session termination"
+    },
+    {
+      "id": "QA-E1-UNCERTAIN-CLEANUP-AND-BOUNDS",
+      "observations": {
+        "uncertaintyBlocks": true,
+        "transportCalls": 16
+      },
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "probes": 8,
+    "pass": 5,
+    "needsFix": 3
+  },
+  "sourceIntegrity": {
+    "verifiedFiles": 8,
+    "unchangedBeforeAndAfter": true
+  },
+  "qaSourceSha256": {
+    "review-14f5c87.mjs": "87a3c4ab93e89f4890cd78c139da1d59ca9f160d0050c6234af50e7619a86da9",
+    "offline-review-guard.mjs": "f9c5583d2d3672003be6918f3a764e90b897b5e923d00c31109f70f418cd1585"
+  },
+  "managedCalls": 0,
+  "networkAttempts": 0,
+  "persistentFixturesCreated": 0,
+  "limits": [
+    "No managed provider behavior claimed",
+    "No P0/P1 exploit established by these offline counterexamples",
+    "Programmatic config coercion and injected provider outcomes are synthetic",
+    "Original-session-start and transaction-current authority remain BLOCKED",
+    "Canonical QA counts and all release holds unchanged"
+  ],
+  "candidateTests": {
+    "command": "NODE_OPTIONS='--import=/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/offline-review-guard.mjs' node --test '/private/tmp/imulab-qa-e1-14f5c87.ldicG9/imulab-backend/test/core/platform-e1/probe.test.mjs'",
+    "exitCode": 0,
+    "tests": 15,
+    "pass": 15,
+    "fail": 0,
+    "skipped": 0,
+    "output": "✔ missing/changed protected configuration blocks before resolving secrets or calling transport (5.181334ms)\n✔ managed approval callback must approve the exact manifest before secret resolution (0.339667ms)\n✔ broad keys, conflicting identities and secret-store errors fail closed without network (0.815042ms)\n✔ offline lifecycle exercises login, getUser, refresh and both logout scopes without claiming managed proof (8.115333ms)\n✔ test-only cryptographic observation rejects wrong identity, claims, algorithms and forged signatures (0.765ms)\n✔ token exp/nbf equality and future-iat 30-second boundary use zero expiry leeway (0.449458ms)\n✔ unknown kid refreshes only the fixed configured JWKS once (1.435333ms)\n✔ upstream 429/5xx/configuration 403/invalid 200 and thrown errors remain dependency uncertainty (2.85775ms)\n✔ known credential invalidity stays distinct from provider uncertainty (0.422042ms)\n✔ redirects, invalid JWKS and oversized provider bodies stop before login (0.692834ms)\n✔ absolute request timeout aborts even an unresolved transport with no retry (3001.642125ms)\n✔ unacknowledged mutations and cleanup failures require operator reconciliation (7.489542ms)\n✔ a logout acknowledgement without observed revocation cannot become a pass (3.277458ms)\n✔ default executable ignores ambient credentials and exits blocked without transport (37.53875ms)\n✔ independent protocol and frozen source hashes remain exact; no assertion is reclassified (0.336125ms)\nℹ tests 15\nℹ suites 0\nℹ pass 15\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3114.889875\n"
+  },
+  "independentCommand": "node tests/security/platform-e1/review-14f5c87.mjs '/private/tmp/imulab-qa-e1-14f5c87.ldicG9' /private/tmp/imulab-qa-e1-14f5c87-review.json",
+  "independentExitCode": 1
+}

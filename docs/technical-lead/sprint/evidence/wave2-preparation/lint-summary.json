@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-09-21T14:07:03.376Z",
+  "commit": "b6ba46567aad01d1eec8aa3066c9ece52752ecfd",
+  "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+  "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+  "branch": "codex/sprint-integration",
+  "dirty": false,
+  "node": "v24.13.0",
+  "npm": "11.6.2",
+  "platform": "darwin/arm64",
+  "lockfileHashes": {
+    "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+    "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+  },
+  "releaseAuthorized": false,
+  "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+  "matrix": {
+    "total": 354,
+    "runnable": 54,
+    "blocked": 300
+  },
+  "integrationBlockers": [
+    "TL-02 1.0.0 FROZEN at 8b85aeac9c4516fd1c5d944c69f2667056fc67fb: Supabase Auth/PostgreSQL test interface selected; actual CORE adapter implementation, accepted proofs and approved managed-environment binding remain pending.",
+    "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+    "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+    "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+    "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+  ],
+  "checks": [
+    {
+      "name": "lint-full",
+      "status": "PASS",
+      "durationMs": 2849,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "log": "lint-full.log"
+    }
+  ],
+  "fullLint": {
+    "files": 130,
+    "errors": 0,
+    "trackedWarnings": 17,
+    "generatedWarnings": 1,
+    "otherWarnings": 0
+  }
+}

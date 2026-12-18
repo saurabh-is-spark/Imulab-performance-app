@@ -1,0 +1,4 @@
+~					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/f90e9241-b04c-4815-a48f-84de2cd26daf, Placeholder: Ask Google or type a URL
++											494 row CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046 View full cell content
++													496 text CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF
++														499 text 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046

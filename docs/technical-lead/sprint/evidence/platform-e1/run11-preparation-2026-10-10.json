@@ -1,0 +1,15 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "signupObservedAtMs": 1791655422568,
+  "dataApiObservedAtMs": 1791655435407,
+  "emailHookObservedAtMs": 1791655443771,
+  "denialObservedAtMs": 1791655516431,
+  "hookEnabledObservedAtMs": 1791655546667,
+  "verifierObservedAtMs": 1791655546684,
+  "signup": "disabled",
+  "dataApi": "disabled",
+  "emailHook": "enabled-constant-denial",
+  "hookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+  "verifySqlSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+  "inventorySqlSha256": "04b242367f58c956fa98e1e94a4c757770d67e1025856b74f2da4bfa47dd9c4a"
+}

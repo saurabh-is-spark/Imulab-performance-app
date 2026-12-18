@@ -1,0 +1,341 @@
+TAP version 13
+# Subtest: ordinary request: HTTP failure bodies/paths cannot enter errors or get consumed
+not ok 1 - ordinary request: HTTP failure bodies/paths cannot enter errors or get consumed
+  ---
+  duration_ms: 1.95275
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:59:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'HTTP 400 for /users/by-email?email=SYNTHETIC_PRIVATE_health_email_credential%40example.invalid: SYNTHETIC_PRIVATE_health_email_credential'
+    - 'Request failed (HTTP 400).'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Request failed (HTTP 400).'
+  actual: 'HTTP 400 for /users/by-email?email=SYNTHETIC_PRIVATE_health_email_credential%40example.invalid: SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:67:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: ordinary request: network/timeout/string/object rejection is replaced without inspecting it
+not ok 2 - ordinary request: network/timeout/string/object rejection is replaced without inspecting it
+  ---
+  duration_ms: 0.442292
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:72:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_PRIVATE_health_email_credential'
+    - 'The service is unavailable.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'The service is unavailable.'
+  actual: 'SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:80:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: ordinary request: invalid success JSON cannot leak the parser message
+not ok 3 - ordinary request: invalid success JSON cannot leak the parser message
+  ---
+  duration_ms: 7.135375
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:85:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + `Unexpected token 'S', "SYNTHETIC_"... is not valid JSON`
+    - 'The service returned an invalid response.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'The service returned an invalid response.'
+  actual: `Unexpected token 'S', "SYNTHETIC_"... is not valid JSON`
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:87:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: optional workspace: HTTP failure bodies/paths cannot enter errors or get consumed
+not ok 4 - optional workspace: HTTP failure bodies/paths cannot enter errors or get consumed
+  ---
+  duration_ms: 0.379
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:59:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'HTTP 400 for /partners/SYNTHETIC_PRIVATE_health_email_credential/coach-workspace: SYNTHETIC_PRIVATE_health_email_credential'
+    - 'Request failed (HTTP 400).'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Request failed (HTTP 400).'
+  actual: 'HTTP 400 for /partners/SYNTHETIC_PRIVATE_health_email_credential/coach-workspace: SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:67:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: optional workspace: network/timeout/string/object rejection is replaced without inspecting it
+not ok 5 - optional workspace: network/timeout/string/object rejection is replaced without inspecting it
+  ---
+  duration_ms: 0.311833
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:72:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_PRIVATE_health_email_credential'
+    - 'The service is unavailable.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'The service is unavailable.'
+  actual: 'SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:80:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: optional workspace: invalid success JSON cannot leak the parser message
+not ok 6 - optional workspace: invalid success JSON cannot leak the parser message
+  ---
+  duration_ms: 0.3435
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:85:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + `Unexpected token 'S', "SYNTHETIC_"... is not valid JSON`
+    - 'The service returned an invalid response.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'The service returned an invalid response.'
+  actual: `Unexpected token 'S', "SYNTHETIC_"... is not valid JSON`
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:87:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: login: HTTP failure bodies/paths cannot enter errors or get consumed
+not ok 7 - login: HTTP failure bodies/paths cannot enter errors or get consumed
+  ---
+  duration_ms: 0.345666
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:59:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'HTTP 400 for /auth/login: SYNTHETIC_PRIVATE_health_email_credential'
+    - 'Request failed (HTTP 400).'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Request failed (HTTP 400).'
+  actual: 'HTTP 400 for /auth/login: SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:67:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: login: network/timeout/string/object rejection is replaced without inspecting it
+not ok 8 - login: network/timeout/string/object rejection is replaced without inspecting it
+  ---
+  duration_ms: 0.293167
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:72:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_PRIVATE_health_email_credential'
+    - 'The service is unavailable.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'The service is unavailable.'
+  actual: 'SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:80:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: login: invalid success JSON cannot leak the parser message
+not ok 9 - login: invalid success JSON cannot leak the parser message
+  ---
+  duration_ms: 0.377042
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:85:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + `Unexpected token 'S', "SYNTHETIC_"... is not valid JSON`
+    - 'The service returned an invalid response.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'The service returned an invalid response.'
+  actual: `Unexpected token 'S', "SYNTHETIC_"... is not valid JSON`
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:87:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: mutation failure is safe and never retried
+not ok 10 - mutation failure is safe and never retried
+  ---
+  duration_ms: 0.460417
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:91:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'HTTP 429 for /admin/commissions/mark-paid: SYNTHETIC_PRIVATE_health_email_credential'
+    - 'Request failed (HTTP 429).'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Request failed (HTTP 429).'
+  actual: 'HTTP 429 for /admin/commissions/mark-paid: SYNTHETIC_PRIVATE_health_email_credential'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:93:3)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: existing nullable login/workspace and no-content behavior is preserved
+not ok 11 - existing nullable login/workspace and no-content behavior is preserved
+  ---
+  duration_ms: 1.213041
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:96:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'HTTP 404 for /panels/synthetic'
+    - 'Request failed (HTTP 404).'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Request failed (HTTP 404).'
+  actual: 'HTTP 404 for /panels/synthetic'
+  operator: 'strictEqual'
+  stack: |-
+    Object.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:46:12)
+    expectedException (node:assert:578:17)
+    expectsError (node:assert:703:21)
+    strict.rejects (node:assert:769:3)
+    async safeRejection (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:45:3)
+    async TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/client-error-redaction.test.mjs:108:3)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: successful reads/mutations retain their URL, method, body and values
+ok 12 - successful reads/mutations retain their URL, method, body and values
+  ---
+  duration_ms: 0.632875
+  type: 'test'
+  ...
+# Subtest: successful login keeps public projection and request credentials only in the request
+ok 13 - successful login keeps public projection and request credentials only in the request
+  ---
+  duration_ms: 0.328708
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 2
+# fail 11
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 163.262083

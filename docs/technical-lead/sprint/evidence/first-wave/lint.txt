@@ -1,0 +1,17 @@
+$ npm run lint
+
+> imulab-client@1.0.0 lint
+> expo lint
+
+
+/Users/christymarshall/Desktop/IMULAB_app/imulab-client/app/(protected)/(client)/results.tsx
+  8:10  warning  'HealthScoreBadge' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/christymarshall/Desktop/IMULAB_app/imulab-client/app/(protected)/(client)/stack.tsx
+  78:9  warning  The 'stackItems' logical expression could make the dependencies of useMemo Hook (at line 92) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'stackItems' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+/Users/christymarshall/Desktop/IMULAB_app/imulab-client/app/(protected)/(partner)/clients/client-results.tsx
+  143:10  warning  'privacyGateAcknowledged' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 3 problems (0 errors, 3 warnings)
+

@@ -1,0 +1,18 @@
+{
+  "status": "FAILED_TO_DETECT_OPERATOR",
+  "mechanism": "pgrep on exact source-bound command, planned 32-second delay",
+  "confirmedFailure": "pgrep returned sysmon request failed with error: sysmond service not found; pgrep: Cannot get process list",
+  "cause": "The temporary TL observer treated every nonzero pgrep status as not-yet-started and did not surface stderr. It therefore never issued the planned inventory signal.",
+  "browserObservation": "When TL returned to the native Chrome control, its selected page was settings/general rather than the prepared SQL query. The required inventory was not executed during the report window.",
+  "window": {
+    "durationMs": 45000,
+    "openedAtMs": 1791657419139,
+    "scheduledCloseAtMs": 1791657464139,
+    "closedAtMs": 1791657464143,
+    "status": "COMPLETED"
+  },
+  "inventoryCaptured": false,
+  "fixOwner": "TL",
+  "retryReleased": false,
+  "smallestRemedy": "Prove reliable non-secret observation and a stable bound SQL tab before a future release; stop on monitor errors. Preserve the existing 45-second window and security gates. No runtime or provider repair is indicated by this collection failure."
+}

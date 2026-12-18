@@ -1,0 +1,18 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "authority": "User explicitly approved a 24-hour block of both named synthetic accounts on 10 October 2026 after possible local shell-history password exposure.",
+  "observations": [
+    {
+      "alias": "A",
+      "subject": "3f675df1-2401-4d2d-901c-b377260243fa",
+      "observedAt": "2026-10-10T08:22:44.920Z",
+      "text": "\t\t\t\t\t\t\t\t\t\t\t\t144 text User banned until 11 Oct, 2026 09:22\n\t\t\t\t\t\t\t\t\t\t\t185 text User is banned until 11 Oct, 2026 09:22\n\t\t\t\t\t\t\t\t\t\t\t187 button Unban user"
+    },
+    {
+      "alias": "B",
+      "subject": "66815a9e-65ef-433b-8edd-94d8722f162b",
+      "observedAt": "2026-10-10T08:23:03.247Z",
+      "text": "\t\t\t\t\t\t\t\t\t\t\t\t144 text User banned until 11 Oct, 2026 09:22\n\t\t\t\t\t\t\t\t\t\t\t185 text User is banned until 11 Oct, 2026 09:22\n\t\t\t\t\t\t\t\t\t\t\t187 button Unban user"
+    }
+  ]
+}

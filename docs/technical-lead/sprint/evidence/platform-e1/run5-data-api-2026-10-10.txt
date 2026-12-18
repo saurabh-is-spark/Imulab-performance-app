@@ -1,0 +1,127 @@
+Window: "Integrations | imulab-staging | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview, Secondary Actions: Raise
+	1 container Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+		2 container
+			3 toolbar
+				4 button Back
+				5 button Reload
+				6 container
+					7 pop-up button View site information
+					8 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview, Placeholder: Ask Google or type a URL
+					9 button Install Supabase Studio
+					10 button Bookmark this tab
+				11 pop-up button Extensions
+				12 pop-up button Hidden toolbar buttons
+				13 pop-up button Finish update
+			14 toolbar Bookmarks
+				15 toolbar Saved tab groups
+					16 saved tab group button  🔎 IMULAB staging verification group – Opened
+					17 button Tab groups
+				18 splitter Separator
+				19 bookmark button Corporate Health
+				20 pop-up button Menu containing hidden bookmarks
+				21 bookmark folder button All Bookmarks
+				22 splitter Separator
+			23 container
+				24 scroll area
+					25 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+						26 container
+							27 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview#main
+							28 container
+								29 button I imulab-staging main
+								30 button Connect
+								31 pop-up button IMULABUK
+									32 image IMULABUK
+								33 button Open menu, Help: Menu dropdown button
+							34 container Floating toolbar
+								35 container
+									36 button
+									37 button Help
+									38 button Advisor Center
+									39 button SQL Editor
+									40 button AI Assistant
+							41 container
+								42 container breadcrumb
+									43 content list
+										44 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+										45 container
+											46 link (disabled) Data API
+												47 text Data API
+											48 text INSTALLED
+								49 link Docs, Value: supabase.com/docs/guides/api
+								50 button (disabled) Installed
+								51 image
+								52 heading Data API, Value: 1
+									53 text Data API
+								54 text Auto-generate an API directly from your database schema OFFICIAL
+								55 container Secondary Actions: Cancel
+									56 link Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+									57 link Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
+									58 link Docs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/docs
+								59 text The Supabase Data API exposes REST endpoints for your project's databases, including read replicas and load balancers. Configure the API base URL, custom domains, and PostgREST settings for your project.
+								60 heading API URL, Value: 2
+									61 text API URL
+								62 text RESTful endpoint for querying and managing your database Source
+								63 button Primary Database
+								64 text field https://rmypuzdijophgopiyixy.supabase.co/rest/v1/
+								65 button Copy
+								66 container
+									67 switch Enable Data API, Value: off
+									68 text Enable Data API When enabled you will be able to use any Supabase client library and PostgREST endpoints with any schema configured in the Settings tab.
+								69 container
+									70 image
+									71 text No schemas can be queried With this setting disabled, you will not be able to query any schemas via the Data API. You will see errors from the Postgrest endpoint
+									72 text /rest/v1/
+									73 text .
+								74 button (disabled) Cancel
+								75 button (disabled) Save
+								76 text TYPE
+								77 text OAuth App
+								78 text BUILT BY
+								79 text Supabase
+								80 text STATUS
+								81 text Installed
+								82 text LINKS
+								83 image
+								84 link Documentation, Value: supabase.com/docs/guides/api
+							85 container
+								86 button Close banner
+								87 text PREVIEW
+								88 text User growth
+								89 text Track how your user base is trending.
+								90 container
+									91 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								92 text Explorer & Notebooks
+								93 text New unified workspace for querying data and chatting with Assistant.
+								94 button Enable Explorer
+							95 text Integrations | Supabase
+			96 pop-up button Tab search
+			97 container
+				98 tab group
+					99 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					100 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					101 tab (settable, boolean) New Project | Supabase, Value: off
+					102 tab (settable, boolean) Google Docs, Value: off
+					103 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					104 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					105 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					106 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					107 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+			108 button New tab
+			109 button Open Gemini in Chrome
+	110 close button
+	111 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	112 minimise button
+113 menu bar
+	114 Chrome
+	115 File
+	116 Edit
+	117 View
+	118 History
+	119 Bookmarks
+	120 Profiles
+	121 Tab
+	122 Window
+	123 Help
+
+The focused UI element is 25 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview

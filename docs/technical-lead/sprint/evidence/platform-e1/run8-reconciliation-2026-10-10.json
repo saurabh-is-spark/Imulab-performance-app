@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "tl-e1-run-reconciliation-v1",
+  "recordedAt": "2026-10-10T09:48:44.633607+00:00",
+  "runId": "2b25b958-0231-4554-b730-18f3c8f1c980",
+  "sourceCommit": "4aa2d53624401efec42225fc0f36c7036c534929",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "approvalSha256": "509712459d6003f7969054633db005639baf4f5bb8c44c8bbafa9a293379b2d6",
+  "report": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run8-report-2026-10-10.json",
+    "sha256": "4dcd8159b460c0d6d9c3237e121db355faa03a658db8088d8675048615fc153b",
+    "status": "OBSERVED_NOT_ACCEPTED",
+    "reason": "API_OBSERVATIONS_ONLY",
+    "managedCalls": 22
+  },
+  "ledger": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run8-ledger-2026-10-10.json",
+    "consistent": true,
+    "consumed": true,
+    "exitCode": 0
+  },
+  "independentInventory": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/inventory-after-run8-2026-10-10.json",
+    "sha256": "fa4a09e846aadf79f4839ea2b8c08accfad4e6b8ccf433b80a7c4ae049c0159b",
+    "observedAt": "2026-10-10T09:48:15.926271+00:00",
+    "namedFixtureSessionRows": 0,
+    "scope": "Zero session rows for the five named fixtures at this timestamp. Accounts/identities retained; not project-wide or refresh-token-table inventory."
+  },
+  "globalLogoutObservations": {
+    "scope": "global",
+    "originalTokenDeniedOnline": true,
+    "refreshedTokenDeniedOnline": true,
+    "otherDevicePreserved": false,
+    "otherIdentityPreserved": true,
+    "refreshDenied": true,
+    "signatureMayRemainValid": true
+  },
+  "originalReportUnchanged": true,
+  "sourceHold": "RELEASED_AFTER_CONSUMED_RUN_AND_RECONCILIATION",
+  "qaIndependent": "PENDING; no new agent run after CORE usage-limit failure",
+  "core05Accepted": false,
+  "remaining": [
+    "Independent QA verification of run8 artifacts",
+    "G1 transaction-current provider/application authority",
+    "G2 trusted original-session-start provenance",
+    "CORE-05 runtime acceptance and downstream phone dependencies"
+  ],
+  "cost": "No new services/resources purchased. Coding cost unknown. No paid upgrade or automatic specialist retry."
+}

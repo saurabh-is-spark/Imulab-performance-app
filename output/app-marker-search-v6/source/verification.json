@@ -1,0 +1,35 @@
+{
+  "pdfs": [
+    {
+      "file": "/Users/christymarshall/Desktop/IMULAB_app/output/pdf/IMULAB-Whole-App-Search-With-Notes.pdf",
+      "pages": 41,
+      "bookmarks": 41,
+      "links": 199,
+      "size_mb": 4.66
+    },
+    {
+      "file": "/Users/christymarshall/Desktop/IMULAB_app/output/pdf/IMULAB-Whole-App-Search-Screens.pdf",
+      "pages": 41,
+      "bookmarks": 41,
+      "links": 195,
+      "size_mb": 4.63
+    }
+  ],
+  "text_collisions": [],
+  "visual_review": {
+    "rendered_pages": 82,
+    "all_pages_inspected": true,
+    "new_screens_inspected_at_full_size": [
+      "home",
+      "search",
+      "search-genetics",
+      "genetic-detail",
+      "search-marker",
+      "search-wearable",
+      "search-empty",
+      "search-review"
+    ],
+    "result": "No clipped text, overlaps or broken layouts observed."
+  },
+  "scope": "Static visual concepts. No app, deployed site, member record, booking or message changed."
+}

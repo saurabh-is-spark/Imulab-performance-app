@@ -1,0 +1,23 @@
+{
+  "observedAtUtc": "2026-10-29T15:55:15.557Z",
+  "scope": "Held-record validation only",
+  "results": [
+    {
+      "kind": "primary",
+      "runId": "262a4eab-bc49-482f-b5d2-7ad06dda0e3d",
+      "sha256": "7357b8817fa5ad53aeff3cb372b1a58fcc8bc9f2f41a8a89d84ed5982bb54987",
+      "validatorResult": "APPROVAL_INVALID",
+      "unclaimed": true
+    },
+    {
+      "kind": "recovery",
+      "runId": "210d948a-c6f8-404a-bb6c-8ebf28435f27",
+      "sha256": "5e04431cbfcbba0f7bebc3eb4b01f5b1d8816d9c8525f41ff6180c8237f91339",
+      "validatorResult": "APPROVAL_INVALID",
+      "unclaimed": true
+    }
+  ],
+  "managedCalls": 0,
+  "credentialsRead": false,
+  "approvalIssued": false
+}

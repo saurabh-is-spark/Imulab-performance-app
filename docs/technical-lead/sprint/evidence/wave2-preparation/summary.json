@@ -1,0 +1,227 @@
+{
+  "date": "2026-09-21",
+  "testedCleanIntegration": "07d7da0037f8026e261578448d3bcc2038522228",
+  "integrationBase": "3023de2022283ab5cf3999e141942b055cfc514c",
+  "contractVersion": "1.0.0",
+  "contractFreezeCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+  "accepted": [
+    {
+      "owner": "LAB",
+      "ticket": "LAB-03",
+      "sourceCommits": [
+        "87bc1971a580f2c092cc344019cb8ac0458f167b"
+      ],
+      "merge": "917433228142e9bb33589f703acef96cb5519181",
+      "scope": "Frozen fixture alignment only",
+      "ownerChecks": 41,
+      "parentRuntimeAccepted": false
+    },
+    {
+      "owner": "QA",
+      "ticket": "QA-02",
+      "sourceCommits": [
+        "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+        "4357296ca25e857135300a9d38d2a95978690a8b"
+      ],
+      "merge": "f98a06b4c9aecd023f1cedce940c1c367dcc2ce8",
+      "scope": "Selected-adapter scaffold/specification and evidence only",
+      "ownerChecks": 33,
+      "parentRuntimeAccepted": false
+    },
+    {
+      "owner": "COMMERCE",
+      "ticket": "COM-02/03",
+      "sourceCommits": [
+        "00223f42bb97a4e9530dd712bbe5ffa639498a84"
+      ],
+      "merge": "58eaac366a17c235b636cd225a9d34f5c60ac7cc",
+      "scope": "Fixture/specification preparation only",
+      "ownerChecks": 19,
+      "parentRuntimeAccepted": false
+    },
+    {
+      "owner": "EXPERIENCE",
+      "ticket": "EXP-01",
+      "sourceCommits": [
+        "4a3d4416ea056ef86daaa7ee5f986f0969bd44e1"
+      ],
+      "merge": "231fdf7bfb498d9cd01076bfdb3ce9b514314f4d",
+      "scope": "Final frozen interface/fixture alignment only",
+      "ownerChecks": 117,
+      "parentRuntimeAccepted": false
+    },
+    {
+      "owner": "WEAR",
+      "ticket": "WEAR-02",
+      "sourceCommits": [
+        "b6bf5306c7aa372b985f74aed9beb0dfb7491a60",
+        "e4cea5e1c641a9e8e6112aa399ccd1d571c0119f"
+      ],
+      "merge": "b6ba46567aad01d1eec8aa3066c9ece52752ecfd",
+      "scope": "Provider-neutral fixture/specification preparation only",
+      "ownerChecks": 60,
+      "parentRuntimeAccepted": false
+    },
+    {
+      "owner": "COACH",
+      "ticket": "COACH-02",
+      "sourceCommits": [
+        "f65f6ed9014dbb4908689a1b23f57b1394e85631",
+        "debdc1b53b7100e31596174cd3e6b41e2ddaabbd"
+      ],
+      "merge": "07d7da0037f8026e261578448d3bcc2038522228",
+      "scope": "Final frozen contract/fixture alignment only",
+      "ownerChecks": 12,
+      "parentRuntimeAccepted": false
+    }
+  ],
+  "domainTests": {
+    "tests": 290,
+    "pass": 290,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "qaContracts": {
+    "testedCommit": "f98a06b4c9aecd023f1cedce940c1c367dcc2ce8",
+    "tests": 33,
+    "pass": 33,
+    "fail": 0,
+    "relevantSourcesUnchangedAtFinal": true
+  },
+  "security": {
+    "testedCommit": "f98a06b4c9aecd023f1cedce940c1c367dcc2ce8",
+    "tests": 58,
+    "pass": 13,
+    "fail": 45,
+    "blockedMatrixCases": 300,
+    "classifications": {
+      "A_open": 45,
+      "B": 0,
+      "C_resolvedFixture": 10
+    },
+    "all55ClassifiedRecordsUnchanged": true,
+    "runtimeSourcesUnchangedAtFinal": true,
+    "gate": "NOT_PASSED",
+    "waivers": []
+  },
+  "typeAndLint": {
+    "testedCommit": "b6ba46567aad01d1eec8aa3066c9ece52752ecfd",
+    "fullClientTypecheck": "PASS",
+    "changedTypeFileLint": "PASS",
+    "fullLint": {
+      "errors": 0,
+      "sourceWarnings": 17,
+      "generatedWarnings": 1
+    },
+    "focusedExperienceStrictTypecheck": "PASS on 4a3d441",
+    "relevantSourcesUnchangedAtFinal": true
+  },
+  "backendCheck": {
+    "testedCommit": "b6ba46567aad01d1eec8aa3066c9ece52752ecfd",
+    "result": "PASS (including 16 CORE tests, also counted in 290)",
+    "relevantSourcesUnchangedAtFinal": true
+  },
+  "coachUi": {
+    "testedCommit": "b6ba46567aad01d1eec8aa3066c9ece52752ecfd",
+    "result": "PASS synthetic/stubbed; not native",
+    "relevantSourcesUnchangedAtFinal": true
+  },
+  "integrity": {
+    "frozenArtifactHashes": 7,
+    "baselineHashes": 7,
+    "originalOwnershipAssignments": 186,
+    "ownershipUnchangedFrom": "3023de2",
+    "applicationRuntimeUnchanged": true,
+    "clientChanges": "Two domain type-only files; no runtime imports",
+    "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe"
+  },
+  "activation": {
+    "newRuntimeReleased": false,
+    "CORE-04": "ACTIVE; real PostgreSQL and shared/migration review pending",
+    "CORE-05/06": "HELD",
+    "CORE-07": "HELD for predecessor acceptance",
+    "FE-02": "HELD until accepted CORE-07",
+    "symphonyLiveDispatch": false,
+    "productionEnabled": false
+  },
+  "notifications": {
+    "delivered": [
+      "LAB acceptance",
+      "CORE integration/proof update"
+    ],
+    "blockedByApprovalReviewUsageLimit": [
+      "QA",
+      "COMMERCE",
+      "EXPERIENCE",
+      "WEAR"
+    ],
+    "notAttemptedPendingReviewAvailability": [
+      "COACH"
+    ],
+    "automaticReviewMessage": "Usage limit; try again at 6:10 PM per tool. No unsafe-action determination; not bypassed.",
+    "laterResolution": {
+      "status": "RESOLVED",
+      "retryDelivered": [
+        "QA",
+        "COMMERCE",
+        "EXPERIENCE",
+        "WEAR"
+      ],
+      "firstAttemptDelivered": [
+        "COACH"
+      ],
+      "allSixAcceptanceNoticesDelivered": true,
+      "method": "Same approved task messaging tool, after a new CORE review message succeeded; no bypass"
+    },
+    "remainingPending": []
+  },
+  "limits": [
+    "Fixture/specification success is not runtime acceptance.",
+    "No PostgreSQL, JWT, managed-provider, vendor, native-device or deployment proof added by these merges.",
+    "Source/evidence checks ran on exact commits above; all relevant unchanged paths were compared at final integration.",
+    "The historical70/25/5 COACH draft integrity checks remain marked superseded and are not policy proof."
+  ],
+  "logs": [
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/domain-tests.log",
+      "sha256": "1bbb6287795f560e4ef8990082631d6fb61830dad7653e068e927e0fa1f11016"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/domain-test-command.json",
+      "sha256": "ff269d2e24fdf41b6d7ec380a6fce4f09e2d5c3b29f744eec72df15bab4820ed"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/contracts.log",
+      "sha256": "84052c40350c8af7a89ebe1ad81e2437f816ba303c0dc15db6aff2622432f08a"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/contracts-summary.json",
+      "sha256": "4269a4457a30fd88eb9099e8b310fb5e4b570adb59e7bd85e1a9b07c2b36ea76"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/security.log",
+      "sha256": "b4db5e9dfcd16c034819829fbb0998d21177cb5bea0c2e5e8db7dba69ba6f2ad"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/security-summary.json",
+      "sha256": "5504805e67d238a639c756b12868d2b397b32027cd0c93c1b67d1d4ed8007bf3"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/security-classification.json",
+      "sha256": "83f8498e87e11950871987560d0a929415abb6a09699274edf2b8879928e3ae0"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/lint-full.log",
+      "sha256": "e70a882b8a8d5666e064dd5e8e0c8f729ca17efe5bf57955584938cc0ce1079c"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/lint-summary.json",
+      "sha256": "55fad9a9f9fb47cb0a9780355ed3eb6e846ad28ea090f639f1cc7451ee9e2270"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/wave2-preparation/backend-check.log",
+      "sha256": "3fb65dfc6c1cd95b02f13eb23b19af0b9dc003614045f89fae359bc72aeda989"
+    }
+  ]
+}

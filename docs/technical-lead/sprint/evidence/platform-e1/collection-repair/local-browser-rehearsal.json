@@ -1,0 +1,28 @@
+{
+  "evidenceClass": "LOCAL_UI_ONLY",
+  "proof": {
+    "approvalRecordSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sourceCommit": "d6792fbf4f5185484a983a510fab195d9d0d0f29",
+    "runId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc"
+  },
+  "cue": {
+    "state": "WINDOW_OPEN",
+    "schemaVersion": "core-e1-inventory-window-cue-v1",
+    "approvalRecordSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sourceCommit": "d6792fbf4f5185484a983a510fab195d9d0d0f29",
+    "runId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+    "openedAtMs": 1791658220778,
+    "scheduledCloseAtMs": 1791658265778,
+    "use": "COORDINATION_ONLY_NOT_PROVIDER_EVIDENCE",
+    "remainingMs": 44995
+  },
+  "capturedAtMs": 1791658238069,
+  "elapsedMs": 17291,
+  "withinWindow": true,
+  "limitations": [
+    "Local file and synthetic cue only",
+    "No Supabase query executed",
+    "Does not guarantee managed page latency",
+    "Does not replace the missing run12 source comparison"
+  ]
+}

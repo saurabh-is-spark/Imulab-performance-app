@@ -1,0 +1,50 @@
+name: QA baseline and independent security
+
+on:
+  pull_request:
+  push:
+    branches: [main, 'codex/sprint-*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    name: QA / ${{ matrix.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [type, lint, lint-full, syntax, lab, contracts, security, audit]
+    env:
+      CI: '1'
+      EXPO_OFFLINE: '1'
+      EXPO_NO_DOTENV: '1'
+      EXPO_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+          cache: npm
+          cache-dependency-path: |
+            imulab-client/package-lock.json
+            imulab-backend/package-lock.json
+      - name: Pin npm used for lockfile reproduction
+        run: npm install --global npm@11.6.2 --ignore-scripts --no-audit --no-fund
+      - name: Install client from lockfile
+        run: npm ci --prefix imulab-client --ignore-scripts --no-audit --no-fund
+      - name: Install backend from lockfile
+        run: npm ci --prefix imulab-backend --ignore-scripts --no-audit --no-fund
+      - name: Run independent check
+        run: node ops/qa/run.mjs "${{ matrix.check }}" --output "${{ runner.temp }}/qa-evidence"
+      - name: Preserve exact-run evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-${{ matrix.check }}-${{ github.sha }}
+          path: ${{ runner.temp }}/qa-evidence
+          if-no-files-found: warn
+          retention-days: 7

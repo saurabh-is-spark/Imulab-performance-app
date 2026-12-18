@@ -1,0 +1,31 @@
+$ node --test tests/contracts/dto.test.mjs tests/contracts/inventory.test.mjs tests/contracts/isolation.test.mjs tests/contracts/matrix.test.mjs tests/contracts/provider-projections.test.mjs
+✔ canonical panel projection agrees with the checked-in DTO and HTTP decoding (71.573042ms)
+✔ isolated demo login agrees with the safe DTO; not trusted production auth (2.075458ms)
+✔ held cycle projection returns no cached details, without asserting authorization (0.352584ms)
+✔ production login is unavailable even when synthetic demo credentials match (0.290375ms)
+✔ unknown route error agrees with the error DTO (0.077166ms)
+✔ all router signatures match the reviewed route fixture (15.678583ms)
+✔ every BackendContract method is inventoried, including no-ops (121.316958ms)
+✔ provider alternate global route and request DTOs remain explicit (22.563833ms)
+✔ protected provider failures remain errors; never synthetic success (49.327292ms)
+✔ reviewed stubs are unconditional, and remain excluded from functional coverage (2.025ms)
+✔ fixture store is temporary and outbound transports fail before a connection (1.1845ms)
+✔ every protected route has six independent adversarial fixtures (17.517042ms)
+✔ critical surfaces and true session prerequisites are explicit (0.200041ms)
+✔ redaction detector catches nested secrets without printing values (0.204167ms)
+✔ TL-02 negative proposals remain blocked and carry explicit expected outcomes (0.20125ms)
+✔ original audit reproducer stays byte-identical for historical evidence (0.223834ms)
+✔ real provider normalizes safe users and removes arbitrary stored fields (149.43075ms)
+✔ user transport preserves null and rejects unavailable lookup rather than fabricating a user (40.060625ms)
+✔ real Garmin guard removes stale ready/connected/sync/admin data from HTTP responses (16.822791ms)
+✔ non-Garmin responses retain their own data instead of inheriting the Garmin hold (10.972292ms)
+✔ server user enumeration stays unavailable; this is not verified actor authorization (0.92925ms)
+✔ Garmin OAuth and callbacks stay unavailable before any mutation or outbound call (0.461958ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 365.501875

@@ -1,0 +1,169 @@
+Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/6d3bc715-2b51-4495-9f56-9bbefc0d5f62, Secondary Actions: Raise, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/6d3bc715-2b51-4495-9f56-9bbefc0d5f62, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button Reload
+				6 container
+					7 pop-up button View site information
+					8 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/6d3bc715-2b51-4495-9f56-9bbefc0d5f62, Placeholder: Ask Google or type a URL
+					9 button Install Supabase Studio
+					10 button Bookmark this tab
+				11 pop-up button Extensions
+				12 pop-up button Hidden toolbar buttons
+				13 pop-up button Finish update
+			14 toolbar Bookmarks
+				15 toolbar Saved tab groups
+					16 saved tab group button  🔎 IMULAB staging verification group – Opened
+					17 button Tab groups
+				18 splitter Separator
+				19 bookmark button Corporate Health
+				20 pop-up button Menu containing hidden bookmarks
+				21 bookmark folder button All Bookmarks
+				22 splitter Separator
+			23 container
+				24 scroll area
+					25 HTML content Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/6d3bc715-2b51-4495-9f56-9bbefc0d5f62
+						26 container
+							27 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/new#main
+							28 container
+								29 button I imulab-staging main
+								30 button Connect
+								31 pop-up button IMULABUK
+									32 image IMULABUK
+								33 button Open menu, Help: Menu dropdown button
+							34 container Floating toolbar
+								35 container
+									36 button
+									37 button Help
+									38 button Advisor Center
+									39 button SQL Editor
+									40 button AI Assistant
+							41 container
+								42 tab group
+									43 container
+										44 tab (settable, integer) Untitled query, Value: 0
+											45 image
+											46 text Untitled query
+										47 button Close tab
+									48 splitter
+									49 container
+										50 tab (settable, integer) Untitled query, Value: 0
+											51 image
+											52 text Untitled query
+										53 button Close tab
+									54 splitter
+									55 container
+										56 tab (selected) Untitled query, Value: 1
+											57 image
+											58 text Untitled query
+										59 button Close tab
+									60 splitter
+									61 button
+								62 text Unsaved edits
+								63 pop-up button More actions
+								64 pop-up button Query source: Database
+								65 button Save
+								66 button Run
+								67 container
+									68 editor (settable) Editor content, Value:   'fixtures', (SELECT jsonb_agg(to_jsonb(i) ORDER BY i.alias) FROM inventory i)
+) AS synthetic_fixture_inventory;
+ROLLBACK;
+
+									69 container
+										70 text 9 
+										71 content list
+											72 container
+												73 text )
+												74 text ,
+												75 text  inventory 
+												76 text AS
+												77 text  
+												78 text (
+								79 splitter 50
+								80 container
+									81 tab group
+										82 tab (selected) Results, Value: 1
+										83 tab (settable, integer) Chart, Value: 0
+										84 button 1 row
+										85 pop-up button Export
+									86 table
+										87 row synthetic_fixture_inventory
+											88 column header
+												89 text synthetic_fixture_inventory
+										90 row {"fixtures":[{"alias":"A","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"session_row_count":0,"identity_row_count":1},{"alias":"B","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"session_row_count":0,"identity_row_count":1},{"alias":"canary","subjects":[],"user_count":0,"session_row_count":0,"identity_row_count":0}],"operator":"postgres","observed_at":"2026-1
+											91 cell
+												92 container
+													93 text {"fixtures":[{"alias":"A","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"session_row_count":0,"identity_row_count":1},{"alias":"B","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"session_row_count":0,"identity_row_count":1},{"alias":"canary","subjects":[],"user_count":0,"session_row_count":0,"identity_row_count":0}],"operator":"postgres","observed_at":"2026-1
+													94 button View full cell content
+							95 container
+								96 button Close banner
+								97 text PREVIEW
+								98 text User growth
+								99 text Track how your user base is trending.
+								100 container
+									101 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								102 text Explorer & Notebooks
+								103 text New unified workspace for querying data and chatting with Assistant.
+								104 button Enable Explorer
+							105 text Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase
+			106 pop-up button Tab search
+			107 container
+				108 tab group
+					109 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					110 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					111 tab (settable, boolean) New Project | Supabase, Value: off
+					112 tab (settable, boolean) Google Docs, Value: off
+					113 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					114 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					115 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					116 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					117 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+			118 button New tab
+			119 button Open Gemini in Chrome
+	120 close button
+	121 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	122 minimise button
+123 menu bar
+	124 Chrome
+	125 File
+	126 Edit
+	127 View
+	128 History
+	129 Bookmarks
+	130 Profiles
+	131 Tab
+	132 Window
+	133 Help
+
+The focused UI element is 68 editor (settable) Editor content, Value:   'fixtures', (SELECT jsonb_agg(to_jsonb(i) ORDER BY i.alias) FROM inventory i)
+) AS synthetic_fixture_inventory;
+ROLLBACK;
+
+The following is a diff from the previous accessibility tree for Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 27-104
++							134 container Viewing cell details on column: synthetic_fixture_inventory
++								135 heading Viewing cell details on column: synthetic_fixture_inventory, Value: 2
++									136 container
++										137 text Viewing cell details on column:  synthetic_fixture_inventory
++								138 container
++									139 editor Editor content, Value: 			"subjects": [],
+			"user_count": 0,
+			"session_row_count": 0,
+			"identity_row_count": 0
+		}
+	],
+	"operator": "postgres",
+	"observed_at": "2026-10-10T08:36:44.471924+00:00"
+}
++								140 button Close
+The focused UI element is 139 editor Editor content, Value: 			"subjects": [],
+			"user_count": 0,
+			"session_row_count": 0,
+			"identity_row_count": 0
+		}
+	],
+	"operator": "postgres",
+	"observed_at": "2026-10-10T08:36:44.471924+00:00"
+}

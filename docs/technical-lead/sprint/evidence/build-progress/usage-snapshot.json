@@ -1,0 +1,44 @@
+{
+  "observedAt": "2026-09-24 20:48:05 UTC",
+  "scope": "Account-wide; not task-attributable, not a cash-cost report",
+  "ordinaryUsageAllowed": false,
+  "planType": "plus",
+  "fiveHour": {
+    "usedPercent": 100,
+    "windowDurationMins": 300,
+    "resetsAt": 1790290537
+  },
+  "weekly": {
+    "usedPercent": 71,
+    "windowDurationMins": 10080,
+    "resetsAt": 1790775061
+  },
+  "credits": {
+    "hasCredits": false,
+    "unlimited": false,
+    "balance": "0"
+  },
+  "spendControlReached": false,
+  "resetCreditsAvailable": 0,
+  "currencyValue": "UNKNOWN",
+  "imulabAttributedUsage": "UNKNOWN",
+  "purchasesThisReconciliation": 0,
+  "approvedInfrastructureEstimate": {
+    "currency": "USD",
+    "monthlyBase": 32,
+    "status": "Previously approved estimate; not current checkout quote or actual invoice",
+    "record": "../../STAGING_APPROVAL.md"
+  },
+  "actualInfrastructureBilling": "UNKNOWN; no resource creation recorded in this reconciliation",
+  "externalServiceCosts": "UNKNOWN",
+  "symphonyLatestSpecialistTurn": {
+    "id": "01a0d511-2b17-7bb3-a00b-96d4ab2f3211",
+    "status": "failed_usage_limit_before_work",
+    "durationMs": 27825
+  },
+  "tlProtocolCheck": {
+    "inference": false,
+    "seconds": 0.523,
+    "evidence": "../symphony-activation/thread-protocol-verified.json"
+  }
+}

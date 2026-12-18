@@ -1,0 +1,18 @@
+{
+  "candidate": "d6792fbf4f5185484a983a510fab195d9d0d0f29",
+  "evidenceClass": "LOCAL_TEST_TOOLING_ONLY",
+  "command": "node --test imulab-backend/test/core/platform-e1/session-anchor-candidate/inventory-observer.test.mjs docs/technical-lead/sprint/checks/read-inventory-cue.test.mjs",
+  "exitCode": 0,
+  "passed": 12,
+  "failed": 0,
+  "managedCalls": 0,
+  "sourceHashes": {
+    "imulab-backend/test/core/platform-e1/probe.mjs": "fab74b03e8639e0fd72992e1655fbba7301ce8bc9096105a1f899ffe0e73f913",
+    "imulab-backend/test/core/platform-e1/operator.mjs": "feb3f56238215f5bd1b59472613bb95ba16fecf02f0e6de0a1681b5acf23cbbc",
+    "imulab-backend/test/core/platform-e1/approval-ledger.mjs": "442c28747d2e10f3fb1a607bfc177ff67471ccd4c3a32e9ed68d5575b00af3c4",
+    "imulab-backend/test/core/platform-e1/session-anchor-candidate/inventory-observer.test.mjs": "7e4eb0813177fb8c1c1633cf188eecb33d712a4e977b92bd6e736e12a01f4759",
+    "docs/technical-lead/sprint/checks/read-inventory-cue.mjs": "17cb044caf963d23f932777684a9aa4624ea2868cf76e73634dff51736848279",
+    "docs/technical-lead/sprint/checks/read-inventory-cue.test.mjs": "08656f436e0e73cd28e0dbc7f82ec5932e8990a156d72cc1128937a0d912b7f7"
+  },
+  "capture": "Counts preserved from completed exec 81ef91; no test rerun for this record"
+}

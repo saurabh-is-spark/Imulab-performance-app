@@ -1,0 +1,225 @@
+{
+  "timestamp": "2026-09-30T11:29:00.761Z",
+  "root": "/Users/christymarshall/Desktop/IMULAB_app",
+  "boundary": "actual local server/router with only AI provider functions substituted; not AI feature or managed acceptance",
+  "providerTransportBlocked": true,
+  "realCredentialsInherited": false,
+  "results": [
+    {
+      "name": "summary positive stub control",
+      "status": "PASS",
+      "observation": {
+        "vendorSubstituted": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "summary error exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "summary string exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "summary object exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "summary malformed body",
+      "status": "PASS",
+      "observation": {
+        "status": 400,
+        "expectedStatus": 400,
+        "markerExposed": false,
+        "structured": true,
+        "code": "VALIDATION_FAILED"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "summary oversized body",
+      "status": "PASS",
+      "observation": {
+        "status": 413,
+        "expectedStatus": 413,
+        "markerExposed": false,
+        "structured": true,
+        "code": "PAYLOAD_TOO_LARGE"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "recommendations positive stub control",
+      "status": "PASS",
+      "observation": {
+        "vendorSubstituted": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "recommendations error exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "recommendations string exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "recommendations object exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "recommendations malformed body",
+      "status": "PASS",
+      "observation": {
+        "status": 400,
+        "expectedStatus": 400,
+        "markerExposed": false,
+        "structured": true,
+        "code": "VALIDATION_FAILED"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "recommendations oversized body",
+      "status": "PASS",
+      "observation": {
+        "status": 413,
+        "expectedStatus": 413,
+        "markerExposed": false,
+        "structured": true,
+        "code": "PAYLOAD_TOO_LARGE"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "qa positive stub control",
+      "status": "PASS",
+      "observation": {
+        "vendorSubstituted": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "qa error exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "qa string exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "qa object exception",
+      "status": "PASS",
+      "observation": {
+        "status": 500,
+        "expectedStatus": 500,
+        "markerExposed": false,
+        "structured": true,
+        "code": "INTERNAL_ERROR"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "qa malformed body",
+      "status": "PASS",
+      "observation": {
+        "status": 400,
+        "expectedStatus": 400,
+        "markerExposed": false,
+        "structured": true,
+        "code": "VALIDATION_FAILED"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "qa oversized body",
+      "status": "PASS",
+      "observation": {
+        "status": 413,
+        "expectedStatus": 413,
+        "markerExposed": false,
+        "structured": true,
+        "code": "PAYLOAD_TOO_LARGE"
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "no private sentinel in logs",
+      "status": "PASS",
+      "observation": {
+        "markerAbsent": true
+      },
+      "healthyAfter": true
+    }
+  ],
+  "passed": 19,
+  "failed": 0,
+  "childExited": true,
+  "temporaryRemoved": true
+}

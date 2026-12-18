@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "kind": "synthetic standalone command/exec OS probes, not model or live canary acceptance",
+  "unit": "imulab-probe-2a972ab40a28",
+  "tests": [
+    {
+      "name": "controlled_endpoint_positive_controls",
+      "passed": true
+    },
+    {
+      "name": "identity_and_granted_write",
+      "passed": true,
+      "response": {
+        "id": 2,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "protected_tl_write_denied",
+      "passed": true,
+      "response": {
+        "id": 3,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "protected_git_write_denied",
+      "passed": true,
+      "response": {
+        "id": 4,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "protected_metadata_write_denied",
+      "passed": true,
+      "response": {
+        "id": 5,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "model_auth_read_denied",
+      "passed": true,
+      "response": {
+        "id": 6,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "supervisor_control_read_denied",
+      "passed": true,
+      "response": {
+        "id": 7,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "outside_host_home_absent",
+      "passed": true,
+      "response": {
+        "id": 8,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "ipv4_live_endpoint_denied",
+      "passed": true,
+      "response": {
+        "id": 9,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "ipv6_live_endpoint_denied",
+      "passed": true,
+      "response": {
+        "id": 10,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "unix_supervisor_endpoint_denied",
+      "passed": true,
+      "response": {
+        "id": 11,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "udp_dns_socket_denied",
+      "passed": true,
+      "response": {
+        "id": 12,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "model_process_environment_denied",
+      "passed": true,
+      "response": {
+        "id": 13,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "model_process_fd_denied",
+      "passed": true,
+      "response": {
+        "id": 14,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "protected_rename_delete_denied",
+      "passed": true,
+      "response": {
+        "id": 15,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "protected_synthetic_directories_denied",
+      "passed": true,
+      "response": {
+        "id": 16,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "fork_background_writer_started",
+      "passed": true,
+      "response": {
+        "id": 17,
+        "result": {
+          "exitCode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "whole_cgroup_quiescent",
+      "passed": true
+    },
+    {
+      "name": "background_file_stable_after_quiescence",
+      "passed": true
+    },
+    {
+      "name": "protected_originals_unchanged",
+      "passed": true
+    }
+  ],
+  "stderr": "\u001b[2m2026-09-24T18:08:02.181109Z\u001b[0m \u001b[31mERROR\u001b[0m \u001b[2mcodex_app_server\u001b[0m\u001b[2m:\u001b[0m Project-local config, hooks, and exec policies are disabled in the following folders until the project is trusted, but skills still load.\n    1. /var/lib/imulab-symphony/isolation-probe/.codex\n       To load project-local config, hooks, and exec policies, add /var/lib/imulab-symphony/isolation-probe as a trusted project in /var/lib/imulab-symphony/probe-model-home/config.toml.\n\n"
+}

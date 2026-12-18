@@ -1,0 +1,4 @@
+BEGIN READ ONLY;
+SET LOCAL statement_timeout='10000ms';
+SELECT jsonb_build_object('observed_at',clock_timestamp(),'database',current_database(),'observer',current_user,'roles',jsonb_agg(jsonb_build_object('role',r.rolname,'can_login',r.rolcanlogin,'database_connect',has_database_privilege(r.rolname,current_database(),'CONNECT'),'catalog_usage',has_schema_privilege(r.rolname,'pg_catalog','USAGE'),'activity_select',has_table_privilege(r.rolname,'pg_catalog.pg_stat_activity','SELECT'),'activity_function_execute',has_function_privilege(r.rolname,'pg_catalog.pg_stat_get_activity(integer)','EXECUTE'),'backend_pid_execute',has_function_privilege(r.rolname,'pg_catalog.pg_backend_pid()','EXECUTE'),'current_database_execute',has_function_privilege(r.rolname,'pg_catalog.current_database()','EXECUTE')) ORDER BY r.rolname)) AS permission_observation FROM pg_roles r WHERE r.rolname IN ('imulab_session_runtime','imulab_identity_operator');
+ROLLBACK;

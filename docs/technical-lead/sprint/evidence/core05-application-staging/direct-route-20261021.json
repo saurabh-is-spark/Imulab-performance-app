@@ -1,0 +1,8 @@
+{
+  "observedAtUtc": "2026-10-21T16:21:14.097Z",
+  "purpose": "Read-only local IPv6 default-route check",
+  "command": "/sbin/route -n get -inet6 default",
+  "networkRequests": 0,
+  "authenticationAttempts": 0,
+  "status": "ROUTE_PRESENT"
+}

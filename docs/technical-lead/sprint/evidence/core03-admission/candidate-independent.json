@@ -1,0 +1,118 @@
+{
+  "timestamp": "2026-09-30T12:10:29.974Z",
+  "root": "/private/var/folders/_z/v8s2vwzn3vl18h6vy2t22qlw0000gn/T/imulab-admission-candidate-l30dpsfe",
+  "boundary": "Actual local server/router, synthetic data and test-only AI functions; no provider or managed acceptance.",
+  "providerTransportBlocked": true,
+  "realCredentialsInherited": false,
+  "results": [
+    {
+      "name": "auth quota spans path/query/header variations and refills",
+      "status": "PASS",
+      "observation": {
+        "initialAdmitted": 12,
+        "retryAfterSeconds": 5,
+        "refillVerified": true
+      }
+    },
+    {
+      "name": "expensive quota is shared across AI/order/reconcile aliases and client IDs",
+      "status": "PASS",
+      "observation": {
+        "admittedInvalidRequests": 24,
+        "vendorWorkStarted": 0,
+        "retryAfterSeconds": 5
+      }
+    },
+    {
+      "name": "global request rate is finite and health retains separate capacity",
+      "status": "PASS",
+      "observation": {
+        "admitted": 120,
+        "deniedBefore150": true,
+        "healthAvailable": true
+      }
+    },
+    {
+      "name": "disconnect cannot replace unsettled expensive work; completion restores capacity",
+      "status": "PASS",
+      "observation": {
+        "pendingAtDisconnect": 2,
+        "rejectedWithoutVendorDispatch": true,
+        "recoveredAfterSettlement": true
+      }
+    },
+    {
+      "name": "eight incomplete ordinary bodies exhaust work slots before dispatching further work",
+      "status": "PASS",
+      "observation": {
+        "incompleteBodies": 8,
+        "sharedWorkLimitVerified": true,
+        "recoveredAfterAbort": true
+      }
+    },
+    {
+      "name": "origin denials and preflight retain order and do not spend auth capacity",
+      "status": "PASS",
+      "observation": {
+        "authBudgetPreserved": 12,
+        "corsOnRateDenial": true,
+        "originDenialRemains403": true
+      }
+    },
+    {
+      "name": "rejected subgroup requests do not partially spend the global budget",
+      "status": "PASS",
+      "observation": {
+        "subgroupDenials": 25,
+        "guaranteedRemainingGlobalTokens": 108
+      }
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "cleanups": [
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noPayloadLogs": true,
+      "storeUnchanged": true
+    }
+  ],
+  "allCleanupPassed": true
+}

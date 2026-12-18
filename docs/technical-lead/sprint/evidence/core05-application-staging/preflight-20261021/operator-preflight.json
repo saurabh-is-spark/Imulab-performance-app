@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "core-application-operator-preflight-v1",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAtMs": 1792583925009,
+  "receipts": {
+    "hooks-before.json": "d2bb4138e365ba918189a31794c3c5f14ddc9b3a38a5c52f8cde39153ad178b3",
+    "signup-before.json": "15af27f46290853b8f67492886da08d6ba84bd2e5aff718c40b2e3bcfeff58fa",
+    "data-api-before.json": "a48a3b6e0cb5e031451f3dfc1246831c070dec99a82e743082dc7436a6e0f9fc",
+    "installation-before.json": "845c1d10a642cabe681d1b4202c168cca9005c03c6d6f5e376d27ece9e9e49ad",
+    "hook-verification-before.json": "6ac5d8d722c621114cd3830f12fb441a8b55ec0bcd8b9e56a2c6522f7d43571c",
+    "identity-inventory-before.json": "1144620076f294131c0b6739a91884e990a568cb1dec3483727cbf92cee4b960",
+    "hook-enabled.json": "4e14ed1e20d5e4ae8da5b6fcd71a853d9d7afb32a45cf990a3f261061d24b655",
+    "local-preflight.json": "ef95acc5729713174ad4bfba1c827b66a2e518a5e9427bac61e4010fb5603d5c"
+  },
+  "manualSqlSubmissions": 3,
+  "hookSaveSubmissions": 1,
+  "signupDisabled": true,
+  "emailDenialEnabled": true,
+  "dataApiDisabled": true,
+  "initialProviderSessions": 0,
+  "initialApplicationSessions": 0,
+  "restrictedRolesInitiallyDisabled": true,
+  "reviewedSourceUnchanged": true,
+  "noRunClaimBeforeIssuance": true,
+  "userReadiness": "User replied ok ready on 21 October after being asked for database and synthetic A passwords",
+  "authorizationContext": "Previously presented one staging application-session check and bounded conditional cleanup; user directed continuation on 17 October and confirmed readiness on 21 October. No wider operation inferred.",
+  "approvedBy": "user:2026-10-17:application-session-check",
+  "cleanupPackage": "3cd8e27 with QA 5d0dd94; fixed conditional run remains held"
+}

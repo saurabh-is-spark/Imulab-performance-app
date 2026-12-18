@@ -1,0 +1,217 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "IMULAB Staging Pro":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - generic: IMULAB Staging
+    - generic: Pro
+  - button "Show organizations":
+  - link "imulab-staging":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "imulab-staging"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: ⌘K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "IMULABUK":
+    - img "IMULABUK"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/advisors/security
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "Authentication" [level=4]
+  - menu "Sidebar":
+    - list:
+      - generic: Manage
+      - link "Users":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+        - menuitem "Users":
+          - generic: Users
+      - link "OAuth Apps":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/oauth-apps
+        - menuitem "OAuth Apps":
+          - generic: OAuth Apps
+      - generic: Notifications
+      - link "Emails":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/templates
+        - menuitem "Emails":
+          - generic: Emails
+      - generic: Configuration
+      - link "Policies":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/database/policies
+        - menuitem "Policies":
+          - generic "Policies":
+            - generic: Policies
+      - link "Sign In / Providers":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/providers
+        - menuitem "Sign In / Providers":
+          - generic: Sign In / Providers
+      - link "Passkeys Beta":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
+        - menuitem "Passkeys Beta":
+          - generic: Passkeys
+          - generic: Beta
+      - link "OAuth Server Beta":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/oauth-server
+        - menuitem "OAuth Server Beta":
+          - generic: OAuth Server
+          - generic: Beta
+      - link "Sessions":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/sessions
+        - menuitem "Sessions":
+          - generic: Sessions
+      - link "Rate Limits":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/rate-limits
+        - menuitem "Rate Limits":
+          - generic: Rate Limits
+      - link "Multi-Factor":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/mfa
+        - menuitem "Multi-Factor":
+          - generic: Multi-Factor
+      - link "URL Configuration":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/url-configuration
+        - menuitem "URL Configuration":
+          - generic: URL Configuration
+      - link "Attack Protection":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/protection
+        - menuitem "Attack Protection":
+          - generic: Attack Protection
+      - link "Auth Hooks Beta":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+        - menuitem "Auth Hooks Beta":
+          - generic: Auth Hooks
+          - generic: Beta
+      - link "Audit Logs":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/audit-logs
+        - menuitem "Audit Logs":
+          - generic: Audit Logs
+      - link "Performance":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/performance
+        - menuitem "Performance":
+          - generic: Performance
+  - separator [disabled]:
+  - main:
+    - heading "Auth Hooks" [level=1]
+    - generic: Customize your authentication flow
+    - link "Docs":
+      - /url: https://supabase.com/docs/guides/auth/auth-hooks
+      - generic: Docs
+    - heading "Hooks" [level=2]
+    - button "Add hook":
+      - generic: Add hook
+    - generic: Send Email hook
+    - generic: Will be called by Supabase Auth each time an email message needs to be sent.
+    - generic: Type
+    - generic: Postgres function
+    - generic: Schema
+    - textbox "Schema Schema" [disabled]: imulab_staging_controls
+    - button "Copy":
+      - generic: Copy
+    - generic: Function
+    - textbox "Function Function" [disabled]: <redacted>
+    - button "Copy":
+      - generic: Copy
+    - generic: Enabled
+    - button "Open actions for Send Email hook":
+    - generic: Customize Access Token (JWT) Claims hook
+    - generic: Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT.
+    - generic: Type
+    - generic: Postgres function
+    - generic: Schema
+    - textbox "imulab_staging_session_claims" [disabled]
+    - button "Copy":
+      - generic: Copy
+    - generic: Function
+    - textbox "custom_access_token_hook" [disabled]
+    - button "Copy":
+      - generic: Copy
+    - generic: Enabled
+    - button "Open actions for Customize Access Token (JWT) Claims hook":
+- button "Close banner":
+- generic: Preview
+- paragraph: User growth
+- paragraph: Track how your user base is trending.
+- paragraph:
+  - generic: select
+  - generic: date_trunc('week', last_sign_in_at) as week,
+  - generic: count(distinct id) as active_users
+- paragraph: Explorer & Notebooks
+- paragraph: New unified workspace for querying data and chatting with Assistant.
+- button "Enable Explorer":
+  - generic: Enable Explorer
+- region "Notifications alt+T":
+  - list:
+    - status:
+      - button "Close toast":
+      - generic: Successfully updated Customize Access Token (JWT) Claims hook.
+- alert: Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase
+- alert
+- alert

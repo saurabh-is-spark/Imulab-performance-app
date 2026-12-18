@@ -1,0 +1,14 @@
+{
+  "observedAtUtc": "2026-10-28T09:32:59.323948+00:00",
+  "primaryRunId": "763f30af-7d0c-49b7-b901-812dd088b952",
+  "conditionalRecoveryRunId": "82d4db25-89af-44e7-8b26-56b9e1c45fcb",
+  "replacesExpiredUnclaimedRun": "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2",
+  "userReissueRequest": "I did not manage to do it can you set it up agaon",
+  "readiness": "User confirmed both ready, clarified exact newer Athlete A and then replied ready on 28 October",
+  "sourceManifestInspectionExitCode": 0,
+  "allAcceptedSourcePinsMatch": true,
+  "sameReviewedScope": true,
+  "automaticRetries": 0,
+  "priorAttemptClaimed": false,
+  "executableIssued": false
+}

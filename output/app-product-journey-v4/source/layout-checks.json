@@ -1,0 +1,134 @@
+[
+  {
+    "page": 1,
+    "screen": "01-home",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 2,
+    "screen": "02-blood-results",
+    "notes_bottom": 662,
+    "within_bounds": true
+  },
+  {
+    "page": 3,
+    "screen": "03-marker-detail",
+    "notes_bottom": 752,
+    "within_bounds": true
+  },
+  {
+    "page": 4,
+    "screen": "04-result-trend",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 5,
+    "screen": "05-methylation",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 6,
+    "screen": "06-recovery",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 7,
+    "screen": "07-wearable-trend",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 8,
+    "screen": "08-training",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 9,
+    "screen": "09-nutrition",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 10,
+    "screen": "10-food-day",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 11,
+    "screen": "11-maya",
+    "notes_bottom": 694,
+    "within_bounds": true
+  },
+  {
+    "page": 12,
+    "screen": "12-mental-practice",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 13,
+    "screen": "13-connected-plan",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 14,
+    "screen": "14-member-progress",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 15,
+    "screen": "15-coach-client",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 16,
+    "screen": "16-coach-plan",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 17,
+    "screen": "17-choose-centre",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 18,
+    "screen": "18-choose-service",
+    "notes_bottom": 662,
+    "within_bounds": true
+  },
+  {
+    "page": 19,
+    "screen": "19-appointment",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 20,
+    "screen": "20-booking-review",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 21,
+    "screen": "21-booking-confirmed",
+    "notes_bottom": 636,
+    "within_bounds": true
+  },
+  {
+    "page": 22,
+    "screen": "22-plan-with-booking",
+    "notes_bottom": 636,
+    "within_bounds": true
+  }
+]

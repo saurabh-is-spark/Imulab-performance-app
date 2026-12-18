@@ -1,0 +1,29 @@
+{
+  "observedAt": "2026-10-21T13:38:31.030Z",
+  "executionDirectory": "/Users/christymarshall/.codex/worktrees/99f4/IMULAB_app",
+  "source": {
+    "commit": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+    "filesSha256": "487d7ae9309632e9ea3e3205fba377f7e4e4f8b13e006e8b94576dfe8b76f483",
+    "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+    "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "nodeVersion": "v24.13.0",
+    "packageSha256": "e6f889cedbbcda2cf909dfbd8c234a9d39b3f3b836d785db421975e70eac67b1",
+    "configurationSha256": "202683b0efbee36fa3dbeb72ca0a5c19a88a200fd26aa5205469d43b3bd46873",
+    "contractSha256": "741994ba3c88d95074ca99158b8e5744f3123efef9fc54d467f1fc9bfffe5962",
+    "recoverySha256": "62959c143c2bc885fbacef050d2456069e7d6445d9a19b6211c17a0d6a5393bb"
+  },
+  "primaryRunId": "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2",
+  "conditionalRecoveryRunId": "ee926bc9-3b90-44c9-8479-6e18fbff6999",
+  "heldPrimaryResult": "APPROVAL_INVALID",
+  "heldRecoveryResult": "APPROVAL_INVALID",
+  "artifacts": {
+    "diagnostic-primary-manifest-20261021.json": "9424f9281b9d8de87da67a0e31126269fde027a4eda7f710e104ef480764e5e4",
+    "diagnostic-recovery-manifest-20261021.json": "3aee8dae20f5121dc69e442532aa1dd8ab7c96b34efb889e67b83f8cd64c2dd1",
+    "diagnostic-primary-held-20261021.json": "cc08de06f7410ecf7397926bb8dc16ba4715f3763ae7219256696ada76bea2f9",
+    "diagnostic-recovery-held-20261021.json": "b1de2819344e466ae4e587ba93cdfaa394472d6df82053b57b375ff3a4771e48"
+  },
+  "ledgerClaims": 0,
+  "managedCalls": 0,
+  "privateInputRequested": false,
+  "approvalWindowIssued": false
+}

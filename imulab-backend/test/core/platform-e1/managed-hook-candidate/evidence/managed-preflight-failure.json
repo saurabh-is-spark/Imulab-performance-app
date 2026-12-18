@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-10-10T10:26:59.229328+00:00",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "source": "Authenticated dashboard read-only catalog queries; membership rows exported to CSV",
+  "preflight": {
+    "sha256": "0ce5c9157917bdf5ed515feb701facef62cc7bfb57150d29202137594bd3b113",
+    "status": "FAILED_BEFORE_INSTALLATION",
+    "sqlstate": "55000",
+    "message": "Unexpected membership into hook owner or Auth role",
+    "context": "PL/pgSQL function inline_code_block line 31 at RAISE"
+  },
+  "diagnosticQuery": "checks/staging-session-claim-membership.sql",
+  "querySha256": "649a363528bb23017dd72c4287e81dec5ed1bc2fa7005b5867ddd5477b59290c",
+  "csvSha256": "c4a712f96504b18d664db2f47feebdebd0cdf137b7dcee4b45e56f40fe043156",
+  "rows": [
+    {
+      "rolname": "supabase_etl_admin",
+      "rolcanlogin": "true",
+      "rolcreaterole": "false",
+      "rolbypassrls": "true",
+      "rolinherit": "true",
+      "member_postgres": "false",
+      "member_auth": "false",
+      "member_read_all": "true",
+      "member_write_all": "false",
+      "super_membership": "null"
+    },
+    {
+      "rolname": "supabase_read_only_user",
+      "rolcanlogin": "true",
+      "rolcreaterole": "false",
+      "rolbypassrls": "true",
+      "rolinherit": "true",
+      "member_postgres": "false",
+      "member_auth": "false",
+      "member_read_all": "true",
+      "member_write_all": "false",
+      "super_membership": "null"
+    }
+  ],
+  "managedMutation": false
+}

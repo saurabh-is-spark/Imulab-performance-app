@@ -1,0 +1,28 @@
+{
+  "candidateCommit": "2885dfa428349ded99c6743bf44d434321740adf",
+  "parentCommit": "982ef66a00003618fbad8539a4e517e4da005b24",
+  "scope": "Local input feedback only; actual rejected field in run10 unknown",
+  "results": [
+    {
+      "file": "run10-entry-focused-2026-10-10.tap",
+      "sha256": "29c299f7b39e7e452565557e3dfadabc02a2222d65e888d62bcda11f8241fe6b",
+      "passingTestNodes": 11
+    },
+    {
+      "file": "run10-entry-binding-2026-10-10.tap",
+      "sha256": "40d7b44aba97203bf55f18ee35c4770c617da7789ceee80f8169cb93673f5248",
+      "passingTestNodes": 6
+    }
+  ],
+  "nodeVersion": "v24.13.0",
+  "ownership": "PASS, four exact assigned files; unrelated untracked docs/commercial excluded from committed change",
+  "managedCalls": 0,
+  "runtimeChanged": false,
+  "managedRetryReleased": false,
+  "core05Accepted": false,
+  "independentReview": "ACCEPTED_LOCAL_TEST_TOOLING_ONLY",
+  "testScope": "Changed input/privacy/deadline behavior and affected binding/composition checks only. Existing staging login/logout evidence not repeated.",
+  "qaSourceCommit": "eadab93e1811fc35cdf73b22a5533b1961fbdfda",
+  "qaIntegrationCommit": "8e8de40",
+  "qaReviewScope": "Independent source/privacy/deadline review reusing the 11-node focused input result; six binding checks are separately retained TL evidence."
+}

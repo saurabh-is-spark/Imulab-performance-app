@@ -1,0 +1,46 @@
+{
+  "roles": [
+    {
+      "name": "imulab_identity_operator",
+      "inherit": false,
+      "can_login": false,
+      "superuser": false,
+      "bypass_rls": false,
+      "create_role": false,
+      "valid_until": "-infinity"
+    },
+    {
+      "name": "imulab_session_runtime",
+      "inherit": false,
+      "can_login": false,
+      "superuser": false,
+      "bypass_rls": false,
+      "create_role": false,
+      "valid_until": "-infinity"
+    }
+  ],
+  "database": "postgres",
+  "observer": "postgres",
+  "guard_locks": [],
+  "observed_at": "2026-10-11T13:42:28.663546+00:00",
+  "related_backends": [
+    {
+      "pid": 1210346,
+      "role": "imulab_session_runtime",
+      "state": "idle",
+      "database": "postgres",
+      "wait_type": "Client",
+      "wait_event": "ClientRead",
+      "application": "Supavisor",
+      "backend_start": "2026-10-11T13:40:28.987714+00:00"
+    }
+  ],
+  "synthetic_counts": {
+    "audit": 0,
+    "users": 1,
+    "mappings": 0,
+    "sessions": 0,
+    "approvals": 1,
+    "principals": 0
+  }
+}

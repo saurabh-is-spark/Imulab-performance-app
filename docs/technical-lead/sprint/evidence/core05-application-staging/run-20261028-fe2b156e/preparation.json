@@ -1,0 +1,19 @@
+{
+  "primaryRunId": "fe2b156e-4ce0-4d75-bf5b-401107739016",
+  "conditionalRecoveryRunId": "8318e9aa-c751-4eaa-b975-ebbdd14ed9b0",
+  "replacesPreinputFailure": "docs/technical-lead/sprint/evidence/core05-application-staging/run-20261028-763f30af",
+  "reusedReceipts": {
+    "installation-after.json": "installation-before.json",
+    "hook-verification-after.json": "hook-verification-before.json",
+    "identity-inventory-after.json": "identity-inventory-before.json",
+    "inventory-after-parsed.json": "inventory-before-parsed.json",
+    "hook-disabled-after.json": "hooks-before.json",
+    "local-preflight.json": "local-preflight.json",
+    "signup-before.json": "signup-before.json",
+    "data-api-before.json": "data-api-before.json"
+  },
+  "qaAcceptedTemplateSha256": "630791e4e479077d0ab1e07834e55172e900c06edcf341848e35d63b19de08ae",
+  "managedApplicationAttemptsToday": 0,
+  "userAuthorization": "Same unconsumed one-application-run approval, explicit replacement request and readiness on 28 October. A new command will require the user to initiate it; no automatic managed retry.",
+  "newExecutableIssued": false
+}

@@ -1,0 +1,137 @@
+IMULAB and Alderley integration pack
+JSON API mapping and synthetic test preparation
+From IMULAB Technical Lead to Alderley Lighthouse Labs Integration Team
+30 September 2026 | Version 1.0
+Please use this pack to prepare the IMULAB integration in your test environment and confirm the remaining interface details. We propose your documented JSON API for orders, status notifications and results. The attached synthetic examples provide the starting field mapping.
+Mapping can begin now. IMULAB has not released a staging callback address or credentials for report delivery. We will issue a tested endpoint and agree a synthetic test window after the security, identity and result-ingestion checks pass. No production transmission or real patient data is requested.
+Proposed intake selections
+These answers correspond to IT-INT-002 v1.1. Please confirm the technical selections with your integration team. They do not place an order or approve a paid service.
+Intake item | IMULAB selection for this integration
+Customer | IMULAB. The named integration contact and monitored email will be confirmed with the handover.
+Inbound method | API / JSON: YES. SFTP / CSV and SFTP / HL7: NO for the initial integration.
+Data choice | Decoupled & Panels: YES. Use only jointly agreed biomarker and panel codes; BIC+CL is the illustrative test request.
+Arrival notification | API Call: YES requested, subject to confirming the event meaning. Callback address follows staging release.
+Results | API / JSON: YES. PDF, SFTP, XML and CSV are outside the initial exchange. PDF can be reviewed separately if required.
+Returned information | No additional demographic categories requested. Confirm the minimum necessary patient fields and the technical metadata described on page 3.
+
+Exchange direction
+IMULAB sends an order to Alderley. Alderley sends status and result messages to IMULAB. IMULAB may query Alderley by barcode to reconcile delivery. Each direction needs its own agreed authentication and test configuration. HL7 is an alternative in your documents; this JSON proposal does not require a new HL7 interface.
+
+Field mapping
+Field names and capitalisation below follow IT-INT-001 v1.0, pages 6–10. Our internal result model is mapped behind the receiver; Alderley does not need to implement IMULAB application identifiers or user permissions.
+Orders sent to Alderley
+JSON field | Handling
+sampleID | Unique sample identifier. Agree the issuing party, format and barcode/accession linkage. A duplicate is rejected by the documented order endpoint; confirm how to reconcile a timed-out submission.
+testPanel | Agreed panel mnemonic or biomarker codes joined with +. Confirm the catalogue and permitted combinations.
+firstName / lastName | Required in the documented order. Test examples use synthetic names. Any live pseudonymisation must be agreed; it cannot replace trusted sample linkage.
+Gender / DOB | Preserve the documented casing. DOB uses DD/MM/YYYY in this pack. Confirm accepted sex/gender values and demographic requirements; do not invent defaults for real orders.
+sampleTaken | Collection timestamp. This pack uses an explicit UTC Z suffix. Confirm precision and accepted timestamp format.
+
+Results received from Alderley
+Source field | IMULAB requirement
+sampleID | Link only through the registered order/accession association. Unknown, conflicting or ambiguous linkage is quarantined; names and DOB cannot choose the athlete.
+sampleTakenAt / processedAt | Retain the source value and precision. Confirm offset/time-zone and daylight-saving rules before interpreting timestamps as instants.
+patientDetails | The result example includes dateOfBirth, sex, firstName and lastName. Confirm optionality; demographics are supporting context, never the sole linkage authority.
+biomarkerId / biomarkerName | Retain the LIMS code and name. Confirm analyte, specimen and method catalogue. Active B12 and total B12 remain distinct.
+result / unit | Keep the original result string and reported unit. Qualitative, bounded and error-code values must not become an exact numeric point or zero.
+interpretation / interpretationRule | Keep the original laboratory flag and reference-range text. IMULAB performance interpretation remains separate and versioned.
+
+
+Details to confirm before report delivery
+Please reply against the numbered items below, with your supported field/header names and representative synthetic messages. Where a feature is unavailable, describe the supported alternative; these questions do not prescribe invented additions to your payload.
+1  Addresses and authentication
+Provide the test API URI and supported authentication for order submission and barcode queries, plus the method you support when pushing to our callbacks. Confirm credential rotation, expiry, environment separation, TLS requirements and any allowlisting. Credentials must use an agreed secure exchange, outside the document or email body.
+2  Acknowledgements and retry rules
+Your order example specifies 201 Created. Confirm the response body, duplicate-order errors and lookup procedure after an ambiguous timeout. For callbacks, specify required success/error status and body, timeout, retry schedule, maximum attempts and recovery after failure. Receipt must be distinguishable from clinical application or quarantine.
+3  Message and observation identity
+Provide stable delivery/event identifiers, the scope of uniqueness, and how replays are recognised. Explain how repeated observations of the same analyte within a sample are distinguished. The status id is documented as an internal tracker; we will not assume it is a replay key, result revision or observation identifier.
+4  Partial results and corrections
+Explain how partial, final and corrected reports are identified, ordered and linked. Supply a corrected report and its original, including the source revision and the observation being replaced. Absent markers cannot imply deletion; old values and correction history must be retained. If JSON lacks this metadata, agree a supported procedure before automatic application.
+5  Status meaning and time zones
+The master document describes the status callback as electronic-order receipt only; the intake form describes sample arrival. Confirm the actual trigger and whether physical receipt is separately available. Specify time zones/DST handling for labreceivetime, sampleTakenAt and processedAt, whose examples have no offset. GET statuscode 3 means complete; it does not identify a correction revision.
+6  Catalogue and source interpretation
+Supply the current biomarker/panel catalogue, code meanings, units, methods/specimens, reference-range format, flag meanings and the Error Codes document referenced on page 9. Confirm BIC, CL, AB12 and B12. Explain how age/sex affect reference ranges and the required demographic fields. No clinical equivalence or interpretation approval is inferred from an example.
+7  Delivery shape and operational limits
+Confirm single-report versus batch delivery, content type/encoding, maximum payload and marker count, compression, rate/burst limits and test-data retention. The first exchange proposes JSON only. PDF/Base64 requires a separate size and handling agreement. Please identify a technical contact, escalation route and a sandbox-only sample namespace.
+
+Synthetic order and status examples
+These files use the shapes in your master document with entirely synthetic values. They are for mapping review and a future agreed test run. BIC+CL is an illustrative combination, not an approved clinical panel or commercial order.
+Order example
+File 01-order.json | Direction IMULAB to Alderley | Source IT-INT-001 page 6
+{
+  "sampleID": "IMU000000001",
+  "testPanel": "BIC+CL",
+  "firstName": "IMULAB",
+  "lastName": "SYNTHETIC",
+  "Gender": "M",
+  "DOB": "01/01/1990",
+  "sampleTaken": "2026-09-28T10:00:00Z"
+}
+
+Expected documented success: HTTP 201 Created. The exact URL, authentication, response body and duplicate/timeout behaviour need confirmation. No submission command or credential is included.
+Status example
+File 02-status.json | Direction Alderley to IMULAB | Source IT-INT-001 page 7
+{
+  "id": 900001,
+  "sampleid": "IMU000000001",
+  "labreceivetime": "2026-09-28 12:00:00"
+}
+
+Preserve the lowercase sampleid used in the status message. Do not label this event as physical sample arrival until Alderley resolves the wording difference between the master and intake documents. The id above is a synthetic tracker only.
+Barcode reconciliation
+The master documents a GET query using the barcode parameter and a records array. Its example returns order/status metadata. Confirm whether this response also contains structured results, or which separate operation retrieves missed results. We will not assume GET returns a biomarkerResults payload.
+Documented statuscode values: 1 indicates electronic receipt without laboratory receipt; 2 needs the accompanying status text to distinguish awaiting sample/receipt; 3 indicates completion. The codes do not replace a source revision or report correction state.
+
+Synthetic results example
+File 03-results.json | Direction Alderley to IMULAB | Source IT-INT-001 pages 8–9
+{
+  "sampleID": "IMU000000001",
+  "processedAt": "2026-09-29T15:18",
+  "sampleTakenAt": "2026-09-28T11:00",
+  "patientDetails": {
+    "dateOfBirth": "1990-01-01",
+    "sex": "M",
+    "firstName": "IMULAB",
+    "lastName": "SYNTHETIC"
+  },
+  "biomarkerResults": [
+    {
+      "biomarkerId": "BIC",
+      "biomarkerName": "Bicarbonate",
+      "result": "24.1",
+      "unit": "mmol/L",
+      "interpretation": "N",
+      "interpretationRule": "22.0 - 30.0"
+    },
+    {
+      "biomarkerId": "CL",
+      "biomarkerName": "Chloride",
+      "result": "101",
+      "unit": "mmol/L",
+      "interpretation": "N",
+      "interpretationRule": "98 - 107"
+    }
+  ]
+}
+
+All values and identity fields above are synthetic. The ranges illustrate source preservation, not clinical approval. The offset-free time strings deliberately match the documented shape; their relationship to the order UTC timestamp is unresolved until Alderley confirms the time-zone convention.
+No sourceRevision, reportState, event ID or observation ID has been added to this JSON. Their supported representation remains item 3/4 on page 3. A changed timestamp or result value alone cannot establish a trustworthy correction sequence.
+
+Joint test and activation sequence
+The first joint demonstration is an authenticated synthetic report arriving through the reviewed ingestion route, attaching only to its pre-registered synthetic athlete and retaining the original values, units, ranges and flags. A file-format check alone does not establish that journey.
+Stage | Owner and completion evidence
+1  Confirm mapping | Alderley + IMULAB: agree intake choices, numbered clarifications, catalogue and synthetic source examples.
+2  Prepare test services | Alderley: isolated test API and sender configuration. IMULAB: accepted staging identity/access and result persistence/ingress, trusted sample association and safe request limits.
+3  Issue connection sheet | IMULAB: tested HTTPS base URL and exact callbacks, agreed authentication, limits, acknowledgements and test window. Exchange secrets separately.
+4  Prove normal delivery | Both: register one synthetic sample, submit/reconcile the order, deliver status/result, verify exact source values and the correct athlete. Capture restricted receipts and safe correlation.
+5  Prove failure handling | Both: unauthenticated input denied; unknown/conflicting sample quarantined; duplicate replay has no duplicate observation or notification; retry after a simulated delivery failure reconciles correctly.
+6  Prove clinical continuity | Both: approved partial/final/correction examples retain omitted observations and history; older/ambiguous revisions cannot overwrite current results; nonnumeric values retain meaning.
+7  Approve bounded testing | IMULAB Technical Lead reviews the evidence before releasing the synthetic test workflow. Production and real patient data require separate release approval.
+
+Connection information still to be issued
+The planned IMULAB callback paths are POST /integrations/alderley/webhooks/results and POST /integrations/alderley/webhooks/status. These are route shapes for mapping only. No deployable base URL, accepted authentication method or callback acknowledgement is issued by this pack. Do not use the Supabase project URL as a lab receiver.
+Documents used
+Alderley IT-INT-001 Systems Integration Master, v1.0, 16 June 2026: API preference and formats (page 4), orders/status/results/GET (pages 6–10).
+Alderley IT-INT-002 Systems Integration Intake Form Imulab, v1.1, 9 June 2026: intake selections and returned information (pages 4–6).
+IMULAB frozen blood-result contract TL-02 1.0.0: trusted sample linkage, original source values and immutable revision history.
+Please confirm JSON result delivery explicitly: the master provides a JSON results example, although its format overview omits JSON outbound. The intake lists CSV results, while the later master says CSV outbound is no longer supported. This proposal chooses JSON and requires neither CSV output nor email data transfer.

@@ -1,0 +1,70 @@
+scenario,platform,line,low_usd,high_usd,basis
+S1,A,Supabase Team organization,599,599,public_rate
+S1,A,Primary compute minus organization credit,50.01,50.01,public_rate
+S1,A,Database above 8 GB,1.5,1.5,public_rate
+S1,A,28 day PITR,401.5,401.5,public_rate
+S1,A,Primary files above 100 GB,0.0,0.0,public_rate
+S1,A,Uncached Supabase egress above 250 GB,0.0,0.0,public_rate
+S1,A,One primary log drain fixed fee,60.01,60.01,public_rate
+S1,A,Node API and worker host including onward transfer,90,180,planning_allowance_not_quote
+S1,A,Isolated synthetic staging,50,120,planning_allowance_not_quote
+S1,A,Independent DB/object backup copies and recovery storage,20,60,planning_allowance_not_quote
+S1,A,"Log ingest/drain events/archive, email, secrets and alerts",40,120,planning_allowance_not_quote
+S1,B,RDS PostgreSQL Multi-AZ compute,292.73,292.73,public_rate
+S1,B,RDS Multi-AZ gp3 provisioned database storage,5.48,5.48,public_rate
+S1,B,Cognito Essentials direct/social MAUs,0.0,0.0,public_rate
+S1,B,Fargate Linux x86 CPU and memory,62.17,62.17,public_rate
+S1,B,One ALB plus assumed consumed LCUs,25.55,25.55,public_rate
+S1,B,Primary S3 Standard files,2.45,2.45,public_rate
+S1,B,Internet transfer budget at 0.09 per GB above 100 GB,0.0,0.0,planning_allowance_region_and_path_need_quote
+S1,B,"Two-AZ outbound networking, endpoints, IPs and transfer",100,180,planning_allowance_not_quote
+S1,B,Isolated synthetic staging,90,150,planning_allowance_not_quote
+S1,B,Additional DB/object backup copies and recovery storage,20,60,planning_allowance_not_quote
+S1,B,"S3 requests, KMS, secrets, logs, audit events, email and alerts",40,120,planning_allowance_not_quote
+S1,B,Business Support+ budget,57.45,80.85,public_percentage_budget_not_account_invoice
+S2,A,Supabase Team organization,599,599,public_rate
+S2,A,Primary compute minus organization credit,200.02,200.02,public_rate
+S2,A,Database above 8 GB,11.5,11.5,public_rate
+S2,A,28 day PITR,401.5,401.5,public_rate
+S2,A,Primary files above 100 GB,8.52,8.52,public_rate
+S2,A,Uncached Supabase egress above 250 GB,67.5,67.5,public_rate
+S2,A,One primary log drain fixed fee,60.01,60.01,public_rate
+S2,A,Node API and worker host including onward transfer,180,400,planning_allowance_not_quote
+S2,A,Isolated synthetic staging,50,120,planning_allowance_not_quote
+S2,A,Independent DB/object backup copies and recovery storage,30,120,planning_allowance_not_quote
+S2,A,"Log ingest/drain events/archive, email, secrets and alerts",100,250,planning_allowance_not_quote
+S2,B,RDS PostgreSQL Multi-AZ compute,584.73,584.73,public_rate
+S2,B,RDS Multi-AZ gp3 provisioned database storage,27.4,27.4,public_rate
+S2,B,Cognito Essentials direct/social MAUs,0.0,0.0,public_rate
+S2,B,Fargate Linux x86 CPU and memory,124.35,124.35,public_rate
+S2,B,One ALB plus assumed consumed LCUs,31.39,31.39,public_rate
+S2,B,Primary S3 Standard files,12.25,12.25,public_rate
+S2,B,Internet transfer budget at 0.09 per GB above 100 GB,81.0,81.0,planning_allowance_region_and_path_need_quote
+S2,B,"Two-AZ outbound networking, endpoints, IPs and transfer",120,250,planning_allowance_not_quote
+S2,B,Isolated synthetic staging,90,150,planning_allowance_not_quote
+S2,B,Additional DB/object backup copies and recovery storage,30,120,planning_allowance_not_quote
+S2,B,"S3 requests, KMS, secrets, logs, audit events, email and alerts",100,250,planning_allowance_not_quote
+S2,B,Business Support+ budget,108.1,146.8,public_percentage_budget_not_account_invoice
+S3,A,Supabase Team organization,599,599,public_rate
+S3,A,Primary compute minus organization credit,400.26,400.26,public_rate
+S3,A,Database above 8 GB,124.0,124.0,public_rate
+S3,A,28 day PITR,401.5,401.5,public_rate
+S3,A,Primary files above 100 GB,104.37,104.37,public_rate
+S3,A,Uncached Supabase egress above 250 GB,877.5,877.5,public_rate
+S3,A,One primary log drain fixed fee,60.01,60.01,public_rate
+S3,A,Node API and worker host including onward transfer,500,1500,planning_allowance_not_quote
+S3,A,Isolated synthetic staging,100,250,planning_allowance_not_quote
+S3,A,Independent DB/object backup copies and recovery storage,200,600,planning_allowance_not_quote
+S3,A,"Log ingest/drain events/archive, email, secrets and alerts",300,1000,planning_allowance_not_quote
+S3,B,RDS PostgreSQL Multi-AZ compute,1169.46,1169.46,public_rate
+S3,B,RDS Multi-AZ gp3 provisioned database storage,274.0,274.0,public_rate
+S3,B,Cognito Essentials direct/social MAUs,1350.0,1350.0,public_rate
+S3,B,Fargate Linux x86 CPU and memory,497.39,497.39,public_rate
+S3,B,One ALB plus assumed consumed LCUs,78.11,78.11,public_rate
+S3,B,Primary S3 Standard files,122.5,122.5,public_rate
+S3,B,Internet transfer budget at 0.09 per GB above 100 GB,891.0,891.0,planning_allowance_region_and_path_need_quote
+S3,B,"Two-AZ outbound networking, endpoints, IPs and transfer",200,500,planning_allowance_not_quote
+S3,B,Isolated synthetic staging,100,250,planning_allowance_not_quote
+S3,B,Additional DB/object backup copies and recovery storage,200,600,planning_allowance_not_quote
+S3,B,"S3 requests, KMS, secrets, logs, audit events, email and alerts",300,1000,planning_allowance_not_quote
+S3,B,Business Support+ budget,466.42,605.92,public_percentage_budget_not_account_invoice

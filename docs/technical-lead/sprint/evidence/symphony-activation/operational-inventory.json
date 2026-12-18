@@ -1,0 +1,68 @@
+{
+  "timestamp": 1790274281,
+  "kernel": "6.8.0-142-generic",
+  "userns_restriction": "1",
+  "host_mounts": [],
+  "checks": {
+    "/opt/imulab-symphony/codex/bin/codex": {
+      "sha256": "74a97f16b1683f0f8da6c06960b8b7246129397afa0605c74b8d186650507b06",
+      "uid": 0,
+      "mode": "0o755"
+    },
+    "/opt/imulab-symphony/bin/symphony": {
+      "sha256": "d98a9c91b34b0f48897cff228b4f31f3551c0359db35777a669a95fc9a2f75f0",
+      "uid": 0,
+      "mode": "0o755"
+    },
+    "/opt/imulab-symphony/github_intake.py": {
+      "sha256": "ba558a149b4456f68e8c77bffd3862b5e7822a5e83de832eef6bdc5b29e4396e",
+      "uid": 0,
+      "mode": "0o555"
+    },
+    "/opt/imulab-symphony/model_proxy.py": {
+      "sha256": "6d7babe3a137f9df3d125bffbb06d0bb31dbd0723790789afad8d9fcb301a7a2",
+      "uid": 0,
+      "mode": "0o555"
+    },
+    "/etc/apparmor.d/imulab-codex-userns": {
+      "sha256": "ee6339b720bf46919f7fefcc40e6a97e4a3c9e3dda2a21635d651a3bfa0b2b8a",
+      "uid": 0,
+      "mode": "0o644"
+    },
+    "/etc/imulab-symphony/egress.nft": {
+      "sha256": "3d3244a3ed12a279145b04ee32b5f8d5d6fa4e8cbe90297af5f6e9b57dca56a1",
+      "uid": 0,
+      "mode": "0o600"
+    },
+    "/etc/imulab-symphony": {
+      "uid": 0,
+      "mode": "0o700"
+    },
+    "/etc/imulab-symphony/github": {
+      "uid": 0,
+      "mode": "0o700"
+    },
+    "/var/lib/imulab-symphony/receipts": {
+      "uid": 0,
+      "mode": "0o700"
+    },
+    "worker_secret_store_access": {
+      "symphony-model": {
+        "readable": false
+      },
+      "symphony-worker": {
+        "readable": false
+      },
+      "symphony-proxy": {
+        "readable": false
+      }
+    }
+  },
+  "egress_policy": "destroy table inet imulab_symphony\ntable inet imulab_symphony {\n  chain output {\n    type filter hook output priority -10; policy accept;\n    meta skuid 996 counter reject\n    meta skuid 999 ip daddr 127.0.0.1 tcp dport 8890 counter accept\n    meta skuid 999 counter reject\n  }\n}\n",
+  "intake_active": true,
+  "proxy_active": true,
+  "credentials_exist": {
+    "reader": false,
+    "controller": false
+  }
+}

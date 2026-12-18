@@ -1,0 +1,31 @@
+{
+  "date": "2026-09-30",
+  "base": "92b8e0be3b8a04d142284f74ef94ed4ad3f85ef6",
+  "status": "ACCEPTED_THREE_ROUTER_CATCHES_ONLY",
+  "wholeCore03Accepted": false,
+  "baseline": {
+    "pass": 10,
+    "fail": 9
+  },
+  "verified": {
+    "pass": 19,
+    "fail": 0
+  },
+  "transportRegression": {
+    "pass": 6,
+    "fail": 0
+  },
+  "existingCore": {
+    "pass": 16,
+    "fail": 0
+  },
+  "backendCheck": "PASS",
+  "testedBlobs": {
+    "imulab-backend/src/router.mjs": "c1c216803d25a4ce08b91aafafea945f05453d4096ab505e3bc32904fc4f1a30",
+    "imulab-backend/src/http.mjs": "d070ad9f3baa3355d6d50fd8a8208a85428a6e050f5f41de43ea634a67612650",
+    "docs/technical-lead/sprint/checks/core03-router-error-probe.mjs": "c4e6cbdcff28fdaa1d8d11a87ec03ebfff07eb6d200757b4e42a65f7e12417c2"
+  },
+  "providerTransportBlocked": true,
+  "mainChanged": false,
+  "securityWaivers": []
+}

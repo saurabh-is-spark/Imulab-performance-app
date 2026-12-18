@@ -1,0 +1,6 @@
+{
+  "invitationSubmittedOnce": true,
+  "emailDenialProof": "email-denial-log.txt and email-denial.json, actual Auth log 403 and exact denial message",
+  "email-denial.png": "Earlier screenshot captured before a usable result; not denial evidence",
+  "noIndependentSmtpAudit": true
+}

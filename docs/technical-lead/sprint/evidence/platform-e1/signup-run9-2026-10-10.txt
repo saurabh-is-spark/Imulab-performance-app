@@ -1,0 +1,6 @@
+~					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Placeholder: Ask Google or type a URL
++										276 switch Allow new users to sign up, Value: off
++										279 switch Allow manual linking, Value: off
++										284 switch Allow anonymous sign-ins, Value: off
++										289 switch Confirm email, Value: on
++									291 button (disabled) Save changes

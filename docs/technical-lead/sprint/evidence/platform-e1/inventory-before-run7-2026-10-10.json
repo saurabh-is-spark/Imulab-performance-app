@@ -1,0 +1,70 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "queryPath": "docs/technical-lead/sprint/checks/staging-e1-v2-fixture-inventory.sql",
+  "source": "Actual read-only Supabase SQL Editor result, five complete compact rows",
+  "result": {
+    "operator": "postgres",
+    "observed_at": "2026-10-10T09:20:43.298469+00:00",
+    "fixtures": [
+      {
+        "alias": "A",
+        "subjects": [
+          {
+            "subject": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+            "banned_until": null,
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "B",
+        "subjects": [
+          {
+            "subject": "df80f9df-efc7-4500-99af-b558ce200f65",
+            "banned_until": null,
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "canary",
+        "subjects": [],
+        "user_count": 0,
+        "session_row_count": 0,
+        "identity_row_count": 0
+      },
+      {
+        "alias": "priorA",
+        "subjects": [
+          {
+            "subject": "877d91bc-055f-4be0-b1aa-b8f6ea21dd4a",
+            "banned_until": null,
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "priorB",
+        "subjects": [
+          {
+            "subject": "7072de1c-eb1f-442c-bd3f-756a769777ec",
+            "banned_until": null,
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      }
+    ]
+  }
+}

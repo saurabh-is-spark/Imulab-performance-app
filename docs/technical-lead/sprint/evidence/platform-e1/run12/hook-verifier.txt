@@ -1,0 +1,170 @@
+Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/fd5ca126-aade-49bd-b55d-6c7bf6faa111, Secondary Actions: Raise, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/fd5ca126-aade-49bd-b55d-6c7bf6faa111, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/fd5ca126-aade-49bd-b55d-6c7bf6faa111, Placeholder: Ask Google or type a URL
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging check group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/fd5ca126-aade-49bd-b55d-6c7bf6faa111
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/dec2cd71-83d3-4f06-87a6-117d3e5c4c90#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 container
+									71 heading SQL Editor, Value: 4
+										72 text SQL Editor
+									73 text Search queries
+									74 text field (settable) Search queries...
+									75 pop-up button
+										76 image
+									77 image
+									78 pop-up button Create a new query
+									79 button SHARED, Help: Shared
+									80 button FAVORITES, Help: Favorites
+									81 button PRIVATE
+									82 outline private-snippets
+										83 container
+											84 image
+											85 text Untitled query
+									86 button LOGS, Help: Logs
+									87 button REFERENCE, Help: Reference
+									88 link Templates, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/templates
+									89 link Examples, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/examples
+									90 link View running queries, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability/connections
+								91 splitter 28.35
+								92 container
+									93 button Collapse sidebar
+									94 tab group
+										95 container
+											96 tab (selected) Untitled query, Value: 1
+												97 image
+												98 text Untitled query
+											99 button Close tab
+										100 splitter
+										101 button
+									102 text Unsaved edits
+									103 pop-up button More actions
+									104 pop-up button Query source: Database
+									105 button Save
+									106 button Run
+									107 container
+										108 editor (settable) Editor content
+										109 container
+											110 text 88 
+											111 content list
+												112 text BEGIN
+									113 splitter 50
+									114 container
+										115 tab group
+											116 tab (selected) Results, Value: 1
+											117 tab (settable, integer) Chart, Value: 0
+											118 button 1 row
+											119 pop-up button Export
+										120 table
+											121 row package_status hook_body_sha256
+												122 column header
+													123 text package_status
+												124 column header
+													125 text hook_body_sha256
+											126 row CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046 View full cell content
+												127 cell
+													128 text CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF
+												129 cell
+													130 container
+														131 text 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046
+														132 button View full cell content
+							133 container
+								134 button Close banner
+								135 text PREVIEW
+								136 text User growth
+								137 text Track how your user base is trending.
+								138 container
+									139 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								140 text Explorer & Notebooks
+								141 text New unified workspace for querying data and chatting with Assistant.
+								142 button Enable Explorer
+							143 text SQL Editor | imulab-staging | IMULAB Staging | Supabase
+			144 pop-up button Tab search
+			145 container
+				146 tab group
+					147 tab (settable, boolean) Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 341 MB, Value: off
+						148 button Close
+					149 tab (selected, settable, boolean) Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Memory usage - 423 MB, Value: on
+						150 button Close
+			151 button New tab
+			152 button Open Gemini in Chrome
+	153 close button
+	154 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	155 minimise button
+156 menu bar
+	157 Chrome
+	158 File
+	159 Edit
+	160 View
+	161 History
+	162 Bookmarks
+	163 Profiles
+	164 Tab
+	165 Window
+	166 Help
+
+The focused UI element is 108 editor (settable) Editor content

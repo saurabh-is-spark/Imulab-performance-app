@@ -1,0 +1,7 @@
+0 AXWebArea Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+					84 switch Description: Allow new users to sign up, Value: 0
+					87 switch Description: Allow manual linking, Value: 0
+					92 switch Description: Allow anonymous sign-ins, Value: 0
+					97 switch Description: Confirm email, Value: 1
+				99 button (disabled) Save changes
+The focused UI element is 0 AXWebArea Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers

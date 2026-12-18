@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "qa-platform-e1-run12-reconciliation-v1",
+  "reviewDate": "2026-10-10",
+  "disposition": "OBSERVED_NOT_ACCEPTED",
+  "reason": "SESSION_ANCHOR_OBSERVATIONS_ONLY",
+  "evidenceCommit": "0bc58ec99e93e1feb84b2248c1497014755cf290",
+  "executedSourceCommit": "9942a2186dfb899976610b59021927c8cb0ce862",
+  "acceptedCollectorCommit": "6a31912f1ce3696cca58d85c406222c8dd13d678",
+  "collectorQaCommit": "954fd9f05410bc5524904ef09fbc649a988a9bb2",
+  "operatorPinReleaseCommit": "9c70d85",
+  "runId": "0272738f-0558-41ff-b235-ec762c2962b2",
+  "integrity": {
+    "declaredArtifactsVerified": 28,
+    "artifactHashManifestSha256": "0268af3174982f09344263811c432c80c6ab806c3b9350e950bf8a8e8331fb10",
+    "approvedSourceFilesVerified": 11,
+    "reportSha256": "5cbe79e2feb12116967068726cc41e19c63e5bc5ded8cf60d2c5506cad0065c6",
+    "approvalSha256": "f2497d3cddf044f0a7f15f63277107c6dc2a04f2171457d4e269374e60321880",
+    "bundleSha256": "cf93b4b08de08fbdac9f4a460654b682648b3cb535b11ef44946dded98a9703c",
+    "receiptHashes": {
+      "preflight": "f546dc1dcc9e7e6b56444a64b523e2e576d10ec843a14cc1378f452cc3467d5c",
+      "noEmail": "fddafa8799dcafe6c95d80488c5fd3fba3f902c4adf2d6aafb8b5bc61b355633",
+      "inventoryBefore": "f677fc59310f2528ccdc040cea98f2c3febd81f1b26691a6ab1ffb60bf545965",
+      "sessionAnchorHook": "9829b258eb8a2338a23f1009709727749d5505ee39b121593c913f17a0884863"
+    },
+    "receiptEvidence": {
+      "preflight": {
+        "artifact": "preflight.json",
+        "sha256": "b89d37854c6bec1a877b89fd0200b76783d7f8bb83e3546c4d6694e196a42d93",
+        "exactBytesVerified": true
+      },
+      "noEmail": {
+        "artifact": "email-denial.png",
+        "sha256": "6443d0cbac6f46655769d8386988c86b9c676fbaae03edc7d92f97a9c52d45be",
+        "exactBytesVerified": true
+      },
+      "inventoryBefore": {
+        "artifact": "inventory-before.json",
+        "sha256": "37f4059b9cc8808b4d31bc2a95d6502821128cf08e18c5b02e6045d5590ed12b",
+        "exactBytesVerified": true
+      },
+      "sessionAnchorHook": {
+        "artifact": "hook-proof.json",
+        "sha256": "4fa8c8304d238f4a4e5cd21d731e8b83f1a69b9681c9705e5cb48b3594c6c526",
+        "exactBytesVerified": true
+      }
+    },
+    "verifySqlSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+    "observedHookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+    "approvalConsumed": true,
+    "ledgerReportHashMatches": true,
+    "ledgerExitCode": 0
+  },
+  "observations": {
+    "probeDispatchedCalls": 16,
+    "signedSampleAliases": [
+      "A1",
+      "A2",
+      "B1",
+      "A1-refreshed"
+    ],
+    "distinctSessionDigests": 3,
+    "refreshSubjectSessionOriginalMsStable": true,
+    "a2OriginalMs": 1791657417634,
+    "a2ValidatorMs": 1791657417631,
+    "a2DiagnosticDifferenceMs": 3,
+    "clockDiagnosticOnly": true,
+    "sourceAuthoritative": false,
+    "independentAnchorInventoryCaptured": false,
+    "windowOpenedAt": "2026-10-10T18:36:59.139Z",
+    "windowClosedAt": "2026-10-10T18:37:44.143Z",
+    "windowScheduledMs": 45000,
+    "windowActualMs": 45004
+  },
+  "cleanup": {
+    "basis": "retained operator accessibility text and matching inventory JSON, not a QA live-provider observation",
+    "customTokenHook": "disabled",
+    "emailDenialHook": "enabled",
+    "inventoryObservedAt": "2026-10-10T18:38:55.755889+00:00",
+    "fixedFixtureCount": 5,
+    "sessionRows": 0,
+    "canaryUserRows": 0,
+    "accountsAAndBRetained": true,
+    "sourceProofSubstitute": false
+  },
+  "limitations": [
+    "Independent three-row anchor-source inventory missed during the collection window.",
+    "Observer errors and displaced browser target are retained TL evidence; page-change actor/cause is not established.",
+    "Hook screenshots obscure the custom-token status badge; saved accessibility text supports enabled/disabled states.",
+    "Email screenshot supports observed denial, not a numeric HTTP status or independent SMTP audit.",
+    "Cleanup covers five named fixtures, not a project-wide inventory."
+  ],
+  "acceptedGates": [],
+  "withheldGates": [
+    "authoritative-original-source",
+    "CORE-05",
+    "D-02/D-03-adoption",
+    "QA-02",
+    "runtime-clock-binding",
+    "physical-phone"
+  ],
+  "qaTestsRun": 0,
+  "qaManagedCalls": 0,
+  "managedRetryAuthorized": false
+}

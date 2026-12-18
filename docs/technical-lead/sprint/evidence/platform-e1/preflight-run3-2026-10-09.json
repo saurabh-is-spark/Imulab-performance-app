@@ -1,0 +1,20 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observations": [
+    {
+      "kind": "signup",
+      "observedAt": "2026-10-09T20:23:21.964Z",
+      "text": "\t\t\t\t\t\t\t\t\t100 heading User Signups, Value: 2\n\t\t\t\t\t\t\t\t\t\t101 text User Signups\n\t\t\t\t\t\t\t\t\t\t103 switch Allow new users to sign up, Value: off\n\t\t\t\t\t\t\t\t\t\t104 text Allow new users to sign up If this is disabled, new users will not be able to sign up to your application\n\t\t\t\t\t\t\t\t\t\t106 switch Allow manual linking, Value: off\n\t\t\t\t\t\t\t\t\t\t107 text Allow manual linking Enable\n\t\t\t\t\t\t\t\t\t\t108 link manual linking APIs, Value: supabase.com/docs/guides/auth/auth-identity-linking#manual-linking-beta\n\t\t\t\t\t\t\t\t\t\t111 switch Allow anonymous sign-ins, Value: off\n\t\t\t\t\t\t\t\t\t\t112 text Allow anonymous sign-ins Enable\n\t\t\t\t\t\t\t\t\t\t113 link anonymous sign-ins, Value: supabase.com/docs/guides/auth/auth-anonymous\n\t\t\t\t\t\t\t\t\t\t116 switch Confirm email, Value: on\n\t\t\t\t\t\t\t\t\t\t117 text Confirm email Users will need to confirm their email address before signing in for the first time"
+    },
+    {
+      "kind": "dataApi",
+      "observedAt": "2026-10-09T20:23:33.656Z",
+      "text": "\t\t\t\t\t\t\t\t\t100 text Data API is disabled"
+    },
+    {
+      "kind": "emailHook",
+      "observedAt": "2026-10-09T20:23:44.578Z",
+      "text": "\t\t\t\t\t\t\t\t\t102 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema\n\t\t\t\t\t\t\t\t\t103 text field (disabled) Schema, Help: imulab_staging_controls\n\t\t\t\t\t\t\t\t\t106 text field (disabled) Function, Help: deny_auth_email\n\t\t\t\t\t\t\t\t\t109 text ENABLED\n\t\t\t\t\t\t\t\t\t110 pop-up button Open actions for Send Email hook"
+    }
+  ]
+}

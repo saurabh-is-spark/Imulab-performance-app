@@ -1,0 +1,25 @@
+{
+  "recordedAt": "2026-10-02T09:08:43Z",
+  "base": "7692b4f95250840ce58c4af13c8b7a69b81268fd",
+  "kind": "LOCAL_SYNTHETIC_SQL_PROOF",
+  "managedProof": false,
+  "postgres": "17.6",
+  "testGroupsPassed": 1,
+  "failed": 0,
+  "durationMs": 1067.199667,
+  "sqlSha256": "17b40f820992be352c692e4c1f7cd0f245b3e60272f44540a2459c92bf84efcd",
+  "testSha256": "b27a36a74d92675f5cbd48b5a6ba03e85b5a9cb932ccf35e05fde6bdb38578ef",
+  "transport": "Private 0700 Unix socket; no TCP listener; disposable cluster stopped and removed",
+  "assertions": [
+    "constant safe refusal for null/empty/synthetic token payload",
+    "SECURITY INVOKER and immutable empty search_path",
+    "anon/authenticated/unrelated denied",
+    "auth invoker cannot create schema object",
+    "duplicate install fails preserving function",
+    "unexpected default grantee rolls back schema",
+    "allowed auth grantee schema CREATE default rolls back",
+    "allowed auth grantee EXECUTE WITH GRANT OPTION default rolls back"
+  ],
+  "independentReview": "QA identified allowed-grantee excess on prior329b1a7; current revision adds exact privilege/grant-option checks and tests. Final exact review pending.",
+  "initialSandboxAttempt": "PostgreSQL shared memory denied; scoped escalated local retry passed. No managed call."
+}

@@ -1,0 +1,10 @@
+{
+  "host": "aws-1-eu-central-1.pooler.supabase.com",
+  "port": 5432,
+  "databaseStartupSent": false,
+  "credentialsSent": false,
+  "sqlSent": false,
+  "status": "TLS_VERIFIED",
+  "protocol": "TLSv1.2",
+  "certificateSha256": "03709ca44d1b06e4504da0a83b6ca065761edc704cd5634bcc3894fd5c7b3248"
+}

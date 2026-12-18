@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "qa-platform-e1-protocol-v1",
+  "reviewDate": "2026-10-02",
+  "reviewSourceCommit": "7692b4f95250840ce58c4af13c8b7a69b81268fd",
+  "frozenSourceCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+  "sourceHashes": {
+    "docs/technical-lead/sprint/TL-02_PLATFORM_BINDING.md": "f116436a06535d382b1fb9d5bb3143e811f19e8acca08cc4849a87e1147f9382",
+    "docs/technical-lead/sprint/CONTRACTS.md": "af090694e58b2076697fac516bc57d46d8df6de79eeb95b2c21a33b4b3c2a52a",
+    "docs/technical-lead/sprint/TL-02_FINAL_SEMANTICS.md": "512713dca66adab801a853cf5f9cb363a627472f77cba02cd59315097f02b77c"
+  },
+  "additionalReviewedHashes": {
+    "PLATFORM_ARCHITECTURE_REVIEW_2026-10-01.md": "920318c19f018e308422530fa0ebbe1598b0bdaeeddd3ad79e335abdd07854d6",
+    "PLATFORM_REQUIREMENTS_2026-10-02.md": "5afce112c631f9b7527a9116e8c9a77a6928caa5f66fbf3c61db52c64954466c",
+    "staging-email-denial.sql.initial": "cacd3c0c7ae8f8277f54e10128f06cbc1f4d1343caf69c83f41985261e6f0679",
+    "staging-email-denial.sql": "329b1a7827667736f6b70a1ed8a0bb7f91e5996eb56d585d1297131b047fb73c"
+  },
+  "execution": { "status": "AWAITING_MANAGED_EVIDENCE", "managedCalls": 0, "results": [] },
+  "limits": {
+    "receiptIsTransactionCurrentAuthority": false,
+    "immutableProviderSessionStart": "UNPROVEN_SUPPORTED_SOURCE",
+    "providerLogoutBeforeSql": "NOT_ESTABLISHED_BY_ONLINE_RECEIPT",
+    "protocolChecksAreRuntimeProof": false,
+    "fixtureResultsAreManagedProof": false,
+    "providerSelection": "NOT_DECIDED",
+    "core05Accepted": false,
+    "qa02Accepted": false
+  },
+  "safetyGates": [
+    "TL attests exact existing synthetic staging project, fixed HTTPS Auth/JWKS origins, certificate verification and protected bindings before any call",
+    "Public signup remains disabled and active constant-denial Send Email hook is independently verified before email-triggering actions",
+    "No provider-owned SQL access or changes, no broad runtime/admin privileges, no new project, paid resource or production action",
+    "Fixture provisioning/cleanup authority stays in a separate approved operator process, never the application request verifier",
+    "Only two approved synthetic identities, with two distinct device sessions for identity A and one independent B control; clone or recreate sessions per destructive group",
+    "No tokens, credentials, TOTP seeds/codes, email addresses, raw provider responses, DSNs or health records in evidence",
+    "Bounded serial probes only; no intentional provider rate-limit exhaustion or live outage injection",
+    "Missing bindings, mail controls, exact source/version, trusted anchor or required adapter stops the affected probe as BLOCKED, never PASS"
+  ],
+  "commonEvidence": [
+    "caseId and variantId; positive-control reference; source commit and package-lock digest; provider version if available, otherwise explicitly unknown",
+    "evidence class: managed_provider, managed_application, local_injected, source_review or blocked; never conflate them",
+    "synthetic identity/session aliases only; signature/issuer/audience/subject/session equality booleans; assurance and relative time deltas",
+    "ordered barrier events with local monotonic sequence/time, provider response status and safe error code; bounded request count and retries",
+    "application status/code and scalar business/audit/fence/tombstone/dispatch/publication changes when an actual adapter ran; absent observations remain null",
+    "clock source/precision/skew bounds; selected immutable-anchor provenance; original and refreshed token distinctions without serializing tokens",
+    "cleanup receipt and residual-resource count; operator attestation reference and independently reviewed redacted evidence artifact digest"
+  ],
+  "cases": [
+    {
+      "id": "E1-01",
+      "name": "Credential, current user and immutable subject isolation",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "Valid ES256 token for A1 passes online getUser and an explicitly authorized own-resource request; B1 separately passes its own control.",
+      "variants": ["missing/forged/expired/wrong-environment/wrong-issuer/audience/algorithm", "anonymous/service credential on a human route", "unbound principal", "A token with B resource or injected actor/role/capability/session fields", "request-local clients and reused SQL pool across A then B"],
+      "required": ["Configured JWKS/issuer only, zero exp/nbf leeway, future iat at most 30 seconds", "getUser response subject equals verified JWT sub; no email matching or metadata-derived authority", "Known credential denial401; valid actor missing general capability403; inaccessible resource404; no identity/context leak", "Malformed-token mutations and provider-response doubles are labelled local, not managed-token issuance evidence"]
+    },
+    {
+      "id": "E1-02",
+      "name": "Original session start across refresh, delayed first use and two devices",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "A1 and later A2 have distinct session aliases under the same subject, each with a documented trusted original-start source and a current token.",
+      "variants": ["refresh A1 before any application activation", "refresh A1 again after activation", "create A2 then recheck A1", "MFA step-up and refresh", "first application use after30m and after12h while provider token is freshly valid"],
+      "required": ["Original start is immutable per environment/issuer/sub/session_id and does not become refresh iat, latest user sign-in, client time or first API-use time", "Initial activity equals original start and late activation cannot revive expiry", "Record source semantics and precision, not merely an unchanged number in one password-login sample", "amr is only a candidate source until supported lifecycle semantics and all selected flows are evidenced; missing source is BLOCKED"]
+    },
+    {
+      "id": "E1-03",
+      "name": "Exact application lifetime and token boundaries",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "Current provider token, trusted start and accepted activity keep the relevant session valid immediately before each isolated boundary.",
+      "variants": ["absolute12h minus1ms, equal, plus1ms", "idle30m minus1ms, equal, plus1ms", "token exp equal and nbf before", "future iat30s and30s plus1ms", "refresh/background/rejected work do not count as activity", "restart and refreshed credentials cannot recreate tombstones"],
+      "absoluteMs": 43200000,
+      "idleMs": 1800000,
+      "offsetsMs": [-1, 0, 1],
+      "required": ["Effective deadline is earliest token/absolute/idle deadline before any activity update; equality denies", "Accepted protected requests advance idle only, never original start; exact expiry persists before renewed access", "A test-clock component probe is local evidence only; managed end-to-end time claims require real aged sessions with valid provider credentials and documented time precision", "Do not shorten JWT policy, forge provider time or mislabel a token-expiry denial as an absolute/idle boundary pass"]
+    },
+    {
+      "id": "E1-04",
+      "name": "Current MFA assurance and live application capability",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "Actual synthetic A1 MFA challenge/verification yields verified current AAL2 and the required live SQL capability/assignment for an authorized privileged action.",
+      "variants": ["enrolled factor but AAL1 token", "A2 remains AAL1 after A1 step-up", "old AAL1 token replay", "user metadata claims admin/AAL2", "remove application capability/assignment after online verification", "observe factor removal and subsequent token/online assurance without inferring automatic invalidation"],
+      "required": ["Enrolment, nextLevel, a factor list or another device's AAL2 is not current-request assurance", "Same token/sub/session must pass verification and online current-user check; capability and assignment come from current SQL", "Record exact MFA API mode/version; a no-argument helper may inspect cached session state", "No invented MFA freshness interval; any additional requirement or provider behavior gap is explicit"]
+    },
+    {
+      "id": "E1-05",
+      "name": "Provider-only local and global logout",
+      "target": "MANAGED_PROVIDER",
+      "positiveControl": "A1, A2 and B1 each have an online-valid credential; retain the original unexpired access tokens only in memory.",
+      "variants": ["explicit local logout A1", "explicit global logout A1 on fresh A1/A2 sessions", "online stale-access-token and refresh checks after confirmed logout"],
+      "required": ["Local ends A1 but not A2/B1; global ends A1/A2 but not B1", "Probe getUser with the original token, not merely cleared SDK storage or failed refresh; no automatic refresh or shared client masking the identity", "Record actual safe provider codes/statuses and acknowledgement order; signature verification alone can remain valid", "Outcome proves online observation only, not SQL admission/publication ordering"]
+    },
+    {
+      "id": "E1-06",
+      "name": "Provider logout after online receipt before SQL admission/publication",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "The same instrumented application path completes an authorized request with no intervening logout before the negative schedule.",
+      "variants": ["before business transaction/admission", "before new result-publication authorization", "before completed-operation replay authorization", "fresh verification on a SQL retry"],
+      "schedule": ["online_verified", "pause_before_sql_begin", "provider_only_logout_acknowledged", "independent_getUser_original_token_denied", "resume_sql_admission_or_publication"],
+      "counterexampleReceiptBudgetMs": 5000,
+      "required": ["A receipt younger than five seconds must not be relabelled current provider-session authority inside SQL", "If only receipt age and application fences permit the post-logout action, record FAIL against frozen D02 rather than shortening the observation window", "If request scheduling exceeds the proposed receipt budget, mark that short-window attempt inconclusive and repeat only within the approved bounded count", "If no real application barrier exists, record BLOCKED_NO_APP_ADAPTER; an API script or mocked SQL admission cannot pass this requirement", "Any additional online check relocates the race; it does not create a distributed transaction or recall previously admitted effects"]
+    },
+    {
+      "id": "E1-07",
+      "name": "Application logout, revoke, durable admission and publication fences",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "A real protected request and a synthetic no-network effect traverse the exact SQL adapter and admission/publication barriers successfully.",
+      "variants": ["application logout while provider cleanup fails", "grant/capability/account revoke before admission", "admission before revoke and before possible send", "revoke before publication and idempotent result replay", "restart, refresh and uncertain commit"],
+      "pairedSchedules": [
+        { "events": ["initial_allow", "app_revoke_commit", "admission_attempt"], "newEffectAdmission": "DENY", "networkEffect": "NONE" },
+        { "events": ["admission_commit", "app_revoke_commit", "network_send_attempt"], "newEffectAdmission": "DENY", "networkEffect": "ALREADY_ADMITTED_MAY_REACH_VENDOR" }
+      ],
+      "required": ["Revocation/tombstone/fence/audit commit precedes successful app logout; provider failure never restores access", "Admission ordering is dispatch_started commit, not early policy read or socket send; applicable SQL fences serialize app revoke", "Both schedules deny unauthorized later publication/replay; already-admitted external effects require cancellation/reconciliation, not false no-send or exactly-once claims", "No live vendor effects; expired lease or unknown COMMIT cannot trigger blind resend", "API-only tests cannot establish these SQL properties"]
+    },
+    {
+      "id": "E1-08",
+      "name": "Outage, throttling, malformed response and safe error mapping",
+      "target": "APPLICATION_FAULT_INJECTION_WITH_MANAGED_CONTROL",
+      "positiveControl": "Genuine managed credential succeeds online; a separately labelled actual application control succeeds before controlled local transport faults.",
+      "variants": ["timeout/DNS/TLS/connection loss", "Auth or JWKS5xx", "upstream429 with Retry-After", "malformed/incomplete200 or subject mismatch", "database outage", "known expired/revoked credential versus provider403 configuration failure"],
+      "required": ["Unknown current status is safe503 DEPENDENCY_UNAVAILABLE, not401, empty200 or cached authorization; no false revocation tombstone/activity/business/effect/publication", "Known bad credentials are401; trusted actor capability denial403; inaccessible resource404; app-originated rate limit429 is distinct from Auth verification outage", "Preserve applicable safe Retry-After/backoff; bounded network attempts; no automatic irreversible-effect retry", "No credential-bearing logs or raw provider errors; recovery must repeat online verification", "No deliberate provider overload/outage; local injected429/5xx are not actual managed throttle behavior proof"]
+    },
+    {
+      "id": "E1-09",
+      "name": "Provider ban/deletion, account shutdown and durable subject isolation",
+      "target": "MANAGED_PROVIDER_AND_APPLICATION",
+      "positiveControl": "Each disposable target identity and the unaffected control pass online checks before the operator's narrowly approved lifecycle action.",
+      "variants": ["ban synthetic A", "delete synthetic A in a separately reset group", "application account shutdown while provider remains online-valid", "attempt refreshed/stale credential and changed email/metadata after revoke"],
+      "required": ["Record actual getUser behavior and distinguish known unacceptability from dependency failure", "No implicit principal recreation/reassignment by email or metadata; preserved domain/audit history does not cascade away with provider user deletion", "B remains isolated; cleanup uses only approved provider APIs and fixture-owned application records", "Admin action is operator-only; if not separately bound and approved, record BLOCKED rather than broadening the runtime key"]
+    }
+  ]
+}

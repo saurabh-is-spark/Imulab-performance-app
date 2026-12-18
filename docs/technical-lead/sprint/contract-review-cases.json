@@ -1,0 +1,5790 @@
+{
+  "contractVersion": "1.0.0",
+  "status": "FROZEN",
+  "syntheticOnly": true,
+  "notice": "Synthetic desired inputs only. setupEdits follows TL-02_FINAL_SEMANTICS.md: explicit targeted shallow patches or complete collection replacement. No runtime driver or identity/provider approval is implied. Historical operation summaries must not invent stored records from shorthand.",
+  "setups": {
+    "base": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic"
+    },
+    "authorized-effects": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "ai.request.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read",
+            "ai_context"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        },
+        {
+          "grantId": "grant-plan-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "plans",
+          "selector": {
+            "kind": "plans",
+            "planIds": [
+              "plan-a"
+            ]
+          },
+          "actions": [
+            "send"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-plan-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "plan-a": {
+          "type": "plans",
+          "planId": "plan-a",
+          "clientId": "client-a",
+          "revision": 1,
+          "contentVersionId": "plan-content-a-1",
+          "contentVersion": 1,
+          "status": "draft",
+          "evidenceResourceRefs": [
+            "blood-a"
+          ],
+          "reviewState": "approved",
+          "reviewerSubjectId": "subject-reviewer-a",
+          "reviewedAt": "2026-09-18T09:05:00Z"
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "enabledCapabilities": [
+        "plans.send",
+        "ai.request"
+      ],
+      "processingPurposeApproval": "fixture-approved-synthetic-purpose",
+      "planReviewApproval": "fixture-approved-content-version-plan-content-a-1"
+    },
+    "sharing": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self",
+            "plans.read.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted",
+            "plans.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        },
+        "athlete-b": {
+          "subjectId": "subject-athlete-b",
+          "clientId": "client-b",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "grants.manage.self"
+          ]
+        },
+        "coach-b": {
+          "subjectId": "subject-coach-b",
+          "partnerId": "partner-b",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted"
+          ]
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        },
+        {
+          "relationshipId": "relationship-b-coach",
+          "clientId": "client-b",
+          "granteeSubjectId": "subject-coach-b",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-b",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-b",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        },
+        {
+          "grantId": "grant-a-coach-overlap",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1",
+              "observation-b12-total-2"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach-overlap"
+        },
+        {
+          "grantId": "grant-plan-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "plans",
+          "selector": {
+            "kind": "plans",
+            "planIds": [
+              "plan-a"
+            ]
+          },
+          "actions": [
+            "read",
+            "send"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-plan-a-coach"
+        },
+        {
+          "grantId": "grant-b-other",
+          "clientId": "client-b",
+          "granteeSubjectId": "subject-coach-b",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-b-1"
+            ],
+            "observationIds": [
+              "observation-b-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-b-coach",
+          "approvedBy": "subject-athlete-b",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-b-other"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "plan-a": {
+          "type": "plans",
+          "planId": "plan-a",
+          "clientId": "client-a",
+          "revision": 3,
+          "contentVersionId": "plan-a-content-1",
+          "contentVersion": 1,
+          "status": "sent",
+          "authorSubjectId": "subject-coach-a",
+          "evidenceResourceRefs": [
+            "blood-a"
+          ],
+          "sentAt": "2026-09-18T09:05:00Z",
+          "rationale": "Synthetic rationale derived from blood-a",
+          "reviewState": "approved"
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "authorizationRevision": 1,
+      "legacyObservationMap": [
+        {
+          "legacyMarkerId": "marker-a-1",
+          "panelId": "panel-a-1",
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "mappingVersion": "fixture-mapping-1"
+        }
+      ]
+    },
+    "commerce-unreserved": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self",
+            "entitlements.read.self",
+            "entitlements.reserve.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        },
+        "commerce-service": {
+          "serviceId": "fixture-commerce-service",
+          "integrationId": "fixture-billing",
+          "capability": "entitlements.apply_verified_event"
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "athlete-a",
+        "sessionRef": "athlete-a",
+        "action": "entitlements.reserve",
+        "targetOperationId": "booking-a",
+        "requiredQuantity": 2,
+        "expectedRevision": 1,
+        "idempotencyKey": "reserve-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "verifiedEvidence": [
+        {
+          "evidenceId": "evidence-booking-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "businessMilestone": "booking-confirmed",
+          "targetOperationId": "booking-a",
+          "policyVersion": "fixture-commercial-1",
+          "amount": 100,
+          "currency": "GBP"
+        },
+        {
+          "evidenceId": "evidence-allocation-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-b",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-client",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-b",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-benefit",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "commercialPolicies": [
+        {
+          "policyId": "fixture-commercial",
+          "version": "fixture-commercial-1",
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "benefitCode": "fixture-session-units",
+          "unitsPerBooking": 2,
+          "consumeMilestone": "booking-confirmed",
+          "holdExpiresAt": "2026-09-18T09:20:00Z",
+          "notice": "Synthetic exercise only; not an approved price, duration or commercial term.",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ],
+      "entitlements": [
+        {
+          "entitlementId": "allocation-a",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-a",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-a"
+          }
+        },
+        {
+          "entitlementId": "allocation-b",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-b",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-b"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-client",
+          "environment": "staging",
+          "clientId": "client-b",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-client",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-client"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-benefit",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-benefit",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-benefit"
+          }
+        }
+      ],
+      "reservationGroups": [],
+      "bookings": [],
+      "adjustments": [],
+      "slots": [
+        {
+          "slotId": "slot-a",
+          "expertId": "expert-a",
+          "revision": 1,
+          "scheduleVersionId": "schedule-a-1",
+          "scheduleVersion": 1,
+          "startAt": "2026-10-01T09:00:00Z",
+          "endAt": "2026-10-01T09:30:00Z",
+          "displayTimeZone": "Europe/London",
+          "capacity": 1,
+          "allocatedSeats": 0,
+          "approvalMode": "instant",
+          "deliveryMode": "remote",
+          "offeringRef": {
+            "sessionTypeId": "offering-a",
+            "version": 1
+          },
+          "availabilityRef": {
+            "availabilityId": "availability-a",
+            "version": 1
+          },
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "bufferBeforeMinutes": 0,
+          "bufferAfterMinutes": 0
+        }
+      ],
+      "targetOperations": [
+        {
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "scheduleVersionId": "schedule-a-1",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "requestedSeats": 1,
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "terms": [
+        {
+          "policyId": "fixture-cancellation",
+          "version": 1,
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ]
+    },
+    "commerce-reserved": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self",
+            "entitlements.read.self",
+            "entitlements.reserve.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        },
+        "commerce-service": {
+          "serviceId": "fixture-commerce-service",
+          "integrationId": "fixture-billing",
+          "capability": "entitlements.apply_verified_event"
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "athlete-a",
+        "sessionRef": "athlete-a",
+        "action": "entitlements.reserve",
+        "targetOperationId": "booking-a",
+        "requiredQuantity": 2,
+        "expectedRevision": 1,
+        "idempotencyKey": "reserve-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "verifiedEvidence": [
+        {
+          "evidenceId": "evidence-booking-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "businessMilestone": "booking-confirmed",
+          "targetOperationId": "booking-a",
+          "policyVersion": "fixture-commercial-1",
+          "amount": 100,
+          "currency": "GBP"
+        },
+        {
+          "evidenceId": "evidence-allocation-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-b",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-client",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-b",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-benefit",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "commercialPolicies": [
+        {
+          "policyId": "fixture-commercial",
+          "version": "fixture-commercial-1",
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "benefitCode": "fixture-session-units",
+          "unitsPerBooking": 2,
+          "consumeMilestone": "booking-confirmed",
+          "holdExpiresAt": "2026-09-18T09:20:00Z",
+          "notice": "Synthetic exercise only; not an approved price, duration or commercial term.",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ],
+      "entitlements": [
+        {
+          "entitlementId": "allocation-a",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 1,
+          "consumedQuantity": 0,
+          "revision": 2,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-a",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-a"
+          }
+        },
+        {
+          "entitlementId": "allocation-b",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "reservedQuantity": 1,
+          "consumedQuantity": 0,
+          "revision": 2,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-b",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-b"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-client",
+          "environment": "staging",
+          "clientId": "client-b",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-client",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-client"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-benefit",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-benefit",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-benefit"
+          }
+        }
+      ],
+      "reservationGroups": [
+        {
+          "reservationId": "reservation-a",
+          "environment": "staging",
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "status": "reserved",
+          "resolution": "clear",
+          "expiresAt": "2026-09-18T09:20:00Z",
+          "revision": 1,
+          "legs": [
+            {
+              "legId": "leg-a",
+              "entitlementId": "allocation-a",
+              "quantity": 1,
+              "sourceReference": "fixture-purchase-allocation-a"
+            },
+            {
+              "legId": "leg-b",
+              "entitlementId": "allocation-b",
+              "quantity": 1,
+              "sourceReference": "fixture-purchase-allocation-b"
+            }
+          ]
+        }
+      ],
+      "bookings": [
+        {
+          "bookingId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "revision": 1,
+          "status": "held",
+          "reservationId": "reservation-a",
+          "scheduleVersionId": "schedule-a-1",
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "policyVersion": "fixture-commercial-1",
+          "allocatedSeats": 1
+        }
+      ],
+      "adjustments": [],
+      "slots": [
+        {
+          "slotId": "slot-a",
+          "expertId": "expert-a",
+          "revision": 1,
+          "scheduleVersionId": "schedule-a-1",
+          "scheduleVersion": 1,
+          "startAt": "2026-10-01T09:00:00Z",
+          "endAt": "2026-10-01T09:30:00Z",
+          "displayTimeZone": "Europe/London",
+          "capacity": 1,
+          "allocatedSeats": 1,
+          "approvalMode": "instant",
+          "deliveryMode": "remote",
+          "offeringRef": {
+            "sessionTypeId": "offering-a",
+            "version": 1
+          },
+          "availabilityRef": {
+            "availabilityId": "availability-a",
+            "version": 1
+          },
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "bufferBeforeMinutes": 0,
+          "bufferAfterMinutes": 0
+        }
+      ],
+      "targetOperations": [
+        {
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "scheduleVersionId": "schedule-a-1",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "requestedSeats": 1,
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "terms": [
+        {
+          "policyId": "fixture-cancellation",
+          "version": 1,
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ]
+    },
+    "commerce-uncertain": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self",
+            "entitlements.read.self",
+            "entitlements.reserve.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        },
+        "commerce-service": {
+          "serviceId": "fixture-commerce-service",
+          "integrationId": "fixture-billing",
+          "capability": "entitlements.apply_verified_event"
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "athlete-a",
+        "sessionRef": "athlete-a",
+        "action": "entitlements.reserve",
+        "targetOperationId": "booking-a",
+        "requiredQuantity": 2,
+        "expectedRevision": 1,
+        "idempotencyKey": "reserve-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "verifiedEvidence": [
+        {
+          "evidenceId": "evidence-booking-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "businessMilestone": "booking-confirmed",
+          "targetOperationId": "booking-a",
+          "policyVersion": "fixture-commercial-1",
+          "amount": 100,
+          "currency": "GBP"
+        },
+        {
+          "evidenceId": "evidence-allocation-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-b",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-client",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-b",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-benefit",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "commercialPolicies": [
+        {
+          "policyId": "fixture-commercial",
+          "version": "fixture-commercial-1",
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "benefitCode": "fixture-session-units",
+          "unitsPerBooking": 2,
+          "consumeMilestone": "booking-confirmed",
+          "holdExpiresAt": "2026-09-18T09:20:00Z",
+          "notice": "Synthetic exercise only; not an approved price, duration or commercial term.",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ],
+      "entitlements": [
+        {
+          "entitlementId": "allocation-a",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 1,
+          "consumedQuantity": 0,
+          "revision": 2,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-a",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-a"
+          }
+        },
+        {
+          "entitlementId": "allocation-b",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "reservedQuantity": 1,
+          "consumedQuantity": 0,
+          "revision": 2,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-b",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-b"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-client",
+          "environment": "staging",
+          "clientId": "client-b",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-client",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-client"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-benefit",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-benefit",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-benefit"
+          }
+        }
+      ],
+      "reservationGroups": [
+        {
+          "reservationId": "reservation-a",
+          "environment": "staging",
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "status": "reserved",
+          "resolution": "reconciliation_required",
+          "expiresAt": "2026-09-18T09:20:00Z",
+          "revision": 1,
+          "legs": [
+            {
+              "legId": "leg-a",
+              "entitlementId": "allocation-a",
+              "quantity": 1,
+              "sourceReference": "fixture-purchase-allocation-a"
+            },
+            {
+              "legId": "leg-b",
+              "entitlementId": "allocation-b",
+              "quantity": 1,
+              "sourceReference": "fixture-purchase-allocation-b"
+            }
+          ]
+        }
+      ],
+      "bookings": [
+        {
+          "bookingId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "revision": 1,
+          "status": "reconciliation_required",
+          "reservationId": "reservation-a",
+          "scheduleVersionId": "schedule-a-1",
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "policyVersion": "fixture-commercial-1",
+          "allocatedSeats": 1
+        }
+      ],
+      "adjustments": [],
+      "slots": [
+        {
+          "slotId": "slot-a",
+          "expertId": "expert-a",
+          "revision": 1,
+          "scheduleVersionId": "schedule-a-1",
+          "scheduleVersion": 1,
+          "startAt": "2026-10-01T09:00:00Z",
+          "endAt": "2026-10-01T09:30:00Z",
+          "displayTimeZone": "Europe/London",
+          "capacity": 1,
+          "allocatedSeats": 1,
+          "approvalMode": "instant",
+          "deliveryMode": "remote",
+          "offeringRef": {
+            "sessionTypeId": "offering-a",
+            "version": 1
+          },
+          "availabilityRef": {
+            "availabilityId": "availability-a",
+            "version": 1
+          },
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "bufferBeforeMinutes": 0,
+          "bufferAfterMinutes": 0
+        }
+      ],
+      "targetOperations": [
+        {
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "scheduleVersionId": "schedule-a-1",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "requestedSeats": 1,
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "outbox": [
+        {
+          "operationId": "dispatch-booking-a",
+          "state": "dispatch_started",
+          "fence": 1,
+          "outcome": "unknown",
+          "targetOperationId": "booking-a"
+        }
+      ],
+      "terms": [
+        {
+          "policyId": "fixture-cancellation",
+          "version": 1,
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ]
+    },
+    "commerce-consumed": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self",
+            "entitlements.read.self",
+            "entitlements.reserve.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        },
+        "commerce-service": {
+          "serviceId": "fixture-commerce-service",
+          "integrationId": "fixture-billing",
+          "capability": "entitlements.apply_verified_event"
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "athlete-a",
+        "sessionRef": "athlete-a",
+        "action": "entitlements.reserve",
+        "targetOperationId": "booking-a",
+        "requiredQuantity": 2,
+        "expectedRevision": 1,
+        "idempotencyKey": "reserve-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "verifiedEvidence": [
+        {
+          "evidenceId": "evidence-booking-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "businessMilestone": "booking-confirmed",
+          "targetOperationId": "booking-a",
+          "policyVersion": "fixture-commercial-1",
+          "amount": 100,
+          "currency": "GBP"
+        },
+        {
+          "evidenceId": "evidence-allocation-a",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-b",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-client",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-b",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+          "policyVersion": "fixture-commercial-1"
+        },
+        {
+          "evidenceId": "evidence-allocation-other-benefit",
+          "authorityRef": "fixture-billing-verifier",
+          "verificationScope": "synthetic",
+          "environment": "staging",
+          "provider": "fixture-processor",
+          "accountId": "merchant-a",
+          "businessMilestone": "benefit-issued",
+          "clientId": "client-a",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "commercialPolicies": [
+        {
+          "policyId": "fixture-commercial",
+          "version": "fixture-commercial-1",
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "benefitCode": "fixture-session-units",
+          "unitsPerBooking": 2,
+          "consumeMilestone": "booking-confirmed",
+          "holdExpiresAt": "2026-09-18T09:20:00Z",
+          "notice": "Synthetic exercise only; not an approved price, duration or commercial term.",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ],
+      "entitlements": [
+        {
+          "entitlementId": "allocation-a",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 1,
+          "revision": 3,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-a",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-a"
+          }
+        },
+        {
+          "entitlementId": "allocation-b",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 1,
+          "reservedQuantity": 0,
+          "consumedQuantity": 1,
+          "revision": 3,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-b",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-b"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-client",
+          "environment": "staging",
+          "clientId": "client-b",
+          "benefitType": "session",
+          "benefitCode": "fixture-session-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-client",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-client"
+          }
+        },
+        {
+          "entitlementId": "allocation-other-benefit",
+          "environment": "staging",
+          "clientId": "client-a",
+          "benefitType": "session",
+          "benefitCode": "fixture-test-units",
+          "quantity": 2,
+          "reservedQuantity": 0,
+          "consumedQuantity": 0,
+          "revision": 1,
+          "validFrom": "2026-09-18T09:00:00Z",
+          "validUntil": "2026-10-18T09:00:00Z",
+          "tierId": "fixture-tier",
+          "policyVersion": "fixture-commercial-1",
+          "source": {
+            "kind": "verified_payment",
+            "referenceId": "fixture-purchase-allocation-other-benefit",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "allocationKey": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+            "verificationScope": "synthetic",
+            "evidenceId": "evidence-allocation-other-benefit"
+          }
+        }
+      ],
+      "reservationGroups": [
+        {
+          "reservationId": "reservation-a",
+          "environment": "staging",
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "status": "consumed",
+          "resolution": "clear",
+          "expiresAt": "2026-09-18T09:20:00Z",
+          "revision": 2,
+          "legs": [
+            {
+              "legId": "leg-a",
+              "entitlementId": "allocation-a",
+              "quantity": 1,
+              "sourceReference": "fixture-purchase-allocation-a"
+            },
+            {
+              "legId": "leg-b",
+              "entitlementId": "allocation-b",
+              "quantity": 1,
+              "sourceReference": "fixture-purchase-allocation-b"
+            }
+          ]
+        }
+      ],
+      "bookings": [
+        {
+          "bookingId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "revision": 1,
+          "status": "confirmed",
+          "reservationId": "reservation-a",
+          "scheduleVersionId": "schedule-a-1",
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "policyVersion": "fixture-commercial-1",
+          "allocatedSeats": 1
+        }
+      ],
+      "adjustments": [],
+      "slots": [
+        {
+          "slotId": "slot-a",
+          "expertId": "expert-a",
+          "revision": 1,
+          "scheduleVersionId": "schedule-a-1",
+          "scheduleVersion": 1,
+          "startAt": "2026-10-01T09:00:00Z",
+          "endAt": "2026-10-01T09:30:00Z",
+          "displayTimeZone": "Europe/London",
+          "capacity": 1,
+          "allocatedSeats": 1,
+          "approvalMode": "instant",
+          "deliveryMode": "remote",
+          "offeringRef": {
+            "sessionTypeId": "offering-a",
+            "version": 1
+          },
+          "availabilityRef": {
+            "availabilityId": "availability-a",
+            "version": 1
+          },
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "bufferBeforeMinutes": 0,
+          "bufferAfterMinutes": 0
+        }
+      ],
+      "targetOperations": [
+        {
+          "targetOperationId": "booking-a",
+          "clientId": "client-a",
+          "slotId": "slot-a",
+          "scheduleVersionId": "schedule-a-1",
+          "benefitCode": "fixture-session-units",
+          "requiredQuantity": 2,
+          "requestedSeats": 1,
+          "policyVersion": "fixture-commercial-1"
+        }
+      ],
+      "terms": [
+        {
+          "policyId": "fixture-cancellation",
+          "version": 1,
+          "approvalScope": "synthetic",
+          "approvedBy": "subject-fixture-policy-owner",
+          "definitiveFailureAction": "release",
+          "uncertainOutcomeAction": "retain_and_reconcile"
+        }
+      ]
+    },
+    "wearable-provenance": {
+      "environment": "staging",
+      "now": "2026-09-18T09:10:00Z",
+      "contractVersion": "1.0.0",
+      "actors": {
+        "athlete-a": {
+          "subjectId": "subject-athlete-a",
+          "clientId": "client-a",
+          "role": "client",
+          "capabilities": [
+            "blood.read.self",
+            "plans.respond.self",
+            "grants.manage.self"
+          ]
+        },
+        "coach-a": {
+          "subjectId": "subject-coach-a",
+          "partnerId": "partner-a",
+          "role": "partner",
+          "capabilities": [
+            "blood.read.granted",
+            "blood.export.granted",
+            "blood.ai_context.granted",
+            "plans.send.granted",
+            "mental.read.granted",
+            "wearables.read.granted"
+          ]
+        },
+        "admin-a": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "lab-service": {
+          "serviceId": "service-lab-a",
+          "integrationId": "integration-lab-a",
+          "capability": "lab.ingest"
+        },
+        "admin-no-review": {
+          "subjectId": "subject-admin-a",
+          "role": "admin",
+          "capabilities": [
+            "relationships.administer.assigned"
+          ]
+        },
+        "expert-a": {
+          "subjectId": "subject-expert-a",
+          "partnerId": "partner-expert-a",
+          "role": "partner",
+          "capabilities": [
+            "mental.read.granted"
+          ]
+        }
+      },
+      "sessions": {
+        "athlete-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-athlete-a",
+          "subjectId": "subject-athlete-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "coach-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-coach-a",
+          "subjectId": "subject-coach-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "admin-no-review": {
+          "verificationFixture": "valid",
+          "sessionId": "session-admin-no-review",
+          "subjectId": "subject-admin-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        },
+        "expert-a": {
+          "verificationFixture": "valid",
+          "sessionId": "session-expert-a",
+          "subjectId": "subject-expert-a",
+          "environment": "staging",
+          "authority": "fixture-identity",
+          "audience": "fixture-api",
+          "expiresAt": "2026-09-18T10:00:00Z",
+          "revokedAt": null
+        }
+      },
+      "relationships": [
+        {
+          "relationshipId": "relationship-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "status": "approved",
+          "revision": 1,
+          "approvedBy": "subject-athlete-a",
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": null,
+          "kind": "coach",
+          "requestedBy": "subject-coach-a",
+          "requestedAt": "2026-09-18T08:55:00Z",
+          "revokedBy": null,
+          "revokedAt": null
+        }
+      ],
+      "grants": [
+        {
+          "grantId": "grant-a-coach",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "analyteKeys": [
+              "b12_total"
+            ],
+            "observationIds": [
+              "observation-b12-total-1"
+            ]
+          },
+          "actions": [
+            "read"
+          ],
+          "status": "active",
+          "revision": 1,
+          "approvedAt": "2026-09-18T09:00:00Z",
+          "expiresAt": "2026-09-25T09:00:00Z",
+          "revokedAt": null,
+          "relationshipId": "relationship-a-coach",
+          "approvedBy": "subject-athlete-a",
+          "validFrom": "2026-09-18T09:00:00Z",
+          "approvalReceiptId": "fixture-approval-grant-a-coach"
+        }
+      ],
+      "resources": {
+        "blood-a": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        },
+        "blood-b": {
+          "type": "blood",
+          "panelId": "panel-b-1",
+          "clientId": "client-b",
+          "revision": 1,
+          "observationId": "observation-b-1",
+          "analyteKey": "b12_total"
+        },
+        "mental-a": {
+          "type": "profile",
+          "id": "mental-profile-a",
+          "clientId": "client-a",
+          "revision": 1
+        },
+        "wearable-a": {
+          "type": "wearables",
+          "id": "wearable-a-1",
+          "clientId": "client-a",
+          "metricCategory": "hrv",
+          "revision": 1
+        },
+        "review-a": {
+          "type": "review",
+          "id": "review-a",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1
+        }
+      },
+      "defaultRequest": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "sideEffectBaseline": {
+        "businessWrites": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "dataMode": "synthetic",
+      "wearableRecords": [
+        {
+          "schemaVersion": "1",
+          "summaryId": "wear-observed-a",
+          "clientId": "client-a",
+          "revision": 7,
+          "provider": "garmin",
+          "sourceRecordId": "vendor-wear-observed-a",
+          "sourceRevision": "vendor-r2",
+          "sourceRevisionMissingReason": null,
+          "metric": "resting_heart_rate",
+          "method": "fixture-direct",
+          "value": 60,
+          "unit": "bpm",
+          "period": {
+            "startAt": "2026-09-18T08:00:00Z",
+            "endAt": "2026-09-18T09:00:00Z",
+            "timeZone": "Europe/London"
+          },
+          "observedAt": "2026-09-18T08:30:00Z",
+          "observedAtMissingReason": null,
+          "receivedAt": "2026-09-18T09:00:00Z",
+          "availability": "available",
+          "missingReason": null,
+          "manual": false,
+          "consentScope": "wearables.resting_heart_rate",
+          "provenance": {
+            "kind": "observed",
+            "containsSynthetic": false
+          }
+        },
+        {
+          "schemaVersion": "1",
+          "summaryId": "wear-observed-b",
+          "clientId": "client-a",
+          "revision": 3,
+          "provider": "garmin",
+          "sourceRecordId": "vendor-wear-observed-b",
+          "sourceRevision": "vendor-r1",
+          "sourceRevisionMissingReason": null,
+          "metric": "resting_heart_rate",
+          "method": "fixture-direct",
+          "value": 60,
+          "unit": "bpm",
+          "period": {
+            "startAt": "2026-09-18T08:00:00Z",
+            "endAt": "2026-09-18T09:00:00Z",
+            "timeZone": "Europe/London"
+          },
+          "observedAt": "2026-09-18T08:30:00Z",
+          "observedAtMissingReason": null,
+          "receivedAt": "2026-09-18T09:00:00Z",
+          "availability": "available",
+          "missingReason": null,
+          "manual": false,
+          "consentScope": "wearables.resting_heart_rate",
+          "provenance": {
+            "kind": "observed",
+            "containsSynthetic": false
+          }
+        },
+        {
+          "schemaVersion": "1",
+          "summaryId": "wear-synthetic",
+          "clientId": "client-a",
+          "revision": 1,
+          "provider": "garmin",
+          "sourceRecordId": "vendor-wear-synthetic",
+          "sourceRevision": "fixture-r1",
+          "sourceRevisionMissingReason": null,
+          "metric": "resting_heart_rate",
+          "method": "fixture-direct",
+          "value": 60,
+          "unit": "bpm",
+          "period": {
+            "startAt": "2026-09-18T08:00:00Z",
+            "endAt": "2026-09-18T09:00:00Z",
+            "timeZone": "Europe/London"
+          },
+          "observedAt": "2026-09-18T08:30:00Z",
+          "observedAtMissingReason": null,
+          "receivedAt": "2026-09-18T09:00:00Z",
+          "availability": "available",
+          "missingReason": null,
+          "manual": false,
+          "consentScope": "wearables.resting_heart_rate",
+          "provenance": {
+            "kind": "synthetic",
+            "containsSynthetic": true
+          }
+        }
+      ],
+      "providerCapabilities": [
+        {
+          "provider": "garmin",
+          "status": "unavailable"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "authorized-exact-observation",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 200,
+        "observationIds": [
+          "observation-b12-total-1"
+        ],
+        "reviewTextExposed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-missing",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "missing"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-forged",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "forged"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-expired",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "expired"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-revoked",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "revoked"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-wrong-authority",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "wrong-authority"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-wrong-audience",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "wrong-audience"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-wrong-environment",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "businessWrites": 0,
+        "vendorCalls": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "verificationFixture": "wrong-environment"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "session-exact-expiry",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "clock": "2026-09-18T10:00:00Z"
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "service-on-human-route",
+      "boundary": "identity",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "lab-service",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "credentialClass": "service"
+      },
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "privilege-downgrade",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "cachedSessionCapabilities": [
+          "blood.read.granted"
+        ]
+      },
+      "expected": {
+        "httpStatus": 403,
+        "code": "FORBIDDEN"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "actors",
+          "idField": "subjectId",
+          "id": "subject-coach-a",
+          "changes": {
+            "capabilities": []
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "cross-athlete-concealed",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "blood.read",
+          "resourceRef": "blood-b"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "sameEnvelopeAsAbsent": true
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "missing-selector",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "selector": null
+          }
+        }
+      ],
+      "malformedFixture": true,
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "unknown-selector",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "selector": {
+              "kind": "unknown"
+            }
+          }
+        }
+      ],
+      "malformedFixture": true,
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "read-is-not-export",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.export",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "exportWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "relationship-revoke",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "oldGrantReactivates": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "relationships",
+          "idField": "relationshipId",
+          "id": "relationship-a-coach",
+          "changes": {
+            "status": "revoked",
+            "revision": 2,
+            "revokedBy": "subject-athlete-a",
+            "revokedAt": "2026-09-18T09:09:00Z"
+          }
+        },
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "status": "active"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "narrowing-supersedes",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "mutation": {
+          "operation": "narrowGrant",
+          "actorRef": "athlete-a",
+          "grantId": "grant-a-coach",
+          "expectedRevision": 1,
+          "selector": {
+            "kind": "blood",
+            "panelIds": [
+              "panel-a-1"
+            ],
+            "observationIds": [],
+            "analyteKeys": [
+              "b12_total"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "oldRevisionEffective": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "schedule": [
+        "positive control read before mutation returns 200",
+        "athlete narrows grant in transaction to revision 2",
+        "same read returns 404"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "legacy-ambiguous-marker-name",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "legacySelector": {
+          "markerNames": [
+            "B12"
+          ]
+        },
+        "matchingObservations": [
+          "observation-b12-total-1",
+          "observation-b12-active-1"
+        ],
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "adapterResult": "reapproval_required",
+        "widenToAll": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "mental-profile-explicit-selection",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "mental.read",
+          "resource": {
+            "type": "profile",
+            "id": "mental-profile-a",
+            "clientId": "client-a"
+          },
+          "fields": [
+            "progress_summary"
+          ]
+        }
+      },
+      "expected": {
+        "httpStatus": 200,
+        "fields": [
+          "progress_summary"
+        ],
+        "rawCheckInsExposed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "grants",
+          "records": [
+            {
+              "grantId": "grant-mental-a-coach",
+              "clientId": "client-a",
+              "granteeSubjectId": "subject-coach-a",
+              "scope": "mental",
+              "selector": {
+                "kind": "mental",
+                "resourceType": "profile",
+                "resourceIds": [
+                  "mental-profile-a"
+                ],
+                "fields": [
+                  "progress_summary"
+                ]
+              },
+              "actions": [
+                "read"
+              ],
+              "status": "active",
+              "revision": 1,
+              "approvedAt": "2026-09-18T09:02:00Z",
+              "expiresAt": "2026-09-25T09:00:00Z",
+              "revokedAt": null,
+              "relationshipId": "relationship-a-coach",
+              "approvedBy": "subject-athlete-a",
+              "validFrom": "2026-09-18T09:02:00Z",
+              "approvalReceiptId": "fixture-approval-grant-mental-a-coach"
+            }
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "mental-content-only-cannot-select-profile",
+      "boundary": "authorization",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "mental.read",
+          "resource": {
+            "type": "profile",
+            "id": "mental-profile-a",
+            "clientId": "client-a"
+          }
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "grants",
+          "records": [
+            {
+              "grantId": "grant-mental-malformed",
+              "clientId": "client-a",
+              "granteeSubjectId": "subject-coach-a",
+              "scope": "mental",
+              "selector": {
+                "kind": "mental",
+                "contentIds": [
+                  "content-a"
+                ],
+                "fields": [
+                  "progress_summary"
+                ]
+              },
+              "actions": [
+                "read"
+              ],
+              "status": "active",
+              "revision": 1,
+              "approvedAt": "2026-09-18T09:02:00Z",
+              "expiresAt": "2026-09-25T09:00:00Z",
+              "revokedAt": null,
+              "relationshipId": "relationship-a-coach",
+              "approvedBy": "subject-athlete-a",
+              "validFrom": "2026-09-18T09:02:00Z",
+              "approvalReceiptId": "fixture-approval-mental-malformed"
+            }
+          ]
+        }
+      ],
+      "malformedFixture": true,
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "revoke-wins-protected-write",
+      "boundary": "repository",
+      "setupRef": "authorized-effects",
+      "input": {
+        "operation": "plans.send",
+        "actorRef": "coach-a",
+        "clientId": "client-a",
+        "authorizationRevision": 1
+      },
+      "expected": {
+        "businessWrites": 0,
+        "outboxWrites": 0,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "schedule": [
+        "write reads authorization revision 1",
+        "revoke commits authorization revision 2",
+        "write compare-and-swap sees revision 2 and rolls back"
+      ],
+      "precondition": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "plans.send",
+          "resourceRef": "plan-a"
+        },
+        "expectedPolicyDecision": "allow",
+        "mustAssertBeforeRace": true
+      },
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "revoke-before-outbox-dispatch",
+      "boundary": "repository",
+      "setupRef": "authorized-effects",
+      "input": {
+        "operation": "plans.send",
+        "actorRef": "coach-a",
+        "clientId": "client-a"
+      },
+      "expected": {
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0,
+        "authorizedPreRevokeBusinessCommits": 1
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "schedule": [
+        "write commits with authorization revision 1",
+        "revoke commits revision 2",
+        "worker reauthorization denies before dispatch"
+      ],
+      "precondition": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "plans.send",
+          "resourceRef": "plan-a"
+        },
+        "expectedPolicyDecision": "allow",
+        "mustAssertBeforeRace": true
+      },
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "revoke-after-external-dispatch",
+      "boundary": "repository",
+      "setupRef": "authorized-effects",
+      "input": {
+        "operation": "ai.request",
+        "actorRef": "coach-a",
+        "clientId": "client-a"
+      },
+      "expected": {
+        "newVendorCallsAfterRevoke": 0,
+        "publishedHealthResponses": 0,
+        "alreadyDispatchedUndoGuaranteed": false,
+        "authorizedPreRevokeVendorCalls": 1
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "schedule": [
+        "authorized effect dispatched",
+        "revoke commits",
+        "result arrives",
+        "publication reauthorization denies"
+      ],
+      "precondition": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "ai.request",
+          "resourceRef": "blood-a"
+        },
+        "expectedPolicyDecision": "allow",
+        "mustAssertBeforeRace": true
+      },
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "crash-after-dispatch-claim",
+      "boundary": "repository",
+      "setupRef": "base",
+      "input": {
+        "operation": "order.submit",
+        "vendorIdempotency": false
+      },
+      "expected": {
+        "state": "reconciliation_required",
+        "automaticResends": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "schedule": [
+        "intent committed",
+        "worker claims and records dispatch-started",
+        "external outcome unknown",
+        "worker crashes",
+        "lease expires",
+        "new worker reconciles rather than blindly resending"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "completed-replay-old-revision",
+      "boundary": "repository",
+      "setupRef": "base",
+      "input": {
+        "currentlyAuthorized": true,
+        "sameFingerprint": true,
+        "sameKey": true,
+        "operationCompleted": true,
+        "requestExpectedRevision": 1,
+        "currentRevision": 2
+      },
+      "expected": {
+        "replay": true,
+        "additionalEffects": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "new-key-old-revision",
+      "boundary": "repository",
+      "setupRef": "base",
+      "input": {
+        "currentlyAuthorized": true,
+        "sameKey": false,
+        "requestExpectedRevision": 1,
+        "currentRevision": 2
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "REVISION_CONFLICT",
+        "additionalEffects": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "stale-plan-content-response",
+      "boundary": "plans",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 3,
+          "contentVersionId": "plan-a-content-0",
+          "response": "accept"
+        }
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "REVISION_CONFLICT",
+        "acceptedContentWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "precondition": {
+        "expectedPolicyDecision": "allow",
+        "mustAssertBeforeMutation": true
+      },
+      "positiveControl": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 3,
+          "contentVersionId": "plan-a-content-1",
+          "response": "accept"
+        },
+        "httpStatus": 200
+      },
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "revoked-derived-plan-rationale",
+      "boundary": "plans",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "plans.read",
+          "resourceRef": "plan-a"
+        }
+      },
+      "expected": {
+        "storedContentChanged": false,
+        "evidenceExposed": false,
+        "derivedRationaleExposed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "precondition": {
+        "expectedPolicyDecision": "allow",
+        "mustAssertBeforeMutation": true
+      },
+      "schedule": [
+        "read full authorized plan including blood-derived rationale",
+        "athlete stopSharing blood for coach-a commits",
+        "coach retains plan read grant but evidence and derived rationale are withheld"
+      ],
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "resources",
+          "idField": "planId",
+          "id": "plan-a",
+          "changes": {
+            "status": "accepted",
+            "respondedAt": "2026-09-18T09:06:00Z"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "lab-stale-receipt",
+      "boundary": "blood",
+      "setupRef": "base",
+      "input": {
+        "approvedComparatorResult": "strictly_older",
+        "eventId": "event-old",
+        "currentSourceRevision": "opaque-current"
+      },
+      "expected": {
+        "clinicalWrites": 0,
+        "receiptDisposition": "ignored",
+        "reason": "stale_revision",
+        "vendorHttpAcknowledgement": "vendor_contract_required"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "lab-event-collision",
+      "boundary": "blood",
+      "setupRef": "base",
+      "input": {
+        "environment": "staging",
+        "integrationId": "integration-lab-a",
+        "labId": "lab-a",
+        "operation": "results",
+        "eventId": "same-event",
+        "storedFingerprint": "fingerprint-a",
+        "incomingFingerprint": "fingerprint-b"
+      },
+      "expected": {
+        "disposition": "quarantined",
+        "clinicalWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "limited-export-panel-narrative",
+      "boundary": "blood",
+      "setupRef": "base",
+      "input": {
+        "authorizedObservationIds": [
+          "obs-a"
+        ],
+        "narrativeInputs": [
+          "obs-a",
+          "obs-b"
+        ],
+        "scoreInputs": [
+          "obs-a",
+          "obs-b"
+        ]
+      },
+      "expected": {
+        "narrativeExposed": false,
+        "scoreExposed": false,
+        "clientProseFiltering": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "wearable-unknown-time",
+      "boundary": "wearables",
+      "setupRef": "base",
+      "input": {
+        "provider": "fixture-provider",
+        "provenanceKind": "observed",
+        "observedAt": null,
+        "observedAtMissingReason": "not_supplied",
+        "receivedAt": "2026-09-18T09:00:00Z"
+      },
+      "expected": {
+        "observedAt": null,
+        "inventReceiveTimeObservation": false,
+        "claimFreshWithoutPolicy": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "allocation-accounts-isolated",
+      "boundary": "entitlements",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "actorRef": "commerce-service",
+        "operation": "applyVerifiedAllocation",
+        "evidenceIds": [
+          "allocation-accounts-isolated-0",
+          "allocation-accounts-isolated-1"
+        ]
+      },
+      "expected": {
+        "allocationsCreated": 2,
+        "allocationNamespaces": [
+          {
+            "environment": "staging",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "businessAllocationId": "same-period-benefit-client",
+            "clientId": "client-a",
+            "benefitCode": "fixture-session-units"
+          },
+          {
+            "environment": "staging",
+            "provider": "fixture-processor",
+            "accountId": "merchant-b",
+            "businessAllocationId": "same-period-benefit-client",
+            "clientId": "client-a",
+            "benefitCode": "fixture-session-units"
+          }
+        ]
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "verifiedEvidence",
+          "records": [
+            {
+              "evidenceId": "allocation-accounts-isolated-0",
+              "eventId": "event-0",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "businessAllocationId": "same-period-benefit-client",
+              "billingPeriodId": "period-1",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "allocation-accounts-isolated-1",
+              "eventId": "event-1",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-b",
+              "businessMilestone": "benefit-issued",
+              "businessAllocationId": "same-period-benefit-client",
+              "billingPeriodId": "period-1",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "policyVersion": "fixture-commercial-1"
+            }
+          ]
+        },
+        {
+          "op": "replaceCollection",
+          "collection": "entitlements",
+          "records": []
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-new-key-same-target",
+      "boundary": "entitlements",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "new-key-same-target"
+        },
+        "benefitCode": "fixture-session-units",
+        "clientId": "client-a"
+      },
+      "expected": {
+        "activeReservationGroups": 1,
+        "reservedQuantity": 2,
+        "groupId": "reservation-a",
+        "additionalReservedQuantity": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "consume-release-race",
+      "boundary": "entitlements",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "actorRef": "commerce-service",
+        "reservationId": "reservation-a",
+        "expectedRevision": 1,
+        "concurrentActions": [
+          {
+            "operation": "consume",
+            "evidenceId": "evidence-booking-a",
+            "idempotencyKey": "consume-a"
+          },
+          {
+            "operation": "release",
+            "evidenceId": "evidence-definitive-failure",
+            "idempotencyKey": "release-a"
+          }
+        ]
+      },
+      "expected": {
+        "terminalTransitions": 1,
+        "loserHttpStatus": 409,
+        "doubleDebitOrCredit": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "verifiedEvidence",
+          "records": [
+            {
+              "evidenceId": "evidence-booking-a",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "businessMilestone": "booking-confirmed",
+              "targetOperationId": "booking-a",
+              "policyVersion": "fixture-commercial-1",
+              "amount": 100,
+              "currency": "GBP"
+            },
+            {
+              "evidenceId": "evidence-allocation-a",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-b",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-other-client",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-b",
+              "benefitCode": "fixture-session-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-other-benefit",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-test-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-definitive-failure",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "businessMilestone": "definitive-failure",
+              "targetOperationId": "booking-a",
+              "policyVersion": "fixture-commercial-1"
+            }
+          ]
+        }
+      ],
+      "notice": "Deliberately competing verified synthetic signals: serialize one terminal transition, conflict the other and flag reconciliation; never assume both outcomes are business truth.",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "allocation-expiry-boundary",
+      "boundary": "entitlements",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "clock": "2026-10-18T09:00:00Z",
+        "actorRef": "commerce-service",
+        "operation": "reserve",
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        }
+      },
+      "expected": {
+        "allowed": false,
+        "newReservationQuantity": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-athlete-a",
+          "changes": {
+            "expiresAt": "2026-10-18T10:00:00Z"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "release-expired-allocation",
+      "boundary": "entitlements",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "clock": "2026-10-18T09:00:00Z",
+        "actorRef": "commerce-service",
+        "operation": "release",
+        "reservationId": "reservation-a",
+        "expectedRevision": 1,
+        "evidenceId": "evidence-definitive-failure"
+      },
+      "expected": {
+        "spendableQuantityCreated": 0,
+        "reservationGroupStatus": "released"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "verifiedEvidence",
+          "records": [
+            {
+              "evidenceId": "evidence-booking-a",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "businessMilestone": "booking-confirmed",
+              "targetOperationId": "booking-a",
+              "policyVersion": "fixture-commercial-1",
+              "amount": 100,
+              "currency": "GBP"
+            },
+            {
+              "evidenceId": "evidence-allocation-a",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-b",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-other-client",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-b",
+              "benefitCode": "fixture-session-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-other-benefit",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-test-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-definitive-failure",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "businessMilestone": "definitive-failure",
+              "targetOperationId": "booking-a",
+              "policyVersion": "fixture-commercial-1"
+            }
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "booking-payment-pending",
+      "boundary": "expert_content",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "actorRef": "commerce-service",
+        "operation": "reconcileBooking",
+        "bookingId": "booking-a",
+        "expectedRevision": 1,
+        "paymentOutcome": "pending",
+        "policyVersion": "fixture-commercial-1"
+      },
+      "expected": {
+        "bookingStatus": "held",
+        "allocatedSeats": 1,
+        "reservationGroupStatus": "reserved"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "booking-payment-failure",
+      "boundary": "expert_content",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "actorRef": "commerce-service",
+        "operation": "reconcileBooking",
+        "bookingId": "booking-a",
+        "expectedRevision": 1,
+        "paymentOutcome": "definitive_failure",
+        "policyVersion": "fixture-commercial-1",
+        "evidenceId": "evidence-definitive-failure"
+      },
+      "expected": {
+        "bookingStatus": "expired",
+        "allocatedSeats": 0,
+        "reservationGroupStatus": "released"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "verifiedEvidence",
+          "records": [
+            {
+              "evidenceId": "evidence-booking-a",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "businessMilestone": "booking-confirmed",
+              "targetOperationId": "booking-a",
+              "policyVersion": "fixture-commercial-1",
+              "amount": 100,
+              "currency": "GBP"
+            },
+            {
+              "evidenceId": "evidence-allocation-a",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-a:fixture-session-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-b",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-b:fixture-session-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-other-client",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-b",
+              "benefitCode": "fixture-session-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-client:fixture-session-units:client-b",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-allocation-other-benefit",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "clientId": "client-a",
+              "benefitCode": "fixture-test-units",
+              "quantity": 2,
+              "businessAllocationId": "staging:fixture-processor:merchant-a:period-1:allocation-other-benefit:fixture-test-units:client-a",
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "evidence-definitive-failure",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "businessMilestone": "definitive-failure",
+              "targetOperationId": "booking-a",
+              "policyVersion": "fixture-commercial-1"
+            }
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "booking-payment-unknown",
+      "boundary": "expert_content",
+      "setupRef": "commerce-uncertain",
+      "input": {
+        "actorRef": "commerce-service",
+        "operation": "reconcileBooking",
+        "bookingId": "booking-a",
+        "expectedRevision": 1,
+        "paymentOutcome": "unknown",
+        "policyVersion": "fixture-commercial-1"
+      },
+      "expected": {
+        "bookingStatus": "reconciliation_required",
+        "allocatedSeats": 1,
+        "reservationGroupStatus": "reserved"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "uncertain-last-seat",
+      "boundary": "expert_content",
+      "setupRef": "commerce-uncertain",
+      "input": {
+        "capacity": 1,
+        "existingBooking": {
+          "status": "reconciliation_required",
+          "allocatedSeats": 1
+        },
+        "newBookingRequestedSeats": 1
+      },
+      "expected": {
+        "newSeatAllocated": false,
+        "oversold": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "canonical-waitlist",
+      "boundary": "expert_content",
+      "setupRef": "base",
+      "input": {
+        "waitlistId": "waitlist-a",
+        "bookingProjectionStatus": "waitlisted",
+        "membershipCount": 1
+      },
+      "expected": {
+        "queueEntries": 1,
+        "allocatedSeats": 0,
+        "benefitsConsumed": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "synthetic-content-approval",
+      "boundary": "expert_content",
+      "setupRef": "base",
+      "input": {
+        "status": "approved",
+        "approvalScope": "synthetic",
+        "rightsRef": "fixture://rights",
+        "targetDataMode": "live"
+      },
+      "expected": {
+        "publishAllowed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "expiry-reason-preserved",
+      "boundary": "expert_content",
+      "setupRef": "base",
+      "input": {
+        "legacyStatus": "expired"
+      },
+      "expected": {
+        "canonicalStatus": "expired",
+        "mapToRejected": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "no-show-reason-preserved",
+      "boundary": "expert_content",
+      "setupRef": "base",
+      "input": {
+        "legacyStatus": "no_show"
+      },
+      "expected": {
+        "canonicalStatus": "no_show",
+        "mapToCompleted": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "dispatch-revoke-between-read-and-admission",
+      "setupRef": "authorized-effects",
+      "input": {
+        "operation": "ai.request",
+        "actorRef": "coach-a",
+        "resourceRef": "blood-a"
+      },
+      "expected": {
+        "initialAuthorization": "allow",
+        "dispatchStartedCommits": 0,
+        "vendorCalls": 0,
+        "publishedHealthResponses": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "schedule": [
+        "worker reads authorization revision 1: allow",
+        "worker pauses before admission",
+        "revoke commits revision 2",
+        "dispatch_started transaction checks current revision and denies"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "dispatch-revoke-between-admission-and-send",
+      "setupRef": "authorized-effects",
+      "input": {
+        "operation": "ai.request",
+        "actorRef": "coach-a",
+        "resourceRef": "blood-a"
+      },
+      "expected": {
+        "initialAuthorization": "allow",
+        "dispatchStartedCommits": 1,
+        "networkSendAfterRevokePermittedForAdmittedEffect": true,
+        "additionalAdmissions": 0,
+        "publishedHealthResponses": 0,
+        "unknownOutcomeState": "reconciliation_required"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "schedule": [
+        "dispatch_started commits atomically with revision 1 check",
+        "worker pauses before network send",
+        "revoke commits revision 2",
+        "one admitted send may occur",
+        "no new claim/resend; result publication denied"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "mental-grant-complete-positive",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "mental.read",
+          "resource": {
+            "type": "profile",
+            "id": "mental-profile-a",
+            "clientId": "client-a"
+          },
+          "fields": [
+            "progress_summary"
+          ]
+        }
+      },
+      "expected": {
+        "httpStatus": 200,
+        "fields": [
+          "progress_summary"
+        ]
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "grants",
+          "records": [
+            {
+              "grantId": "grant-mental-a-coach",
+              "clientId": "client-a",
+              "granteeSubjectId": "subject-coach-a",
+              "scope": "mental",
+              "selector": {
+                "kind": "mental",
+                "resourceType": "profile",
+                "resourceIds": [
+                  "mental-profile-a"
+                ],
+                "fields": [
+                  "progress_summary"
+                ]
+              },
+              "actions": [
+                "read"
+              ],
+              "status": "active",
+              "revision": 1,
+              "approvedAt": "2026-09-18T09:02:00Z",
+              "expiresAt": "2026-09-25T09:00:00Z",
+              "revokedAt": null,
+              "relationshipId": "relationship-a-coach",
+              "approvedBy": "subject-athlete-a",
+              "validFrom": "2026-09-18T09:02:00Z",
+              "approvalReceiptId": "fixture-approval-grant-mental-a-coach"
+            }
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "grant-omitted-expiresAt",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "authorization": "deny",
+        "validationReason": "MISSING_EXPIRES_AT"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "malformedFixture": true,
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {},
+          "removeFields": [
+            "expiresAt"
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "sharing-stop-all-matching",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "grants.manage",
+          "operation": "stopSharing",
+          "clientId": "client-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood",
+          "idempotencyKey": "stop-a"
+        }
+      },
+      "expected": {
+        "revokedGrantIds": [
+          "grant-a-coach",
+          "grant-a-coach-overlap"
+        ],
+        "unchangedGrantIds": [
+          "grant-plan-a-coach",
+          "grant-b-other"
+        ],
+        "atomic": true,
+        "oldApprovalCanReactivate": false,
+        "replayCanReactivate": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "schedule": [
+        "authorized blood read succeeds",
+        "stopSharing commits",
+        "replay stopSharing",
+        "stale approval revision rejected",
+        "coach blood read denied, plan read remains allowed"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "sharing-revoke-one-keeps-overlap",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "grants.manage",
+          "operation": "revokeGrant",
+          "grantId": "grant-a-coach",
+          "expectedRevision": 1
+        }
+      },
+      "expected": {
+        "revokedGrantIds": [
+          "grant-a-coach"
+        ],
+        "unchangedGrantIds": [
+          "grant-a-coach-overlap",
+          "grant-plan-a-coach",
+          "grant-b-other"
+        ],
+        "remainingBloodReadStatus": 200
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "explicit-null-expiry-approved",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 200
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "expiresAt": null,
+            "approvedAt": "2026-09-18T09:03:00Z",
+            "approvalReceiptId": "fixture-approval-null-expiry"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "relationship-omitted-expiry",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "validationReason": "MISSING_EXPIRES_AT"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "malformedFixture": true,
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "relationships",
+          "idField": "relationshipId",
+          "id": "relationship-a-coach",
+          "changes": {},
+          "removeFields": [
+            "expiresAt"
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "relationship-exact-expiry",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "clock": "2026-09-18T09:10:00Z"
+      },
+      "expected": {
+        "httpStatus": 404,
+        "sessionStillValid": true,
+        "grantStillUnexpired": true
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "relationships",
+          "idField": "relationshipId",
+          "id": "relationship-a-coach",
+          "changes": {
+            "expiresAt": "2026-09-18T09:10:00Z"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "grant-validFrom-before",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "clock": "2026-09-18T09:09:59Z"
+      },
+      "expected": {
+        "httpStatus": 404
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "validFrom": "2026-09-18T09:10:00Z"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "grant-validFrom-exact",
+      "setupRef": "base",
+      "input": {
+        "request": {
+          "actorRef": "coach-a",
+          "sessionRef": "coach-a",
+          "action": "blood.read",
+          "resourceRef": "blood-a"
+        },
+        "clock": "2026-09-18T09:10:00Z"
+      },
+      "expected": {
+        "httpStatus": 200
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "validFrom": "2026-09-18T09:10:00Z"
+          }
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "legacy-exact-observation-positive",
+      "setupRef": "sharing",
+      "input": {
+        "legacyMarkerId": "marker-a-1",
+        "panelId": "panel-a-1",
+        "mappingVersion": "fixture-mapping-1"
+      },
+      "expected": {
+        "selector": {
+          "kind": "blood",
+          "panelIds": [
+            "panel-a-1"
+          ],
+          "observationIds": [
+            "observation-b12-total-1"
+          ],
+          "analyteKeys": [
+            "b12_total"
+          ]
+        },
+        "exactObservationRead": 200,
+        "differentObservationSameAnalyteRead": 404
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "positiveControls": [
+        {
+          "request": {
+            "actorRef": "coach-a",
+            "sessionRef": "coach-a",
+            "action": "blood.read",
+            "resource": {
+              "type": "blood",
+              "panelId": "panel-a-1",
+              "clientId": "client-a",
+              "revision": 1,
+              "observationId": "observation-b12-total-1",
+              "analyteKey": "b12_total",
+              "publicationState": "result_available_review_unreviewed"
+            }
+          },
+          "expectedStatus": 200
+        },
+        {
+          "request": {
+            "actorRef": "coach-a",
+            "sessionRef": "coach-a",
+            "action": "blood.read",
+            "resource": {
+              "type": "blood",
+              "panelId": "panel-a-1",
+              "clientId": "client-a",
+              "revision": 1,
+              "observationId": "observation-b12-total-2",
+              "analyteKey": "b12_total",
+              "publicationState": "result_available_review_unreviewed"
+            }
+          },
+          "expectedStatus": 404
+        }
+      ],
+      "notice": "The isolated translated grant is the sole grant in this case. No overlapping grant is installed.",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "grants",
+          "records": [
+            {
+              "grantId": "grant-a-coach",
+              "clientId": "client-a",
+              "granteeSubjectId": "subject-coach-a",
+              "scope": "blood",
+              "selector": {
+                "kind": "blood",
+                "panelIds": [
+                  "panel-a-1"
+                ],
+                "analyteKeys": [
+                  "b12_total"
+                ],
+                "observationIds": [
+                  "observation-b12-total-1"
+                ]
+              },
+              "actions": [
+                "read"
+              ],
+              "status": "active",
+              "revision": 1,
+              "approvedAt": "2026-09-18T09:00:00Z",
+              "expiresAt": "2026-09-25T09:00:00Z",
+              "revokedAt": null,
+              "relationshipId": "relationship-a-coach",
+              "approvedBy": "subject-athlete-a",
+              "validFrom": "2026-09-18T09:00:00Z",
+              "approvalReceiptId": "fixture-approval-grant-a-coach"
+            }
+          ]
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "plan-response-positive",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 3,
+          "contentVersionId": "plan-a-content-1",
+          "response": "accept"
+        }
+      },
+      "expected": {
+        "httpStatus": 200,
+        "status": "accepted",
+        "revision": 4,
+        "contentVersionId": "plan-a-content-1",
+        "contentChanged": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "plan-response-same-content-stale-lifecycle",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 2,
+          "contentVersionId": "plan-a-content-1",
+          "response": "accept"
+        }
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "REVISION_CONFLICT",
+        "writes": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "positiveControl": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 3,
+          "contentVersionId": "plan-a-content-1",
+          "response": "accept"
+        },
+        "httpStatus": 200
+      },
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "plan-response-revoke-first",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 3,
+          "contentVersionId": "plan-a-content-1",
+          "response": "accept"
+        },
+        "revoke": {
+          "actorRef": "athlete-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood"
+        }
+      },
+      "expected": {
+        "athleteOwnResponseAuthorityRemoved": false,
+        "responseMayCommitAfterFreshAuthorization": true,
+        "acceptedContentImmutable": true,
+        "coachEvidenceAfterRevokeExposed": false,
+        "unauthorizedNotificationDispatchAdmissions": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "schedule": [
+        "athlete response positive control succeeds on isolated snapshot",
+        "sharing revoke commits authorization revision 2",
+        "response using revision 1 fence aborts/retries with fresh authorization",
+        "athlete self response commits revision 4"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "plan-response-response-first",
+      "setupRef": "sharing",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "plans.respond",
+          "resourceRef": "plan-a",
+          "expectedRevision": 3,
+          "contentVersionId": "plan-a-content-1",
+          "response": "accept"
+        },
+        "revoke": {
+          "actorRef": "athlete-a",
+          "granteeSubjectId": "subject-coach-a",
+          "scope": "blood"
+        }
+      },
+      "expected": {
+        "athleteOwnResponseAuthorityRemoved": false,
+        "responseMayCommitAfterFreshAuthorization": true,
+        "acceptedContentImmutable": true,
+        "coachEvidenceAfterRevokeExposed": false,
+        "unauthorizedNotificationDispatchAdmissions": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "schedule": [
+        "athlete response positive control succeeds on isolated snapshot",
+        "athlete response commits revision 4",
+        "sharing revoke commits authorization revision 2",
+        "coach projection rechecks evidence grant and hides rationale"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-multiple-legs-exact-sum",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        },
+        "serverChosenLegs": [
+          {
+            "legId": "leg-a",
+            "entitlementId": "allocation-a",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-a"
+          },
+          {
+            "legId": "leg-b",
+            "entitlementId": "allocation-b",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-b"
+          }
+        ]
+      },
+      "expected": {
+        "groupCount": 1,
+        "requiredQuantity": 2,
+        "legQuantities": [
+          1,
+          1
+        ],
+        "reservedDeltas": {
+          "allocation-a": 1,
+          "allocation-b": 1
+        },
+        "groupStatus": "reserved"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-reject-wrong-sum",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        },
+        "serverChosenLegs": [
+          {
+            "legId": "leg-a",
+            "entitlementId": "allocation-a",
+            "quantity": 2,
+            "sourceReference": "fixture-purchase-allocation-a"
+          },
+          {
+            "legId": "leg-b",
+            "entitlementId": "allocation-b",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-b"
+          }
+        ]
+      },
+      "expected": {
+        "httpStatus": 400,
+        "code": "VALIDATION_FAILED",
+        "allBalancesUnchanged": true,
+        "groupsCreated": 0,
+        "outboxWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-reject-exhausted",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 3,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        },
+        "serverChosenLegs": [
+          {
+            "legId": "leg-a",
+            "entitlementId": "allocation-a",
+            "quantity": 3,
+            "sourceReference": "fixture-purchase-allocation-a"
+          }
+        ]
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "REVISION_CONFLICT",
+        "reason": "INSUFFICIENT_BENEFIT",
+        "allBalancesUnchanged": true,
+        "groupsCreated": 0,
+        "outboxWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-reject-other-beneficiary",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        },
+        "serverChosenLegs": [
+          {
+            "legId": "leg-a",
+            "entitlementId": "allocation-other-client",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-a"
+          },
+          {
+            "legId": "leg-b",
+            "entitlementId": "allocation-b",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-b"
+          }
+        ]
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "allBalancesUnchanged": true,
+        "groupsCreated": 0,
+        "outboxWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-reject-other-benefit",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        },
+        "serverChosenLegs": [
+          {
+            "legId": "leg-a",
+            "entitlementId": "allocation-other-benefit",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-a"
+          },
+          {
+            "legId": "leg-b",
+            "entitlementId": "allocation-b",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-b"
+          }
+        ]
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "allBalancesUnchanged": true,
+        "groupsCreated": 0,
+        "outboxWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-reject-reused-allocation",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 2,
+          "expectedRevision": 1,
+          "idempotencyKey": "reserve-a"
+        },
+        "serverChosenLegs": [
+          {
+            "legId": "leg-a",
+            "entitlementId": "allocation-a",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-a"
+          },
+          {
+            "legId": "leg-duplicate",
+            "entitlementId": "allocation-a",
+            "quantity": 1,
+            "sourceReference": "fixture-purchase-allocation-a"
+          }
+        ]
+      },
+      "expected": {
+        "httpStatus": 400,
+        "code": "VALIDATION_FAILED",
+        "allBalancesUnchanged": true,
+        "groupsCreated": 0,
+        "outboxWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "reservation-existing-target-changed-total",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "request": {
+          "actorRef": "athlete-a",
+          "sessionRef": "athlete-a",
+          "action": "entitlements.reserve",
+          "targetOperationId": "booking-a",
+          "requiredQuantity": 3,
+          "expectedRevision": 1,
+          "idempotencyKey": "new-reserve-key"
+        }
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "IDEMPOTENCY_CONFLICT",
+        "reason": "TARGET_RESERVATION_CONFLICT",
+        "existingGroupAndLegsUnchanged": true,
+        "allBalancesUnchanged": true
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "allocation-environment-isolation",
+      "setupRef": "commerce-unreserved",
+      "input": {
+        "actorRef": "commerce-service",
+        "operation": "applyVerifiedAllocation",
+        "evidenceIds": [
+          "allocation-environment-isolation-0",
+          "allocation-environment-isolation-1"
+        ]
+      },
+      "expected": {
+        "allocationsCreated": 2,
+        "crossEnvironmentSpendAllowed": false,
+        "allocationNamespaces": [
+          {
+            "environment": "staging",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "businessAllocationId": "same-period-benefit-client",
+            "clientId": "client-a",
+            "benefitCode": "fixture-session-units"
+          },
+          {
+            "environment": "development",
+            "provider": "fixture-processor",
+            "accountId": "merchant-a",
+            "businessAllocationId": "same-period-benefit-client",
+            "clientId": "client-a",
+            "benefitCode": "fixture-session-units"
+          }
+        ]
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "verifiedEvidence",
+          "records": [
+            {
+              "evidenceId": "allocation-environment-isolation-0",
+              "eventId": "event-0",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "staging",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "businessAllocationId": "same-period-benefit-client",
+              "billingPeriodId": "period-1",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "policyVersion": "fixture-commercial-1"
+            },
+            {
+              "evidenceId": "allocation-environment-isolation-1",
+              "eventId": "event-1",
+              "authorityRef": "fixture-billing-verifier",
+              "verificationScope": "synthetic",
+              "environment": "development",
+              "provider": "fixture-processor",
+              "accountId": "merchant-a",
+              "businessMilestone": "benefit-issued",
+              "businessAllocationId": "same-period-benefit-client",
+              "billingPeriodId": "period-1",
+              "clientId": "client-a",
+              "benefitCode": "fixture-session-units",
+              "quantity": 1,
+              "policyVersion": "fixture-commercial-1"
+            }
+          ]
+        },
+        {
+          "op": "replaceCollection",
+          "collection": "entitlements",
+          "records": []
+        }
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "consume-second-key-terminal",
+      "setupRef": "commerce-consumed",
+      "input": {
+        "actorRef": "commerce-service",
+        "operation": "consume",
+        "reservationId": "reservation-a",
+        "evidenceId": "evidence-booking-a",
+        "idempotencyKey": "second-consume-key"
+      },
+      "expected": {
+        "reservationGroupStatus": "consumed",
+        "additionalDebit": 0,
+        "revision": 2
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "uncertain-expiry-late-verified-success",
+      "setupRef": "commerce-uncertain",
+      "input": {
+        "clock": "2026-09-18T09:20:00Z",
+        "laterEvidenceId": "evidence-booking-a",
+        "actorRef": "commerce-service"
+      },
+      "expected": {
+        "atDeadline": {
+          "reservationGroupStatus": "reserved",
+          "resolution": "reconciliation_required",
+          "allocatedSeats": 1,
+          "releasedQuantity": 0
+        },
+        "afterVerifiedMilestone": {
+          "reservationGroupStatus": "consumed",
+          "additionalConsumption": 2,
+          "allocatedSeats": 1
+        },
+        "repeatEvidenceAdditionalConsumption": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "schedule": [
+        "deadline reached with unknown outcome",
+        "no release or resend",
+        "verified synthetic booking-confirmed evidence resolves outcome under pinned policy",
+        "consume once",
+        "repeat evidence under new event ID"
+      ],
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "adjustment-business-identity-dedupe",
+      "setupRef": "commerce-consumed",
+      "input": {
+        "actorRef": "commerce-service",
+        "originalEntitlementId": "allocation-a",
+        "businessAdjustmentId": "adjustment-a",
+        "eventIds": [
+          "adjustment-event-1",
+          "adjustment-event-2"
+        ],
+        "adjustmentQuantity": 1,
+        "authority": "synthetic-policy-approved-compensating-adjustment"
+      },
+      "expected": {
+        "adjustmentRecords": 1,
+        "creditedQuantity": 1,
+        "originalGroupStatus": "consumed",
+        "healthPermissionCreated": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "garmin-synthetic-label-denied",
+      "setupRef": "wearable-provenance",
+      "input": {
+        "summaryId": "wear-synthetic",
+        "projectionDataMode": "live"
+      },
+      "expected": {
+        "exposed": false,
+        "providerLabelOverridesProvenance": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "derived-provenance-mixed",
+      "setupRef": "wearable-provenance",
+      "input": {
+        "methodId": "fixture-mean",
+        "methodVersion": "1",
+        "inputs": [
+          {
+            "summaryId": "wear-observed-a",
+            "revision": 7
+          },
+          {
+            "summaryId": "wear-synthetic",
+            "revision": 1
+          }
+        ]
+      },
+      "expected": {
+        "provenance": {
+          "kind": "synthetic",
+          "containsSynthetic": true,
+          "derivation": {
+            "methodId": "fixture-mean",
+            "methodVersion": "1",
+            "inputs": [
+              {
+                "summaryId": "wear-observed-a",
+                "revision": 7
+              },
+              {
+                "summaryId": "wear-synthetic",
+                "revision": 1
+              }
+            ]
+          }
+        },
+        "garminLiveExposed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "notice": "Garmin remains held even when pure observed provenance is correctly derived.",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "derived-provenance-observed-only",
+      "setupRef": "wearable-provenance",
+      "input": {
+        "methodId": "fixture-mean",
+        "methodVersion": "1",
+        "inputs": [
+          {
+            "summaryId": "wear-observed-a",
+            "revision": 7
+          },
+          {
+            "summaryId": "wear-observed-b",
+            "revision": 3
+          }
+        ]
+      },
+      "expected": {
+        "provenance": {
+          "kind": "derived",
+          "containsSynthetic": false,
+          "derivation": {
+            "methodId": "fixture-mean",
+            "methodVersion": "1",
+            "inputs": [
+              {
+                "summaryId": "wear-observed-a",
+                "revision": 7
+              },
+              {
+                "summaryId": "wear-observed-b",
+                "revision": 3
+              }
+            ]
+          }
+        },
+        "garminLiveExposed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "notice": "Garmin remains held even when pure observed provenance is correctly derived.",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "contradictory-manual-provenance",
+      "setupRef": "wearable-provenance",
+      "input": {
+        "record": {
+          "schemaVersion": "1",
+          "summaryId": "wear-observed-a",
+          "clientId": "client-a",
+          "revision": 7,
+          "provider": "garmin",
+          "sourceRecordId": "vendor-wear-observed-a",
+          "sourceRevision": "vendor-r2",
+          "sourceRevisionMissingReason": null,
+          "metric": "resting_heart_rate",
+          "method": "fixture-direct",
+          "value": 60,
+          "unit": "bpm",
+          "period": {
+            "startAt": "2026-09-18T08:00:00Z",
+            "endAt": "2026-09-18T09:00:00Z",
+            "timeZone": "Europe/London"
+          },
+          "observedAt": "2026-09-18T08:30:00Z",
+          "observedAtMissingReason": null,
+          "receivedAt": "2026-09-18T09:00:00Z",
+          "availability": "available",
+          "missingReason": null,
+          "manual": true,
+          "consentScope": "wearables.resting_heart_rate",
+          "provenance": {
+            "kind": "observed",
+            "containsSynthetic": false
+          }
+        }
+      },
+      "expected": {
+        "validation": "reject",
+        "httpStatus": 400,
+        "code": "VALIDATION_FAILED",
+        "writes": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "wearable-source-versus-internal-revision",
+      "setupRef": "wearable-provenance",
+      "input": {
+        "summaryId": "wear-observed-a"
+      },
+      "expected": {
+        "sourceRevision": "vendor-r2",
+        "revision": 7,
+        "interchangeable": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "wearable-unknown-order-correction",
+      "setupRef": "wearable-provenance",
+      "input": {
+        "summaryId": "wear-observed-a",
+        "incomingSourceRevision": "vendor-r10",
+        "approvedAdapterOrder": "unknown"
+      },
+      "expected": {
+        "disposition": "quarantined",
+        "currentInternalRevision": 7,
+        "currentSourceRevision": "vendor-r2",
+        "reassessmentEvents": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "booking-lifecycle-retains-schedule",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "operation": "confirm",
+        "bookingId": "booking-a",
+        "expectedRevision": 1,
+        "verifiedEvidenceId": "evidence-booking-a"
+      },
+      "expected": {
+        "bookingRevision": 2,
+        "scheduleVersionId": "schedule-a-1",
+        "termsRef": {
+          "policyId": "fixture-cancellation",
+          "version": 1
+        },
+        "scheduleChanged": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    },
+    {
+      "id": "booking-explicit-reschedule-pins-history",
+      "setupRef": "commerce-reserved",
+      "input": {
+        "operation": "reschedule",
+        "bookingId": "booking-a",
+        "expectedRevision": 1,
+        "expectedScheduleVersionId": "schedule-a-1",
+        "newScheduleSnapshot": {
+          "slotId": "slot-a",
+          "expertId": "expert-a",
+          "revision": 2,
+          "scheduleVersionId": "schedule-a-2",
+          "scheduleVersion": 2,
+          "startAt": "2026-10-01T10:00:00Z",
+          "endAt": "2026-10-01T10:30:00Z",
+          "displayTimeZone": "Europe/London",
+          "capacity": 1,
+          "allocatedSeats": 0,
+          "approvalMode": "instant",
+          "deliveryMode": "remote",
+          "offeringRef": {
+            "sessionTypeId": "offering-a",
+            "version": 1
+          },
+          "availabilityRef": {
+            "availabilityId": "availability-a",
+            "version": 1
+          },
+          "termsRef": {
+            "policyId": "fixture-cancellation",
+            "version": 1
+          },
+          "bufferBeforeMinutes": 0,
+          "bufferAfterMinutes": 0
+        },
+        "policyApprovalScope": "synthetic"
+      },
+      "expected": {
+        "bookingRevision": 2,
+        "scheduleVersionId": "schedule-a-2",
+        "previousScheduleVersionIdRetained": "schedule-a-1",
+        "oldTermsRetainedInHistory": true,
+        "leakedHolds": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "boundary": "contract",
+      "fixtureKind": "materialized-input-specification"
+    }
+  ],
+  "fixtureSchemaVersion": "fixture-input-v1"
+}

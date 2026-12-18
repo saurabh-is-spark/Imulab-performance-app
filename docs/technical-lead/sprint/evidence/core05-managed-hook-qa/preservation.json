@@ -1,0 +1,38 @@
+{
+  "recordedAt": "2026-10-10T10:38:22.149322+00:00",
+  "classification": "TL_PRESERVATION_OF_INDEPENDENT_QA_TEST_OUTPUT_NOT_FINAL_QA_DISPOSITION",
+  "coreSource": "d66942b2445b9a569158ea6421f6f0387f89e622",
+  "qaTurn": "01a12555-c624-74b1-b8a5-a9d7eee45c2b",
+  "qaTurnStatus": "FAILED_ON_USAGE_AFTER_SUCCESSFUL_FOCUSED_TESTS",
+  "sourcePinsMatched": true,
+  "packageChecksReproduced": 42,
+  "independentLeafCasesPassed": 6,
+  "independentReportedTestNodes": 7,
+  "independentFailed": 0,
+  "independentSkipped": 0,
+  "remainingTemporaryState": [],
+  "artifacts": {
+    "qa-initial-package.tap.txt": {
+      "sha256": "51b2e6dd147de29239f045f875e95b3d4f81b1b318e6a5635a7c0c6b87ff5e61",
+      "sourcePath": "/private/tmp/imulab-qa-hook-d66942b.23rwJ8/qa-package.tap"
+    },
+    "qa-independent-corrected.tap.txt": {
+      "sha256": "3bcd09e67486b9e78473120bfc0ad91a3e98974bf1980a5d7d321511b05dea4d",
+      "sourcePath": "/private/tmp/imulab-qa-hook-d66942b.23rwJ8/qa-independent-corrected.tap"
+    },
+    "qa-independent-source.mjs.txt": {
+      "sha256": "9a5162ee151fbbac99cb0c8256dd79dfebfddf0573aef29c0f48c5e316b100c1",
+      "sourcePath": "/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs"
+    }
+  },
+  "finalQaReviewCommit": null,
+  "managedMutation": false,
+  "managedInstallReleased": false,
+  "core05Accepted": false,
+  "notes": [
+    "Initial independent fixture errors are retained, not hidden. QA corrected the missing postgres read-all fixture grant and exact SQLSTATE expectation.",
+    "Corrected independent run exits0 and reports seven test nodes, including one suite container.",
+    "QA did not finish a final disposition/commit before usage interruption. TL has not invented that disposition.",
+    "No tests or managed calls repeated for this preservation."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sourceThread": "01a0b53e-0376-7561-83cc-0799b9378026",
+  "sourceTurn": "01a12726-72a0-78e1-8f9d-8f96021bc887",
+  "sourceWorktree": "/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app",
+  "candidate": "d6792fbf4f5185484a983a510fab195d9d0d0f29",
+  "reviewSha256": "08cc54a3c798405ca3a1f9671b57ba2d836dcd911422e5cf021f58e0c7e3b81d",
+  "preservation": "TL copied the exact QA-authored completed review bytes; QA turn hit usage limit before commit/final message. No TL review-content edits.",
+  "qaLastCommentary": "No concrete blockers found; I\u2019ll record the tooling-only acceptance.",
+  "managedRelease": false
+}

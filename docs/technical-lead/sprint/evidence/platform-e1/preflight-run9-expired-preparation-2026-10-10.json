@@ -1,0 +1,13 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "signup": "disabled",
+  "dataApi": "disabled",
+  "emailHook": "enabled-constant-denial",
+  "observedAt": "2026-10-10T11:05:21.709Z",
+  "evidence": [
+    "signup-run9-2026-10-10.txt",
+    "data-api-run9-2026-10-10.txt",
+    "email-hook-run9-2026-10-10.txt"
+  ],
+  "scope": "Actual dashboard settings; existing reviewed constant-denial email hook. No settings changed."
+}

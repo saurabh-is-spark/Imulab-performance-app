@@ -1,0 +1,270 @@
+{
+  "reviewedOn": "2026-10-01",
+  "kind": "read-only architecture research plus TL documentation; no managed compatibility acceptance",
+  "integrationSource": "8e239de9fdad8ad6b8558bf91e08a67a99ad8595",
+  "heldCore05Branch": "975adda5c2dd8293b8fec1666cd33142544902fc",
+  "verdict": "INSUFFICIENT EVIDENCE",
+  "gates": [
+    "E1 supported identity mapping and managed verification",
+    "E2 recovery and residency commitments",
+    "E3 retention/key and administrator threat boundary",
+    "E4 sustainable operations ownership"
+  ],
+  "runtimeTestsRun": false,
+  "runtimeFilesChanged": false,
+  "resourcesCreated": false,
+  "managedSettingsChanged": false,
+  "externalMessagesSent": false,
+  "freezeAmended": false,
+  "independentSubagentUsed": false,
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "baselineAndFrozenFiles": [
+    {
+      "path": "docs/technical-lead/SPRINT_PLAN.md",
+      "sha256": "2f1590e7db5958d2ebc6591ad15dabb474bb8f242cd26c2d7d3913056efc27a4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/BACKLOG.md",
+      "sha256": "57d22f4d5391de6b570814822ec645ad47f5aaa914412a41a565687133a02907",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/OWNERSHIP.md",
+      "sha256": "26dfc2ea0ab27b57080c3756164cdc57b070fdec6755ebd00a7ab43c2825b484",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/AUDIT.md",
+      "sha256": "314eb62ee6237e0e53b0284eff720f699f81f7a257379da8b3c5f60b75f965ae",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/word/IMULAB_Seven_Day_Sprint_Plan.docx",
+      "sha256": "519346419ac77ad873e1562ae84cce86654a9e5c2d2932c08ad51e77c8aa0ab9",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/word/IMULAB_Implementation_Backlog.docx",
+      "sha256": "03a7991d866e00c5bd9d12a124e911894160127c93aa942920bffa52fed8cde7",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/word/IMULAB_File_Ownership_Map.docx",
+      "sha256": "caf1f92fc22149fa3ab2b06d21c49ab48de192a41046b5ff52252a8205a218b8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/CONTRACTS.md",
+      "sha256": "af090694e58b2076697fac516bc57d46d8df6de79eeb95b2c21a33b4b3c2a52a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/TL-02_RECONCILIATION.md",
+      "sha256": "3d90206c2a78ad75d071682d59b8ee2c57b2e285fae9c7784492dd242955776e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/TL-02_FINAL_SEMANTICS.md",
+      "sha256": "512713dca66adab801a853cf5f9cb363a627472f77cba02cd59315097f02b77c",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/TL-02_PLATFORM_BINDING.md",
+      "sha256": "f116436a06535d382b1fb9d5bb3143e811f19e8acca08cc4849a87e1147f9382",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/contract-fixtures.json",
+      "sha256": "1cfdff0cb384337a8f6585d0f18d74275eced3ee8924145d43a14228ba6462b4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/contract-review-cases.json",
+      "sha256": "2a49fd01d71709e1f5913eddee6f2771238d26e6718c91bc6ca072337b31a949",
+      "unchanged": true
+    },
+    {
+      "path": "docs/technical-lead/sprint/checks/validate-contract-fixtures.mjs",
+      "sha256": "3d8f9d5724ed3380af659baf78ad465ca2ac4aae4232ce6360a5c7f0f4c9536b",
+      "unchanged": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/technical-lead/sprint/PLATFORM_ARCHITECTURE_REVIEW_2026-10-01.md",
+      "sha256": "920318c19f018e308422530fa0ebbe1598b0bdaeeddd3ad79e335abdd07854d6"
+    },
+    {
+      "path": "docs/technical-lead/sprint/STATUS.md",
+      "sha256": "789b72b7256531a7bb936accd886552e45c24c5c807b7061ebfa7eb9a161b80a"
+    },
+    {
+      "path": "docs/technical-lead/sprint/AGENT_ROSTER.md",
+      "sha256": "2f2bdb48de04835ffa76964fc4ec13c712b9123335e59c6f1b1de77ae0ba5be8"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/AWSELB-frankfurt-public-prices.json",
+      "sha256": "b50830d522dd409d473db5e92c1d0b3cd289cabb7955b1c1dfe1a893c1721e62"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/AmazonECS-frankfurt-public-prices.json",
+      "sha256": "7ee0aa94ca4e7a0a744c4a4e804900a0dd64f9c2f9068ea8dacca95390a0d76e"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/AmazonRDS-frankfurt-public-prices.json",
+      "sha256": "335d4849c281f222bdd1b3f3699c78cc438f40fa5a1d31323ecf0c04714669fa"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/AmazonS3-frankfurt-public-prices.json",
+      "sha256": "439e681a09183521ce8727aa140a1264d407f1eeb1628c0210b1f62f620c27ac"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/cost-lines.csv",
+      "sha256": "74a0119bf77c3c1b85e939b9ebf27b01f7e6933d6f0236f5f579ed939c6bc5f1"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/cost-model.json",
+      "sha256": "e4e6a5280a57bfcd5e164d3c07be82c5e000367082bb48876b029ad29545ed17"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/platform-architecture-review/cost_model.py",
+      "sha256": "5a8fd22ccc10c58fb02f5e1d0197521a897549ad8e18a79c843b0e5d7742a9a5"
+    }
+  ],
+  "applicationSourceFiles": [
+    {
+      "path": "imulab-backend/package.json",
+      "sha256": "cc97657cb38c9be243dbd9c5cf2667a4e444322451a358d0c7cd04a8eef389fc"
+    },
+    {
+      "path": "imulab-client/package.json",
+      "sha256": "bdd9cf373d66cf6a0f06e4be419422614c5eaa5e2d34362a92e241adab0702a7"
+    },
+    {
+      "path": "imulab-backend/src/persistence/README.md",
+      "sha256": "48cfb179891bcffc0450ee4f11900b878949056d14be32eb91398036ba60fbf7"
+    },
+    {
+      "path": "imulab-backend/src/persistence/migrations/0001_repository.sql",
+      "sha256": "34b09e82bb2549e8c72e00e8c7dd3eb4e42f2678006abb6f36741456fa324926"
+    },
+    {
+      "path": "imulab-backend/src/persistence/migrations/0002_legacy_records.sql",
+      "sha256": "ba7e3de84d1f5f507ee4dc83c8f3046137a2f39b3022f7cd67ffd5fc86211b55"
+    },
+    {
+      "path": "imulab-backend/src/persistence/repository.mjs",
+      "sha256": "92225df4db0109603f9dc39ba34056d19057f08d42f519b0773382178c3055fe"
+    },
+    {
+      "path": "imulab-backend/src/lab/db.mjs",
+      "sha256": "4972d2728bf6738da2c6e78b969fb7d4500f0b6589a26bbe4e2c3a34017cc3af"
+    },
+    {
+      "path": "imulab-backend/src/workers/garminQueueWorker.mjs",
+      "sha256": "7a3f4707bd1a4d95f783655d0c9c2e0eac72b15aae0a07664caf84ea12686199"
+    },
+    {
+      "path": "imulab-client/auth/AuthContext.tsx",
+      "sha256": "22727fbd78c6b0290ee39f2bf92a17462fba3febc018909e0b23ba0805f428c6"
+    },
+    {
+      "path": "imulab-client/services/deviceHealth.ts",
+      "sha256": "1c7355f282e9d9fd1736b213cda9a273f0e83e6a1f0cd0211f56fc4155e8a7ea"
+    },
+    {
+      "path": "imulab-client/lib/deviceHealth.ts",
+      "sha256": "78bd5dcd2646579e78e57860e25b316d49d3fe89f35906662ed0cd65a3ae6df3"
+    },
+    {
+      "path": "imulab-client/lib/panelPdf.ts",
+      "sha256": "30815c7f4466ff7caaa42ea01eecfd9199b8084e029b664b373d5bc139903cdf"
+    }
+  ],
+  "heldCandidateSource": [
+    {
+      "path": "imulab-backend/src/auth/README.md",
+      "sha256": "c6ad77a03f52cc80bb0857f848dfd1c052f36c42d2341c24c5d818b157bc912e"
+    },
+    {
+      "path": "imulab-backend/src/auth/credential.mjs",
+      "sha256": "e23db288c7a7cab572daafca09a482cfb740f3a0d9acc600be041796bfcf75ef"
+    },
+    {
+      "path": "imulab-backend/src/auth/sessions.mjs",
+      "sha256": "681d72898f33bbbb58265168313d4d2982f80918e7b31c64faba27b5cab8cb3c"
+    },
+    {
+      "path": "imulab-backend/src/persistence/migrations/0003_trusted_sessions.sql",
+      "sha256": "cb96f40eeb72db48548108bd4d49d0b16eccfe5f1b4670b36c6b24fa25588347"
+    },
+    {
+      "path": "imulab-backend/src/persistence/migrations/0004_provider_session_bridge.sql",
+      "sha256": "46835bc6faa7f3b875bff98362f0f4fd63a488e78046c21deda2b7c5441863a3"
+    }
+  ],
+  "publicSourceUrls": [
+    "https://aws.amazon.com/cognito/pricing/",
+    "https://aws.amazon.com/elasticloadbalancing/pricing/",
+    "https://aws.amazon.com/fargate/pricing/",
+    "https://aws.amazon.com/premiumsupport/pricing/",
+    "https://aws.amazon.com/rds/postgresql/pricing/",
+    "https://aws.amazon.com/s3/pricing/",
+    "https://aws.amazon.com/vpc/pricing/",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.Roles.rds_superuser.html",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.pgaudit.html",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.Failover.html",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/managing-backup-restore.html",
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingKMSEncryption.html",
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/enable-cloudtrail-logging-for-s3.html",
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
+    "https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_GetUser.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-the-access-token.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-the-refresh-token.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-using-import-tool.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/data-protection.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/quotas.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/token-revocation.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-multi-region.html",
+    "https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-mfa-totp.html",
+    "https://docs.aws.amazon.com/prescriptive-guidance/latest/presigned-url-best-practices/overview.html",
+    "https://docs.aws.amazon.com/whitepapers/latest/navigating-gdpr-compliance/in-detail.html",
+    "https://github.com/supabase/auth/blob/master/internal/api/auth.go",
+    "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-are-the-rules-on-special-category-data/",
+    "https://render.com/pricing",
+    "https://supabase.com/blog/supabase-incident-on-february-12-2026",
+    "https://supabase.com/docs/guides/auth/password-security",
+    "https://supabase.com/docs/guides/auth/rate-limits",
+    "https://supabase.com/docs/guides/auth/server-side/advanced-guide",
+    "https://supabase.com/docs/guides/auth/sessions",
+    "https://supabase.com/docs/guides/database/postgres/roles-superuser",
+    "https://supabase.com/docs/guides/database/vault",
+    "https://supabase.com/docs/guides/platform/backups",
+    "https://supabase.com/docs/guides/platform/manage-your-usage/compute",
+    "https://supabase.com/docs/guides/platform/manage-your-usage/log-drains",
+    "https://supabase.com/docs/guides/platform/network-restrictions",
+    "https://supabase.com/docs/guides/platform/privatelink",
+    "https://supabase.com/docs/guides/platform/read-replicas",
+    "https://supabase.com/docs/guides/platform/regions",
+    "https://supabase.com/docs/guides/security/platform-audit-logs",
+    "https://supabase.com/docs/guides/storage/s3/authentication",
+    "https://supabase.com/docs/guides/storage/s3/compatibility",
+    "https://supabase.com/docs/guides/storage/schema/custom-roles",
+    "https://supabase.com/docs/guides/storage/serving/downloads",
+    "https://supabase.com/legal/customer-resources/data-processing-addendum",
+    "https://supabase.com/pricing",
+    "https://www.postgresql.org/docs/17/ddl-priv.html",
+    "https://www.postgresql.org/docs/17/sql-createrole.html"
+  ],
+  "verification": [
+    "local Markdown link targets exist",
+    "14 baseline/frozen hashes unchanged",
+    "runtime diff empty",
+    "main unchanged",
+    "cost model executed; line items and totals retained",
+    "only explicitly selected TL documents will be staged; unrelated docs/commercial left untouched",
+    "Committed TL ownership gate passed for all 11 review files; CSV line endings normalized after whitespace check"
+  ]
+}

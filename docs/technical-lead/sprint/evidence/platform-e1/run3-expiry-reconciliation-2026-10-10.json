@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-10-10T07:49:57.615Z",
+  "runId": "2d2acc5a-22ee-4a7f-b639-37f8742bd4af",
+  "approvalSha256": "907a7f73f7b5b8d7c07e1ac7e2be0383d74e5fae36f709ec022e58f16d8e4e5a",
+  "userReport": "Passwords uncertain; user postponed private input.",
+  "observations": {
+    "report": {
+      "exists": false
+    },
+    "runClaim": {
+      "exists": false
+    },
+    "approvalClaim": {
+      "exists": false
+    },
+    "outcome": {
+      "exists": false
+    }
+  },
+  "interpretation": "No report or durable claim exists for this launcher invocation on the designated host. Its approval window has expired and must not be reused. No managed lifecycle execution is recorded; this does not replace a fresh managed session inventory."
+}

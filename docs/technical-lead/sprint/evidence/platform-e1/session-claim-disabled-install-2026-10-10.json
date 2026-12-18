@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "tl-managed-hook-disabled-install-v1",
+  "recordedAt": "2026-10-10T10:52:49.319Z",
+  "verifiedAt": "2026-10-10T10:52:17.920Z",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "sourceCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+  "integrationPackageCommit": "0d4ad54",
+  "qaSourceCommit": "c967ad5e5f3a6c41d3fcf04e6720dc8eb07d78d5",
+  "qaIntegrationCommit": "d22a67f",
+  "approvalCommit": "51fdf8b",
+  "approval": "User explicitly approved staging install and verification while disabled, including guarded removal of exact unchanged test objects if needed.",
+  "execution": "Authenticated Supabase dashboard SQL Editor. One exact installer submission, same-submission SET/RESET acknowledgement. No SQL source modifications.",
+  "installerSha256": "1b6a530faf354b1df3486e2d6016b90785cfa7cd0702f96bbb382cce6844d8f5",
+  "submittedInstallerSha256": "ce87f9dab5e139e05af675308118761050092a74af756bd8fc66ff3f2b13dd1b",
+  "preflightSha256": "dea23b9d01b362ac6b56e57993760cafcb14dd7f41233689157e12de089a8c21",
+  "verifierSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+  "preflightResult": {
+    "package_status": "CANDIDATE_PREFLIGHT_PASSED_NOT_AUTHORIZED",
+    "operator": "postgres",
+    "postgres": "17.6"
+  },
+  "installationResult": "Success. No rows returned",
+  "verificationResult": {
+    "package_status": "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF",
+    "hook_body_sha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046"
+  },
+  "settings": {
+    "publicSignup": false,
+    "anonymousSignup": false,
+    "dataApi": false,
+    "emailHook": {
+      "schema": "imulab_staging_controls",
+      "function": "deny_auth_email",
+      "enabled": true
+    },
+    "customAccessTokenHookConfigured": false,
+    "customAccessTokenHookEnabled": false
+  },
+  "inventory": {
+    "observedAt": "2026-10-10T10:51:36.821822+00:00",
+    "A": {
+      "subject": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+      "userCount": 1,
+      "emailConfirmed": true,
+      "bannedUntil": null,
+      "sessionCount": 0,
+      "identityCount": 1
+    },
+    "B": {
+      "subject": "df80f9df-efc7-4500-99af-b558ce200f65",
+      "userCount": 1,
+      "emailConfirmed": true,
+      "bannedUntil": null,
+      "sessionCount": 0,
+      "identityCount": 1
+    },
+    "otherNamedFixtureSessions": 0
+  },
+  "installerExecuted": true,
+  "hookActivated": false,
+  "loginOrRefreshPerformed": false,
+  "rollbackPerformed": false,
+  "paidResourceCreated": false,
+  "limitations": "Actual managed installation/source/ACL verification only. No proof of provider token issuance, hook ordering, refresh claim stability, application identity adapter, CORE-05 acceptance or phone behavior. Activation remains separately gated."
+}

@@ -1,0 +1,166 @@
+{
+  "reviewDate": "2026-10-10",
+  "classification": "PACKAGE_REVIEW_ACCEPTABLE_NOT_MANAGED_AUTHORIZATION_OR_CORE05_ACCEPTANCE",
+  "candidateCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+  "preliminaryTlPin": "26048b8047ab454306101c4947fb31069b3f2559",
+  "roleEvidencePin": "6da6e1fc3bea1202e6f239c16bc478b6d0eb33cf",
+  "preservationCommit": "8674348d0b13a958fcf16ca4e3d08b873960997f",
+  "qaTestPath": "tests/security/platform-e1/review-d66942b.test.mjs",
+  "qaTestSha256": "9a5162ee151fbbac99cb0c8256dd79dfebfddf0573aef29c0f48c5e316b100c1",
+  "packagePins": {
+    "install": "1b6a530faf354b1df3486e2d6016b90785cfa7cd0702f96bbb382cce6844d8f5",
+    "preflight": "dea23b9d01b362ac6b56e57993760cafcb14dd7f41233689157e12de089a8c21",
+    "verify": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+    "rollback": "de95d726ff550d51239078bbe56c2d081070edd4af9501872ab3338ffc4083fd",
+    "hookBody": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046"
+  },
+  "commands": {
+    "initial": "TMPDIR=/private/tmp/imulab-qa-hook-d66942b.23rwJ8/state CORE05_HOOK_ROOT=/private/tmp/imulab-qa-hook-d66942b.23rwJ8/source CORE04_TOOL_ROOT=/private/tmp/imulab-boundary-tools-20261010 CORE04_POSTGRES_BIN=/private/tmp/imulab-boundary-tools-20261010/node_modules/@embedded-postgres/darwin-arm64/native/bin node --test --test-concurrency=1 --test-reporter=tap /private/tmp/imulab-qa-hook-d66942b.23rwJ8/source/imulab-backend/test/core/platform-e1/managed-hook-candidate/package.test.mjs /Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs",
+    "qaOnlyCorrection": "TMPDIR=/private/tmp/imulab-qa-hook-d66942b.23rwJ8/state CORE05_HOOK_ROOT=/private/tmp/imulab-qa-hook-d66942b.23rwJ8/source CORE04_TOOL_ROOT=/private/tmp/imulab-boundary-tools-20261010 CORE04_POSTGRES_BIN=/private/tmp/imulab-boundary-tools-20261010/node_modules/@embedded-postgres/darwin-arm64/native/bin node --test --test-concurrency=1 --test-reporter=tap tests/security/platform-e1/review-d66942b.test.mjs"
+  },
+  "initialRun": {
+    "exitCode": 1,
+    "testNodes": 49,
+    "passed": 42,
+    "failed": 7,
+    "cancelled": 0,
+    "skipped": 0,
+    "durationMs": 4817.081875,
+    "coreLeafCasesPassed": 41,
+    "coreContainerPassed": true,
+    "qaLeafFixtureFailures": 6,
+    "qaContainerFailed": true,
+    "qaSourceSha256AtExecution": "564bf39eedc174cd553529c9cd0ab86821ada09ace96f91df03f3a33386e9892",
+    "classification": "QA fixture omitted observed postgres pg_read_all_data membership; ordinary runtime denial expected42501, not55000. Not CORE package defects."
+  },
+  "correctedQaRun": {
+    "exitCode": 0,
+    "testNodes": 7,
+    "passed": 7,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "leafCases": 6,
+    "durationMs": 1236.90075,
+    "coreSourceChanged": false,
+    "core42Rerun": false,
+    "earlier75Rerun": false
+  },
+  "sourceChecksBeforeExecution": {
+    "readOnlyArchiveFilesMatched": 24,
+    "declaredHashesMatched": 7,
+    "bodyHashMatched": true,
+    "repeatedPreflightAndObjectGuardsByteIdentical": true
+  },
+  "tools": {
+    "postgres": "17.6",
+    "pg": "8.23.0",
+    "node": "24.13.0",
+    "packageLockSha256": "6e725fd3083a3db2d2ff81e0767a27d2a785eeed4b0fdc56683f54c64194aa03"
+  },
+  "cleanup": {
+    "recordedClusterAndSocketRemoval": true,
+    "privateUnixSocketPermissions": "0700",
+    "externalNetworkAttempts": 0,
+    "recordedRemainingTemporaryState": [],
+    "activeTransactionsAfterEachCorrectedQaLeaf": 0,
+    "sourceArchiveAndReusableToolsRetained": true,
+    "freshManagedCleanupQuery": false
+  },
+  "catalogLimits": "Recorded metadata and diagnostic-query hashes were inspected; original exported CSV payloads were not independently available. Literal preflight fixture IDs are not an account/session inventory.",
+  "tlManagedPreflight": {
+    "schemaVersion": "tl-managed-preflight-result-v1",
+    "date": "2026-10-10",
+    "recordedAt": "2026-10-10T10:31:00Z",
+    "projectRef": "rmypuzdijophgopiyixy",
+    "sourceCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+    "sourcePath": "imulab-backend/test/core/platform-e1/managed-hook-candidate/preflight.sql",
+    "sourceSha256": "dea23b9d01b362ac6b56e57993760cafcb14dd7f41233689157e12de089a8c21",
+    "execution": "Authenticated dashboard SQL editor, exact hash-verified read-only transaction",
+    "result": {
+      "package_status": "CANDIDATE_PREFLIGHT_PASSED_NOT_AUTHORIZED",
+      "operator": "postgres",
+      "postgres": "17.6",
+      "fixture_a": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+      "fixture_b": "df80f9df-efc7-4500-99af-b558ce200f65"
+    },
+    "managedMutation": false,
+    "installerExecuted": false,
+    "hookActivated": false,
+    "limits": "Catalog-only result. Fixture IDs in output are script literals, not an account inventory. Does not prove hook execution, provider issuance/refresh, configured-hook ACLs, user approval or CORE-05 acceptance. The earlier failed preflight remains preserved separately."
+  },
+  "preservedOutputEncoding": "UTF-8 strings below preserve exact bytes after JSON decoding; SHA-256 verifies custody. No trailing-whitespace normalization.",
+  "initialOutput": {
+    "sha256": "51b2e6dd147de29239f045f875e95b3d4f81b1b318e6a5635a7c0c6b87ff5e61",
+    "utf8": "TAP version 13\n# Subtest: QA pinned hook package: independent approval, membership, ACL and rollback probes\n    # Subtest: metadata-only success is not account inventory; exact acknowledgement and missing source deny\n    not ok 1 - metadata-only success is not account inventory; exact acknowledgement and missing source deny\n      ---\n      duration_ms: 44.3025\n      type: 'test'\n      location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:51:42'\n      failureType: 'testCodeFailure'\n      error: 'permission denied for schema auth'\n      code: '42501'\n      name: 'error'\n      stack: |-\n        /private/tmp/imulab-boundary-tools-20261010/node_modules/pg/lib/client.js:694:17\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async Object.execute (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:65:20)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:83:5\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:82:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      ...\n    # Subtest: ordinary LOGIN cannot spoof operator authority even with the acknowledgement\n    not ok 2 - ordinary LOGIN cannot spoof operator authority even with the acknowledgement\n      ---\n      duration_ms: 38.815792\n      type: 'test'\n      location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:51:42'\n      failureType: 'testCodeFailure'\n      error: |-\n        Expected values to be strictly deep-equal:\n        + actual - expected\n        \n          Comparison {\n        +   code: '42501'\n        -   code: '55000'\n          }\n        \n      code: 'ERR_ASSERTION'\n      name: 'AssertionError'\n      expected:\n        code: '55000'\n      actual:\n      error: 'permission denied for schema auth'\n      stack: |-\n        /private/tmp/imulab-boundary-tools-20261010/node_modules/pg/lib/client.js:694:17\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async waitForActual (node:assert:646:5)\n        async strict.rejects (node:assert:769:25)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:105:7\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:101:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      operator: 'rejects'\n      stack: |-\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:105:7\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:101:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      ...\n    # Subtest: transitive ADMIN-only provider-role membership is rejected, not treated as harmless NOINHERIT\n    not ok 3 - transitive ADMIN-only provider-role membership is rejected, not treated as harmless NOINHERIT\n      ---\n      duration_ms: 41.410792\n      type: 'test'\n      location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:51:42'\n      failureType: 'testCodeFailure'\n      error: 'permission denied for schema auth'\n      code: '42501'\n      name: 'error'\n      stack: |-\n        /private/tmp/imulab-boundary-tools-20261010/node_modules/pg/lib/client.js:694:17\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async Object.execute (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:65:20)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:115:5\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:114:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      ...\n    # Subtest: named provider roles retain only inherent USAGE; CREATE drift blocks verify and rollback\n    not ok 4 - named provider roles retain only inherent USAGE; CREATE drift blocks verify and rollback\n      ---\n      duration_ms: 29.41375\n      type: 'test'\n      location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:51:42'\n      failureType: 'testCodeFailure'\n      error: 'permission denied for schema auth'\n      code: '42501'\n      name: 'error'\n      stack: |-\n        /private/tmp/imulab-boundary-tools-20261010/node_modules/pg/lib/client.js:694:17\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async Object.execute (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:65:20)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:133:28\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:132:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      ...\n    # Subtest: predefined read-all USAGE exemption never permits hook EXECUTE\n    not ok 5 - predefined read-all USAGE exemption never permits hook EXECUTE\n      ---\n      duration_ms: 39.166417\n      type: 'test'\n      location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:51:42'\n      failureType: 'testCodeFailure'\n      error: 'permission denied for schema auth'\n      code: '42501'\n      name: 'error'\n      stack: |-\n        /private/tmp/imulab-boundary-tools-20261010/node_modules/pg/lib/client.js:694:17\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async Object.execute (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:65:20)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:149:28\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:148:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      ...\n    # Subtest: guarded rollback preserves an unexpected namespace type rather than cascading\n    not ok 6 - guarded rollback preserves an unexpected namespace type rather than cascading\n      ---\n      duration_ms: 33.011833\n      type: 'test'\n      location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:51:42'\n      failureType: 'testCodeFailure'\n      error: 'permission denied for schema auth'\n      code: '42501'\n      name: 'error'\n      stack: |-\n        /private/tmp/imulab-boundary-tools-20261010/node_modules/pg/lib/client.js:694:17\n        process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n        async Object.execute (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:65:20)\n        async file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:159:28\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:77:5)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:158:3)\n        async Test.run (node:internal/test_runner/test:1113:7)\n        async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)\n      ...\n    1..6\nnot ok 1 - QA pinned hook package: independent approval, membership, ACL and rollback probes\n  ---\n  duration_ms: 1159.407958\n  type: 'test'\n  location: '/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs:29:1'\n  failureType: 'subtestsFailed'\n  error: '6 subtests failed'\n  code: 'ERR_TEST_FAILURE'\n  ...\n# QA cleanup: cluster/socket removed; zero external network attempts\n# Subtest: managed hook PACKAGE ONLY: real disposable PostgreSQL\n    # Subtest: actual preflight/install/verify/rollback; provider objects, roles and email hook untouched\n    ok 1 - actual preflight/install/verify/rollback; provider objects, roles and email hook untouched\n      ---\n      duration_ms: 47.205625\n      type: 'test'\n      ...\n    # Subtest: only existing Auth invokes; runtime, anonymous, service and operator calls deny\n    ok 2 - only existing Auth invokes; runtime, anonymous, service and operator calls deny\n      ---\n      duration_ms: 45.0305\n      type: 'test'\n      ...\n    # Subtest: deny non-v2 and unbound events; preserve standards, conflicts and conservative precision\n    ok 3 - deny non-v2 and unbound events; preserve standards, conflicts and conservative precision\n      ---\n      duration_ms: 61.849708\n      type: 'test'\n      ...\n    # Subtest: source failure: missing\n    ok 4 - source failure: missing\n      ---\n      duration_ms: 35.616417\n      type: 'test'\n      ...\n    # Subtest: source failure: null\n    ok 5 - source failure: null\n      ---\n      duration_ms: 35.805541\n      type: 'test'\n      ...\n    # Subtest: source failure: wrong-subject\n    ok 6 - source failure: wrong-subject\n      ---\n      duration_ms: 38.99075\n      type: 'test'\n      ...\n    # Subtest: source failure: future\n    ok 7 - source failure: future\n      ---\n      duration_ms: 46.912083\n      type: 'test'\n      ...\n    # Subtest: source failure: infinite\n    ok 8 - source failure: infinite\n      ---\n      duration_ms: 34.717292\n      type: 'test'\n      ...\n    # Subtest: source failure: negative\n    ok 9 - source failure: negative\n      ---\n      duration_ms: 34.222666\n      type: 'test'\n      ...\n    # Subtest: Auth transaction sees exact new row; unrelated search path objects cannot override builtins\n    ok 10 - Auth transaction sees exact new row; unrelated search path objects cannot override builtins\n      ---\n      duration_ms: 55.1375\n      type: 'test'\n      ...\n    # Subtest: unexpected default fails atomically: GRANT EXECUTE ON FUNCTIONS TO unrelated\n    ok 11 - unexpected default fails atomically: GRANT EXECUTE ON FUNCTIONS TO unrelated\n      ---\n      duration_ms: 33.609292\n      type: 'test'\n      ...\n    # Subtest: unexpected default fails atomically: GRANT EXECUTE ON FUNCTIONS TO supabase_auth_admin WITH GRANT OPTION\n    ok 12 - unexpected default fails atomically: GRANT EXECUTE ON FUNCTIONS TO supabase_auth_admin WITH GRANT OPTION\n      ---\n      duration_ms: 33.527834\n      type: 'test'\n      ...\n    # Subtest: unexpected default fails atomically: GRANT USAGE,CREATE ON SCHEMAS TO supabase_auth_admin\n    ok 13 - unexpected default fails atomically: GRANT USAGE,CREATE ON SCHEMAS TO supabase_auth_admin\n      ---\n      duration_ms: 33.713792\n      type: 'test'\n      ...\n    # Subtest: unexpected default fails atomically: GRANT USAGE ON SCHEMAS TO PUBLIC\n    ok 14 - unexpected default fails atomically: GRANT USAGE ON SCHEMAS TO PUBLIC\n      ---\n      duration_ms: 37.415083\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN created_at SET NOT NULL\n    ok 15 - unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN created_at SET NOT NULL\n      ---\n      duration_ms: 30.201084\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN user_id DROP NOT NULL\n    ok 16 - unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN user_id DROP NOT NULL\n      ---\n      duration_ms: 31.472625\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions DROP CONSTRAINT sessions_pkey\n    ok 17 - unexpected source shape: ALTER TABLE auth.sessions DROP CONSTRAINT sessions_pkey\n      ---\n      duration_ms: 48.186\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN user_id TYPE text USING user_id::text\n    ok 18 - unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN user_id TYPE text USING user_id::text\n      ---\n      duration_ms: 57.533292\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN created_at TYPE timestamp USING created_at AT TIME ZONE 'UTC'\n    ok 19 - unexpected source shape: ALTER TABLE auth.sessions ALTER COLUMN created_at TYPE timestamp USING created_at AT TIME ZONE 'UTC'\n      ---\n      duration_ms: 60.225875\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions FORCE ROW LEVEL SECURITY\n    ok 20 - unexpected source shape: ALTER TABLE auth.sessions FORCE ROW LEVEL SECURITY\n      ---\n      duration_ms: 48.983958\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions DISABLE ROW LEVEL SECURITY\n    ok 21 - unexpected source shape: ALTER TABLE auth.sessions DISABLE ROW LEVEL SECURITY\n      ---\n      duration_ms: 58.912875\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: CREATE POLICY unexpected ON auth.sessions FOR SELECT USING (true)\n    ok 22 - unexpected source shape: CREATE POLICY unexpected ON auth.sessions FOR SELECT USING (true)\n      ---\n      duration_ms: 55.059083\n      type: 'test'\n      ...\n    # Subtest: unexpected source shape: ALTER TABLE auth.sessions OWNER TO postgres\n    ok 23 - unexpected source shape: ALTER TABLE auth.sessions OWNER TO postgres\n      ---\n      duration_ms: 68.034208\n      type: 'test'\n      ...\n    # Subtest: duplicate install and pre-existing schema are never replaced\n    ok 24 - duplicate install and pre-existing schema are never replaced\n      ---\n      duration_ms: 54.701083\n      type: 'test'\n      ...\n    # Subtest: unexpected grant injected after CREATE rolls back the entire actual installer\n    ok 25 - unexpected grant injected after CREATE rolls back the entire actual installer\n      ---\n      duration_ms: 51.928875\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: CREATE OR REPLACE FUNCTION imulab_staging_session_claims.custom_access_token_hook(event\n    ok 26 - changed object/dependency prevents verification and rollback: CREATE OR REPLACE FUNCTION imulab_staging_session_claims.custom_access_token_hook(event\n      ---\n      duration_ms: 87.404333\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: ALTER FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb) OWNER TO\n    ok 27 - changed object/dependency prevents verification and rollback: ALTER FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb) OWNER TO\n      ---\n      duration_ms: 75.683208\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: ALTER SCHEMA imulab_staging_session_claims OWNER TO\n    ok 28 - changed object/dependency prevents verification and rollback: ALTER SCHEMA imulab_staging_session_claims OWNER TO\n      ---\n      duration_ms: 118.369458\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: ALTER FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb) SECURITY DEFINER\n    ok 29 - changed object/dependency prevents verification and rollback: ALTER FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb) SECURITY DEFINER\n      ---\n      duration_ms: 60.887042\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: ALTER FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb) SET search_path=public\n    ok 30 - changed object/dependency prevents verification and rollback: ALTER FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb) SET search_path=public\n      ---\n      duration_ms: 51.580209\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: GRANT EXECUTE ON FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb)\n    ok 31 - changed object/dependency prevents verification and rollback: GRANT EXECUTE ON FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb)\n      ---\n      duration_ms: 57.982708\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: GRANT USAGE ON SCHEMA imulab_staging_session_claims\n    ok 32 - changed object/dependency prevents verification and rollback: GRANT USAGE ON SCHEMA imulab_staging_session_claims\n      ---\n      duration_ms: 63.491417\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: GRANT CREATE ON SCHEMA imulab_staging_session_claims\n    ok 33 - changed object/dependency prevents verification and rollback: GRANT CREATE ON SCHEMA imulab_staging_session_claims\n      ---\n      duration_ms: 94.386583\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: GRANT EXECUTE ON FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb)\n    ok 34 - changed object/dependency prevents verification and rollback: GRANT EXECUTE ON FUNCTION imulab_staging_session_claims.custom_access_token_hook(jsonb)\n      ---\n      duration_ms: 92.755792\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: CREATE TABLE imulab_staging_session_claims.unrelated(id int)\n    ok 35 - changed object/dependency prevents verification and rollback: CREATE TABLE imulab_staging_session_claims.unrelated(id int)\n      ---\n      duration_ms: 109.878416\n      type: 'test'\n      ...\n    # Subtest: changed object/dependency prevents verification and rollback: CREATE VIEW public.hook_dependency AS SELECT\n    ok 36 - changed object/dependency prevents verification and rollback: CREATE VIEW public.hook_dependency AS SELECT\n      ---\n      duration_ms: 53.03775\n      type: 'test'\n      ...\n    # Subtest: NOINHERIT SET-capable membership into owner/Auth/admin/read-all roles is denied\n    ok 37 - NOINHERIT SET-capable membership into owner/Auth/admin/read-all roles is denied\n      ---\n      duration_ms: 150.23325\n      type: 'test'\n      ...\n    # Subtest: unexpected operator/Auth role attributes fail without schema side effects\n    ok 38 - unexpected operator/Auth role attributes fail without schema side effects\n      ---\n      duration_ms: 59.858208\n      type: 'test'\n      ...\n    # Subtest: exact provider administrative role cannot drift: supabase_etl_admin\n    ok 39 - exact provider administrative role cannot drift: supabase_etl_admin\n      ---\n      duration_ms: 107.235375\n      type: 'test'\n      ...\n    # Subtest: exact provider administrative role cannot drift: supabase_read_only_user\n    ok 40 - exact provider administrative role cannot drift: supabase_read_only_user\n      ---\n      duration_ms: 82.778667\n      type: 'test'\n      ...\n    # Subtest: package statements contain no provider mutation, roles, bypass grants or replacement install\n    ok 41 - package statements contain no provider mutation, roles, bypass grants or replacement install\n      ---\n      duration_ms: 0.431334\n      type: 'test'\n      ...\n    1..41\nok 2 - managed hook PACKAGE ONLY: real disposable PostgreSQL\n  ---\n  duration_ms: 3577.519125\n  type: 'test'\n  ...\n# postgres (PostgreSQL) 17.6\n# CLEANUP: cluster/socket removed; zero external network attempts\n1..2\n# tests 49\n# suites 0\n# pass 42\n# fail 7\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 4817.081875\n"
+  },
+  "correctedOutput": {
+    "sha256": "3bcd09e67486b9e78473120bfc0ad91a3e98974bf1980a5d7d321511b05dea4d",
+    "utf8": "TAP version 13\n# Subtest: QA pinned hook package: independent approval, membership, ACL and rollback probes\n    # Subtest: metadata-only success is not account inventory; exact acknowledgement and missing source deny\n    ok 1 - metadata-only success is not account inventory; exact acknowledgement and missing source deny\n      ---\n      duration_ms: 57.237208\n      type: 'test'\n      ...\n    # Subtest: ordinary LOGIN cannot spoof operator authority even with the acknowledgement\n    ok 2 - ordinary LOGIN cannot spoof operator authority even with the acknowledgement\n      ---\n      duration_ms: 45.650292\n      type: 'test'\n      ...\n    # Subtest: transitive ADMIN-only provider-role membership is rejected, not treated as harmless NOINHERIT\n    ok 3 - transitive ADMIN-only provider-role membership is rejected, not treated as harmless NOINHERIT\n      ---\n      duration_ms: 49.154584\n      type: 'test'\n      ...\n    # Subtest: named provider roles retain only inherent USAGE; CREATE drift blocks verify and rollback\n    ok 4 - named provider roles retain only inherent USAGE; CREATE drift blocks verify and rollback\n      ---\n      duration_ms: 60.131958\n      type: 'test'\n      ...\n    # Subtest: predefined read-all USAGE exemption never permits hook EXECUTE\n    ok 5 - predefined read-all USAGE exemption never permits hook EXECUTE\n      ---\n      duration_ms: 42.903083\n      type: 'test'\n      ...\n    # Subtest: guarded rollback preserves an unexpected namespace type rather than cascading\n    ok 6 - guarded rollback preserves an unexpected namespace type rather than cascading\n      ---\n      duration_ms: 48.913667\n      type: 'test'\n      ...\n    1..6\nok 1 - QA pinned hook package: independent approval, membership, ACL and rollback probes\n  ---\n  duration_ms: 1193.774333\n  type: 'test'\n  ...\n# QA cleanup: cluster/socket removed; zero external network attempts\n1..1\n# tests 7\n# suites 0\n# pass 7\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1236.90075\n"
+  },
+  "originalTlPreservationRecord": {
+    "recordedAt": "2026-10-10T10:38:22.149322+00:00",
+    "classification": "TL_PRESERVATION_OF_INDEPENDENT_QA_TEST_OUTPUT_NOT_FINAL_QA_DISPOSITION",
+    "coreSource": "d66942b2445b9a569158ea6421f6f0387f89e622",
+    "qaTurn": "01a12555-c624-74b1-b8a5-a9d7eee45c2b",
+    "qaTurnStatus": "FAILED_ON_USAGE_AFTER_SUCCESSFUL_FOCUSED_TESTS",
+    "sourcePinsMatched": true,
+    "packageChecksReproduced": 42,
+    "independentLeafCasesPassed": 6,
+    "independentReportedTestNodes": 7,
+    "independentFailed": 0,
+    "independentSkipped": 0,
+    "remainingTemporaryState": [],
+    "artifacts": {
+      "qa-initial-package.tap.txt": {
+        "sha256": "51b2e6dd147de29239f045f875e95b3d4f81b1b318e6a5635a7c0c6b87ff5e61",
+        "sourcePath": "/private/tmp/imulab-qa-hook-d66942b.23rwJ8/qa-package.tap"
+      },
+      "qa-independent-corrected.tap.txt": {
+        "sha256": "3bcd09e67486b9e78473120bfc0ad91a3e98974bf1980a5d7d321511b05dea4d",
+        "sourcePath": "/private/tmp/imulab-qa-hook-d66942b.23rwJ8/qa-independent-corrected.tap"
+      },
+      "qa-independent-source.mjs.txt": {
+        "sha256": "9a5162ee151fbbac99cb0c8256dd79dfebfddf0573aef29c0f48c5e316b100c1",
+        "sourcePath": "/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-d66942b.test.mjs"
+      }
+    },
+    "finalQaReviewCommit": null,
+    "managedMutation": false,
+    "managedInstallReleased": false,
+    "core05Accepted": false,
+    "notes": [
+      "Initial independent fixture errors are retained, not hidden. QA corrected the missing postgres read-all fixture grant and exact SQLSTATE expectation.",
+      "Corrected independent run exits0 and reports seven test nodes, including one suite container.",
+      "QA did not finish a final disposition/commit before usage interruption. TL has not invented that disposition.",
+      "No tests or managed calls repeated for this preservation."
+    ]
+  },
+  "closeout": {
+    "testsRun": 0,
+    "newCases": 0,
+    "managedCalls": 0,
+    "dependencyInstalls": 0,
+    "runtimeChanges": 0,
+    "contractChanges": 0,
+    "newAgents": 0
+  },
+  "disposition": {
+    "blockingPackageDefects": [],
+    "firstContemplatedApproval": "Install and verify exact objects while token hook remains disabled; guarded removal if necessary",
+    "userApprovalGranted": false,
+    "managedInstallAuthorized": false,
+    "activationAuthorized": false,
+    "tokenIssuanceAuthorized": false,
+    "bindingAdopted": false,
+    "core05Accepted": false,
+    "heldGates": [
+      "G1",
+      "G2",
+      "CORE-05",
+      "QA-02",
+      "downstream integration",
+      "physical phone"
+    ]
+  }
+}

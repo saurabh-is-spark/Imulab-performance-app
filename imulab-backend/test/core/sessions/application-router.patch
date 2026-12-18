@@ -1,0 +1,9 @@
+diff --git a/imulab-backend/src/router.mjs b/imulab-backend/src/router.mjs
+--- a/imulab-backend/src/router.mjs
++++ b/imulab-backend/src/router.mjs
+@@ -1,3 +1,5 @@
++export { createSessionRoutes as createTrustedSessionRouter,
++  classifySessionRequest as classifyTrustedSessionAdmission } from "./handlers/sessionHandlers.mjs";
+ import { handleAuthLogin, handleGetUserByEmail, handleGetUsersByRole } from "./handlers/authHandlers.mjs";
+ import {
+   handleGarminOAuthBrowserCallback,

@@ -1,0 +1,43 @@
+{
+  "baseline": "b6711181085dbd844ab28dee255f960139ffa0ec",
+  "baselineTests": {
+    "pass": 3,
+    "fail": 5
+  },
+  "candidateTests": {
+    "focused": 8,
+    "existing": 14,
+    "fail": 0
+  },
+  "clientTypecheck": "PASS",
+  "focusedLint": {
+    "errors": 0,
+    "warnings": 2,
+    "unchangedFromBaseline": true
+  },
+  "networkUsed": false,
+  "nativeVerified": false,
+  "files": [
+    {
+      "path": "imulab-client/services/api.ts",
+      "sha256": "346b9925bf2e9039115b54fde4d68fc419f519e041b57d43f89774a81ba8a378"
+    },
+    {
+      "path": "docs/technical-lead/sprint/checks/backend-health.test.mjs",
+      "sha256": "1f839fae0bec0d1ce9bf975d58d8ecfa037ed98bd746e1bd091ed921327d5b38"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/backend-health/baseline.tap",
+      "sha256": "b4c9215090cb9f0180ac53a87a5d5b624ab16d38e9ad92b56c9eb96f5cf76229"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/backend-health/combined.tap",
+      "sha256": "50d1a4171f7f296ffb9f8be1caf6e393f200dda486631787941001c46e6c5c01"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/backend-health/baseline-lint.txt",
+      "sha256": "a8ad9f31bf6a0005e9b2930cd3be1bc9d11f9ea60892b7aa6c77152267262dac"
+    }
+  ],
+  "frozenHashesPreserved": 14
+}

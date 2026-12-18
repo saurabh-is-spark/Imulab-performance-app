@@ -1,0 +1,336 @@
+{
+  "recordedAt": "2026-09-29T16:22:12.388066+00:00",
+  "source": "Authenticated Supabase SQL Editor visible result cells; two BEGIN READ ONLY / ROLLBACK catalog queries",
+  "project": {
+    "name": "imulab-staging",
+    "ref": "rmypuzdijophgopiyixy",
+    "organization": "jmqomwigqnlmtjjvqwot",
+    "region": "eu-central-1",
+    "compute": "Micro",
+    "url": "https://rmypuzdijophgopiyixy.supabase.co",
+    "status": "Healthy"
+  },
+  "queryUiId": "e610c7fb-db00-40dd-b5d8-40fa98e78c4d",
+  "inventorySql": "docs/technical-lead/sprint/checks/core05-managed-inventory.sql",
+  "inventorySqlSha256": "ef70348afbe32bfb23693c48272bc8d88a3ee8af38fa1f0105bd0df34a848d36",
+  "inventory": {
+    "operator": {
+      "login": true,
+      "inherit": true,
+      "bypassRls": true,
+      "superuser": false,
+      "createRole": true,
+      "createDatabase": true
+    },
+    "bridgeRole": null,
+    "extensions": [
+      {
+        "name": "pg_stat_statements",
+        "version": "1.11"
+      },
+      {
+        "name": "pgcrypto",
+        "version": "1.3"
+      },
+      {
+        "name": "plpgsql",
+        "version": "1.0"
+      },
+      {
+        "name": "supabase_vault",
+        "version": "0.3.1"
+      },
+      {
+        "name": "uuid-ossp",
+        "version": "1.1"
+      }
+    ],
+    "currentUser": "postgres",
+    "sessionUser": "postgres",
+    "authSessions": {
+      "kind": "r",
+      "owner": "supabase_auth_admin",
+      "policyCount": 0,
+      "rowSecurity": true,
+      "requiredColumns": [
+        {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "notNull": false
+        },
+        {
+          "name": "id",
+          "type": "uuid",
+          "notNull": true
+        },
+        {
+          "name": "user_id",
+          "type": "uuid",
+          "notNull": true
+        }
+      ],
+      "forceRowSecurity": false
+    },
+    "serverVersion": "17.6",
+    "serverVersionNumber": "170006",
+    "transactionReadOnly": "on",
+    "privateSchemaPresent": false,
+    "publicSchemaPrivileges": [
+      {
+        "schema": "public",
+        "grantable": false,
+        "privilege": "USAGE"
+      }
+    ],
+    "publicDatabasePrivileges": [
+      "CONNECT",
+      "TEMPORARY"
+    ],
+    "canInspectPasswordAbsence": true,
+    "operatorOrBridgeMemberships": [
+      {
+        "set": true,
+        "role": "anon",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "authenticated",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "authenticator",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "pg_create_subscription",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "pg_monitor",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "pg_read_all_data",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "pg_signal_backend",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "service_role",
+        "admin": true,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      },
+      {
+        "set": true,
+        "role": "supabase_privileged_role",
+        "admin": false,
+        "member": "postgres",
+        "grantor": "supabase_admin",
+        "inherit": true
+      }
+    ],
+    "explicitPublicDefaultPrivilegeCount": 0,
+    "publicExecutableNonSystemRoutineCount": 93
+  },
+  "operatorCapabilities": {
+    "bootstrapRoleName": "supabase_admin",
+    "postgresIsBootstrapRole": false,
+    "operatorCanSetProviderAdmin": false,
+    "operatorCanGrantSessionColumns": {
+      "id": true,
+      "user_id": true,
+      "created_at": true
+    },
+    "publicRoutineGroups": [
+      {
+        "schema": "auth",
+        "owner": "supabase_auth_admin",
+        "security_definer": false,
+        "routines": 4,
+        "names": [
+          "email",
+          "jwt",
+          "role",
+          "uid"
+        ]
+      },
+      {
+        "schema": "extensions",
+        "owner": "postgres",
+        "security_definer": false,
+        "routines": 48,
+        "names": [
+          "armor",
+          "armor",
+          "crypt",
+          "dearmor",
+          "decrypt",
+          "decrypt_iv",
+          "digest",
+          "digest",
+          "encrypt",
+          "encrypt_iv",
+          "gen_random_bytes",
+          "gen_random_uuid",
+          "gen_salt",
+          "gen_salt",
+          "hmac",
+          "hmac",
+          "pg_stat_statements",
+          "pg_stat_statements_info",
+          "pgp_armor_headers",
+          "pgp_key_id",
+          "pgp_pub_decrypt",
+          "pgp_pub_decrypt",
+          "pgp_pub_decrypt",
+          "pgp_pub_decrypt_bytea",
+          "pgp_pub_decrypt_bytea",
+          "pgp_pub_decrypt_bytea",
+          "pgp_pub_encrypt",
+          "pgp_pub_encrypt",
+          "pgp_pub_encrypt_bytea",
+          "pgp_pub_encrypt_bytea",
+          "pgp_sym_decrypt",
+          "pgp_sym_decrypt",
+          "pgp_sym_decrypt_bytea",
+          "pgp_sym_decrypt_bytea",
+          "pgp_sym_encrypt",
+          "pgp_sym_encrypt",
+          "pgp_sym_encrypt_bytea",
+          "pgp_sym_encrypt_bytea",
+          "uuid_generate_v1",
+          "uuid_generate_v1mc",
+          "uuid_generate_v3",
+          "uuid_generate_v4",
+          "uuid_generate_v5",
+          "uuid_nil",
+          "uuid_ns_dns",
+          "uuid_ns_oid",
+          "uuid_ns_url",
+          "uuid_ns_x500"
+        ]
+      },
+      {
+        "schema": "extensions",
+        "owner": "supabase_admin",
+        "security_definer": false,
+        "routines": 6,
+        "names": [
+          "grant_pg_cron_access",
+          "grant_pg_graphql_access",
+          "grant_pg_net_access",
+          "pgrst_ddl_watch",
+          "pgrst_drop_watch",
+          "set_graphql_placeholder"
+        ]
+      },
+      {
+        "schema": "graphql_public",
+        "owner": "supabase_admin",
+        "security_definer": false,
+        "routines": 1,
+        "names": [
+          "graphql"
+        ]
+      },
+      {
+        "schema": "realtime",
+        "owner": "supabase_realtime_admin",
+        "security_definer": false,
+        "routines": 15,
+        "names": [
+          "apply_rls",
+          "broadcast_changes",
+          "build_prepared_statement_sql",
+          "cast",
+          "check_equality_op",
+          "check_equality_op",
+          "is_visible_through_filters",
+          "list_changes",
+          "quote_wal2json",
+          "send",
+          "send_binary",
+          "subscription_check_filters",
+          "to_regrole",
+          "topic",
+          "wal2json_escape_identifier"
+        ]
+      },
+      {
+        "schema": "storage",
+        "owner": "supabase_storage_admin",
+        "security_definer": false,
+        "routines": 19,
+        "names": [
+          "allow_any_operation",
+          "allow_only_operation",
+          "can_insert_object",
+          "enforce_bucket_lifecycle_service_role",
+          "enforce_bucket_name_length",
+          "extension",
+          "filename",
+          "foldername",
+          "get_common_prefix",
+          "get_size_by_bucket",
+          "list_multipart_uploads_with_delimiter",
+          "list_objects_with_delimiter",
+          "operation",
+          "protect_bucket_control_columns",
+          "protect_delete",
+          "search",
+          "search_by_timestamp",
+          "search_v2",
+          "update_updated_at_column"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "catalogOnly": true,
+    "authRowsRead": false,
+    "passwordValuesRead": false,
+    "managedDdl": false,
+    "managedGrantsChanged": false,
+    "privateBridgeInstalled": false,
+    "signupDisabledAndReloadVerified": true,
+    "anonymousSignInEnabled": false,
+    "manualLinkingEnabled": false,
+    "syntheticAccountsCreated": false,
+    "mailDenialHookVerified": false
+  },
+  "conclusion": "INITIAL_MANAGED_PREFLIGHT_BLOCKED; observed defaults conflict with dfc9108 strict inventory. No install or provider lifecycle acceptance attempted.",
+  "capabilitiesSql": "docs/technical-lead/sprint/checks/core05-managed-capabilities.sql",
+  "capabilitiesSqlSha256": "14323fcfd16931da799b6d3dda415ac2b25cecc86de49f6d6bb380500ab09d57"
+}

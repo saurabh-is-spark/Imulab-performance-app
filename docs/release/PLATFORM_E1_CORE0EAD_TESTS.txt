@@ -1,0 +1,134 @@
+✖ QA: real probe verifier UNKNOWN_KEY must remain uncertainty503 (3.0455ms)
+✖ QA: real probe verifier DEPENDENCY_UNAVAILABLE must remain uncertainty503 (0.743875ms)
+▶ LOCAL boundary candidate: four evidence groups on real PostgreSQL
+  ▶ 1. actual bridge/online snapshot ordering and same-token retry
+    ✔ bridge: positive (19.579125ms)
+    ✔ bridge: beforeSnapshot (11.390917ms)
+    ✔ bridge: afterSnapshot (11.995375ms)
+    ✔ bridge: afterCheck (13.117625ms)
+    ✔ online: positive (10.952167ms)
+    ✔ online: beforeSnapshot (13.641625ms)
+    ✔ online: afterSnapshot (9.911416ms)
+    ✔ online: afterCheck (11.977708ms)
+    ✔ real 40001 after online allow; retry logout=false (37.781667ms)
+    ✔ real 40001 after online allow; retry logout=true (33.681125ms)
+    ✔ fresh check at every protected boundary; protected replay remains held (17.024ms)
+    ✔ logout after read check is denied at next write, not cached (12.579542ms)
+  ✔ 1. actual bridge/online snapshot ordering and same-token retry (204.630709ms)
+  ▶ 2. SQL fences, tombstones, durable admission and trusted age
+    ✔ SQL principal enabled denial (9.505ms)
+    ✔ SQL principal capability denial (10.113208ms)
+    ✔ SQL principal assignment denial (8.8545ms)
+    ✔ principal-a fence remains authoritative (10.197875ms)
+    ✔ worker-a fence remains authoritative (8.532292ms)
+    ✔ concurrent authorization fence change forces fresh SQL attempt (21.485125ms)
+    ✔ revoked tombstone survives refresh/activation (9.55ms)
+    ✔ expired tombstone survives refresh/activation (11.015417ms)
+    ✔ jwt expiry equality=false (9.822917ms)
+    ✔ jwt expiry equality=true (9.442666ms)
+    ✔ idle expiry equality=false (11.012208ms)
+    ✔ idle expiry equality=true (9.821083ms)
+    ✔ absolute expiry equality=false (10.239291ms)
+    ✔ absolute expiry equality=true (10.791875ms)
+    ✔ provider latency crossing jwt expiry cannot extend access (13.468708ms)
+    ✔ SQL completion crossing jwt expiry rolls back before COMMIT (25.119417ms)
+    ✔ provider latency crossing idle expiry cannot extend access (11.680667ms)
+    ✔ SQL completion crossing idle expiry rolls back before COMMIT (21.187417ms)
+    ✔ provider latency crossing absolute expiry cannot extend access (11.101375ms)
+    ✔ SQL completion crossing absolute expiry rolls back before COMMIT (22.437416ms)
+    ✔ delayed first use and refresh do not reset initial activity (11.464875ms)
+    ✔ durable admission ordering: revoke first=true (14.382125ms)
+    ✔ durable admission ordering: revoke first=false (14.994375ms)
+    ✔ expired admitted lease requires reconciliation; stale worker cannot publish (18.119125ms)
+    ✔ HTTP holding an identity fence delays revoke; admission commit remains the ordering point (15.085583ms)
+  ✔ 2. SQL fences, tombstones, durable admission and trusted age (330.703875ms)
+  ▶ 3. bounded waits, uncertainty, rollback and no blind retry
+    ✔ provider outage denies and rolls back prior writes (12.146458ms)
+    ✔ provider malformed denies and rolls back prior writes (11.722334ms)
+    ✔ provider wrongSubject denies and rolls back prior writes (11.364167ms)
+    ✔ provider wrongSession denies and rolls back prior writes (9.601292ms)
+    ✔ provider userOnly denies and rolls back prior writes (11.254625ms)
+    ✔ provider invalid denies and rolls back prior writes (9.714084ms)
+    ✔ provider timeout denies and rolls back prior writes (112.693125ms)
+    ✔ late provider completion after abort cannot revive work (126.851792ms)
+    ✔ lost SQL transaction: terminated (24.602041ms)
+    ✔ lost SQL transaction: rollback (16.840292ms)
+    ✔ transaction total deadline bounds a hung trusted-work callback (128.621583ms)
+    ✔ identity lock wait is bounded and cannot extend trusted token time (137.871875ms)
+    ✔ trusted time is re-read after a real fence wait (24.772ms)
+    ✔ pool acquisition is bounded and a late checkout is discarded (136.118584ms)
+    ✔ at most three real serialization attempts with fresh same-token checks (59.407625ms)
+    ✔ lost COMMIT acknowledgement retains durable identity without replay (22.687416ms)
+    ✔ initial signature, issuer, AAL and provider checks remain mandatory (12.985584ms)
+  ✔ 3. bounded waits, uncertainty, rollback and no blind retry (870.6805ms)
+  ▶ 4. unproved invoker hook: local source, ACL, precision and continuity
+    ✔ invoker/owner/search path and runtime execution restrictions (13.822583ms)
+    ✔ standard claims unchanged; refresh/device/MFA and restart retain original source (699.384916ms)
+    ✔ same Auth transaction can see newly inserted source; rollback removes it (13.92675ms)
+    ✔ fail closed on missing metadata (11.127708ms)
+    ✔ fail closed on null metadata (12.360375ms)
+    ✔ fail closed on mismatched metadata (10.149667ms)
+    ✔ fail closed on infinite metadata (10.480833ms)
+    ✔ fail closed on future metadata (11.822708ms)
+    ✔ fail closed on negative metadata (10.782042ms)
+    ✔ malformed event/binding/anchor denied; sub-millisecond precision rounds down (19.430125ms)
+  ✔ 4. unproved invoker hook: local source, ACL, precision and continuity (814.04625ms)
+✔ LOCAL boundary candidate: four evidence groups on real PostgreSQL (3057.508667ms)
+ℹ ACTUAL SQL: postgres (PostgreSQL) 17.6; SERIALIZABLE; private Unix socket only
+ℹ CLEANUP: cluster directory/socket removed; no external network attempts
+ℹ tests 71
+ℹ suites 0
+ℹ pass 69
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3140.144625
+
+✖ failing tests:
+
+test at ../../../../Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-0ead556.test.mjs:20:3
+✖ QA: real probe verifier UNKNOWN_KEY must remain uncertainty503 (3.0455ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    {
+  +   code: 'INVALID_CREDENTIAL',
+  +   status: 401
+  -   code: 'AUTHENTICATION_UNAVAILABLE',
+  -   status: 503
+    }
+
+      at TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-0ead556.test.mjs:41:12)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { status: 401, code: 'INVALID_CREDENTIAL' },
+    expected: { status: 503, code: 'AUTHENTICATION_UNAVAILABLE' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-0ead556.test.mjs:20:3
+✖ QA: real probe verifier DEPENDENCY_UNAVAILABLE must remain uncertainty503 (0.743875ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    {
+  +   code: 'INVALID_CREDENTIAL',
+  +   status: 401
+  -   code: 'AUTHENTICATION_UNAVAILABLE',
+  -   status: 503
+    }
+
+      at TestContext.<anonymous> (file:///Users/christymarshall/.codex/worktrees/78e3/IMULAB_app/tests/security/platform-e1/review-0ead556.test.mjs:41:12)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { status: 401, code: 'INVALID_CREDENTIAL' },
+    expected: { status: 503, code: 'AUTHENTICATION_UNAVAILABLE' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,78 @@
+The following is a diff from the previous accessibility tree for Window: "IMULAB wrong-tab rehearsal" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 213-221
+~187 standard window IMULAB wrong-tab rehearsal - Google Chrome – Christy (imulab.co), URL: file:///private/tmp/imulab-window-distraction.html, Secondary Actions: Raise
+~	188 container IMULAB wrong-tab rehearsal - Google Chrome – Christy (imulab.co), URL: file:///private/tmp/imulab-window-distraction.html
+~					196 text field (settable) Address and search bar, Value: /private/tmp/imulab-window-distraction.html, Placeholder: Ask Google or type a URL
++				232 scroll area
++					233 HTML content IMULAB wrong-tab rehearsal, URL: file:///private/tmp/imulab-window-distraction.html
++						234 heading Wrong tab, Value: 1
++							235 text Wrong tab
++						236 text The operator must select the exact rehearsal URL before acting.
+~					225 tab (settable, boolean) IMULAB local inventory rehearsal - Memory usage - 63.4 MB, Value: off
++					237 tab (selected, settable, boolean) IMULAB wrong-tab rehearsal, Value: on
++						238 button Close
+The focused UI element is 233 HTML content IMULAB wrong-tab rehearsal, URL: file:///private/tmp/imulab-window-distraction.html
+
+The following is a diff from the previous accessibility tree for Window: "IMULAB local inventory rehearsal" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 232-236
+~187 standard window IMULAB local inventory rehearsal - Google Chrome – Christy (imulab.co), URL: file:///private/tmp/imulab-window-rehearsal.html, Secondary Actions: Raise
+~	188 container IMULAB local inventory rehearsal - Google Chrome – Christy (imulab.co), URL: file:///private/tmp/imulab-window-rehearsal.html
+~					196 text field (settable) Address and search bar, Value: /private/tmp/imulab-window-rehearsal.html, Placeholder: Ask Google or type a URL
++				239 scroll area
++					240 HTML content IMULAB local inventory rehearsal, URL: file:///private/tmp/imulab-window-rehearsal.html
++						241 heading Local inventory rehearsal, Value: 1
++							242 text Local inventory rehearsal
++						243 text No database connection. No credentials. No Supabase request.
++						244 text Reviewed read-only query
++						245 text entry area (settable) Reviewed read-only query
++						246 button Capture local rehearsal
++						247 text Not captured
+~					237 tab (selected, settable, boolean) IMULAB local inventory rehearsal, Value: on
+The focused UI element is 240 HTML content IMULAB local inventory rehearsal, URL: file:///private/tmp/imulab-window-rehearsal.html
+
+The following is a diff from the previous accessibility tree for Window: "IMULAB local inventory rehearsal" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~						245 text entry area (settable) Reviewed read-only query, Value: -- One bounded read of the two approved synthetic subjects during the probe window.
+-- No password, JWT, refresh token, email, real customer row or provider mutation.
+BEGIN READ ONLY;
+SET LOCAL statement_timeout = '5s';
+SET LOCAL search_path = pg_catalog;
+SELECT clock_timestamp() AS observed_at,
+  CASE user_id
+    WHEN 'd9cba130-64e3-4a90-87c1-70a362e0b3d6'::uuid THEN 'A'
+    WHEN 'df80f9df-efc7-4500-99af-b558ce200f65'::uuid THEN 'B'
+  END AS athlete_alias,
+  encode(sha256(convert_to(user_id::text,'UTF8')),'hex') AS subject_sha256,
+  encode(sha256(convert_to(id::text,'UTF8')),'hex') AS session_sha256,
+  floor(extract(epoch FROM created_at)*1000)::bigint AS original_created_ms,
+  created_at IS NOT NULL AND isfinite(created_at) AND created_at <= clock_timestamp() AS source_valid
+FROM auth.sessions
+WHERE user_id IN ('d9cba130-64e3-4a90-87c1-70a362e0b3d6'::uuid,
+  'df80f9df-efc7-4500-99af-b558ce200f65'::uuid)
+ORDER BY athlete_alias,session_sha256;
+ROLLBACK;
+
+~					237 tab (selected, settable, boolean) IMULAB local inventory rehearsal - Memory usage - 61.1 MB, Value: on
+The focused UI element is 245 text entry area (settable) Reviewed read-only query, Value: -- One bounded read of the two approved synthetic subjects during the probe window.
+-- No password, JWT, refresh token, email, real customer row or provider mutation.
+BEGIN READ ONLY;
+SET LOCAL statement_timeout = '5s';
+SET LOCAL search_path = pg_catalog;
+SELECT clock_timestamp() AS observed_at,
+  CASE user_id
+    WHEN 'd9cba130-64e3-4a90-87c1-70a362e0b3d6'::uuid THEN 'A'
+    WHEN 'df80f9df-efc7-4500-99af-b558ce200f65'::uuid THEN 'B'
+  END AS athlete_alias,
+  encode(sha256(convert_to(user_id::text,'UTF8')),'hex') AS subject_sha256,
+  encode(sha256(convert_to(id::text,'UTF8')),'hex') AS session_sha256,
+  floor(extract(epoch FROM created_at)*1000)::bigint AS original_created_ms,
+  created_at IS NOT NULL AND isfinite(created_at) AND created_at <= clock_timestamp() AS source_valid
+FROM auth.sessions
+WHERE user_id IN ('d9cba130-64e3-4a90-87c1-70a362e0b3d6'::uuid,
+  'df80f9df-efc7-4500-99af-b558ce200f65'::uuid)
+ORDER BY athlete_alias,session_sha256;
+ROLLBACK;
+
+
+The following is a diff from the previous accessibility tree for Window: "IMULAB local inventory rehearsal" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~						247 text LOCAL CAPTURE COMPLETE 2026-10-10T18:50:38.069Z
+The focused UI element is 246 button Capture local rehearsal

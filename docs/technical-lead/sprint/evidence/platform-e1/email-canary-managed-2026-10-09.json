@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-09",
+  "project": "rmypuzdijophgopiyixy",
+  "status": "MANAGED_AUTH_HOOK_DENIAL_OBSERVED",
+  "qaStatus": "ACCEPTED_BOUNDED_HISTORICAL_HOOK_PATH_DENIAL_ONLY",
+  "canary": {
+    "syntheticEmail": "e1-email-canary-20261009@imulab.invalid",
+    "submissions": 1,
+    "retries": 0,
+    "eventTime": "2026-10-09T14:13:45Z",
+    "localTime": "2026-10-09 15:13:45 Europe/London",
+    "method": "POST",
+    "path": "/invite",
+    "status": 403,
+    "authMessages": [
+      "Email delivery is disabled in synthetic staging.",
+      "403: Email delivery is disabled in synthetic staging."
+    ],
+    "logEntries": 2,
+    "logEntriesAreNotRequestCount": true
+  },
+  "reconciliation": {
+    "dashboardExactEmailFilter": "NO_MATCH",
+    "loadingIndicatorPresent": false,
+    "refreshEnabled": true,
+    "separateSqlSessionInventory": "NOT_RUN",
+    "estimatedProjectUserCountIsNotEvidence": true
+  },
+  "deliveryEvidence": "Exact constant-denial hook response on actual managed Auth path. No separate SMTP delivery telemetry collected. Supported hook error handling aborts delivery.",
+  "remaining": [
+    "Two dedicated synthetic login accounts and private credentials",
+    "Fresh preflight/no-email/inventory receipt bundle before invocation; never re-date this historical event",
+    "Original session-start and transaction-current authority proof",
+    "Actual login/online validation/refresh/logout evidence and independent QA review"
+  ],
+  "login": "NOT_RUN",
+  "refresh": "NOT_RUN",
+  "logout": "NOT_RUN",
+  "core05Accepted": false,
+  "evidenceSha256": {
+    "email-preflight-managed-2026-10-09.json": "6a1dd31164ab50af23eb200c765a5605b53ae57023d211454e26a77df3fdc0d1",
+    "email-canary-auth-log-2026-10-09.png": "e025544058cf967b634d7a9f6317779307880d525be26d6d4eab43ca5dff5ce8",
+    "email-canary-auth-log-2026-10-09.txt": "522d2350f9360a2583fd6ae421414f6344dcec76b0d60096f0a44193067936a6",
+    "email-canary-user-search-2026-10-09.txt": "f5446788ebe709b26bd7b36ef9f45f1b63426318a25ff411bec4e2938450c76d"
+  },
+  "qaReview": {
+    "sourceCommit": "2a3058174304b39297a952d16d2f4c86ac7da960",
+    "integrationCommit": "774668331506f9584a52eb5a04b58a147417bf3c",
+    "exactArtifactHashesMatch": 4,
+    "note": "No fresh lifecycle release or authoritative residual inventory"
+  }
+}

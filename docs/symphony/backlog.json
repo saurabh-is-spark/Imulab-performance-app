@@ -1,0 +1,1506 @@
+{
+  "repository": "IMULABUK/IMULAB-performance-app",
+  "source": "docs/technical-lead/BACKLOG.md",
+  "source_sha256": "57d22f4d5391de6b570814822ec645ad47f5aaa914412a41a565687133a02907",
+  "tickets": [
+    {
+      "id": "TL-01",
+      "title": "Confirm cloud inventory and pilot boundary",
+      "owner": "TL",
+      "domain": "TL",
+      "description": "Locate deployed services, accounts, data and existing contracts; record enabled pilot capabilities and business owners.",
+      "dependencies": [],
+      "dependencies_raw": "External: platform/account access",
+      "acceptance_criteria": "Existing cloud/API/identity inventory recorded; no unexamined replacement; mandatory and disabled capabilities explicitly listed.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [
+        "V-09"
+      ],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "TL-02",
+      "title": "Freeze shared contracts and storage decision",
+      "owner": "TL",
+      "domain": "TL",
+      "description": "Decide reuse of identity/hosting/store; publish actor, scope, DTO, transaction, version and error fixtures.",
+      "dependencies": [
+        "TL-01"
+      ],
+      "dependencies_raw": "TL-01",
+      "acceptance_criteria": "CORE/LAB/COACH agree identifiers and policy; all domains can build against fixtures; exact shared editor map accepted.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "TL-03",
+      "title": "Resolve vendor and content inputs",
+      "owner": "TL",
+      "domain": "TL",
+      "description": "Obtain lab/Garmin/payment/SiS and reviewer/expert owners, sandbox access and supported contracts.",
+      "dependencies": [],
+      "dependencies_raw": "External: accountable business owners",
+      "acceptance_criteria": "Each integration has approved inputs or explicit unavailable status; HL7 need, co-brand rights and content approval recorded.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Yes",
+      "external_gates": [
+        "V-01",
+        "V-02",
+        "V-03",
+        "V-04",
+        "V-05",
+        "V-06",
+        "V-07",
+        "V-08",
+        "V-09"
+      ],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-01",
+      "title": "Remove credential-bearing responses",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Introduce safe User DTO and eliminate public password/hash exposure.",
+      "dependencies": [],
+      "dependencies_raw": "None",
+      "acceptance_criteria": "User lookup/list/login responses never include password/hash; enumeration access is restricted; regression reproducer now fails safely.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Backlog"
+    },
+    {
+      "id": "CORE-02",
+      "title": "Separate demo and production startup",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Guard seeded accounts/results; validate environment before importing clients; reject missing production configuration.",
+      "dependencies": [],
+      "dependencies_raw": "None",
+      "acceptance_criteria": "Production cannot seed known identities, recreate demo samples or silently select mock mode; invalid config fails with safe error.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Backlog"
+    },
+    {
+      "id": "CORE-03",
+      "title": "Bound requests and redact errors/logs",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Add size/time limits, schema validation primitives, rate controls and approved origins.",
+      "dependencies": [
+        "TL-02"
+      ],
+      "dependencies_raw": "TL-02",
+      "acceptance_criteria": "Oversized/invalid requests rejected; errors and telemetry omit credentials/health payloads; expensive endpoints cannot be called without limits.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-04",
+      "title": "Implement durable transactional repositories",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Migrate lab/users/consents from prototype storage through an agreed repository; add migration/version and transaction primitives.",
+      "dependencies": [
+        "TL-02"
+      ],
+      "dependencies_raw": "TL-02",
+      "acceptance_criteria": "Restart and concurrent-write tests pass; unique constraints enforced; corruption fails loudly; migration preserves IDs/history; rollback compatibility documented.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-05",
+      "title": "Establish trusted sessions",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Use agreed identity system or secure credential/session service with expiry, revocation and verified roles.",
+      "dependencies": [
+        "TL-02",
+        "CORE-04"
+      ],
+      "dependencies_raw": "TL-02; CORE-04",
+      "acceptance_criteria": "Missing/forged/expired/revoked credentials rejected; password storage safe; role cannot be self-selected; logout invalidates session.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-06",
+      "title": "Enforce actor/resource authorization",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Apply deny-by-default policy to global/client/partner/admin/lab/wearable/AI APIs; split webhook service authentication.",
+      "dependencies": [
+        "CORE-05",
+        "TL-02"
+      ],
+      "dependencies_raw": "CORE-05; TL-02",
+      "acceptance_criteria": "Cross-athlete/role tests deny access, including alternate global routes; admin/reviewer powers explicit; every route classified public, service or protected.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-07",
+      "title": "Wire authenticated client transport",
+      "owner": "TL",
+      "domain": "TL",
+      "description": "Inject session token through provider and direct Garmin cycle path; remove live mock fallback.",
+      "dependencies": [
+        "CORE-05",
+        "CORE-02"
+      ],
+      "dependencies_raw": "CORE-05; CORE-02",
+      "acceptance_criteria": "Every protected call carries current credential; 401/403 preserved; outage never yields synthetic success; missing live base URL blocks release.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-08",
+      "title": "Persist athlete profile and policy receipt",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Add owned versioned profile APIs and actual onboarding acceptance audit.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06",
+      "acceptance_criteria": "Two devices read same saved profile; stale version rejected/handled; other athlete denied; acceptance records actor, timestamp and policy version.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-09",
+      "title": "Registration, verification and recovery",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Implement real account creation, verified activation and password recovery with configured identity/email system.",
+      "dependencies": [
+        "CORE-05",
+        "TL-03"
+      ],
+      "dependencies_raw": "CORE-05; TL-03; External: identity/email setup",
+      "acceptance_criteria": "Duplicate/expired/replayed verification handled; no role escalation or user enumeration; provider sandbox proves delivery workflow.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [
+        "V-08"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-10",
+      "title": "Secure historical result claim",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Verify claimant before attaching prior lab records; avoid name/DOB-only automatic account attachment.",
+      "dependencies": [
+        "CORE-09",
+        "LAB-04"
+      ],
+      "dependencies_raw": "CORE-09; LAB-04",
+      "acceptance_criteria": "One verified claimant receives only intended accession; ambiguous/mismatched/expired claims denied or quarantined and audited.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-11",
+      "title": "Secure operational admin APIs",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Provide scoped user/coach/expert management and audit visibility; hide unsupported broadcast/payout actions.",
+      "dependencies": [
+        "CORE-06",
+        "CORE-04"
+      ],
+      "dependencies_raw": "CORE-06; CORE-04",
+      "acceptance_criteria": "Least-privilege admin can perform assigned operations only; mutations logged; health/financial fields minimized; no mock action claims success.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "CORE-12",
+      "title": "Authorized AI context boundary",
+      "owner": "CORE",
+      "domain": "CORE",
+      "description": "Fix environment initialization and build AI inputs from authorized stored data with bounded calls and safe output handling.",
+      "dependencies": [
+        "CORE-03",
+        "CORE-06",
+        "COACH-05"
+      ],
+      "dependencies_raw": "CORE-03; CORE-06; COACH-05",
+      "acceptance_criteria": "Caller cannot inject another athlete context; revoke removes inputs; unavailable/unsafe output fails honestly; no diagnostic claims or attributed human review.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "FE-01",
+      "title": "Repair conditional tab-bar hooks",
+      "owner": "ATHLETE",
+      "domain": "ATHLETE",
+      "description": "Move early-return boundary or split component so hooks execute consistently; preserve tab animation behaviour.",
+      "dependencies": [],
+      "dependencies_raw": "None",
+      "acceptance_criteria": "Hook lint errors gone; shown/hidden-tab transitions and reduced-motion mode behave without hook-order failure.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Backlog"
+    },
+    {
+      "id": "FE-02",
+      "title": "Validate session restoration and cleanup",
+      "owner": "ATHLETE",
+      "domain": "ATHLETE",
+      "description": "Connect native lock/session UX to trusted session lifecycle; clear scoped caches on logout/account switch.",
+      "dependencies": [
+        "CORE-07"
+      ],
+      "dependencies_raw": "CORE-07",
+      "acceptance_criteria": "Expired/revoked session cannot open stale protected data; native background lock preserved; account A data absent after B signs in.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": true,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "FE-03",
+      "title": "Connect durable athlete profile",
+      "owner": "ATHLETE",
+      "domain": "ATHLETE",
+      "description": "Replace local-only profile authority with versioned API; retain bounded offline draft behaviour.",
+      "dependencies": [
+        "CORE-08",
+        "CORE-07"
+      ],
+      "dependencies_raw": "CORE-08; CORE-07",
+      "acceptance_criteria": "Profile survives reload/reinstall/device change; failed save visible; browser/native sensitive-cache policy and conflict handling tested.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "FE-04",
+      "title": "Replace signup and claim placeholders",
+      "owner": "ATHLETE",
+      "domain": "ATHLETE",
+      "description": "Wire registration/recovery/claim screens; hide unimplemented paths and demo identity selection in live builds.",
+      "dependencies": [
+        "CORE-09",
+        "CORE-10"
+      ],
+      "dependencies_raw": "CORE-09; CORE-10",
+      "acceptance_criteria": "No timer-only success; actual verified signup/claim/reset work; errors actionable; no fabricated inbox confirmation.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "FE-05",
+      "title": "Make athlete Home truthful and accessible",
+      "owner": "ATHLETE",
+      "domain": "ATHLETE",
+      "description": "Distinguish unavailable/empty/stale data; remove live demo preview content; retain design and navigation.",
+      "dependencies": [
+        "CORE-07"
+      ],
+      "dependencies_raw": "CORE-07",
+      "acceptance_criteria": "Fresh account shows no invented metrics/personas; outage state differs from no results; core screen reader/text scaling/navigation checks pass.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-01",
+      "title": "Remove false reviewer attribution and compile errors",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Remove generated doctor identity/comments from live UI/PDF; fix duplicate markerRangeOptimal and hba1c properties.",
+      "dependencies": [],
+      "dependencies_raw": "None",
+      "acceptance_criteria": "Unreviewed results say unreviewed; no invented clinician/photo/comment; affected type/lint errors gone; explicit demo content isolated.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Backlog"
+    },
+    {
+      "id": "LAB-02",
+      "title": "Preserve source ranges and analyte identity",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Separate original lab interpretation from approved performance ranges; resolve active/total B12 and unit mapping.",
+      "dependencies": [
+        "TL-03"
+      ],
+      "dependencies_raw": "TL-03 for vendor/clinical approval",
+      "acceptance_criteria": "Fixtures preserve source values/ranges/flags; distinct analytes never share a key; performance labels carry approved version/context.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-01",
+        "V-05"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-03",
+      "title": "Define lab event regression fixtures",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Capture vendor-auth, unknown accession, duplicate, partial/final, stale/corrected and nonnumeric scenarios.",
+      "dependencies": [],
+      "dependencies_raw": "External: approved vendor examples for live contract",
+      "acceptance_criteria": "Synthetic suite specifies expected persisted records and quarantine decisions; no production personal data in fixtures.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [
+        "V-01"
+      ],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-04",
+      "title": "Verify ingress and trusted patient association",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Authenticate webhook/reconcile actions; match only trusted accession/order identity; quarantine ambiguous input.",
+      "dependencies": [
+        "CORE-03",
+        "CORE-04",
+        "CORE-06",
+        "LAB-03",
+        "TL-03"
+      ],
+      "dependencies_raw": "CORE-03; CORE-04; CORE-06; LAB-03; TL-03",
+      "acceptance_criteria": "Missing/invalid vendor auth denied; unmatched input cannot attach by permissive names; quarantine is auditable and operator-resolvable.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [
+        "V-01"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-05",
+      "title": "Persist revision-aware idempotent results",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Implement transactional event dedupe and explicit partial/final/correction ordering while preserving result identity/history.",
+      "dependencies": [
+        "CORE-04",
+        "LAB-02",
+        "LAB-03"
+      ],
+      "dependencies_raw": "CORE-04; LAB-02; LAB-03",
+      "acceptance_criteria": "Replay has no duplicate clinical rows; partial payload cannot erase unrelated results; stale revision rejected; correction history retained.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-06",
+      "title": "Make lab order submission truthful and retry-safe",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Reserve order/idempotency before vendor call; persist pending/accepted/failed states and reconciliation.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06",
+        "TL-03"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06; TL-03",
+      "acceptance_criteria": "Double tap/retry submits once; vendor rejection never appears ordered; crash between send/receipt recoverable; user sees current state.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-01"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-07",
+      "title": "Add authored reviewer publication records",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Persist reviewer draft/publish/amend lifecycle linked to exact result revision and authorized reviewer capability.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06",
+        "LAB-05"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06; LAB-05",
+      "acceptance_criteria": "Only permitted reviewer publishes; draft private; author/time/version recorded; amended result invalidates or flags stale review.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-08",
+      "title": "Render real review in UI and PDF",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Consume published review, display awaiting-review state and provenance; add minimal reviewer/admin workflow.",
+      "dependencies": [
+        "LAB-07",
+        "LAB-01",
+        "CORE-07"
+      ],
+      "dependencies_raw": "LAB-07; LAB-01; CORE-07",
+      "acceptance_criteria": "Screen/PDF agree on author/text/version; no unpublished commentary leak; reviewer can publish through authorized UI.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-09",
+      "title": "Make biomarker history unit-safe",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Extend trend/range formatting with analyte and unit compatibility and source provenance.",
+      "dependencies": [
+        "LAB-02"
+      ],
+      "dependencies_raw": "LAB-02",
+      "acceptance_criteria": "Nonnumeric results excluded; incompatible units separated; approved conversions tested; repeated/corrected samples chart consistently.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-10",
+      "title": "Persist retest state and reminders",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Link retest recommendation to prior result/plan and order; show scheduled/due/ordered/completed states.",
+      "dependencies": [
+        "LAB-05",
+        "COACH-05",
+        "LAB-06"
+      ],
+      "dependencies_raw": "LAB-05; COACH-05; LAB-06 if ordering enabled",
+      "acceptance_criteria": "Retest survives restart; completed test updates status; retries do not duplicate order/reminder intent; no automatic messages without configured authorization.",
+      "priority": "P1",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "LAB-11",
+      "title": "Add HL7 adapter if required by the lab",
+      "owner": "LAB",
+      "domain": "LAB",
+      "description": "Implement agreed message transport/parser/ACK and map into canonical ingestion without leaking vendor fields.",
+      "dependencies": [
+        "TL-03",
+        "LAB-04",
+        "LAB-05"
+      ],
+      "dependencies_raw": "TL-03; LAB-04; LAB-05; External: HL7 specification",
+      "acceptance_criteria": "Contract fixtures cover accepted/rejected/replayed messages and ACK semantics; no second divergent result model. Mark N/A only with documented vendor agreement.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [
+        "V-01"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-01",
+      "title": "Fix roster privacy and misleading fallbacks",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Remove raw-email avatar URLs and fake live tasks/clients; resolve missing TrendPoint type.",
+      "dependencies": [],
+      "dependencies_raw": "None",
+      "acceptance_criteria": "No personal data in avatar requests; genuinely empty roster/task views; coach typecheck error fixed.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Backlog"
+    },
+    {
+      "id": "COACH-02",
+      "title": "Specify relationship and data grants",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Define request/approved/rejected/revoked state and independent blood/wearable/plan/mental permissions; preserve marker scopes.",
+      "dependencies": [
+        "TL-02"
+      ],
+      "dependencies_raw": "TL-02 for final integration",
+      "acceptance_criteria": "Fixtures cover actor, scope, expiry and revoke; neither roster membership nor booking implies data permission.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-03",
+      "title": "Persist invitation, approval and revoke",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Implement coach relationship/profile directory and athlete-controlled grant mutations behind trusted policy.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06",
+        "COACH-02"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06; COACH-02",
+      "acceptance_criteria": "Athlete can approve/reject/revoke; coach cannot self-authorize; repeat actions safe; correct real profile shown; admin assignment does not silently grant health access.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-04",
+      "title": "Enforce scope on every coach read",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Wire server-filtered roster/results/plan/wearable views; fix system scope contract; invalidate cached data on revoke.",
+      "dependencies": [
+        "COACH-03",
+        "CORE-07",
+        "LAB-02"
+      ],
+      "dependencies_raw": "COACH-03; CORE-07; LAB-02",
+      "acceptance_criteria": "Two-coach/two-athlete test passes; marker/system filtering correct; unauthorized export/direct URL fails; open screen loses revoked details.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-05",
+      "title": "Persist versioned care-plan lifecycle",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Implement draft/edit/send/accept/reject/counter with immutable accepted versions and explicit clinician/coach authority.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06",
+        "LAB-02"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06; LAB-02",
+      "acceptance_criteria": "Existing UX round-trip works in HTTP mode after restart; stale edit conflict handled; unauthorized author cannot edit/send; accepted history unchanged.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-06",
+      "title": "Connect plan UI and operational admin",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Wire existing plans/stack/settings and admin assignment surfaces to real APIs; embed commerce modules only when ready.",
+      "dependencies": [
+        "COACH-03",
+        "COACH-05",
+        "CORE-11",
+        "CORE-07"
+      ],
+      "dependencies_raw": "COACH-03; COACH-05; CORE-11; CORE-07",
+      "acceptance_criteria": "Plan state agrees across coach/athlete; real user/relationship operations audited; unsupported purchases/broadcasts/payouts hidden.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-07",
+      "title": "Add longitudinal plan evidence and reassessment",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Record blood/profile/wearable/mental/coach input versions and trigger reviewable reassessment after relevant changes.",
+      "dependencies": [
+        "COACH-05",
+        "LAB-05",
+        "CORE-08",
+        "WEAR-05",
+        "EXP-02"
+      ],
+      "dependencies_raw": "COACH-05; LAB-05; CORE-08; WEAR-05 and EXP-02 only when enabled",
+      "acceptance_criteria": "Plan explains source dates/versions; missing streams explicitly unavailable; retest yields new proposal without rewriting prior accepted stack/order.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COACH-08",
+      "title": "Persist plan update requests and adherence",
+      "owner": "COACH",
+      "domain": "COACH",
+      "description": "Wire inert update CTA and local-only adherence state to owned versioned records.",
+      "dependencies": [
+        "COACH-05",
+        "CORE-07"
+      ],
+      "dependencies_raw": "COACH-05; CORE-07",
+      "acceptance_criteria": "Duplicate taps safe; request/status and adherence survive reload; authorized coach sees allowed progress only.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-01",
+      "title": "Align readiness and block unsafe callbacks",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Advertise only verified capabilities; disable fake connection success and unrestricted callback fetching until secured.",
+      "dependencies": [],
+      "dependencies_raw": "None",
+      "acceptance_criteria": "No synthetic metrics labelled observed; arbitrary code cannot claim live connection; untrusted/private callback destinations rejected; absent readiness is explicit.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Backlog"
+    },
+    {
+      "id": "WEAR-02",
+      "title": "Implement real Garmin OAuth/token lifecycle",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Use approved Garmin protocol; bind subject/redirect/state, expire/replay-protect sessions, exchange/refresh and secure tokens.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06",
+        "TL-03"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06; TL-03; External: Garmin approval/credentials",
+      "acceptance_criteria": "Approved test account connects; arbitrary code/redirect, expired/replayed state rejected; refresh failure visible; secrets never reach client/logs.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-02"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-03",
+      "title": "Authenticate and validate Garmin events",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Apply vendor-supported authenticity check and bounded callback policy/timeouts; reject invalid schemas.",
+      "dependencies": [
+        "CORE-03",
+        "TL-03",
+        "WEAR-02"
+      ],
+      "dependencies_raw": "CORE-03; TL-03; WEAR-02",
+      "acceptance_criteria": "Forged/replayed events fail; callback destination restrictions tested; malformed/oversized payloads cannot enter queue.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-02"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-04",
+      "title": "Persist ingest retry and deduplication",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Replace volatile queue with durable event/job state and unknown-user recovery/dead-letter path.",
+      "dependencies": [
+        "CORE-04",
+        "WEAR-03"
+      ],
+      "dependencies_raw": "CORE-04; WEAR-03",
+      "acceptance_criteria": "Restart loses no accepted jobs; duplicate event processed once; transient errors retry; unmatched user events remain recoverable.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-05",
+      "title": "Normalize wearable metrics and history",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Persist sleep, recovery and activity/training metrics with provider/method/unit/time provenance and bounded history API.",
+      "dependencies": [
+        "WEAR-04",
+        "TL-02"
+      ],
+      "dependencies_raw": "WEAR-04; TL-02",
+      "acceptance_criteria": "Real approved sample data appears accurately; absent/stale differs from zero; only actual processed metrics mark sync healthy; history respects grants.",
+      "priority": "P1",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-02"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-06",
+      "title": "Implement disconnect and revocation cleanup",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Revoke connection/token/mapping and deny future ingest/read; define retained-history and cycle-cache policy.",
+      "dependencies": [
+        "WEAR-02",
+        "CORE-06",
+        "CORE-07"
+      ],
+      "dependencies_raw": "WEAR-02; CORE-06; CORE-07",
+      "acceptance_criteria": "Disconnect works in HTTP mode; revoked tokens not used; stale mappings removed; cached cycle data handled per explicit consent policy.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-07",
+      "title": "Verify native HealthKit/Health Connect paths",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Exercise platform permissions, record limits, account switch, offline history and distinct HRV methodologies.",
+      "dependencies": [],
+      "dependencies_raw": "External: physical iOS/Android devices",
+      "acceptance_criteria": "Grant/partial/deny/revoke tested; SDNN/RMSSD distinguished; no false connected state or cross-account/cache leak; unavailable library handled.",
+      "priority": "P1",
+      "scope": "Conditional",
+      "start": "Yes",
+      "external_gates": [
+        "V-09"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "WEAR-08",
+      "title": "Formalize additional provider adapters",
+      "owner": "WEAR",
+      "domain": "WEAR",
+      "description": "Document/register Oura/WHOOP/Apple provider capabilities and extension contract without claiming integrations are live.",
+      "dependencies": [
+        "WEAR-05",
+        "TL-02"
+      ],
+      "dependencies_raw": "WEAR-05; TL-02",
+      "acceptance_criteria": "New adapter fixture plugs into shared model; unsupported capabilities hidden; provider-specific identity/method preserved.",
+      "priority": "P2",
+      "scope": "Full",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-01",
+      "title": "Remove unsafe recommendation mappings",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Audit product IDs/rationale/dose; submit shared mock rule suppression and approved mapping fixtures with clinical owner.",
+      "dependencies": [],
+      "dependencies_raw": "External: approved product/clinical mapping for re-enable",
+      "acceptance_criteria": "Magnesium cannot receive EPA/DHA text/dose; unapproved mappings disabled; no generic abnormal marker auto-prescription promoted as approved.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [
+        "V-05"
+      ],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-02",
+      "title": "Add authoritative SiS catalogue",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Persist approved supplier SKU, variant, price, availability, eligibility, rationale and authorized co-brand metadata; preserve legacy IDs.",
+      "dependencies": [
+        "CORE-04",
+        "TL-03"
+      ],
+      "dependencies_raw": "CORE-04; TL-03; External: SiS feed/terms",
+      "acceptance_criteria": "Published SiS products match approved records; no invented Nike products; stale price visible; historical ESN records unchanged.",
+      "priority": "P1",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-04"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-03",
+      "title": "Separate checkout intent from confirmed order",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Build server quote/full-cart checkout and HTTPS provider allowlist; replace fake purchase success.",
+      "dependencies": [
+        "CORE-04",
+        "CORE-06",
+        "COM-02",
+        "TL-03"
+      ],
+      "dependencies_raw": "CORE-04; CORE-06; COM-02; TL-03",
+      "acceptance_criteria": "Exact SKU/quantity/amount transferred; abandonment/open failure creates no paid order/commission; retries return same intent safely.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-03",
+        "V-04"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-04",
+      "title": "Process verified billing lifecycle events",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Persist authenticated idempotent provider events for paid/failed/refunded and recurring renewal/cancel/past-due transitions.",
+      "dependencies": [
+        "COM-03"
+      ],
+      "dependencies_raw": "COM-03; External: processor sandbox",
+      "acceptance_criteria": "Duplicate/out-of-order events converge correctly; paid state only follows verified evidence; cancellation effective date and failure state stored.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [
+        "V-03"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-05",
+      "title": "Add athlete subscription status and management",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Define tiers/benefits and render purchase/manage/cancel/status components; correct partner-tier prototype.",
+      "dependencies": [
+        "COM-04",
+        "TL-03"
+      ],
+      "dependencies_raw": "COM-04; TL-03",
+      "acceptance_criteria": "Athlete sees actual active/past-due/cancelled/renewal status; server blocks unpaid benefits; status reconciles after checkout return.",
+      "priority": "P1",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [
+        "V-03"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-06",
+      "title": "Implement entitlement ledger and reservations",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Enforce product/test/session benefits with atomic reserve/consume/release and expiry.",
+      "dependencies": [
+        "COM-04",
+        "CORE-06",
+        "TL-02"
+      ],
+      "dependencies_raw": "COM-04; CORE-06; TL-02",
+      "acceptance_criteria": "Concurrent redemption cannot overspend; failed/cancelled action releases reservation appropriately; tier/renewal benefits correct and audited.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-07",
+      "title": "Connect commerce UI and order history",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Supply widgets for COACH-owned plans/stack/settings and admin visibility; show pending/paid/failed/refunded states.",
+      "dependencies": [
+        "COM-03",
+        "COM-04",
+        "COACH-06"
+      ],
+      "dependencies_raw": "COM-03; COM-04; COACH-06",
+      "acceptance_criteria": "No \u201cconfirmed\u201d label before payment; client/admin/authorized coach see correct redacted order state; full cart and quote displayed.",
+      "priority": "P1",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-08",
+      "title": "Track SiS fulfilment and reorder",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Link paid order to accepted stack version and supplier dispatch/delivery/failure/reorder records.",
+      "dependencies": [
+        "COM-04",
+        "COACH-05"
+      ],
+      "dependencies_raw": "COM-04; COACH-05; External: fulfilment integration",
+      "acceptance_criteria": "Fulfilment event replay safe; operator sees pending/failure; reorder references original items and fresh quote; paid history immutable.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [
+        "V-04"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-09",
+      "title": "Reassess product stack after retest",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Consume plan reassessment and offer approved new stack with tier inclusion and rationale; do not auto-purchase.",
+      "dependencies": [
+        "COACH-07",
+        "COM-02",
+        "COM-08"
+      ],
+      "dependencies_raw": "COACH-07; COM-02; COM-08",
+      "acceptance_criteria": "Updated test/profile yields reviewable proposal; athlete acceptance required; future fulfilment uses new accepted version, old orders unchanged.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "COM-10",
+      "title": "Enforce repeat-test entitlement and commission truth",
+      "owner": "COMMERCE",
+      "domain": "COMMERCE",
+      "description": "Wire test reservation into lab ordering and verified purchase into commission/payout visibility.",
+      "dependencies": [
+        "COM-06",
+        "LAB-06",
+        "CORE-11"
+      ],
+      "dependencies_raw": "COM-06; LAB-06; CORE-11",
+      "acceptance_criteria": "Repeat test cannot bypass tier balance; failed order releases benefit; commission only from eligible settled event; privileged payout updates audited.",
+      "priority": "P0",
+      "scope": "Conditional",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-01",
+      "title": "Specify generic mental and expert domains",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Define all requested MentalFitness and expert/availability/session/booking/waitlist entities and versioned content/permission fixtures.",
+      "dependencies": [
+        "TL-02",
+        "TL-03"
+      ],
+      "dependencies_raw": "TL-02 for final interfaces; TL-03 for approved content",
+      "acceptance_criteria": "Maya represented by generic expert ID; timezone/approval/capacity/cancellation and private-data boundaries agreed; all requested entities covered.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-06",
+        "V-07"
+      ],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-02",
+      "title": "Persist mental goals and programme assignment",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Implement owned profile/goals, approved programme catalogue and context-aware assignment rules with future competition/training hooks.",
+      "dependencies": [
+        "EXP-01",
+        "CORE-04",
+        "CORE-06"
+      ],
+      "dependencies_raw": "EXP-01; CORE-04; CORE-06; External: approved content",
+      "acceptance_criteria": "Athlete chooses goals and gets eligible versioned programme; no unapproved content or diagnostic claim; another athlete cannot read profile.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [
+        "V-06"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-03",
+      "title": "Add mental session completion and check-ins",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Persist MentalFitnessSession, Completion and CheckIn; render exercises, adherence and progress.",
+      "dependencies": [
+        "EXP-02",
+        "CORE-07"
+      ],
+      "dependencies_raw": "EXP-02; CORE-07",
+      "acceptance_criteria": "Repeated completion idempotent; progress survives reinstall; check-ins private by default; authorized summaries respect explicit mental-data grant.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-04",
+      "title": "Add expert profile, availability and session types",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Implement expert-owned availability with timezone, online/in-person mode, durations, pricing and approval mode.",
+      "dependencies": [
+        "EXP-01",
+        "CORE-04",
+        "CORE-06"
+      ],
+      "dependencies_raw": "EXP-01; CORE-04; CORE-06",
+      "acceptance_criteria": "Only expert/authorized admin edits availability; DST/overlap handled; public profile excludes athlete data; approved expert and real availability shown.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [
+        "V-07"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-05",
+      "title": "Implement 1:1 request and instant booking",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Persist atomic slot holds/booking and approval transitions with session history; authorize expert data separately.",
+      "dependencies": [
+        "EXP-04",
+        "COM-06",
+        "COACH-03"
+      ],
+      "dependencies_raw": "EXP-04; COM-06 for included/paid benefits; COACH-03",
+      "acceptance_criteria": "Same-slot race cannot double-book; request/approve/reject and instant modes work; no data access automatically granted by booking.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-06",
+      "title": "Implement group capacity and waitlist",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Persist group sessions, capacity and ordered duplicate-safe waitlist/promotion.",
+      "dependencies": [
+        "EXP-05"
+      ],
+      "dependencies_raw": "EXP-05",
+      "acceptance_criteria": "Concurrent last-seat requests respect capacity; cancellation promotes at most once; duplicate join has one record; history retained.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-07",
+      "title": "Implement cancellation, reschedule and paid sessions",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Coordinate booking changes with payment/entitlement reserve/refund/release policies and retain immutable history.",
+      "dependencies": [
+        "EXP-05",
+        "COM-04",
+        "COM-06"
+      ],
+      "dependencies_raw": "EXP-05; COM-04; COM-06",
+      "acceptance_criteria": "Failed payment does not confirm slot; reschedule has no leaked hold; cancel follows published rules; refunds/releases are idempotent.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "EXP-08",
+      "title": "Add expert and admin session operations",
+      "owner": "EXPERIENCE",
+      "domain": "EXPERIENCE",
+      "description": "Build expert availability/booking UI and authorized admin content/expert/session visibility using generic modules.",
+      "dependencies": [
+        "EXP-03",
+        "EXP-04",
+        "EXP-05",
+        "CORE-11"
+      ],
+      "dependencies_raw": "EXP-03; EXP-04; EXP-05; CORE-11",
+      "acceptance_criteria": "Expert controls own schedule; athlete sees programme and session history; admin can operate approved workflows with audited limited data access.",
+      "priority": "P1",
+      "scope": "Full",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-01",
+      "title": "Automate baseline and API contract inventory",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Establish CI type/lint/backend syntax/lab checks and route/DTO fixture comparison; retain audit reproducer.",
+      "dependencies": [
+        "FE-01",
+        "LAB-01",
+        "COACH-01"
+      ],
+      "dependencies_raw": "None for harness; FE-01/LAB-01/COACH-01 for green baseline",
+      "acceptance_criteria": "CI reproducible from lockfiles; known errors resolved; missing methods identified; stubs cannot count as functional API coverage.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Yes",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-02",
+      "title": "Add independent access-control regression matrix",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Test all protected routes with anonymous/forged/expired/cross-user/cross-role/revoked access and response redaction.",
+      "dependencies": [
+        "CORE-06",
+        "COACH-04"
+      ],
+      "dependencies_raw": "CORE-06; COACH-04 for passing integration",
+      "acceptance_criteria": "Credential leak and alternative-route bypass regressions fail before fix/pass after; export/AI/cycle/admin covered.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": true,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-03",
+      "title": "Prove persistence and vendor failure recovery",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Exercise restart/concurrency/migration/corruption/restore and lab replay/failure; extend to enabled payment/wearable domains.",
+      "dependencies": [
+        "CORE-04",
+        "LAB-04",
+        "LAB-05"
+      ],
+      "dependencies_raw": "CORE-04; LAB-04; LAB-05",
+      "acceptance_criteria": "Clean staging restore yields expected records; no silent reset/lost accepted event; failures observable and retry-safe.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-04",
+      "title": "Define and rehearse deployment/rollback",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Build existing-platform deployment configuration with secrets, TLS/readiness, monitoring and rollback runbook.",
+      "dependencies": [
+        "TL-01",
+        "CORE-02",
+        "CORE-04"
+      ],
+      "dependencies_raw": "TL-01; CORE-02; CORE-04; External: staging access",
+      "acceptance_criteria": "Deploy exact commit to staging; secret/data redaction verified; restore/rollback actually rehearsed; environment and owner recorded.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Fixtures",
+      "external_gates": [
+        "V-09"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-05",
+      "title": "Verify signed mobile pilot end to end",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Run strict HTTP flow on iOS/Android: empty account, login/profile/results/review/consent/plan, offline/logout and enabled integrations.",
+      "dependencies": [
+        "FE-02",
+        "FE-03",
+        "FE-05",
+        "LAB-08",
+        "LAB-09",
+        "COACH-06",
+        "QA-04"
+      ],
+      "dependencies_raw": "FE-02; FE-03; FE-05; LAB-08; LAB-09; COACH-06; QA-04; External: signing/devices",
+      "acceptance_criteria": "Build IDs/devices/results recorded; no mock fallback; two-user isolation and revoke on open screen pass; no blocking crash.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [
+        "V-09"
+      ],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-06",
+      "title": "Audit data lifecycle and release candidate",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Verify logs/avatars/local caches/exports, operational retention/deletion requests and explicit disabled capabilities; assemble go/no-go evidence.",
+      "dependencies": [
+        "QA-02",
+        "QA-03",
+        "QA-05",
+        "CORE-11"
+      ],
+      "dependencies_raw": "QA-02; QA-03; QA-05; CORE-11",
+      "acceptance_criteria": "No open applicable P0; restore and support owner named; privacy/data operations recorded; exact commit and residual risks approved for limited cohort.",
+      "priority": "P0",
+      "scope": "Pilot",
+      "start": "Wait",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    },
+    {
+      "id": "QA-07",
+      "title": "Verify commercial and expert race conditions",
+      "owner": "QA",
+      "domain": "QA",
+      "description": "Independently test billing replay/benefit races, booking capacity/waitlist/payment cancellation and authorization.",
+      "dependencies": [
+        "COM-06",
+        "COM-08",
+        "EXP-06",
+        "EXP-07"
+      ],
+      "dependencies_raw": "COM-06; COM-08; EXP-06; EXP-07",
+      "acceptance_criteria": "No unpaid entitlement, oversold slot, duplicate fulfilment or unauthorized expert data; deterministic parallel-request suite passes.",
+      "priority": "P0",
+      "scope": "Full",
+      "start": "Fixtures",
+      "external_gates": [],
+      "existing_sprint_reserved": false,
+      "user_hold": false,
+      "initial_status": "Blocked"
+    }
+  ]
+}

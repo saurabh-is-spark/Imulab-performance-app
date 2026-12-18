@@ -1,0 +1,34 @@
+{
+  "date": "2026-09-21",
+  "freezeCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+  "platformBindingReviewedCommit": "ff86b14994e4ad22994e7be34e6be4fac33022e3",
+  "contractVersion": "1.0.0",
+  "contractState": "FROZEN",
+  "fixtureSpecifications": 117,
+  "expectationsChanged": false,
+  "normalizer": "PASS",
+  "applicationPolicyExecution": "NOT_RUN",
+  "qaContracts": {
+    "pass": 25,
+    "fail": 0
+  },
+  "symphony": {
+    "candidate": "650ec023f258794cdafd1499bcefeddfdd172cbd",
+    "merge": "66dfebf00cc0a38380d90f772914f91b4a9e9235",
+    "tests": 57,
+    "pass": 57,
+    "liveDispatch": false
+  },
+  "security": {
+    "pass": 13,
+    "fail": 45,
+    "blockedMatrixCases": 300,
+    "waivers": [],
+    "rerunForDocumentationOnlyChanges": false
+  },
+  "originalOwnershipAssignments": 186,
+  "baselineHashesPreserved": 7,
+  "applicationTreesUnchangedFrom": "fc02b4712233975c42f59050d603999c1e1f304f",
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "provisioningOrDeployment": false
+}

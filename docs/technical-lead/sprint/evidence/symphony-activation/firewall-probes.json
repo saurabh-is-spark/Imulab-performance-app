@@ -1,0 +1,37 @@
+{
+  "kind": "actual VM firewall positive controls and dedicated-account egress denials",
+  "timestamp": 1790273664,
+  "passed": true,
+  "checks": [
+    {
+      "name": "AF_INET_root",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "name": "AF_INET_symphony-model",
+      "exit": 1,
+      "passed": true
+    },
+    {
+      "name": "AF_INET_symphony-worker",
+      "exit": 1,
+      "passed": true
+    },
+    {
+      "name": "AF_INET6_root",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "name": "AF_INET6_symphony-model",
+      "exit": 1,
+      "passed": true
+    },
+    {
+      "name": "AF_INET6_symphony-worker",
+      "exit": 1,
+      "passed": true
+    }
+  ]
+}

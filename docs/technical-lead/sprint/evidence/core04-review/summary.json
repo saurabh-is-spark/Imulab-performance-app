@@ -1,0 +1,81 @@
+{
+  "date": "2026-09-21",
+  "candidate": "02c18568ec5b125913de437fb8dfa3582f55c3a7",
+  "disposition": "NEEDS_FIX",
+  "integrated": false,
+  "owner": "CORE",
+  "ownership": {
+    "passed": true,
+    "files": 13,
+    "mandatoryMigrationReview": [
+      "0001_repository.sql",
+      "0002_legacy_records.sql"
+    ]
+  },
+  "independentPostgresSuite": {
+    "postgres": "18.4",
+    "pg": "8.23.0",
+    "tests": 22,
+    "pass": 22,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "scope": "Disposable real PostgreSQL; synthetic authority callbacks; private Unix sockets; cluster removed"
+  },
+  "findings": [
+    {
+      "id": "CORE04-R1",
+      "priority": "P2",
+      "status": "OPEN",
+      "summary": "SQL accepts JSON-null/string revisions and numeric record IDs",
+      "proof": "Direct SQL insert accepted all three malformed records",
+      "resolution": "Match SQL JSON type/value constraints to the record contract; add negative direct-SQL tests"
+    },
+    {
+      "id": "CORE04-R2",
+      "priority": "P1",
+      "status": "OPEN",
+      "summary": "Inbox key loses frozen lab integration/lab/operation identity",
+      "proof": "Different integrationId with equal provider/event IDs returned duplicate true",
+      "resolution": "Explicit canonical event identity fields and independent-scope collision/replay tests"
+    },
+    {
+      "id": "CORE04-R3",
+      "priority": "P1",
+      "status": "OPEN",
+      "summary": "Single-allocation reservation schema cannot store a multi-leg group",
+      "proof": "Second allocation leg for one target fails UNIQUE_CONFLICT",
+      "resolution": "Frozen group header/legs and atomic capacity/total/identity storage primitives only; no commercial workflow"
+    }
+  ],
+  "tooling": "All three native executable SHA256 hashes and both package version/resolved/SRI entries match the committed CORE handoff",
+  "sourceWorktreeUnmodifiedByTl": true,
+  "sharedPackagePatch": "REVIEW_DEFERRED; not applied; regenerate lock only after corrected candidate accepted",
+  "migrationState": "REGISTERED_ONLY; disposable candidate execution is not migration acceptance",
+  "correctionDispatch": "DELIVERED to registered CORE task; scoped corrective commit requested",
+  "gates": {
+    "CORE-04": "NEEDS_FIX",
+    "CORE-05": "HELD",
+    "CORE-06": "HELD",
+    "CORE-07": "HELD",
+    "FE-02": "HELD",
+    "security": "A45 OPEN /300 BLOCKED",
+    "mainUntouched": true,
+    "productionEnabled": false
+  },
+  "reproduction": "Pin a clean CORE worktree to candidate 02c1856 before rerunning archived probes; their absolute imports identify the reviewed owner worktree. Use only documented temporary tools and disposable local SQL.",
+  "files": [
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-review/candidate-suite.log",
+      "sha256": "8f6b8cc0ee826ffd914c18f819da4e3c6006c6a06086ed5825a0ed500118c409"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-review/probes.json",
+      "sha256": "a7a003306e427ea3c48007f7b417709890d52672f69e842f511d73d616d2f1dc"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-review/probes.mjs",
+      "sha256": "7238cf4ae87f308dfc33d3bb62b923cb32ae283283c63332fa53370701780f27"
+    }
+  ]
+}

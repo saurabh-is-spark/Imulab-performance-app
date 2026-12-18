@@ -1,0 +1,198 @@
+diff --git a/imulab-client/services/providers/mockBackend.ts b/imulab-client/services/providers/mockBackend.ts
+--- a/imulab-client/services/providers/mockBackend.ts
++++ b/imulab-client/services/providers/mockBackend.ts
+@@ -320,15 +320,6 @@
+   });
+ }
+
+-function dedupeByProductId(items: StackItem[]): StackItem[] {
+-  const seen = new Set<string>();
+-  return items.filter((item) => {
+-    if (seen.has(item.productId)) return false;
+-    seen.add(item.productId);
+-    return true;
+-  });
+-}
+-
+ function toOptionalTrimmed(value?: string): string | undefined {
+   if (typeof value !== "string") return undefined;
+   const trimmed = value.trim();
+@@ -790,124 +781,61 @@
+ function buildAiPlanFromHistory(panel: Panel, history: Panel[], goalFocus?: string): {
+   stackItems: StackItem[];
+   testRecommendations: TestRecommendation[];
+   notes: string;
+ } {
+-  const stackItems: StackItem[] = [];
+-  const tests: TestRecommendation[] = [];
+-  const needsReview = panel.markers.filter((marker) => marker.status !== "optimal");
+-  const needsReviewList = needsReview.map((marker) => marker.name).join(", ");
+-  const supplementReasons = new Map<string, string[]>();
+-  const worseningMarkers: string[] = [];
+-  const focus = toOptionalTrimmed(goalFocus);
+-
+-  function pushSupplement(productId: string, reason: string) {
+-    const existing = supplementReasons.get(productId) ?? [];
+-    supplementReasons.set(productId, [...existing, reason]);
+-  }
+-
+-  for (const marker of needsReview) {
+-    const markerName = marker.name.toLowerCase();
+-    const delta = markerDeltaFromPreviousTests(history, marker.name);
+-    const worsening = isWorseningTrend(marker.status, delta);
+-    const trendText = delta === null ? "no prior value" : `${delta > 0 ? "+" : ""}${delta} vs prior`;
+-
+-    if (worsening) worseningMarkers.push(marker.name);
+-
+-    if (/vitamin|ferritin|folate|b12|iron|thyroid|t3|t4|tsh/i.test(markerName)) {
+-      pushSupplement(
+-        "esn-p2",
+-        `Evidence-led micronutrient support for ${marker.name} (${trendText}). Suggested dose: 2 g EPA/DHA daily with a meal.`
+-      );
+-    }
+-    if (/cholesterol|ldl|hdl|triglycerides|hscrp|crp|egfr|creatinine|urea/i.test(markerName)) {
+-      pushSupplement(
+-        "esn-p3",
+-        `Hydration and recovery support for ${marker.name} (${trendText}). Suggested use: 1 serving in 500-700 ml fluid around training.`
+-      );
+-    }
+-    if (/ck|haemoglobin|rbc|testosterone|dhea|ast|alt|alp|protein|globulin/i.test(markerName)) {
+-      pushSupplement(
+-        "esn-p4",
+-        `Performance-oriented support for ${marker.name} (${trendText}). Suggested dose: 3-5 g daily, including rest days.`
+-      );
+-    }
+-
+-    if (!supplementReasons.size) {
+-      pushSupplement(
+-        "esn-p2",
+-        `General wellbeing support for ${marker.name} (${trendText}). Suggested dose: 2 g EPA/DHA daily with food.`
+-      );
+-    }
+-  }
+-
+-  for (const [productId, reasons] of supplementReasons.entries()) {
+-    const frequencyByProduct: Record<string, string> = {
+-      "esn-p2": "2 g daily with food",
+-      "esn-p3": "1 serving around training",
+-      "esn-p4": "3-5 g daily",
+-    };
+-    stackItems.push({
+-      id: makeId("stack"),
+-      productId,
+-      quantity: 1,
+-      frequency: frequencyByProduct[productId] ?? "Daily",
+-      reason: reasons[0] ?? "Wellbeing support suggestion based on available data.",
+-      timing: worseningMarkers.length ? "immediate" : "30d",
+-    });
+-  }
+-
+-  stackItems.push({
+-    id: makeId("stack"),
+-    productId: "esn-p1",
+-    quantity: 1,
+-    frequency: "20-30 g post-training or with breakfast",
+-    reason:
+-      needsReview.length > 0
+-        ? "Protein support while reviewing marker progress."
+-        : "Maintain protein intake for ongoing adaptation and recovery.",
+-    timing: "immediate",
+-  });
+-
+-  if (focus && /energy|recovery|performance|muscle|wellness/i.test(focus.toLowerCase())) {
+-    tests.push({
+-      id: makeId("test"),
+-      name: `${panel.name} Goal Progress Review`,
+-      reason: `Assess progress for goal focus: ${focus}.`,
+-      timing: "60d",
+-    });
+-  }
+-
+-  if (worseningMarkers.length > 0) {
+-    tests.push({
+-      id: makeId("test"),
+-      name: `${panel.name} Early Check-In`,
+-      reason: `Early retest recommended due to worsening markers: ${worseningMarkers.join(", ")}.`,
+-      timing: "30d",
+-    });
+-  }
+-
+-  if (needsReview.length > 0) {
+-    tests.push({
+-      id: makeId("test"),
+-      name: `${panel.name} Focused Follow-Up`,
+-      reason: `Re-test markers needing review: ${needsReviewList}.`,
+-      timing: "60d",
+-    });
+-  }
+-
+-  tests.push({
+-    id: makeId("test"),
+-    name: `${panel.name} Full Retest`,
+-    reason: "Validate blood-marker response to the full intervention plan.",
+-    timing: "90d",
+-  });
+-
+-  return {
+-    stackItems: dedupeByProductId(stackItems),
+-    testRecommendations: dedupeByName(tests),
+-    notes:
+-      needsReview.length > 0
+-        ? `${IMULAB_PULSE_NAME} reviewed ${history.length} blood tests${focus ? ` with focus on ${focus}` : ""}. Focus markers: ${needsReviewList}. ${IMULAB_PULSE_DISCLAIMER}`
+-        : `${IMULAB_PULSE_NAME} reviewed ${history.length} blood tests${focus ? ` with focus on ${focus}` : ""}. Current profile mostly optimal. ${IMULAB_PULSE_DISCLAIMER}`,
++  const tests: TestRecommendation[] = [];
++  const needsReview = panel.markers.filter((marker) => marker.status !== "optimal");
++  const needsReviewList = needsReview.map((marker) => marker.name).join(", ");
++  const worseningMarkers: string[] = [];
++  const focus = toOptionalTrimmed(goalFocus);
++
++  for (const marker of needsReview) {
++    const delta = markerDeltaFromPreviousTests(history, marker.name);
++    if (isWorseningTrend(marker.status, delta)) worseningMarkers.push(marker.name);
++  }
++
++  if (focus && /energy|recovery|performance|muscle|wellness/i.test(focus.toLowerCase())) {
++    tests.push({
++      id: makeId("test"),
++      name: `${panel.name} Goal Progress Review`,
++      reason: `Assess progress for goal focus: ${focus}.`,
++      timing: "60d",
++    });
++  }
++
++  if (worseningMarkers.length > 0) {
++    tests.push({
++      id: makeId("test"),
++      name: `${panel.name} Early Check-In`,
++      reason: `Early retest recommended due to worsening markers: ${worseningMarkers.join(", ")}.`,
++      timing: "30d",
++    });
++  }
++
++  if (needsReview.length > 0) {
++    tests.push({
++      id: makeId("test"),
++      name: `${panel.name} Focused Follow-Up`,
++      reason: `Re-test markers needing review: ${needsReviewList}.`,
++      timing: "60d",
++    });
++  }
++
++  tests.push({
++    id: makeId("test"),
++    name: `${panel.name} Full Retest`,
++    reason: "Validate blood-marker response to the full intervention plan.",
++    timing: "90d",
++  });
++
++  return {
++    stackItems: [],
++    testRecommendations: dedupeByName(tests),
++    notes: [
++      "Automatic product recommendations are unavailable pending approved product and clinical mappings.",
++      needsReview.length > 0
++        ? `${IMULAB_PULSE_NAME} reviewed ${history.length} blood tests${focus ? ` with focus on ${focus}` : ""}. Focus markers: ${needsReviewList}. ${IMULAB_PULSE_DISCLAIMER}`
++        : `${IMULAB_PULSE_NAME} reviewed ${history.length} blood tests${focus ? ` with focus on ${focus}` : ""}. Current profile mostly optimal. ${IMULAB_PULSE_DISCLAIMER}`,
++    ].join(" "),
+   };
+ }

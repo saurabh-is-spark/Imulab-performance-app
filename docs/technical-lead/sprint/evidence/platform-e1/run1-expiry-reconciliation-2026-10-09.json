@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-10-09T19:29:50.592Z",
+  "runId": "6e75338a-77a7-4cb7-90a2-a5878b6fac33",
+  "approvalSha256": "f6ebb2cd9bc218338637e0dfe1c45ec23f34a0bba7ad0a0523b0dbcf312e1418",
+  "userReport": "expired",
+  "observations": {
+    "report": {
+      "exists": false
+    },
+    "runClaim": {
+      "exists": false
+    },
+    "approvalClaim": {
+      "exists": false
+    },
+    "outcome": {
+      "exists": false
+    }
+  },
+  "interpretation": "No report or durable claim means no evidence that this approved launcher invocation started on the designated host. This is not a fresh managed session inventory."
+}

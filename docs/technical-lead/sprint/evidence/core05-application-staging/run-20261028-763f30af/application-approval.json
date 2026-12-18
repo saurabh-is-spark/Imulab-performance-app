@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "core-application-managed-approval-v1",
+  "scope": "ONE_BOUND_A_APPLICATION_SESSION",
+  "runId": "763f30af-7d0c-49b7-b901-812dd088b952",
+  "issuedAtMs": 1793180169381,
+  "expiresAtMs": 1793181069381,
+  "source": {
+    "commit": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+    "filesSha256": "487d7ae9309632e9ea3e3205fba377f7e4e4f8b13e006e8b94576dfe8b76f483",
+    "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+    "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "nodeVersion": "v24.13.0",
+    "packageSha256": "e6f889cedbbcda2cf909dfbd8c234a9d39b3f3b836d785db421975e70eac67b1",
+    "configurationSha256": "202683b0efbee36fa3dbeb72ca0a5c19a88a200fd26aa5205469d43b3bd46873",
+    "contractSha256": "741994ba3c88d95074ca99158b8e5744f3123efef9fc54d467f1fc9bfffe5962"
+  },
+  "caps": {
+    "workMs": 90000,
+    "cleanupMs": 30000,
+    "providerCleanupMs": 15000,
+    "https": 26,
+    "login": 1,
+    "jwks": 4,
+    "user": 20,
+    "logout": 1,
+    "sql": 600,
+    "connections": 12,
+    "http": 6
+  },
+  "operator": {
+    "projectRef": "rmypuzdijophgopiyixy",
+    "hookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+    "evidenceSha256": "b0721ac76cc6ff9d4b10128c42ee579707838203cdbdce901c5ee674aea9a94d",
+    "observedAtMs": 1793180169381,
+    "hookEnabled": true,
+    "baselineEmpty": true,
+    "safeguardsVerified": true,
+    "cleanupReady": true,
+    "approvedBy": "user:2026-10-28:application-session-reissue"
+  }
+}

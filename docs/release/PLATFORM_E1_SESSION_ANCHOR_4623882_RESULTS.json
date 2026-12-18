@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "qa-session-anchor-4623882-review-v1",
+  "date": "2026-10-10",
+  "timezone": "Europe/London",
+  "disposition": "ACCEPTABLE_FOR_SEPARATELY_USER_GATED_SINGLE_ATTEMPT",
+  "blockingFindings": [],
+  "scope": "Independent artifact/source review and new offline QA cases only; no managed operations or runtime edits.",
+  "sourceCommit": "46238820d61d709e7efe9cc346c0f989dcb19def",
+  "sourceParent": "d66942b2445b9a569158ea6421f6f0387f89e622",
+  "disabledInstall": {
+    "commit": "4ce5c3a5db989e04413f532cd9ce98dd9694e185",
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/session-claim-disabled-install-2026-10-10.json",
+    "sha256": "afd135e76397b85651e9f6d7cda3c1fdfd2fd73c90779f80ea2a9e996141a900",
+    "evidence": {
+      "schemaVersion": "tl-managed-hook-disabled-install-v1",
+      "recordedAt": "2026-10-10T10:52:49.319Z",
+      "verifiedAt": "2026-10-10T10:52:17.920Z",
+      "projectRef": "rmypuzdijophgopiyixy",
+      "sourceCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+      "integrationPackageCommit": "0d4ad54",
+      "qaSourceCommit": "c967ad5e5f3a6c41d3fcf04e6720dc8eb07d78d5",
+      "qaIntegrationCommit": "d22a67f",
+      "approvalCommit": "51fdf8b",
+      "approval": "User explicitly approved staging install and verification while disabled, including guarded removal of exact unchanged test objects if needed.",
+      "execution": "Authenticated Supabase dashboard SQL Editor. One exact installer submission, same-submission SET/RESET acknowledgement. No SQL source modifications.",
+      "installerSha256": "1b6a530faf354b1df3486e2d6016b90785cfa7cd0702f96bbb382cce6844d8f5",
+      "submittedInstallerSha256": "ce87f9dab5e139e05af675308118761050092a74af756bd8fc66ff3f2b13dd1b",
+      "preflightSha256": "dea23b9d01b362ac6b56e57993760cafcb14dd7f41233689157e12de089a8c21",
+      "verifierSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+      "preflightResult": {
+        "package_status": "CANDIDATE_PREFLIGHT_PASSED_NOT_AUTHORIZED",
+        "operator": "postgres",
+        "postgres": "17.6"
+      },
+      "installationResult": "Success. No rows returned",
+      "verificationResult": {
+        "package_status": "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF",
+        "hook_body_sha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046"
+      },
+      "settings": {
+        "publicSignup": false,
+        "anonymousSignup": false,
+        "dataApi": false,
+        "emailHook": {
+          "schema": "imulab_staging_controls",
+          "function": "deny_auth_email",
+          "enabled": true
+        },
+        "customAccessTokenHookConfigured": false,
+        "customAccessTokenHookEnabled": false
+      },
+      "inventory": {
+        "observedAt": "2026-10-10T10:51:36.821822+00:00",
+        "A": {
+          "subject": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+          "userCount": 1,
+          "emailConfirmed": true,
+          "bannedUntil": null,
+          "sessionCount": 0,
+          "identityCount": 1
+        },
+        "B": {
+          "subject": "df80f9df-efc7-4500-99af-b558ce200f65",
+          "userCount": 1,
+          "emailConfirmed": true,
+          "bannedUntil": null,
+          "sessionCount": 0,
+          "identityCount": 1
+        },
+        "otherNamedFixtureSessions": 0
+      },
+      "installerExecuted": true,
+      "hookActivated": false,
+      "loginOrRefreshPerformed": false,
+      "rollbackPerformed": false,
+      "paidResourceCreated": false,
+      "limitations": "Actual managed installation/source/ACL verification only. No proof of provider token issuance, hook ordering, refresh claim stability, application identity adapter, CORE-05 acceptance or phone behavior. Activation remains separately gated."
+    },
+    "verification": "QA reconciled the committed TL record, source pins and exact submitted SET + installer + RESET bytes. QA did not observe/repeat dashboard actions or independently authenticate the live result.",
+    "submittedInstallerReconstruction": "SET imulab.session_claims_install_ack='rmypuzdijophgopiyixy:v2-reviewed';\\n + exact install.sql including its final newline + \\nRESET imulab.session_claims_install_ack;\\n",
+    "reconstructedSubmissionSha256": "ce87f9dab5e139e05af675308118761050092a74af756bd8fc66ff3f2b13dd1b"
+  },
+  "procedure": {
+    "commit": "d38f0d72626a2e4ca76d88c957a2a9e2dc513a0f",
+    "path": "docs/technical-lead/sprint/CORE05_MANAGED_HOOK_OPERATOR.md",
+    "sha256": "d45cb9bf51c9b5899d99f2efa519f5c91b40105ea2263d93df8b135bcdf81b64",
+    "disposition": "Acceptable one-attempt procedure after separate specific human activation approval and the actual fresh source/setting/inventory/no-email/post-activation-verification receipts. Do not reuse old approvals, repeat installation or the accepted logout schedules. Normal completion disables and retains installed objects; guarded removal is only if needed.",
+    "focusedGrantSha256": "9dab8a458552e629a91095e774c33f5ac0977568438c141109514a60d50ea949",
+    "inventoryQuerySha256": "72a9b06821d093a0d9fb3187dde786d798a18872ceca3b58e834502ce9d97a60",
+    "publicDocumentation": "https://supabase.com/docs/guides/auth/auth-hooks",
+    "documentationObservation": "Provider documentation corroborates automatic hook grants and a two-second PostgreSQL hook budget, not real session-row visibility during issuance."
+  },
+  "sourceIntegrity": {
+    "allowedChangedFiles": 10,
+    "archivedFilesMatchedBefore": 42,
+    "archivedFilesMatchedAfter": 42,
+    "coreDeclaredHashesMatched": 6,
+    "unchangedFromParent": [
+      "launch.sh",
+      "launcher.mjs",
+      "approval-ledger.mjs",
+      "terminal-input.mjs",
+      "private-input.mjs",
+      "managed-hook-candidate/install.sql",
+      "managed-hook-candidate/preflight.sql",
+      "managed-hook-candidate/verify.sql",
+      "managed-hook-candidate/rollback.sql",
+      "tests/security/platform-e1/protocol.json",
+      "imulab-backend/package-lock.json"
+    ]
+  },
+  "coreSuppliedResults": {
+    "attribution": "CORE-reported and source-hash reconciled, not re-executed by QA",
+    "schemaVersion": "core-e1-session-anchor-local-results-v1",
+    "date": "2026-10-10",
+    "baseCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+    "evidenceClass": "local_synthetic_only",
+    "command": "node --test imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs",
+    "nodeVersion": "v24.13.0",
+    "tests": 23,
+    "passed": 23,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 86.913708,
+    "externalNetworkAttempts": 0,
+    "actualManagedCalls": 0,
+    "databaseOperations": 0,
+    "managedCodePathTest": "synthetic in-memory transport and virtual timers only",
+    "managedExecutionAuthorized": false,
+    "sourceAuthoritative": false,
+    "core05Accepted": false,
+    "phoneMilestoneDemonstrated": false,
+    "inventoryWindowMs": 45000,
+    "normalRequestCount": 16,
+    "requestCountWithExistingJwksRefresh": 17,
+    "transportRequestCeiling": 32,
+    "launcherChildDeadlineMs": 120000,
+    "sha256": {
+      "probe.mjs": "5fb23eda5767a008e463821866d650695811f72edbe8c68b4ba62a954fbac2ec",
+      "fixture.mjs": "600ad0ad5974164456d81fa152a08a77d734d8bff5e6554ebd5ce112e80b99aa",
+      "operator-policy.mjs": "759ce2ad6d7243b615bd8298b2ed239e7a275fef16d5058b429c9c93227ef4ce",
+      "operator.mjs": "61ca54e8924e3fa7248af5b7ee76b0e0cd4e69f142fab258ddb889c315afc3d8",
+      "managed-transport.mjs": "b93aa9f2ce0191523c402e646b5bb3fde389cf86986ca0cc9f210e948bde642c",
+      "session-anchor-candidate/session-anchor.test.mjs": "660e211b396afd540f4201189a19907f4ad8f6101d68f8edae64afa34d65ff41"
+    },
+    "unchangedPins": {
+      "hookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+      "verifySqlSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+      "qaProtocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "launcherSha256": "f633b90b3a7dff784fc56c40d5fe7ee54bf45134373c0ec0c88430688f3e0a9e"
+    }
+  },
+  "independentQa": {
+    "runner": "tests/security/platform-e1/review-4623882.test.mjs",
+    "runnerSha256": "a1aac8886487fa55f87c461d616f1f4673c802ff17d543b78b68c3acc7519d5c",
+    "command": "CORE05_ANCHOR_ROOT=/private/tmp/imulab-qa-anchor-4623882.agMTKA/source node --test --test-concurrency=1 --test-reporter=tap tests/security/platform-e1/review-4623882.test.mjs",
+    "invocations": 1,
+    "exitCode": 0,
+    "tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "durationMs": 199.533375,
+    "nodeVersion": "v24.13.0",
+    "nodeExecutableSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "guardSha256": "f9c5583d2d3672003be6918f3a764e90b897b5e923d00c31109f70f418cd1585",
+    "externalNetworkAttempts": 0,
+    "actualManagedCalls": 0,
+    "databaseOperations": 0,
+    "sourceFixture": "Independent QA in-memory provider and generated ephemeral ES256 keypair; no CORE syntheticFixture import or persisted credentials/keys.",
+    "groups": [
+      "Canonical lowercase UUID digests and exact 3-row/4-sample inventory comparison; missing/duplicate/cross-subject/different-ms/invalid/late rows fail.",
+      "Additional invalid signed claim shapes, issuance-second bound and metadata-only fallback denial.",
+      "Case-folded cross-subject collision and refresh session/anchor mutation block before inventory.",
+      "Receipt exactness and recomputed binding, actual source pin, age equality/+1ms, approval ceiling and byte tampering.",
+      "Virtual managed-code branch: one unknown-key refresh, seventeen 2999ms responses and one fixed 45000ms inventory window total 95983ms.",
+      "Pre-mutation and in-window cancellation retain failure classification and known-session cleanup.",
+      "Unknown issuance and cleanup failure retain nonzero synthetic state and require reconciliation; no replay or secret disclosure."
+    ],
+    "timingLimit": "Virtual timing proves schedule budgeting only. Actual process/SQL/operator latency and clock skew are not measured. The existing hard 120s launcher deadline may kill cleanup and always requires separate inventory reconciliation.",
+    "rawOutputSha256": "664b30db4d9198f0d5b01f48df7d42307187560cadd2563d515bfad813703203",
+    "rawOutput": "TAP version 13\n# Subtest: QA: independent signed provider, canonical inventory matching and adverse comparison fixtures\nok 1 - QA: independent signed provider, canonical inventory matching and adverse comparison fixtures\n  ---\n  duration_ms: 9.593084\n  type: 'test'\n  ...\n# Subtest: QA: claim type and issuance-second boundaries reject without trusting metadata\nok 2 - QA: claim type and issuance-second boundaries reject without trusting metadata\n  ---\n  duration_ms: 3.134\n  type: 'test'\n  ...\n# Subtest: QA: case-folded cross-subject session collision and refresh mutation never open inventory\nok 3 - QA: case-folded cross-subject session collision and refresh mutation never open inventory\n  ---\n  duration_ms: 3.671542\n  type: 'test'\n  ...\n# Subtest: QA: rebound hook receipt still enforces exact fields, freshness and approval ceiling\nok 4 - QA: rebound hook receipt still enforces exact fields, freshness and approval ceiling\n  ---\n  duration_ms: 2.113792\n  type: 'test'\n  ...\n# Subtest: QA: 17 near-limit requests plus fixed managed-branch window stay below 120s in virtual time\nok 5 - QA: 17 near-limit requests plus fixed managed-branch window stay below 120s in virtual time\n  ---\n  duration_ms: 4.734792\n  type: 'test'\n  ...\n# Subtest: QA: cancellation before mutation and during inventory preserve failure and cleanup boundaries\nok 6 - QA: cancellation before mutation and during inventory preserve failure and cleanup boundaries\n  ---\n  duration_ms: 1.576625\n  type: 'test'\n  ...\n# Subtest: QA: unknown issuance and failed cleanup never claim residual zero or retry\nok 7 - QA: unknown issuance and failed cleanup never claim residual zero or retry\n  ---\n  duration_ms: 2.106833\n  type: 'test'\n  ...\n1..7\n# tests 7\n# suites 0\n# pass 7\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 199.533375\n"
+  },
+  "limits": {
+    "activationAuthorizedByQa": false,
+    "tokenIssuanceProven": false,
+    "sourceAuthoritative": false,
+    "core05Accepted": false,
+    "phoneMilestoneDemonstrated": false,
+    "canonicalQaCountsChanged": false,
+    "priorSuitesRepeated": false,
+    "priorManagedSchedulesRepeated": false,
+    "otherAgentsRuntimeModified": false,
+    "dependencyInstalls": 0,
+    "newAgents": 0,
+    "inventoryComparison": "Only synthetic fixtures and source-expression parity reviewed. A future real comparison must bind original report/inventory bytes, cover all three distinct sessions and refreshed A1, establish source_valid=true, exact digests/milliseconds and observation inside the completed window with clock uncertainty reconciled.",
+    "remaining": "Separate activation approval, fresh executable manifest/one-use bundle and actual receipts, one managed run, authoritative inventory comparison, disabled-hook/email-denial confirmation and independent cleanup inventory. D-02/D-03 remain frozen; runtime adapter, expiry/MFA/fence evidence, CORE-05 and phone milestone remain gated."
+  }
+}

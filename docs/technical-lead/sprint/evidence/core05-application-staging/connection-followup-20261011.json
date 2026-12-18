@@ -1,0 +1,28 @@
+{
+  "roles": [
+    {
+      "name": "imulab_identity_operator",
+      "can_login": false,
+      "valid_until": "-infinity"
+    },
+    {
+      "name": "imulab_session_runtime",
+      "can_login": false,
+      "valid_until": "-infinity"
+    }
+  ],
+  "approval": {
+    "id": "b872dc81-b0a9-4bfb-8dda-25a6db144882",
+    "role": "client",
+    "issuer": "https://rmypuzdijophgopiyixy.supabase.co/auth/v1",
+    "client_id": "e1-app-client-a-v1",
+    "partner_id": null,
+    "subject_id": "e1-app-client-a-v1",
+    "approved_at": "2026-10-11T13:40:28.361907+00:00",
+    "approved_by": "user:2026-10-11:core05-application-connection",
+    "external_subject": "d9cba130-64e3-4a90-87c1-70a362e0b3d6"
+  },
+  "backends": [],
+  "user_exact": true,
+  "observed_at": "2026-10-11T13:53:51.975927+00:00"
+}

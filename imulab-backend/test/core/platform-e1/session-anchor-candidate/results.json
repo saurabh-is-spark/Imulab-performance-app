@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "core-e1-session-anchor-local-results-v1",
+  "date": "2026-10-10",
+  "baseCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+  "evidenceClass": "local_synthetic_only",
+  "command": "node --test imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs",
+  "nodeVersion": "v24.13.0",
+  "tests": 23,
+  "passed": 23,
+  "failed": 0,
+  "skipped": 0,
+  "durationMs": 86.913708,
+  "externalNetworkAttempts": 0,
+  "actualManagedCalls": 0,
+  "databaseOperations": 0,
+  "managedCodePathTest": "synthetic in-memory transport and virtual timers only",
+  "managedExecutionAuthorized": false,
+  "sourceAuthoritative": false,
+  "core05Accepted": false,
+  "phoneMilestoneDemonstrated": false,
+  "inventoryWindowMs": 45000,
+  "normalRequestCount": 16,
+  "requestCountWithExistingJwksRefresh": 17,
+  "transportRequestCeiling": 32,
+  "launcherChildDeadlineMs": 120000,
+  "sha256": {
+    "probe.mjs": "5fb23eda5767a008e463821866d650695811f72edbe8c68b4ba62a954fbac2ec",
+    "fixture.mjs": "600ad0ad5974164456d81fa152a08a77d734d8bff5e6554ebd5ce112e80b99aa",
+    "operator-policy.mjs": "759ce2ad6d7243b615bd8298b2ed239e7a275fef16d5058b429c9c93227ef4ce",
+    "operator.mjs": "61ca54e8924e3fa7248af5b7ee76b0e0cd4e69f142fab258ddb889c315afc3d8",
+    "managed-transport.mjs": "b93aa9f2ce0191523c402e646b5bb3fde389cf86986ca0cc9f210e948bde642c",
+    "session-anchor-candidate/session-anchor.test.mjs": "660e211b396afd540f4201189a19907f4ad8f6101d68f8edae64afa34d65ff41"
+  },
+  "unchangedPins": {
+    "hookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+    "verifySqlSha256": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+    "qaProtocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+    "launcherSha256": "f633b90b3a7dff784fc56c40d5fe7ee54bf45134373c0ec0c88430688f3e0a9e"
+  }
+}

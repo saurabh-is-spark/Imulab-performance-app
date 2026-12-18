@@ -1,0 +1,2 @@
+There has been no change in the accessibility tree for Window: "Users | Authentication | imulab…ing | IMULAB Staging | Supabase".
+The focused UI element is 292 container Invite a new user

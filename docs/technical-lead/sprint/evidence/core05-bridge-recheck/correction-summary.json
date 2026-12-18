@@ -1,0 +1,63 @@
+{
+  "recordedAt": "2026-09-29T09:38:21.071644+00:00",
+  "candidate": "dfc91087b7850244b5203e2448fd77091b2f2e6d",
+  "candidateOwner": "CORE",
+  "committedBy": "TL, preserving CORE-authored six-file correction after specialist usage interruption",
+  "qaEvidenceCommit": "a66af7694fb44b6dc1262571a5cbac7010ea6b21",
+  "qaEvidenceIntegration": "1caf148ab43166bfed049d3ed57e43d1c0daaebd",
+  "candidateRegression": {
+    "pass": 92,
+    "fail": 0,
+    "skip": 0
+  },
+  "independentProbes": {
+    "executor": "TL",
+    "source": "QA-authored probes with recorded TL adaptations",
+    "pass": 8,
+    "fail": 0
+  },
+  "backendCheck": "PASS; 16 results overlap candidate suite; not 16 additional cases",
+  "dependencyPatchDryRun": "PASS; unapplied",
+  "ownership": {
+    "CORE": 6,
+    "QA": 5,
+    "denied": 0,
+    "originalAssignments": 186
+  },
+  "immutableChecks": [
+    {
+      "manifest": "baseline-lock.json",
+      "matchedFiles": 7
+    },
+    {
+      "manifest": "contract-freeze.json",
+      "matchedFiles": 7
+    }
+  ],
+  "localDisposition": "LOCAL_REVIEW_PASS",
+  "core05Acceptance": false,
+  "runtimeIntegrated": false,
+  "managedConnections": 0,
+  "stagingBrowserCheck": {
+    "date": "2026-09-29",
+    "result": "FAILED_BEFORE_DASHBOARD",
+    "reason": "Unable to load browser request-header policy",
+    "attempts": 2,
+    "resourceOrPrivilegeChanges": 0
+  },
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "files": {
+    "baseline-classified.json": "6fe7c92d439af0f01dabc872746030c5bd0894501e355280a27b33e925906f27",
+    "baseline-classified.log": "d7c588a744e8b8190d015d96d1005109e8ea92d11bac0992168290f848c51a6b",
+    "core05-local-network-guard.mjs": "d7d44970532b906ca8c4fe04720cb293009657ab6090b9b6bf027fb8614d3d9d",
+    "corrected-candidate-suite.log": "02002cefbf509ffdabab3a7ef2996727481e9afce8f7f99885140a444efb4399",
+    "corrected-execution.json": "9bb2fc580177665845385283544a26d6c8163463238ceeabdabc2fe7f1c99ad6",
+    "corrected-independent.json": "6b8d0f453d3b5d849a3ea5905295bff8a58b8dcf1f5fd786963290004049e618",
+    "corrected-independent.log": "b1b80983b0de5c7087d0f3262127b3a29ffcace12a8b592f9a8d72fab2b53739",
+    "independent-recheck.mjs": "b68464fb021a75808e948422b2d50e48a3192c416c222d9a7400a3c9365bfcf9",
+    "original-qa-probe-run.json": "630bc8231fbce664394c3a1f03edc387044c6f1a6cc81a658b1bf3b4c665b967",
+    "original-qa-probe-run.log": "9d9f7f9b39371d83c42e9b3ed864be7a71d0125af03a1ac44974c2c557408e5b",
+    "provenance.json": "f01eb8e2dc194a913e23c418e2404c97c4087a05e2a584e3428769653e4dd827",
+    "temp-resolution-investigation.mjs": "a665d82af9a810e212b2aec2c9dfbec97fab42d23da07703eaca72755ff411b1"
+  }
+}

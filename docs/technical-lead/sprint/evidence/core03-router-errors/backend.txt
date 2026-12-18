@@ -1,0 +1,33 @@
+
+> imulab-garmin-backend@0.1.0 check
+> node --check src/server.mjs && node --check src/env.mjs && node --check src/router.mjs && node --check src/store.mjs && node --check src/garmin.mjs && node --check src/http.mjs && node --check src/handlers/garminAuthHandlers.mjs && node --check src/handlers/garminWebhookHandlers.mjs && node --check src/handlers/wearableHandlers.mjs && node --check src/workers/garminQueueWorker.mjs && node --check src/lab/canonical.mjs && node --check src/lab/upsert.mjs && node --check src/lab/adapters/alderley.mjs && node src/lab/check.mjs && npm run test:core
+
+lab adapter/canonical checks passed
+
+> imulab-garmin-backend@0.1.0 test:core
+> node --test test/core/*.test.mjs
+
+✔ DTO explicitly permits presentation fields and excludes present and future credentials (0.542167ms)
+✔ demo login returns the safe DTO for each supported role (2.746958ms)
+✔ lookup and enumeration reject anonymous, forged and demo tokens equally (0.601041ms)
+✔ lookup does not access the backing users store (0.403958ms)
+✔ login failure never distinguishes unknown identity from wrong password (0.624959ms)
+✔ prototype login cannot run in production or with missing mode (0.290584ms)
+✔ profile photo response uses the same DTO (0.224333ms)
+✔ runtime must explicitly select demo or production (2.430834ms)
+✔ production has no configuration flag that bypasses unimplemented prerequisites (0.067542ms)
+✔ malformed listener settings fail without echoing their values (1.295209ms)
+✔ production initialization leaves every existing record and store bytes unchanged (0.358625ms)
+✔ empty production store stays empty and deleted demo results are never recreated (5.024ms)
+✔ missing mode and production/demo conflict fail before seeding (0.203ms)
+✔ invalid startup exits safely before runtime imports, seed writes, SDK construction or listen (99.924708ms)
+✔ dotenv loads before runtime imports and lazy SDK construction (29.622084ms)
+✔ shell production mode cannot be overwritten by a demo dotenv file (19.582084ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.69075

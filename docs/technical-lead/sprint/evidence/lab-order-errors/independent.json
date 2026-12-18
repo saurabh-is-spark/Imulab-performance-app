@@ -1,0 +1,173 @@
+{
+  "timestamp": "2026-09-30T16:45:09.782Z",
+  "root": "/Users/christymarshall/.codex/worktrees/7218/IMULAB_app",
+  "boundary": "Actual local server/handler/store, test-only lab provider and injected create-order failures; no vendor compatibility or lifecycle acceptance.",
+  "providerTransportBlocked": true,
+  "realCredentialsInherited": false,
+  "results": [
+    {
+      "name": "positive local synthetic order preserves accepted response and storage fields",
+      "status": "PASS",
+      "observation": {
+        "local201": true,
+        "providerSubstituted": true
+      }
+    },
+    {
+      "name": "vendor error is not persisted or reflected",
+      "status": "PASS",
+      "observation": {
+        "prototype201Retained": true,
+        "remoteSuccessClaimed": false,
+        "fixedFailurePersisted": true
+      }
+    },
+    {
+      "name": "vendor string is not persisted or reflected",
+      "status": "PASS",
+      "observation": {
+        "prototype201Retained": true,
+        "remoteSuccessClaimed": false,
+        "fixedFailurePersisted": true
+      }
+    },
+    {
+      "name": "vendor object is not persisted or reflected",
+      "status": "PASS",
+      "observation": {
+        "prototype201Retained": true,
+        "remoteSuccessClaimed": false,
+        "fixedFailurePersisted": true
+      }
+    },
+    {
+      "name": "vendor cause is not persisted or reflected",
+      "status": "PASS",
+      "observation": {
+        "prototype201Retained": true,
+        "remoteSuccessClaimed": false,
+        "fixedFailurePersisted": true
+      }
+    },
+    {
+      "name": "vendor getter is not persisted or reflected",
+      "status": "PASS",
+      "observation": {
+        "prototype201Retained": true,
+        "remoteSuccessClaimed": false,
+        "fixedFailurePersisted": true
+      }
+    },
+    {
+      "name": "unknown persistence error returns safe500",
+      "status": "PASS",
+      "observation": {
+        "unknownNotConflict": true,
+        "noPrivateExceptionStored": true
+      }
+    },
+    {
+      "name": "unknown persistence string returns safe500",
+      "status": "PASS",
+      "observation": {
+        "unknownNotConflict": true,
+        "noPrivateExceptionStored": true
+      }
+    },
+    {
+      "name": "unknown persistence object returns safe500",
+      "status": "PASS",
+      "observation": {
+        "unknownNotConflict": true,
+        "noPrivateExceptionStored": true
+      }
+    },
+    {
+      "name": "unknown persistence fauxduplicate returns safe500",
+      "status": "PASS",
+      "observation": {
+        "unknownNotConflict": true,
+        "noPrivateExceptionStored": true
+      }
+    },
+    {
+      "name": "actual duplicate branch yields a typed safe409 and preserves original order",
+      "status": "PASS",
+      "observation": {
+        "existingOrderUnchanged": true,
+        "remoteDeduplicationClaimed": false
+      }
+    }
+  ],
+  "passed": 11,
+  "failed": 0,
+  "cleanup": [
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    }
+  ],
+  "allCleanupPassed": true
+}

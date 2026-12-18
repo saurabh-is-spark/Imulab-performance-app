@@ -1,0 +1,191 @@
+Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d, Secondary Actions: Raise, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d, Placeholder: Ask Google or type a URL
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging check group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/new#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 container
+									71 heading SQL Editor, Value: 4
+										72 text SQL Editor
+									73 text Search queries
+									74 text field (settable) Search queries...
+									75 pop-up button
+										76 image
+									77 image
+									78 pop-up button Create a new query
+									79 button SHARED, Help: Shared
+									80 button FAVORITES, Help: Favorites
+									81 button PRIVATE
+									82 outline private-snippets
+										83 container
+											84 image
+											85 text Untitled query
+									86 button LOGS, Help: Logs
+									87 button REFERENCE, Help: Reference
+									88 link Templates, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/templates
+									89 link Examples, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/examples
+									90 link View running queries, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability/connections
+								91 splitter 28.35
+								92 container
+									93 button Collapse sidebar
+									94 tab group
+										95 container
+											96 tab (selected) Untitled query, Value: 1
+												97 image
+												98 text Untitled query
+											99 button Close tab
+										100 splitter
+										101 button
+									102 text Unsaved edits
+									103 pop-up button More actions
+									104 pop-up button Query source: Database
+									105 button Save
+									106 button Run
+									107 container
+										108 editor (settable) Editor content, Value:   'observed_at', transaction_timestamp(),
+  'operator', current_user
+) AS synthetic_fixture_inventory
+FROM inventory i
+ORDER BY i.alias;
+ROLLBACK;
+
+										109 container
+											110 text 11 
+											111 content list
+												112 container
+													113 text )
+													114 text ,
+													115 text  inventory 
+													116 text AS
+													117 text  
+													118 text (
+									119 splitter 50
+									120 container
+										121 tab group
+											122 tab (selected) Results, Value: 1
+											123 tab (settable, integer) Chart, Value: 0
+											124 button 5 rows
+											125 pop-up button Export
+										126 table
+											127 row synthetic_fixture_inventory
+												128 column header
+													129 text synthetic_fixture_inventory
+											130 row {"alias":"A","operator":"postgres","subjects":[{"subject":"d9cba130-64e3-4a90-87c1-70a362e0b3d6","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1} View full cell content
+												131 cell
+													132 container
+														133 text {"alias":"A","operator":"postgres","subjects":[{"subject":"d9cba130-64e3-4a90-87c1-70a362e0b3d6","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1}
+														134 button View full cell content
+											135 row {"alias":"B","operator":"postgres","subjects":[{"subject":"df80f9df-efc7-4500-99af-b558ce200f65","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1} View full cell content
+												136 cell
+													137 container
+														138 text {"alias":"B","operator":"postgres","subjects":[{"subject":"df80f9df-efc7-4500-99af-b558ce200f65","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1}
+														139 button View full cell content
+											140 row {"alias":"canary","operator":"postgres","subjects":[],"user_count":0,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":0} View full cell content
+												141 cell
+													142 container
+														143 text {"alias":"canary","operator":"postgres","subjects":[],"user_count":0,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":0}
+														144 button View full cell content
+											145 row {"alias":"priorA","operator":"postgres","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1} View full cell content
+												146 cell
+													147 container
+														148 text {"alias":"priorA","operator":"postgres","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1}
+														149 button View full cell content
+											150 row {"alias":"priorB","operator":"postgres","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1} View full cell content
+												151 cell
+													152 container
+														153 text {"alias":"priorB","operator":"postgres","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T19:04:32.670639+00:00","session_row_count":0,"identity_row_count":1}
+														154 button View full cell content
+							155 text SQL Editor | imulab-staging | IMULAB Staging | Supabase
+			156 pop-up button Tab search
+			157 container
+				158 tab group
+					159 tab (selected, settable, boolean) Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Memory usage - 377 MB, Value: on
+						160 button Close
+			161 button New tab
+			162 button Open Gemini in Chrome
+	163 close button
+	164 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	165 minimise button
+166 menu bar
+	167 Chrome
+	168 File
+	169 Edit
+	170 View
+	171 History
+	172 Bookmarks
+	173 Profiles
+	174 Tab
+	175 Window
+	176 Help
+
+The focused UI element is 108 editor (settable) Editor content, Value:   'observed_at', transaction_timestamp(),
+  'operator', current_user
+) AS synthetic_fixture_inventory
+FROM inventory i
+ORDER BY i.alias;
+ROLLBACK;

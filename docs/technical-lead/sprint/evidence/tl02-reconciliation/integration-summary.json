@@ -1,0 +1,67 @@
+{
+  "testedApplicationCommit": "991c090893a6e5ca34d1a88b2b7d81187c4bfc91",
+  "subsequentDocumentationOnlyMerge": "01b561de9acc29e6dd2a97594716cfd317587db2",
+  "contractVersion": "1.0.0-rc.1",
+  "contractState": "NOT_FROZEN",
+  "sourceChangeScope": "TL specification/evidence files only; specialist acknowledgement merges contain no runtime changes",
+  "fixtures": {
+    "version": "1.0.0-rc.1",
+    "uniqueCases": 117,
+    "supplemental": 80,
+    "historicalIntentSummaries": 24,
+    "normalizerChecks": "PASS",
+    "applicationPolicyExecution": "NOT_RUN",
+    "freeze": "NOT_FROZEN"
+  },
+  "domainTests": {
+    "passed": 158,
+    "failed": 0
+  },
+  "qaContractTests": {
+    "passed": 22,
+    "failed": 0
+  },
+  "labTests": {
+    "passed": 41,
+    "includedInDomainTotal": true
+  },
+  "typecheck": "PASS",
+  "backendSyntax": "PASS",
+  "lint": {
+    "errors": 0,
+    "sourceWarnings": 17,
+    "generatedWarnings": 1
+  },
+  "coach": {
+    "uiHarness": "PASS",
+    "readExpectations": 70,
+    "mutationExpectations": 25,
+    "cacheSteps": 5
+  },
+  "security": {
+    "tests": 58,
+    "pass": 3,
+    "fail": 55,
+    "blockedMatrixCases": 300,
+    "classification": {
+      "A": 45,
+      "B": 0,
+      "C": 10
+    },
+    "waivers": []
+  },
+  "mainCommit": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "productionEnabled": false,
+  "symphonyLiveDispatchEnabled": false,
+  "limits": [
+    "Fixture validation is structural and tests patch normalization; application policy driver binding is not run.",
+    "QA summary dirty=true reflects these uncommitted TL documents; applicationSnapshot is the harness historical audit field, not the actual tested HEAD.",
+    "Native rendering, real identity/database/runner/vendor access and deployment were not exercised."
+  ],
+  "contractFileHashes": {
+    "CONTRACTS.md": "de39bbdfbcde09f5bdfd11a5b04dd9ebecab26b1d9d166434759cc602c208354",
+    "TL-02_FINAL_SEMANTICS.md": "96e4d539d9fb55f996d961ace45d6de6f2f8af499f8b406439c379a8494595de",
+    "contract-fixtures.json": "cc498b2e21190a87c0f148d3b8c2ad3c347359a633a5b8222e3ce7266406c05f",
+    "contract-review-cases.json": "937050f51f9008f7c8eb6d632ee4554f932a789297b007ab604926817065b19a"
+  }
+}

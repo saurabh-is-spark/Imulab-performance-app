@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "core-application-operator-preflight-v1",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAtMs": 1793180948023,
+  "receipts": {
+    "hooks-before.json": "f9d757b68da6bb531a13109d2286d3432579cc30d6feebe5e2d9c2e919f15ef0",
+    "signup-before.json": "3d54dc47ee4f57ce5d05836bb0949f89a1048387865957457d99724cbaa49868",
+    "data-api-before.json": "5896cb8c17d36c2f4e2851877bacb5276dc18c89609a005dec72c6b1d4e3813a",
+    "installation-before.json": "787a80c9beddf4e486fb7915619ceff12a46274f808501378f2d6083c9abcf54",
+    "hook-verification-before.json": "d44562a72f4574a455cecee528e313aab935b2036e0de7a70bdff7f4a756b226",
+    "identity-inventory-before.json": "9002020609926b454359b0824cc700acda1e4d2a8d333b3523dd5e6ce06196d0",
+    "inventory-before-parsed.json": "1c065c0c7481c6364c0978212a35f6824c9b3a674f10860091b73278bc01db77",
+    "hook-enabled.json": "ec74cbd110ce50099ca766e6ac53a9413a636747176764eb3ca8dba20aa9b9d6",
+    "local-preflight.json": "431816679a34f3c1332f4f2cf787d92113dae44c5c7bf82a0ffe698a8c3980a2"
+  },
+  "manualSqlSubmissions": 0,
+  "successfulReviewedPostflightReceiptsReusedAsFreshPreflight": 3,
+  "reusedFrom": "/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/evidence/core05-application-staging/run-20261028-763f30af",
+  "hookSaveSubmissions": 1,
+  "signupDisabled": true,
+  "emailDenialEnabled": true,
+  "dataApiDisabled": true,
+  "initialProviderSessions": 0,
+  "initialApplicationSessions": 0,
+  "restrictedRolesInitiallyDisabled": true,
+  "reviewedSourceUnchanged": true,
+  "noRunClaimBeforeIssuance": true,
+  "qaLauncherAcceptanceSha256": "9d08dd2ff193303a930e6b0d3cf49db0acc7cfee3a436fae6dd6b2879f45f72e",
+  "userReadiness": "User said ready, then reported the command completed without asking for a password. Neither credential was entered.",
+  "authorizationContext": "Existing explicit approval for one staged application-session operation and 28 October replacement/readiness remain unconsumed by any application dispatch. Corrected command is handed to the user for manual initiation, with no automatic managed retry.",
+  "approvedBy": "user:2026-10-28:application-session-reissue",
+  "cleanupReady": true
+}

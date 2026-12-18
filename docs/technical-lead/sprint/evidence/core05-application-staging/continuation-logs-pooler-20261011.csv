@@ -1,0 +1,9 @@
+auth_failure_words,backend_pid,close_words,function,id,level,module,permission_words,role,state,timeout_words,timestamp,tls_words,type
+0,,0,handle_auth_success/2,6a72a91e-0a1f-48ae-8d4d-35d5e0d42dc7,info,Elixir.Supavisor.ClientHandler,0,postgres,auth_scram_final_wait,0,2026-10-11T21:47:02.417827,0,single
+0,1244679,0,handle_event/4,8750ce44-899c-40a4-b688-69d7ca3e2fb6,info,Elixir.Supavisor.DbHandler,0,postgres,,0,2026-10-11T21:47:02.425908,0,
+0,1244682,0,handle_event/4,834a13da-6167-4c8a-a6de-60467f4a5171,info,Elixir.Supavisor.DbHandler,0,imulab_session_runtime,,0,2026-10-11T21:47:03.507008,0,
+1,,0,terminate_with_error/3,2868e8f8-ac07-453f-b159-ed3a88914e3f,error,Elixir.Supavisor.ClientHandler.Error,0,imulab_session_runtime,auth_scram_final_wait,0,2026-10-11T21:47:03.513676,0,single
+1,,0,handle_event/4,8b08571e-2136-43f0-b97b-acb3d9107663,error,Elixir.Supavisor.DbHandler,0,imulab_session_runtime,,0,2026-10-11T21:47:04.014324,0,
+1,,0,terminate_with_error/3,6657bfdc-bdee-43a2-be72-ecf16cb87f65,error,Elixir.Supavisor.ClientHandler.Error,0,imulab_session_runtime,connecting,0,2026-10-11T21:47:04.014452,0,single
+0,,0,handle_event/4,ce3b2f43-70f8-4d7f-95f9-703b52cede72,info,Elixir.Supavisor.ClientHandler,0,postgres,idle,0,2026-10-11T21:47:04.080822,0,single
+0,,0,handle_auth_success/2,fc4f7c62-519f-464a-8b26-0cc57c2874d7,info,Elixir.Supavisor.ClientHandler,0,postgres,auth_scram_final_wait,0,2026-10-11T21:47:04.296386,0,single

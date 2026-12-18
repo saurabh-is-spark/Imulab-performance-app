@@ -1,0 +1,12 @@
+diff --git a/imulab-backend/src/handlers/panelHandlers.mjs b/imulab-backend/src/handlers/panelHandlers.mjs
+--- a/imulab-backend/src/handlers/panelHandlers.mjs
++++ b/imulab-backend/src/handlers/panelHandlers.mjs
+@@ -96,6 +96,3 @@
+-export function handleGetPartnerClients({ res, partnerId, sendJson }) {
+-  const clients = getStore()
+-    .users.filter((user) => user.role === "client" && user.linkedPartnerId === partnerId)
+-    .map(({ password: _password, ...safe }) => safe);
+-  sendJson(res, 200, clients);
++export function handleGetPartnerClients({ res, sendJson }) {
++  sendJson(res, 403, { error: "User lookup is unavailable." });
+ }

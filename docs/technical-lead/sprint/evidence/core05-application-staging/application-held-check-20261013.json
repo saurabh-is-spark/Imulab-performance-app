@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "core-application-held-packaging-v1",
+  "date": "2026-10-13",
+  "executionCommit": "52aac715a63956ce5583935868731257f54cfc1d",
+  "records": [
+    {
+      "package": "application-managed",
+      "runId": "9e5c572f-1a4d-4b94-a507-1811613e5608",
+      "manifestSha256": "67a4cee729f7f46b685fe5ed9e17860f3ab8fae4eddf2d0ec04da9fddf81d508",
+      "heldSha256": "39f27ec70e5c2ba136fcf91f713963783ef4d891bd14a6f2cfe99001a877dd82",
+      "validatorResult": "APPROVAL_INVALID"
+    },
+    {
+      "package": "application-recovery",
+      "runId": "ce8fb6e8-9c70-4f63-acc0-de079e01a537",
+      "manifestSha256": "ed4761c2a625cf29fdca5c421456281788151b335452879cc1c442b68fdfdd52",
+      "heldSha256": "ac0929bd24f2561993f658e37b2d674bfa019f13aff982bffa619550c815b51b",
+      "validatorResult": "APPROVAL_INVALID"
+    }
+  ],
+  "managedCalls": 0,
+  "privateInput": false,
+  "approvalIssued": false,
+  "ledgerClaimed": false
+}

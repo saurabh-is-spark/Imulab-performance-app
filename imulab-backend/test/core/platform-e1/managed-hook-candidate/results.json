@@ -1,0 +1,69 @@
+{
+  "recordedDate": "2026-10-10",
+  "classification": "MANAGED_HOOK_REVIEW_PACKAGE_LOCAL_TESTS_ONLY",
+  "packageParent": "0efac8b70f3845d0b8e108b9e2b13c8dbe74e4e3",
+  "projectRestriction": "rmypuzdijophgopiyixy",
+  "allowedSubjects": ["d9cba130-64e3-4a90-87c1-70a362e0b3d6", "df80f9df-efc7-4500-99af-b558ce200f65"],
+  "hookBodySha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+  "sha256": {
+    "install.sql": "1b6a530faf354b1df3486e2d6016b90785cfa7cd0702f96bbb382cce6844d8f5",
+    "preflight.sql": "dea23b9d01b362ac6b56e57993760cafcb14dd7f41233689157e12de089a8c21",
+    "rollback.sql": "de95d726ff550d51239078bbe56c2d081070edd4af9501872ab3338ffc4083fd",
+    "verify.sql": "0456f3ffbcba80065a5078b88ab58fd97bc15e85d3567133c1b925e5cfb6c241",
+    "package.test.mjs": "5e7a968cdbff8a5e83f49a9936e1d68049e663500fa4114d71b94bac624e26be",
+    "evidence/preflight-before-provider-role-review.sql": "0ce5c9157917bdf5ed515feb701facef62cc7bfb57150d29202137594bd3b113",
+    "evidence/managed-preflight-failure.json": "ef62a5443377ba73354609611c181b2bda7c3b8897dd093b127432d3c40200c3"
+  },
+  "tlEvidenceSha256": {
+    "session-claim-catalog-2026-10-10.json": "80ed261d9774caeb9b7e20670079f9b8e7b1d4c7e5708c27a249b942432a21e7",
+    "replacement-v2-fixtures-2026-10-10.json": "2fb6b033ca15d646decb3164e43ee5e8ee5bab5fe5358f7619c6d7a071e71774",
+    "CORE05_BOUNDARY_BINDING_PROPOSAL.md": "4b801dc12414c5a2c67a03d89a3cb1569b98e4105de070ddc21a3b5ccb71f47a"
+  },
+  "toolRoot": "/private/tmp/imulab-boundary-tools-20261010",
+  "postgres": "17.6",
+  "serverVersionNumber": 170006,
+  "pg": "8.23.0",
+  "node": "24.13.0",
+  "command": "CORE04_TOOL_ROOT=/private/tmp/imulab-boundary-tools-20261010 CORE04_POSTGRES_BIN=/private/tmp/imulab-boundary-tools-20261010/node_modules/@embedded-postgres/darwin-arm64/native/bin node --test --test-concurrency=1 imulab-backend/test/core/platform-e1/managed-hook-candidate/package.test.mjs",
+  "passed": 42,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "leafCases": 41,
+  "durationMs": 4351.06575,
+  "cleanup": {
+    "clusterAndSocketRemoved": true,
+    "remainingHelperClusters": [],
+    "externalNetworkAttempts": 0
+  },
+  "observations": {
+    "actualInstallVerifyAndRollbackExecutedLocally": true,
+    "postCreatePrivilegeFailureRolledBackAtomically": true,
+    "providerObjectsRolesDefaultsMembershipsAndEmailFixtureUnchanged": true,
+    "predefinedReadWriteAllRolesHaveInherentSchemaUsage": true,
+    "predefinedReadWriteAllRolesHaveHookExecute": false,
+    "ordinaryRuntimeCanAssumeOwnerAuthAdminReadWriteAll": false,
+    "exactProviderReadAllRolesRetainSchemaUsageOnly": true,
+    "providerReadAllRoleDriftAndUnexpectedMembershipsDeny": true
+  },
+  "tlManagedReadOnlyPreflight": {
+    "sourceSha256": "0ce5c9157917bdf5ed515feb701facef62cc7bfb57150d29202137594bd3b113",
+    "status": "FAILED_BEFORE_INSTALLATION",
+    "sqlstate": "55000",
+    "matchingRoles": ["supabase_etl_admin", "supabase_read_only_user"],
+    "managedMutation": false,
+    "revisedPreflightManagedResult": "PENDING_SEPARATE_TL_VERIFICATION"
+  },
+  "managedCalls": 0,
+  "managedExecutionAuthorized": false,
+  "contractAmendment": false,
+  "core05Accepted": false,
+  "limitations": [
+    "TL catalog evidence is an observed shape, not proof that this package has run managed",
+    "SQL cannot establish project dashboard identity, settings, fixture-only use or user approval",
+    "Existing provider Auth CREATEROLE and operator/root authority are trusted, not runtime permissions",
+    "Dashboard activation may change grants; read-only verification is required again afterward",
+    "Local SQL and synthetic signatures do not prove managed issuance, refresh, MFA, source immutability or two-second hook latency",
+    "Rollback requires token hook disabled first and refuses changed objects; it does not revoke existing JWTs"
+  ]
+}

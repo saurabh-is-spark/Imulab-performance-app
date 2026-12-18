@@ -1,0 +1,9 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "submittedAt": "2026-10-09T20:24:02.411Z",
+  "eventAt": "2026-10-09T20:24:02Z",
+  "observedAt": "2026-10-09T20:24:31.763Z",
+  "source": "Actual Supabase Auth log UI",
+  "text": "\t\t\t\t\t\t\t\t\t261 container Email delivery is disabled in synthetic staging.\n\t\t\t\t\t\t\t\t\t\t262 text EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.\n\t\t\t\t\t\t\t\t\t\t\t275 text Request started 09/10/2026, 21:24:02\n\t\t\t\t\t\t\t\t\t\t\t279 pop-up button Method POST\n\t\t\t\t\t\t\t\t\t\t\t280 pop-up button Path /invite\n\t\t\t\t\t\t\t\t\t\t\t284 pop-up button Log ID 5e9c9c8c-ad6e-4f31-bc76-dd2dea98e494\n\t\t\t\t\t\t\t\t\t\t\t285 pop-up button Status 403\n\t\t\t\t\t\t\t\t\t\t\t286 pop-up button Auth Path /invite",
+  "note": "One submitted canary; two log entries describe the same request. No-delivery conclusion is bounded to the reviewed constant-denial hook path."
+}

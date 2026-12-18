@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "core-application-operator-preflight-v1",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAtMs": 1792584471026,
+  "receipts": {
+    "hooks-before.json": "d55e47ef0b5a4a1b8b2c7e047af649ffa5abe53d72364a2efb0cbe9fed46e910",
+    "signup-before.json": "39cc7d13ebf4eb9480f8a592f256a7dc1486f4762f1914410e6ecadb059897c6",
+    "data-api-before.json": "0f9497305cfca6156fed7e03f99f194701d105f2b23ac6d768b3b4286786ee4b",
+    "installation-before.json": "846e2934c7e91c5952ec326e3adbcb1da6fc72aecd4a0ba6f69848938f0dd93b",
+    "hook-verification-before.json": "df71add5ff60f9eea5567d640c56dfd818f0cb42557c72d19121397eba4e0a53",
+    "identity-inventory-before.json": "abc32a5cff466ed8073e07492c42f37a450195edda89c19843b3d1f96932e6f7",
+    "hook-enabled.json": "da0fcc40d5654b8b73981c9e8a21c0a0587d2e108deb9456383e6e39823d76b9",
+    "local-preflight.json": "0011780ae676558efa6708191078d4c77d98f9362c0c6f8f326f7b838c09b29a"
+  },
+  "manualSqlSubmissions": 3,
+  "hookSaveSubmissions": 1,
+  "signupDisabled": true,
+  "emailDenialEnabled": true,
+  "dataApiDisabled": true,
+  "initialProviderSessions": 0,
+  "initialApplicationSessions": 0,
+  "restrictedRolesInitiallyDisabled": true,
+  "reviewedSourceUnchanged": true,
+  "noRunClaimBeforeIssuance": true,
+  "userReadiness": "User: I might have put the wrong password in, just let me try again; stop trying to figure it out and let me try again now.",
+  "authorizationContext": "Explicit one fresh attempt on 21 October supersedes proposed diagnostic work. Identical reviewed scope and cleanup, new run and approval. Prior attempt consumed.",
+  "approvedBy": "user:2026-10-21:explicit-single-retry",
+  "cleanupPackage": "Accepted unchanged 3cd8e27 with QA 5d0dd94. Conditional recovery remains held until residual sessions are verified."
+}

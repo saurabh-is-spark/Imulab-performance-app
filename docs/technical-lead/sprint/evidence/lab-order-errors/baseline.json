@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-09-30T16:40:31.798Z",
+  "root": "/Users/christymarshall/Desktop/IMULAB_app",
+  "boundary": "Actual local server/handler/store, test-only lab provider and injected create-order failures; no vendor compatibility or lifecycle acceptance.",
+  "providerTransportBlocked": true,
+  "realCredentialsInherited": false,
+  "results": [
+    {
+      "name": "positive local synthetic order preserves accepted response and storage fields",
+      "status": "PASS",
+      "observation": {
+        "local201": true,
+        "providerSubstituted": true
+      }
+    },
+    {
+      "name": "vendor error is not persisted or reflected",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "vendor string is not persisted or reflected",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "vendor object is not persisted or reflected",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "vendor cause is not persisted or reflected",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "vendor getter is not persisted or reflected",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "unknown persistence error returns safe500",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "unknown persistence string returns safe500",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "unknown persistence object returns safe500",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "unknown persistence fauxduplicate returns safe500",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "actual duplicate branch yields a typed safe409 and preserves original order",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    }
+  ],
+  "passed": 1,
+  "failed": 10,
+  "cleanup": [
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    },
+    {
+      "childClosed": true,
+      "temporaryRemoved": true,
+      "noSentinelLogs": true,
+      "unrelatedPreserved": true
+    }
+  ],
+  "allCleanupPassed": true
+}

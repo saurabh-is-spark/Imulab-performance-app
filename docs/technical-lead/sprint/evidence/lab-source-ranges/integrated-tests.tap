@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: current configured adapter credentials: valid, missing and invalid synthetic inputs
+ok 1 - current configured adapter credentials: valid, missing and invalid synthetic inputs
+  ---
+  duration_ms: 0.644292
+  type: 'test'
+  ...
+# Subtest: current adapter/store/panel path preserves nonnumeric values after reload
+ok 2 - current adapter/store/panel path preserves nonnumeric values after reload
+  ---
+  duration_ms: 17.735875
+  type: 'test'
+  ...
+# Subtest: compatibility helper preserves supplied fields, missing fields and historical targets without mutation
+ok 3 - compatibility helper preserves supplied fields, missing fields and historical targets without mutation
+  ---
+  duration_ms: 0.685625
+  type: 'test'
+  ...
+# Subtest: existing catalogue identity and display-name resolution remain unchanged
+ok 4 - existing catalogue identity and display-name resolution remain unchanged
+  ---
+  duration_ms: 0.484542
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves vitamin D alternate units
+ok 5 - actual adapter/store/reload/projection preserves vitamin D alternate units
+  ---
+  duration_ms: 3.307542
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves vitamin D supplied high
+ok 6 - actual adapter/store/reload/projection preserves vitamin D supplied high
+  ---
+  duration_ms: 1.266708
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves folate supplied low
+ok 7 - actual adapter/store/reload/projection preserves folate supplied low
+  ---
+  duration_ms: 1.166375
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves folate alternate units
+ok 8 - actual adapter/store/reload/projection preserves folate alternate units
+  ---
+  duration_ms: 1.13475
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves ferritin supplied normal
+ok 9 - actual adapter/store/reload/projection preserves ferritin supplied normal
+  ---
+  duration_ms: 1.020166
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves ferritin alternate units
+ok 10 - actual adapter/store/reload/projection preserves ferritin alternate units
+  ---
+  duration_ms: 1.022833
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves vitamin D missing range and unit
+ok 11 - actual adapter/store/reload/projection preserves vitamin D missing range and unit
+  ---
+  duration_ms: 1.047042
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves folate missing range and flag
+ok 12 - actual adapter/store/reload/projection preserves folate missing range and flag
+  ---
+  duration_ms: 1.5045
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves ferritin missing range
+ok 13 - actual adapter/store/reload/projection preserves ferritin missing range
+  ---
+  duration_ms: 1.029292
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves vitamin D nonnumeric error
+ok 14 - actual adapter/store/reload/projection preserves vitamin D nonnumeric error
+  ---
+  duration_ms: 1.016458
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves folate bounded nonnumeric result
+ok 15 - actual adapter/store/reload/projection preserves folate bounded nonnumeric result
+  ---
+  duration_ms: 1.126333
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves ferritin qualitative result
+ok 16 - actual adapter/store/reload/projection preserves ferritin qualitative result
+  ---
+  duration_ms: 0.894834
+  type: 'test'
+  ...
+# Subtest: actual adapter/store/reload/projection preserves unaffected bicarbonate control
+ok 17 - actual adapter/store/reload/projection preserves unaffected bicarbonate control
+  ---
+  duration_ms: 0.831875
+  type: 'test'
+  ...
+# Subtest: reading historical stored ranges and interpretations never rewrites or recovers them
+ok 18 - reading historical stored ranges and interpretations never rewrites or recovers them
+  ---
+  duration_ms: 0.867375
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.386625

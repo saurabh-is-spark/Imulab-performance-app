@@ -1,0 +1,163 @@
+Window: "Sign In / Providers | Authentica…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Secondary Actions: Raise, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button Reload
+				6 container
+					7 pop-up button View site information
+					8 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Placeholder: Ask Google or type a URL
+					9 button Install Supabase Studio
+					10 button Bookmark this tab
+				11 pop-up button Extensions
+				12 pop-up button Hidden toolbar buttons
+				13 pop-up button Finish update
+			14 toolbar Bookmarks
+				15 toolbar Saved tab groups
+					16 saved tab group button  🔎 IMULAB staging verification group – Opened
+					17 button Tab groups
+				18 splitter Separator
+				19 bookmark button Corporate Health
+				20 pop-up button Menu containing hidden bookmarks
+				21 bookmark folder button All Bookmarks
+				22 splitter Separator
+			23 container
+				24 scroll area
+					25 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+						26 container
+							27 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers#main
+							28 container
+								29 button I imulab-staging main
+								30 button Connect
+								31 pop-up button IMULABUK
+									32 image IMULABUK
+								33 button Open menu, Help: Menu dropdown button
+							34 container Floating toolbar
+								35 container
+									36 button
+									37 button Help
+									38 button Advisor Center
+									39 button SQL Editor
+									40 button AI Assistant
+							41 container
+								42 heading Sign In / Providers, Value: 1
+									43 text Sign In / Providers
+								44 text Configure authentication providers and login methods for your users
+								45 container Secondary Actions: Cancel
+									46 link Supabase Auth, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+									47 link Third-Party Auth, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/third-party
+								48 heading User Signups, Value: 2
+									49 text User Signups
+								50 container
+									51 switch Allow new users to sign up, Value: off
+									52 text Allow new users to sign up If this is disabled, new users will not be able to sign up to your application
+								53 container
+									54 switch Allow manual linking, Value: off
+									55 text Allow manual linking Enable
+									56 link manual linking APIs, Value: supabase.com/docs/guides/auth/auth-identity-linking#manual-linking-beta
+									57 text for your project
+								58 container
+									59 switch Allow anonymous sign-ins, Value: off
+									60 text Allow anonymous sign-ins Enable
+									61 link anonymous sign-ins, Value: supabase.com/docs/guides/auth/auth-anonymous
+									62 text for your project
+								63 container
+									64 switch Confirm email, Value: on
+									65 text Confirm email Users will need to confirm their email address before signing in for the first time
+								66 button (disabled) Save changes
+								67 heading Auth Providers, Value: 2
+									68 text Auth Providers
+								69 text Authenticate your users through a suite of providers and login methods
+								70 button Email auth icon Email ENABLED
+								71 button Phone auth icon Phone DISABLED
+								72 button SAML 2.0 auth icon SAML 2.0 DISABLED
+								73 button Web3 Wallet auth icon Web3 Wallet DISABLED
+								74 button Apple auth icon Apple DISABLED
+								75 button Azure auth icon Azure DISABLED
+								76 button Bitbucket auth icon Bitbucket DISABLED
+								77 button Discord auth icon Discord DISABLED
+								78 button Facebook auth icon Facebook DISABLED
+								79 button Figma auth icon Figma DISABLED
+								80 button GitHub auth icon GitHub DISABLED
+								81 button GitLab auth icon GitLab DISABLED
+								82 button Google auth icon Google DISABLED
+								83 button Kakao auth icon Kakao DISABLED
+								84 button KeyCloak auth icon KeyCloak DISABLED
+								85 button LinkedIn (OIDC) auth icon LinkedIn (OIDC) DISABLED
+								86 button Notion auth icon Notion DISABLED
+								87 button Twitch auth icon Twitch DISABLED
+								88 button X / Twitter (OAuth 2.0) auth icon X / Twitter (OAuth 2.0) DISABLED
+								89 button Twitter (Deprecated) auth icon Twitter (Deprecated) DISABLED
+								90 button Slack (OIDC) auth icon Slack (OIDC) DISABLED
+								91 button Slack (Deprecated) auth icon Slack (Deprecated) DISABLED
+								92 button Spotify auth icon Spotify DISABLED
+								93 button WorkOS auth icon WorkOS DISABLED
+								94 button Zoom auth icon Zoom DISABLED
+								95 heading Custom Providers, Value: 2
+									96 text Custom Providers
+								97 text NEW
+								98 text Configure OAuth/OIDC providers for this project using your own issuer or endpoints.
+								99 link Docs, Value: supabase.com/docs/guides/auth/custom-oauth-providers
+								100 container
+									101 text field (settable) Search custom providers
+									102 image
+								103 pop-up button Provider Type
+								104 pop-up button Status
+								105 button New Provider
+								106 container
+									107 table
+										108 row
+											109 column header
+												110 button NAME
+											111 column header
+												112 button IDENTIFIER
+											113 column header
+												114 button TYPE
+											115 column header
+												116 text ENABLED
+											117 column header
+										118 row
+											119 cell 0-4
+												120 text No custom providers found
+							121 container
+								122 button Close banner
+								123 text PREVIEW
+								124 text User growth
+								125 text Track how your user base is trending.
+								126 container
+									127 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								128 text Explorer & Notebooks
+								129 text New unified workspace for querying data and chatting with Assistant.
+								130 button Enable Explorer
+							131 text Sign In / Providers | Authentication | Supabase
+			132 pop-up button Tab search
+			133 container
+				134 tab group
+					135 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					136 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					137 tab (settable, boolean) New Project | Supabase, Value: off
+					138 tab (settable, boolean) Google Docs, Value: off
+					139 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					140 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					141 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					142 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					143 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+			144 button New tab
+			145 button Open Gemini in Chrome
+	146 close button
+	147 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	148 minimise button
+149 menu bar
+	150 Chrome
+	151 File
+	152 Edit
+	153 View
+	154 History
+	155 Bookmarks
+	156 Profiles
+	157 Tab
+	158 Window
+	159 Help
+
+The focused UI element is 25 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers

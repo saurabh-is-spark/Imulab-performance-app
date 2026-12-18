@@ -1,0 +1,50 @@
+{
+  "sourceSha256": "5cc942545161b621977893928289ad03a749e40170b73efe0239d900973cd3d6",
+  "results": [
+    {
+      "name": "vitamin D alternate unit/source high",
+      "status": "FAIL",
+      "reason": "adapter overwrote source range\n+ actual - expected\n\n+ '50-150 nmol/L'\n- '15.0 – 45.0'\n"
+    },
+    {
+      "name": "folate source normal",
+      "status": "FAIL",
+      "reason": "adapter overwrote source range\n+ actual - expected\n\n+ '>3.0 µg/L'\n- '4.50 - 22.50'\n"
+    },
+    {
+      "name": "ferritin source normal",
+      "status": "FAIL",
+      "reason": "adapter overwrote source range\n+ actual - expected\n\n+ '30-400 µg/L'\n- '12 - 250'\n"
+    },
+    {
+      "name": "missing range does not acquire IMULAB range",
+      "status": "FAIL",
+      "reason": "adapter overwrote source range\n+ actual - expected\n\n+ '50-150 nmol/L'\n- undefined\n"
+    },
+    {
+      "name": "nonnumeric result retains range without performance invention",
+      "status": "FAIL",
+      "reason": "adapter overwrote source range\n+ actual - expected\n\n+ '30-400 µg/L'\n- '9 - 199'\n"
+    },
+    {
+      "name": "unaffected marker control",
+      "status": "PASS"
+    },
+    {
+      "name": "compatibility export preserves frozen historical fields without mutation",
+      "status": "FAIL",
+      "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    markerKey: 'vitamin_d',\n+   optimalRange: '90-120 nmol/L',\n-   optimalRange: 'Historical prototype target',\n    provenance: {\n      synthetic: true\n    },\n+   referenceRange: '50-150 nmol/L',\n+   status: 'low',\n-   referenceRange: 'Historical prototype range',\n-   status: 'high',\n    unit: 'synthetic-unit',\n    valueNumeric: 22\n  }\n"
+    },
+    {
+      "name": "historical projection preserves stored fields without rewriting cache or disk",
+      "status": "FAIL",
+      "reason": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '50-150 nmol/L'\n- 'Historical prototype range'\n"
+    }
+  ],
+  "pass": 1,
+  "fail": 7,
+  "temporaryStoreRemoved": true,
+  "actualLocalModules": true,
+  "authenticatedIngressVerified": false,
+  "clinicalApproval": false
+}

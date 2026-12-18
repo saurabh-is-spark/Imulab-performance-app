@@ -1,0 +1,489 @@
+{
+  "date": "2026-09-18",
+  "scope": "synthetic fixtures; no network; route function invoked in process",
+  "observations": [
+    {
+      "method": "GET",
+      "path": "/panels",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 3
+    },
+    {
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 3
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 5
+    },
+    {
+      "method": "GET",
+      "path": "/admin/wearables/clients",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 0
+    },
+    {
+      "path": "/users/by-email",
+      "authorization": "absent",
+      "status": 200,
+      "containsPasswordField": true
+    },
+    {
+      "path": "/clients/3/panels",
+      "authorization": "invalid bearer",
+      "status": 200
+    },
+    {
+      "path": "/partners/2/clients/3/panels",
+      "scope": "systems",
+      "status": 200,
+      "itemCount": 0
+    },
+    {
+      "revokedPartnerResultCount": 0,
+      "alternativeUnauthenticatedClientRouteCount": 3
+    }
+  ],
+  "providerMethodCount": 63,
+  "routes": [
+    {
+      "name": "authenticate",
+      "method": "POST",
+      "path": "/auth/login",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "getUserByEmail",
+      "method": "GET",
+      "path": "/users/by-email",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPanelsByClientId",
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPanelById",
+      "method": "GET",
+      "path": "/panels/audit",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPanelForClientById",
+      "method": "GET",
+      "path": "/clients/3/panels/audit",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPanelForPartnerById",
+      "method": "GET",
+      "path": "/partners/2/panels/audit",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPanelsForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/panels",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPanels",
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getUsersByRole",
+      "method": "GET",
+      "path": "/users",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "updateUserProfilePhoto",
+      "method": "PUT",
+      "path": "/users/audit/profile-photo",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "linkClientToPartnerByIds",
+      "method": "POST",
+      "path": "/admin/links",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "linkClientToPartner",
+      "method": "POST",
+      "path": "/clients/link-partner",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "assignClientToPartner",
+      "method": "POST",
+      "path": "/admin/links",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getClientsByPartnerId",
+      "method": "GET",
+      "path": "/partners/2/clients",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPartnerClientInvites",
+      "method": "GET",
+      "path": "/partners/2/client-invites",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "createPartnerClientInvite",
+      "method": "POST",
+      "path": "/partners/2/client-invites",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getPartnerMetrics",
+      "method": "GET",
+      "path": "/partners/2/metrics",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "createPanelForClient",
+      "method": "POST",
+      "path": "/clients/3/panels",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "getProductsCatalog",
+      "method": "GET",
+      "path": "/catalog/products",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getCarePlansForClient",
+      "method": "GET",
+      "path": "/clients/3/care-plans",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getCarePlansForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/care-plans",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "createAutoCarePlanDraft",
+      "method": "POST",
+      "path": "/partners/2/clients/3/care-plans/auto-draft",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "rebuildCarePlanDraftWithAi",
+      "method": "POST",
+      "path": "/partners/2/care-plans/audit/ai-rebuild",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "updatePartnerCarePlanDraft",
+      "method": "PATCH",
+      "path": "/partners/2/care-plans/audit",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "sendCarePlanToClient",
+      "method": "POST",
+      "path": "/partners/2/care-plans/audit/send",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "respondToCarePlan",
+      "method": "POST",
+      "path": "/clients/3/care-plans/audit/response",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "purchaseCarePlanProducts",
+      "method": "POST",
+      "path": "/clients/3/care-plans/audit/purchase",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getProductOrdersForClient",
+      "method": "GET",
+      "path": "/clients/3/product-orders",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getProductOrdersForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/product-orders",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getPartnerCommissionSummary",
+      "method": "GET",
+      "path": "/partners/2/commissions/summary",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getPartnerCommissionLedger",
+      "method": "GET",
+      "path": "/partners/2/commissions/ledger",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getAdminCommissionLedger",
+      "method": "GET",
+      "path": "/admin/commissions/ledger",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "markCommissionsPaid",
+      "method": "POST",
+      "path": "/admin/commissions/mark-paid",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getPartnerCoachWorkspace",
+      "method": "GET",
+      "path": "/partners/2/coach-workspace",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "updatePartnerCoachProfile",
+      "method": "PATCH",
+      "path": "/partners/2/coach-profile",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "updatePartnerPayoutBankDetails",
+      "method": "PATCH",
+      "path": "/partners/2/payout-bank-details",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getPartnerNotifications",
+      "method": "GET",
+      "path": "/partners/2/notifications",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "markPartnerNotificationsRead",
+      "method": "POST",
+      "path": "/partners/2/notifications/mark-read",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "sendAdminEmailBroadcast",
+      "method": "POST",
+      "path": "/admin/email-broadcasts",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getAdminEmailBroadcasts",
+      "method": "GET",
+      "path": "/admin/email-broadcasts",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getPartnerDirectoryProfile",
+      "method": "GET",
+      "path": "/partners/2/directory-profile",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "preparePartnerDirectoryProfile",
+      "method": "POST",
+      "path": "/partners/2/directory-profile/prepare",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getWebsiteDirectoryExport",
+      "method": "GET",
+      "path": "/website-directory/export",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "updatePartnerSubscriptionPlan",
+      "method": "PUT",
+      "path": "/partners/2/subscription",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getDataSharingConsent",
+      "method": "GET",
+      "path": "/clients/3/partners/2/consent",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "upsertDataSharingConsent",
+      "method": "PUT",
+      "path": "/clients/3/partners/2/consent",
+      "status": 405,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "revokeDataSharingConsent",
+      "method": "POST",
+      "path": "/clients/3/partners/2/consent/revoke",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "sharePanelWithPartner",
+      "method": "POST",
+      "path": "/clients/3/panels/audit/share",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getAuditEventsForClient",
+      "method": "GET",
+      "path": "/clients/3/audit-events",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getAuditEventsForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/audit-events",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "getWearableProviders",
+      "method": "GET",
+      "path": "/wearables/providers",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getWearableProviderFlags",
+      "method": "GET",
+      "path": "/wearables/flags",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getWearableInsightForClient",
+      "method": "GET",
+      "path": "/clients/3/wearables",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "connectWearableProviderForClient",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/connect",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "disconnectWearableProviderForClient",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/disconnect",
+      "status": 404,
+      "classification": "missing method/route"
+    },
+    {
+      "name": "beginWearableCloudConnection",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/oauth/start",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "completeWearableCloudConnection",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/oauth/complete",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "getWearableSyncStatusesForClient",
+      "method": "GET",
+      "path": "/clients/3/wearables/sync-status",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getWearableAdminSnapshots",
+      "method": "GET",
+      "path": "/admin/wearables/clients",
+      "status": 200,
+      "classification": "route present; semantics require review"
+    },
+    {
+      "name": "getClientAiSummary",
+      "method": "POST",
+      "path": "/clients/3/ai/summary",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "getClientAiRecommendations",
+      "method": "POST",
+      "path": "/clients/3/ai/recommendations",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "getClientAiQaAnswer",
+      "method": "POST",
+      "path": "/clients/3/ai/qa",
+      "classification": "route present; not invoked by inventory"
+    },
+    {
+      "name": "logOnboardingPolicyAcceptance",
+      "classification": "no HTTP request (no-op)"
+    }
+  ]
+}

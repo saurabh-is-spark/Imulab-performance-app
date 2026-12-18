@@ -1,0 +1,11 @@
+{
+  "sqlSha256": "ef70348afbe32bfb23693c48272bc8d88a3ee8af38fa1f0105bd0df34a848d36",
+  "managed": false,
+  "checks": [
+    "Missing provider objects reported safely; transaction is read-only and rolled back",
+    "Actual non-superuser catalog inspection works without reading password values or synthetic Auth rows",
+    "Only three required column descriptions returned; provider rows unchanged"
+  ],
+  "status": "LOCAL_PASS_ONLY",
+  "clusterRemoved": true
+}

@@ -1,0 +1,17 @@
+{
+  "preparedAt": "2026-10-21T13:35:56.938779+00:00",
+  "primaryRunId": "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2",
+  "conditionalRecoveryRunId": "ee926bc9-3b90-44c9-8479-6e18fbff6999",
+  "sourceRef": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+  "managedPermission": "NOT_REQUESTED_YET",
+  "privateInput": "NOT_REQUESTED",
+  "approvalWindow": "NOT_ISSUED",
+  "worktreeOperationId": "006f6ea4-007a-4483-ad50-341f09079c74",
+  "primaryReview": "4b29c358c3ff89b640fdf67fa48da51f0695376a",
+  "acceptedCorePrimary": "7d168f55b2345e983e30c31cddcf6ac68c9c9d98",
+  "acceptedCoreRecovery": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+  "executionDirectory": "/Users/christymarshall/.codex/worktrees/99f4/IMULAB_app",
+  "sourceManifest": "3aee8dae20f5121dc69e442532aa1dd8ab7c96b34efb889e67b83f8cd64c2dd1",
+  "copyOperationDisposition": "Failed with git mmap operation timed out; absent from Git worktree registry. Existing reviewed CORE checkout remains the verified execution source; no new managed request.",
+  "unusedCheckoutExists": false
+}

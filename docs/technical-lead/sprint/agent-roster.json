@@ -1,0 +1,627 @@
+{
+  "updatedOn": "2026-10-29",
+  "integrationBranch": "codex/sprint-integration",
+  "coordinationBaseline": "e13fc78",
+  "independentMerge": "035e0ba",
+  "contractState": "FROZEN",
+  "automationId": "imulab-sprint-coordination",
+  "agents": [
+    {
+      "owner": "CORE",
+      "threadId": "01a0b53a-ba0d-7840-8637-2ff63c3023fa",
+      "hostId": "local",
+      "title": "IMULAB \u2013 CORE",
+      "worktree": "/Users/christymarshall/.codex/worktrees/99f4/IMULAB_app",
+      "afterCursor": "bf92988f-aeaa-436a-af80-f237532cc4ab:12",
+      "branch": "codex/sprint-core-e1-operator",
+      "tickets": [
+        "CORE-01",
+        "CORE-02"
+      ],
+      "review": "CORE05_LOCAL_BRIDGE_REVIEW.md; local correction passes, whole CORE-05 managed compatibility absent",
+      "integratedOwnerCommits": [
+        "67e4436869e6326593d5ccbb8a56b7648ae155da",
+        "4b09e458d6b66b40f492bb386977d5a1595d6aba",
+        "357e892795ee53a2e39cac500025715ff8ff91d4",
+        "4e157b4abc48ccabe9f6f4f1504963228dc64973",
+        "597361f909eca02ff72159e2a5f7169475c3c710"
+      ],
+      "disposition": "CORE-01/02/04 ACCEPTED; CORE-03 transport/origin/admission slices accepted, whole ticket open. CORE-05 managed compatibility remains held and unaccepted.",
+      "integratedDraft2Acknowledgement": "19a3c25c0d8c5bf0e54492a582baa12d6c6e54d6",
+      "runtimeDispatchReleased": false,
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [],
+      "releaseScope": "Only new requestValidation.mjs, focused request-validation test and HANDOFF.md, in an isolated branch. Exact scope in release notice; other runtime remains held.",
+      "releaseBase": "cfe5ebc",
+      "platformBindingAcknowledgement": "ff86b14 explicitly acknowledged on 21 September; no blocking correction",
+      "registeredMigrationsCommit": "3023de2022283ab5cf3999e141942b055cfc514c",
+      "candidateCommit": "dfc91087b7850244b5203e2448fd77091b2f2e6d",
+      "candidateIntegrated": false,
+      "activeBoundedWork": "COMPLETE: request-validation helper accepted and integrated2ab3de2. Unadopted helper only; whole CORE-03 and managed CORE-05 remain open.",
+      "acceptanceNotification": "DELIVERED 2026-09-23; CORE-05 scoped release at 5263a29",
+      "core04Acceptance": {
+        "sourceCommit": "4b09e458d6b66b40f492bb386977d5a1595d6aba",
+        "mergeCommit": "0b8122f28eb5c8903d646fa1d880f4c52663bd3b",
+        "testedCommit": "65374f62af7a62a5c00bafac171f338e123c8803",
+        "status": "ACCEPTED"
+      },
+      "releaseNotice": "CORE_03_VALIDATION_RELEASE_20261029.md",
+      "releaseRecordCommit": "bb2fa9bbf303ef0e04c1e79fc322348832ea27a5",
+      "core05RegisteredMigrations": [
+        "imulab-backend/src/persistence/migrations/0003_trusted_sessions.sql",
+        "imulab-backend/src/persistence/migrations/0004_provider_session_bridge.sql"
+      ],
+      "currentCandidate": "dfc91087b7850244b5203e2448fd77091b2f2e6d",
+      "executionHold": "Local hold resolved by explicit user approval 2026-09-25; managed Supabase role changes and deployment remain held",
+      "independentReview": "dfc9108: 92 regression results + 8 independent probes PASS. Managed-shaped PostgreSQL17.6 focused proof: 4/4 PASS, evidence/core05-managed-feasibility/summary.json; whole CORE-05 remains unaccepted.",
+      "managedFindings": "CORE05_MANAGED_FINDINGS.md",
+      "feasibilityEvidenceCommit": "975adda5c2dd8293b8fec1666cd33142544902fc",
+      "latestTaskStatus": "Completed turn01a12106-a462-7bf3-8cf5-0e9cf382913b in932573ms; 22 offline tests pass, worktree clean.",
+      "providerInquiry": {
+        "status": "SUBMITTED_CONFIRMED_AWAITING_RESPONSE",
+        "evidence": "evidence/core05-provider-support/submission.json",
+        "projectAccessGranted": false,
+        "managedChangesApproved": false,
+        "core05Accepted": false
+      },
+      "preservedCore05Branch": "codex/sprint-core-access",
+      "preservedCore05Head": "975adda5c2dd8293b8fec1666cd33142544902fc",
+      "nextBranch": "codex/sprint-core-e1",
+      "core03TransportAcceptance": {
+        "sourceCommit": "357e892795ee53a2e39cac500025715ff8ff91d4",
+        "cherryPick": "73a3180f3f10c3484eb356bd6520311b1db7b2b8",
+        "integrationCommit": "20a4b19965e2da45884a8879390c166d5d3c730f",
+        "disposition": "ACCEPTED_SLICE_ONLY",
+        "wholeTicketAccepted": false,
+        "evidence": "CORE_03_TRANSPORT_REVIEW.md"
+      },
+      "core03OriginAcceptance": {
+        "sourceCommit": "4e157b4abc48ccabe9f6f4f1504963228dc64973",
+        "integrationCommit": "ef94ee76256d2976e16baeb42b2784cad1ab669c",
+        "status": "ACCEPTED_SLICE_ONLY",
+        "wholeTicketAccepted": false,
+        "ownerFilesUnchanged": true,
+        "evidence": "CORE_03_ORIGIN_REVIEW.md",
+        "independentActualServerChecks": {
+          "origin": 20,
+          "routerErrors": 19,
+          "transport": 6
+        },
+        "specialistDurationMs": 321675,
+        "specialistCompletedHandoff": false,
+        "tlPreservedAndCommittedOwnerFiles": true,
+        "retryDispatched": false,
+        "notification": "Recorded in shared acceptance, status and roster; no redundant specialist turn"
+      },
+      "core03AdmissionAcceptance": {
+        "sourceCommit": "597361f909eca02ff72159e2a5f7169475c3c710",
+        "integrationCommit": "9f2c6782d19215ab1d45100adcc71bf010ae8ff2",
+        "status": "ACCEPTED_SLICE_ONLY",
+        "wholeTicketAccepted": false,
+        "ownerFilesUnchanged": true,
+        "evidence": "CORE_03_ADMISSION_REVIEW.md",
+        "independentScenarioGroups": 7,
+        "focusedRegressionTests": 46,
+        "existingCoreTests": 16,
+        "postIntegrationRegressionChecks": {
+          "origin": 20,
+          "routerErrors": 19,
+          "transport": 6
+        },
+        "specialistDurationMs": 317650,
+        "tlPreservedAndCommittedOwnerFiles": true,
+        "broadRetryDispatched": false
+      },
+      "e1HarnessCandidate": {
+        "originalCommit": "14f5c87e15ce87b1e374425cb25f791c37617cfb",
+        "commit": "001bf2766cc6505e8a1db5b09f7048d5aa3be38a",
+        "files": 4,
+        "testsPassed": 15,
+        "managedCalls": 0,
+        "integrated": true,
+        "integrationSnapshot": "89f39f0a44b6f6709460ad4bfbc9a807acaaddd2",
+        "qaStatus": "ACCEPTABLE_FOR_TEST_ONLY_INTEGRATION",
+        "qaOriginalCommit": "9afa54b605cdd43da8c2877f400fc9ca012b3306",
+        "qaDeltaCommit": "e2073dcb841a9e020979da432d43d1ec96b3059b",
+        "evidence": "evidence/core-e1-harness-2026-10-09/integration.json",
+        "core05Accepted": false,
+        "managedExecutionReleased": false
+      },
+      "e1OperatorRelease": {
+        "base": "daf59572aeebcfef12344c7c0ae0c28a3c1c4f39",
+        "turnId": "01a120ef-9b1d-7e31-951f-d1421b42bdac",
+        "scope": "imulab-backend/test/core/platform-e1/**",
+        "credentialMechanism": "ephemeral already-open private pipe FD; no broad credentials, argv/env/repo secrets",
+        "managedExecutionReleased": false,
+        "status": "ACCEPTED_FOR_TEST_ONLY_INTEGRATION",
+        "sourceCommit": "c52215af097887f7bf191633e3be45a81d6610b9",
+        "integrationCommit": "00b267521e55ad5316789e799c1c363fb00f0c78",
+        "independentReview": "4 offline groups pass; debug logging disclosure finding closed",
+        "evidence": "evidence/core-e1-harness-2026-10-09/operator-integration.json"
+      },
+      "launcherRelease": {
+        "startedTurn": "01a12106-a462-7bf3-8cf5-0e9cf382913b",
+        "scope": "imulab-backend/test/core/platform-e1/** only",
+        "managedCallsAllowed": false,
+        "runtimeChangesAllowed": false,
+        "basis": "User authorised completion of bounded managed verification; TL releases only necessary offline launcher implementation through existing CORE workflow."
+      },
+      "launcherAcceptance": {
+        "sourceCommit": "b6d3aca85309fb3963f3fd4091d421e7994c3588",
+        "integrationCommit": "029aca3dde687ddc2dea64632b88fbdba80622f6",
+        "reviewer": "TL independent of CORE author",
+        "tests": 22,
+        "additionalTlGroups": 3,
+        "managedCalls": 0,
+        "evidence": "evidence/core-e1-harness-2026-10-09/launcher-integration.json"
+      },
+      "currentBoundedDispatch": {
+        "turnId": "01a18723-2ee6-7cb3-a482-1f0da5ea9054",
+        "status": "COMPLETED_ACCEPTED_SLICE",
+        "scopeRecord": "CORE_03_VALIDATION_RELEASE_20261029.md",
+        "wholeTicketAccepted": false,
+        "managedExecutionReleased": false,
+        "symphonyDelivery": false,
+        "worktree": "/Users/christymarshall/.codex/worktrees/core03-request-validation/IMULAB_app",
+        "branch": "codex/core03-request-validation",
+        "candidateCommit": "c72bedf46199dbffe1e68d88f14581afa1ceb1d8",
+        "qaCommit": "075cd40e760965fe68aa7efeeb8387dc5275089f",
+        "integrationCommit": "2ab3de2",
+        "acceptanceRecord": "CORE_03_VALIDATION_ACCEPTANCE_20261029.md",
+        "ownerChecks": 6,
+        "independentChecks": 3
+      }
+    },
+    {
+      "owner": "ATHLETE",
+      "threadId": "01a0b53d-2642-7ca2-af31-1520f33b56e5",
+      "hostId": "local",
+      "title": "IMULAB \u2013 ATHLETE",
+      "worktree": "/Users/christymarshall/.codex/worktrees/9829/IMULAB_app",
+      "afterCursor": "63bf2492-ae00-43ba-ad79-deb257531610:14",
+      "branch": "codex/sprint-athlete",
+      "tickets": [
+        "FE-01"
+      ],
+      "hold": [
+        "FE-02"
+      ],
+      "integratedOwnerCommits": [
+        "77306f81024c8a8e8e3ddb58d4ee166b4d2ab2dc"
+      ],
+      "disposition": "FE-01 and FE-T01 ACCEPTED; FE-02 held until CORE-07",
+      "supplementaryTickets": [
+        "FE-T01"
+      ],
+      "supplementaryIntegrationCommit": "2dd1cf73589a2079f34609b676691ae15afd577c",
+      "runtimeDispatchReleased": false,
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [],
+      "releaseScope": "FE-01/FE-T01 ACCEPTED; FE-02 held until accepted CORE-07",
+      "releaseBase": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb"
+    },
+    {
+      "owner": "LAB",
+      "threadId": "01a0b53d-2b62-7202-9571-f44e45ad46b1",
+      "hostId": "local",
+      "title": "IMULAB \u2013 BLOODS",
+      "worktree": "/Users/christymarshall/.codex/worktrees/7218/IMULAB_app",
+      "afterCursor": "b3661900-b151-41fd-87a4-50dadc850527:4",
+      "branch": "codex/sprint-alderley-vendor-questions",
+      "tickets": [
+        "LAB-01",
+        "LAB-03"
+      ],
+      "review": "Blood/shared-policy and TL-03 inputs",
+      "integratedOwnerCommits": [
+        "da88614f7ba47abf7c8cf5bd532abfba2ed4c677",
+        "87bc1971a580f2c092cc344019cb8ac0458f167b",
+        "7894399039f9f14ccbcd1e9798c5b72de42025aa",
+        "d2ec10142e937ea92c1fd68a30b784d71851221a",
+        "7d3ae41aee92a5cdc0908f7b7b3cb19f9a0b8e7c"
+      ],
+      "disposition": "LAB-01/LAB-03 preparation and scoped order-error redaction accepted. LAB-04/05/06, clinical/vendor and identity gates held.",
+      "runtimeDispatchReleased": false,
+      "integratedDraft2Acknowledgement": "655dbe856866a7bca38a386071a8b984c2c3ee1b",
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [],
+      "releaseScope": "Completed source-range suppression only; no new clinical interpretation or dependent runtime release.",
+      "releaseBase": "a54a259ce3334f348afba6411326ffe5b2b444be",
+      "wave2PreparationAcceptance": {
+        "ticket": "LAB-03",
+        "scope": "Frozen fixture alignment only",
+        "status": "ACCEPTED",
+        "sourceCommits": [
+          "87bc1971a580f2c092cc344019cb8ac0458f167b"
+        ],
+        "integrationMerge": "917433228142e9bb33589f703acef96cb5519181",
+        "runtimeReleased": false
+      },
+      "activeBoundedWork": "Targeted Alderley document questions complete and integrated3ef1242. Runtime gates unchanged; vendor answers required.",
+      "acceptanceNotification": "DELIVERED; review usage-limit failure resolved through successful same-tool retry",
+      "alderleyReadOnlyReview": {
+        "status": "FAILED_USAGE_NO_REVIEW_RETURNED",
+        "turnId": "01a0f206-aea0-7ef2-87e4-49f371b70203",
+        "durationMs": 75428,
+        "retryDispatched": false,
+        "tlCompletedPack": "ALDERLEY_INTEGRATION_REVIEW.md",
+        "runtimeReleased": false
+      },
+      "releaseNotice": "LAB_02_SOURCE_RANGE_RELEASE.md",
+      "latestTaskStatus": "Completed turn01a120ee-9d84-75d2-bea7-d55ec97c6673 in254379ms; one authorised file, clean worktree, no credential access or vendor calls.",
+      "orderErrorAcceptance": {
+        "sourceCommit": "7894399039f9f14ccbcd1e9798c5b72de42025aa",
+        "integrationCommit": "2b04c4d2270506b595e472098fd6d9a50252b1c9",
+        "status": "ACCEPTED_SCOPE_ONLY",
+        "review": "CORE_03_LAB_ERROR_REVIEW.md",
+        "independentChecks": 11,
+        "integratedLabRuntimeChecks": 2,
+        "backendCoreChecks": 16,
+        "wholeCore03Accepted": false,
+        "lab04or05Accepted": false,
+        "notification": "Recorded in shared review/status/roster; no redundant idle-agent turn"
+      },
+      "orderLifecycleTicket": "LAB-06: Conditional; CORE-04/CORE-06/TL-03 prerequisites. No runtime release.",
+      "sourceRangeAcceptance": {
+        "status": "ACCEPTED_SCOPE_ONLY",
+        "review": "LAB_02_SOURCE_RANGE_REVIEW.md",
+        "sourceCommits": [
+          "d2ec10142e937ea92c1fd68a30b784d71851221a",
+          "7d3ae41aee92a5cdc0908f7b7b3cb19f9a0b8e7c"
+        ],
+        "integrationCommit": "5f0d12ccc780c07a96679851220d08b342b2a3b7",
+        "independentChecks": 8,
+        "integratedLabTests": 18,
+        "backendCoreTests": 16,
+        "wholeLab02Accepted": false
+      },
+      "alderleyQuestionReview": {
+        "sourceCommit": "3ef12420edd412df942977734dcdf3e74091f595",
+        "integrated": true,
+        "scope": "DOCUMENTATION_ONLY",
+        "questions": 6,
+        "ownershipPassed": true,
+        "vendorContacted": false
+      }
+    },
+    {
+      "owner": "WEAR",
+      "threadId": "01a0b53d-2efc-74d3-81f8-9cb1d12c6d16",
+      "hostId": "local",
+      "title": "IMULAB \u2013 WEARABLES",
+      "worktree": "/Users/christymarshall/.codex/worktrees/29b8/IMULAB_app",
+      "afterCursor": "03266a2b-8a2c-4eeb-82a1-84477dfa56e2:9",
+      "branch": "codex/sprint-wearables",
+      "tickets": [
+        "WEAR-01"
+      ],
+      "review": "Wearable summary and TL-03 Garmin inputs",
+      "integratedOwnerCommits": [
+        "ef43be028b62d0f4f9f556dc2f394f2266ae0815",
+        "b6bf5306c7aa372b985f74aed9beb0dfb7491a60",
+        "e4cea5e1c641a9e8e6112aa399ccd1d571c0119f"
+      ],
+      "disposition": "WEAR-02 preparation ACCEPTED; runtime prerequisites remain held",
+      "integratedDraft2Acknowledgement": "3df08a5b58908e9bb7fa17add8511adbfde97534",
+      "runtimeDispatchReleased": false,
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [
+        "WEAR-02"
+      ],
+      "releaseScope": "Provider-neutral fixture/specification preparation only ACCEPTED; all dependent runtime remains held",
+      "releaseBase": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "wave2PreparationAcceptance": {
+        "ticket": "WEAR-02",
+        "scope": "Provider-neutral fixture/specification preparation only",
+        "status": "ACCEPTED",
+        "sourceCommits": [
+          "b6bf5306c7aa372b985f74aed9beb0dfb7491a60",
+          "e4cea5e1c641a9e8e6112aa399ccd1d571c0119f"
+        ],
+        "integrationMerge": "b6ba46567aad01d1eec8aa3066c9ece52752ecfd",
+        "runtimeReleased": false
+      },
+      "activeBoundedWork": "COMPLETE: accepted preparation; no further runtime dispatched",
+      "acceptanceNotification": "DELIVERED; review usage-limit failure resolved through successful same-tool retry"
+    },
+    {
+      "owner": "COACH",
+      "threadId": "01a0b53d-31ee-7420-8ccc-c1a984ebb697",
+      "hostId": "local",
+      "title": "IMULAB \u2013 COACH",
+      "worktree": "/Users/christymarshall/.codex/worktrees/6b3b/IMULAB_app",
+      "afterCursor": "9b8d6173-5d8d-49f5-b199-0f43b0c8da72:9",
+      "branch": "codex/sprint-coach-plans",
+      "tickets": [
+        "COACH-01"
+      ],
+      "fixturesOnly": [
+        "COACH-02"
+      ],
+      "integratedOwnerCommits": [
+        "8b4171495cb8a888c5d0e8c73866ae7e1141126b",
+        "f65f6ed9014dbb4908689a1b23f57b1394e85631",
+        "debdc1b53b7100e31596174cd3e6b41e2ddaabbd"
+      ],
+      "disposition": "COACH-02 preparation ACCEPTED; runtime prerequisites remain held",
+      "integratedDraft2Acknowledgement": "867fc36f427cbe0e4a4489ea06e4eb1e7e7da740",
+      "runtimeDispatchReleased": false,
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [
+        "COACH-02"
+      ],
+      "releaseScope": "Final frozen contract/fixture alignment only ACCEPTED; all dependent runtime remains held",
+      "releaseBase": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "wave2PreparationAcceptance": {
+        "ticket": "COACH-02",
+        "scope": "Final frozen contract/fixture alignment only",
+        "status": "ACCEPTED",
+        "sourceCommits": [
+          "f65f6ed9014dbb4908689a1b23f57b1394e85631",
+          "debdc1b53b7100e31596174cd3e6b41e2ddaabbd"
+        ],
+        "integrationMerge": "07d7da0037f8026e261578448d3bcc2038522228",
+        "runtimeReleased": false
+      },
+      "activeBoundedWork": "COMPLETE: accepted preparation; no further runtime dispatched",
+      "acceptanceNotification": "DELIVERED; review usage-limit failure resolved through successful same-tool retry"
+    },
+    {
+      "owner": "COMMERCE",
+      "threadId": "01a0b53d-f96e-7ab0-84a9-6447825b0790",
+      "hostId": "local",
+      "title": "IMULAB \u2013 COMMERCE + SiS",
+      "worktree": "/Users/christymarshall/.codex/worktrees/3481/IMULAB_app",
+      "afterCursor": "c5416249-35b7-4288-bf85-aa11270ceaeb:7",
+      "branch": "codex/sprint-commerce-sis",
+      "tickets": [
+        "COM-01"
+      ],
+      "fixturesOnly": [
+        "SiS/Nike \u00d7 SiS candidate contracts"
+      ],
+      "sharedPatchOnly": [
+        "mock recommendation suppression"
+      ],
+      "integratedOwnerCommits": [
+        "aea2f4091c701d2496445f5c2bded2767da27357",
+        "00223f42bb97a4e9530dd712bbe5ffa639498a84"
+      ],
+      "disposition": "COM-02/03 preparation ACCEPTED; runtime prerequisites remain held",
+      "integratedDraft2Acknowledgement": "36d0b0ffe238da759947c9998a9f5c1e4a45130c",
+      "runtimeDispatchReleased": false,
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [
+        "COM-02",
+        "COM-03"
+      ],
+      "releaseScope": "Fixture/specification preparation only ACCEPTED; all dependent runtime remains held",
+      "releaseBase": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "wave2PreparationAcceptance": {
+        "ticket": "COM-02/03",
+        "scope": "Fixture/specification preparation only",
+        "status": "ACCEPTED",
+        "sourceCommits": [
+          "00223f42bb97a4e9530dd712bbe5ffa639498a84"
+        ],
+        "integrationMerge": "58eaac366a17c235b636cd225a9d34f5c60ac7cc",
+        "runtimeReleased": false
+      },
+      "activeBoundedWork": "COMPLETE: accepted preparation; no further runtime dispatched",
+      "acceptanceNotification": "DELIVERED; review usage-limit failure resolved through successful same-tool retry"
+    },
+    {
+      "owner": "EXPERIENCE",
+      "threadId": "01a0b53d-fd7a-7862-b330-6bc313bb1a84",
+      "hostId": "local",
+      "title": "IMULAB \u2013 MENTAL + EXPERTS",
+      "worktree": "/Users/christymarshall/.codex/worktrees/7bd8/IMULAB_app",
+      "afterCursor": "e75ba65e-d0ae-41e5-ab0b-edc63cdddb2e:8",
+      "branch": "codex/sprint-mental-experts",
+      "fixturesOnly": [
+        "EXP-01"
+      ],
+      "integratedOwnerCommits": [
+        "453c0426796c242c8ce11ca4d99d9525e9596502",
+        "26c3c0791e7f633d33f9bfa250f709a707b66472",
+        "4a3d4416ea056ef86daaa7ee5f986f0969bd44e1"
+      ],
+      "disposition": "EXP-01 preparation ACCEPTED; runtime prerequisites remain held",
+      "integratedDraft2Acknowledgement": "e2c1be73900b8f247e1acc4c6310fd359f1eeb96",
+      "runtimeDispatchReleased": false,
+      "rc1Acknowledgement": "Task acknowledged cffbb76 semantics resolved; runtime hold preserved.",
+      "releasedWork": [
+        "EXP-01"
+      ],
+      "releaseScope": "Final frozen interface/fixture alignment only ACCEPTED; all dependent runtime remains held",
+      "releaseBase": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "wave2PreparationAcceptance": {
+        "ticket": "EXP-01",
+        "scope": "Final frozen interface/fixture alignment only",
+        "status": "ACCEPTED",
+        "sourceCommits": [
+          "4a3d4416ea056ef86daaa7ee5f986f0969bd44e1"
+        ],
+        "integrationMerge": "231fdf7bfb498d9cd01076bfdb3ce9b514314f4d",
+        "runtimeReleased": false
+      },
+      "activeBoundedWork": "COMPLETE: accepted preparation; no further runtime dispatched",
+      "acceptanceNotification": "DELIVERED; review usage-limit failure resolved through successful same-tool retry"
+    },
+    {
+      "owner": "QA",
+      "threadId": "01a0b53e-0376-7561-83cc-0799b9378026",
+      "hostId": "local",
+      "title": "IMULAB \u2013 QA + RELEASE",
+      "worktree": "/Users/christymarshall/.codex/worktrees/78e3/IMULAB_app",
+      "afterCursor": "4f4d65f3-7e0a-4333-aecc-a02c65e3da34:25",
+      "branch": "codex/platform-e1-qa",
+      "tickets": [
+        "QA-01"
+      ],
+      "fixturesOnly": [
+        "QA-02"
+      ],
+      "historicalEvidenceCommit": "c1093d7aa5b3c5e76a5e22cf81fdd7dac60b22cf",
+      "disposition": "QA-02 scaffold preparation ACCEPTED; 33 contracts pass; security 13 pass/A45 fail/300 blocked; QA-02 NOT_PASSED",
+      "integratedQaCommit": "facecfb0878725a8760f6d147fbb455f105df81e",
+      "integratedDraft2Acknowledgement": "a0c4e29bf8c7a26e35878f6d595fc5f67296c431",
+      "runtimeDispatchReleased": false,
+      "activeBoundedWork": "COMPLETE:603901a evidence/proposal accepted only, integrated8f20b09. No tests/network calls; managed permission/readiness and actual proof remain held.",
+      "integratedQa02cCommit": "a00249438419d794dc2f8263dfc249fe33af369c",
+      "qa02cMerge": "4e0c5ea",
+      "integratedQa02cEvidenceCommit": "44756667c8843404b794806b03ef168e9e98bfea",
+      "qa02cEvidenceMerge": "c7c4b50f7a0afd83e22f6580ca9408440ad7a567",
+      "releasedWork": [],
+      "releaseScope": "E1 independent protocol/evidence only; managed actions and runtime/shared/frozen edits held.",
+      "releaseBase": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "integratedOwnerCommits": [
+        "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+        "4357296ca25e857135300a9d38d2a95978690a8b"
+      ],
+      "wave2PreparationAcceptance": {
+        "ticket": "QA-02",
+        "scope": "Selected-adapter scaffold/specification and evidence only",
+        "status": "ACCEPTED",
+        "sourceCommits": [
+          "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+          "4357296ca25e857135300a9d38d2a95978690a8b"
+        ],
+        "integrationMerge": "f98a06b4c9aecd023f1cedce940c1c367dcc2ce8",
+        "runtimeReleased": false
+      },
+      "acceptanceNotification": "DELIVERED; review usage-limit failure resolved through successful same-tool retry",
+      "core05DesignReviewCommit": "c611bd46f92b30fc55f91d79c6eb7da9ae1b8211",
+      "core05BridgeEvidenceCommit": "a66af7694fb44b6dc1262571a5cbac7010ea6b21",
+      "core05BridgeEvidenceIntegration": "1caf148ab43166bfed049d3ed57e43d1c0daaebd",
+      "latestTaskStatus": "Completed turn01a12126-21f5-7890-af10-bdef2f784c33 in164094ms; one-file evidence review accepted",
+      "e1HarnessReview": {
+        "originalCandidate": "14f5c87e15ce87b1e374425cb25f791c37617cfb",
+        "candidate": "001bf2766cc6505e8a1db5b09f7048d5aa3be38a",
+        "turnId": "01a12022-4460-7041-affe-bb88f64859c2",
+        "status": "ACCEPTABLE_FOR_TEST_ONLY_INTEGRATION",
+        "originalEvidence": "9afa54b605cdd43da8c2877f400fc9ca012b3306",
+        "deltaEvidence": "e2073dcb841a9e020979da432d43d1ec96b3059b",
+        "originalIntegration": "cfc2cecd98ccd4c45e2d73ebe079e2fc83e37a55",
+        "deltaIntegration": "89f39f0a44b6f6709460ad4bfbc9a807acaaddd2",
+        "independentGroupsPassed": 8,
+        "originalFindingsClosed": 3,
+        "managedCalls": 0
+      },
+      "emailCanaryReviewRelease": {
+        "path": "docs/release/PLATFORM_E1_EMAIL_CANARY_2026-10-09.md",
+        "scope": "One concise independent local evidence note; no repeated broad tests, credentials or managed actions"
+      },
+      "emailCanaryReviewAcceptance": {
+        "sourceCommit": "2a3058174304b39297a952d16d2f4c86ac7da960",
+        "integrationCommit": "774668331506f9584a52eb5a04b58a147417bf3c",
+        "artifactHashesMatch": 4,
+        "scope": "Historical managed hook-path denial only; no lifecycle release",
+        "unsentReply": "QA attempted direct reply was blocked by automatic review for missing messaging authorization; TL retrieved output via authorised wait_threads, so no reply or permission is needed."
+      }
+    }
+  ],
+  "contractCandidate": "1.0.0",
+  "latestReviewedIntegration": "2ab3de2",
+  "acceptanceRecord": "INTEGRATION_REVIEW.md",
+  "dispatchRecord": "TL-02_FREEZE_NOTICE.md",
+  "ownerReviewCandidateCommit": "ff86b14994e4ad22994e7be34e6be4fac33022e3",
+  "technicalResolution": "TL-02_FINAL_SEMANTICS.md",
+  "securityClassification": "SECURITY_FAILURE_CLASSIFICATION.md",
+  "followUpTasks": [
+    {
+      "title": "Set up Symphony orchestration",
+      "threadId": "01a0b573-3b7e-75c0-9d4e-38843e9925b5",
+      "hostId": "local",
+      "branch": "codex/symphony-setup",
+      "afterCursor": "0cf146f4-a308-4d72-9502-1f0965501f9f:20",
+      "scope": "Single bounded CORE-03 canary activation authorized with recorded isolation/credential gates; no autonomous merge/Done/deployment. Specific control-link/App approval still pending.",
+      "lastAcceptedState": "8a77cb8 runner integration; actual protected launcher and no-inference initialize/thread-start verified; no model turn or GitHub canary accepted",
+      "followUp": "Assigned initialize/thread-start check completed by TL and independently compared by Symphony. Do not repeat or reset consumed local run. Actual authenticated model/builtin-tool/turn, App credentials and GitHub canaries remain; general dispatch disabled.",
+      "integratedCommits": [
+        "99a3575cd59bf0d2560e8d9782c62939165af97f",
+        "2255ce150415a313eb616e8cd4b6f69ca4a373d6",
+        "650ec023f258794cdafd1499bcefeddfdd172cbd"
+      ],
+      "latestTaskStatus": "Read-only comparison returned: no discrepancy with TL protocol proof/pins; no new launch/reset/shared edit; stopped",
+      "evidence": "evidence/symphony-activation/thread-protocol-verified.json",
+      "currentUsageStatus": "2026-09-25 11:06 UTC: ordinary five-hour quota exhausted; 1250 account credits reported; provider browser automatic review failed on usage. Not an app acceptance gate."
+    }
+  ],
+  "securityClassificationCurrentEvidence": "evidence/core04-acceptance/security-classification.json",
+  "contractVersion": "1.0.0",
+  "contractFreezeCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+  "coordinationFollowup": "PAUSED after frozen-contract notice delivered to all eight specialists, Symphony and user",
+  "noticeCommit": "ce3fffd13306cd62dfb4e91d4fdcf7548250bc3d",
+  "noticeDeliveredOwners": [
+    "CORE",
+    "ATHLETE",
+    "LAB",
+    "WEAR",
+    "COACH",
+    "COMMERCE",
+    "EXPERIENCE",
+    "QA"
+  ],
+  "noticeDeliveredFollowUpTasks": [
+    "Set up Symphony orchestration"
+  ],
+  "automationStatus": "PAUSED",
+  "wave2PreparationEvidence": "evidence/wave2-preparation/summary.json",
+  "wave2PreparationNoticeDelivery": "All six scoped acceptance notices delivered; prior usage-limit failures resolved",
+  "currentExecutionRecord": "STATUS.md",
+  "milestoneRecord": "ATHLETE_JOURNEY_MILESTONE.md",
+  "tlClientErrorAcceptance": {
+    "review": "CORE_03_CLIENT_ERROR_REVIEW.md",
+    "status": "ACCEPTED_SCOPE_ONLY",
+    "focusedTests": 13,
+    "existingProviderTests": 14,
+    "core07Accepted": false
+  },
+  "tlBackendHealthAcceptance": {
+    "status": "ACCEPTED_SCOPE_ONLY",
+    "review": "BACKEND_HEALTH_REVIEW.md",
+    "focusedTests": 8,
+    "existingProviderTests": 14,
+    "stagingReadiness": false
+  },
+  "platformDecision": {
+    "requirements": "PLATFORM_REQUIREMENTS_2026-10-02.md",
+    "executionRecord": "PLATFORM_E1_EXECUTION.md",
+    "businessGatesApproved": [
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "providerSelected": null,
+    "managedIdentityEvidence": "NOT_RUN",
+    "providerRuntimeImplementationHeld": true,
+    "closeout": "PLATFORM_DECISION_CLOSEOUT_2026-10-02.md",
+    "executionStatus": "REVIEW_COMPLETE_MANAGED_EVIDENCE_GATES_OPEN",
+    "qaSource": "fc0a33be18468c6c8a802d0b8438bfe2548be20e",
+    "qaIntegration": "6467b4d"
+  },
+  "buildResumption": {
+    "record": "BUILD_RESUMPTION_2026-10-08.md",
+    "platformDirection": "Supabase selected by user; managed evidence/security acceptance remain open",
+    "emailSafeguardBinding": "evidence/platform-e1/email-denial-binding-2026-10-08.json",
+    "labDirection": "Alderley primary; Inuvi optional live; no live Acculabs; both histories included in read-only migration assessment",
+    "noRuntimeAcceptanceAdded": true
+  },
+  "engineeringHandover": {
+    "threadId": "01a1871d-1540-7693-8c12-f00aea7d2e66",
+    "hostId": "local",
+    "title": "IMULAB Engineering Handover",
+    "queue": "ENGINEERING_HANDOVER_QUEUE.md",
+    "status": "IDLE",
+    "issue": "EH-001",
+    "issueState": "AWAITING_SPECIFIC_APPROVAL",
+    "automaticDispatch": false,
+    "lastBoundedTurn": "01a18737-4e60-7811-9544-fbce41a5ccd7",
+    "latestQaCommit": "603901a4c62ff314596b259f7caf961a41dabaa0",
+    "proposal": "CORE05_APPLICATION_PROPOSAL_20261029.md",
+    "networkObservationPassed": true,
+    "originalCauseResolved": false,
+    "managedExecutionReleased": false
+  }
+}

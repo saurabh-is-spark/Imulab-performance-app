@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: QA: real probe verifier UNKNOWN_KEY must remain uncertainty503
+ok 1 - QA: real probe verifier UNKNOWN_KEY must remain uncertainty503
+  ---
+  duration_ms: 2.341625
+  type: 'test'
+  ...
+# Subtest: QA: real probe verifier DEPENDENCY_UNAVAILABLE must remain uncertainty503
+ok 2 - QA: real probe verifier DEPENDENCY_UNAVAILABLE must remain uncertainty503
+  ---
+  duration_ms: 0.635125
+  type: 'test'
+  ...
+# Subtest: QA correction: real invalid issuer maps to safe 401
+ok 3 - QA correction: real invalid issuer maps to safe 401
+  ---
+  duration_ms: 0.475292
+  type: 'test'
+  ...
+# Subtest: QA correction: internal verifier failure maps to safe 503
+ok 4 - QA correction: internal verifier failure maps to safe 503
+  ---
+  duration_ms: 0.326292
+  type: 'test'
+  ...
+# Subtest: QA correction: unknown probe failure maps to safe 503
+ok 5 - QA correction: unknown probe failure maps to safe 503
+  ---
+  duration_ms: 0.352583
+  type: 'test'
+  ...
+# Subtest: QA correction: wrong error namespace maps to safe 503
+ok 6 - QA correction: wrong error namespace maps to safe 503
+  ---
+  duration_ms: 0.293625
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 46.346375

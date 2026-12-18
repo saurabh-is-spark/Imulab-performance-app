@@ -1,0 +1,34 @@
+{
+  "observedAtUtc": "2026-10-29T15:51:02.699Z",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "port": 5432,
+  "executionContext": "Codex permitted unsandboxed standalone probe, not user Terminal",
+  "environmentKeyNames": [
+    "PATH",
+    "__CF_USER_TEXT_ENCODING"
+  ],
+  "nodeVersion": "v24.13.0",
+  "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+  "caSha256": "700723581420dd1ac98fd7e9ac529f0ef210eadcaf87fc868a3ad7d114c2f3b7",
+  "timeoutMs": 5000,
+  "connectionAttempts": 1,
+  "lookupInvocations": 1,
+  "authenticationAttempts": 0,
+  "startupPacketsSent": 0,
+  "sqlQueries": 0,
+  "sslRequestBytes": 8,
+  "stage": "TLS_VERIFY",
+  "lookupOptions": {
+    "hints": 1024,
+    "all": true
+  },
+  "family": "IPv6",
+  "authorized": true,
+  "protocol": "TLSv1.3",
+  "peerCertificateSha256": "D8:5D:4C:D1:38:69:4A:BC:D5:56:6C:34:DB:A5:B4:D6:4B:2D:32:C4:D6:CF:E1:2B:16:79:A1:9B:39:61:7E:F3",
+  "status": "PASSED",
+  "errorCode": null,
+  "elapsedMs": 329,
+  "socketDestroyed": true,
+  "tlsSocketDestroyed": true
+}

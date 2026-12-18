@@ -1,0 +1,45 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "queryId": "6d3bc715-2b51-4495-9f56-9bbefc0d5f62",
+  "queryPath": "docs/technical-lead/sprint/checks/staging-e1-replacement-fixture-inventory.sql",
+  "source": "Actual read-only SQL Editor result; fixture fields from result row and exact observed_at from full-cell view; query not saved as provider snippet",
+  "result": {
+    "fixtures": [
+      {
+        "alias": "A",
+        "subjects": [
+          {
+            "subject": "877d91bc-055f-4be0-b1aa-b8f6ea21dd4a",
+            "banned_until": null,
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "B",
+        "subjects": [
+          {
+            "subject": "7072de1c-eb1f-442c-bd3f-756a769777ec",
+            "banned_until": null,
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "canary",
+        "subjects": [],
+        "user_count": 0,
+        "session_row_count": 0,
+        "identity_row_count": 0
+      }
+    ],
+    "operator": "postgres",
+    "observed_at": "2026-10-10T08:36:44.471924+00:00"
+  }
+}

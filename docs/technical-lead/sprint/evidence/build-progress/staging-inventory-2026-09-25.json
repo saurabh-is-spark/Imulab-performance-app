@@ -1,0 +1,18 @@
+{
+  "observedAtUtc": "2026-09-25T11:40:53.778989+00:00",
+  "method": "Chrome accessibility UI via approved computer-use tool",
+  "supabase": {
+    "url": "https://supabase.com/dashboard/organizations",
+    "accountLabel": "IMULABUK",
+    "observation": "Your organizations page lists Create an organization and New organization; no existing organizations listed.",
+    "provisionedProjectVerified": false,
+    "resourceCreated": false
+  },
+  "render": {
+    "url": "https://dashboard.render.com/",
+    "observation": "Navigation not executed: automatic approval review usage limit. No safety determination or manual user rejection.",
+    "freshInventoryVerified": false,
+    "workaroundAttempted": false
+  },
+  "scope": "Read-only inventory. No managed role, resource, credential or deployment changes."
+}

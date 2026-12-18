@@ -1,0 +1,841 @@
+{
+  "generatedAt": "2026-09-21T13:57:52.357Z",
+  "testedHead": "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+  "dirty": false,
+  "source": {
+    "owner": "QA",
+    "authorizedNotice": "ce3fffd13306cd62dfb4e91d4fdcf7548250bc3d",
+    "cleanMerge": "e05f5f686b15b8bc31857e4c93e0ee329eae0e11",
+    "priorQaHead": "44756667c8843404b794806b03ef168e9e98bfea",
+    "applicationAndTlSourcesMatchNotice": true,
+    "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+    "originalAuditSha256": "545b0b12bbb312903eec1c9b5b529b875926842718141d0df2e878a54fa567d4"
+  },
+  "qa02": "NOT_PASSED",
+  "securityGate": "FAIL",
+  "waivers": [],
+  "runtimeAdapterAccepted": false,
+  "normalizer": {
+    "version": "1.0.0",
+    "uniqueCases": 117,
+    "supplemental": 80,
+    "historicalIntentSummaries": 24,
+    "normalizerChecks": "PASS",
+    "applicationPolicyExecution": "NOT_RUN",
+    "freeze": "FROZEN_SPECIFICATION_ONLY"
+  },
+  "preparation": {
+    "testedHead": "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+    "dirty": false,
+    "contractVersion": "1.0.0",
+    "contractStatus": "FROZEN",
+    "freezeCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+    "noticeCommit": "ce3fffd13306cd62dfb4e91d4fdcf7548250bc3d",
+    "execution": "BLOCKED_DRIVER_BINDING",
+    "proofScope": "SPECIFICATION_ONLY",
+    "adapterOperations": [
+      "reset",
+      "issueCredential",
+      "request",
+      "barrier",
+      "release",
+      "inspect",
+      "dispose"
+    ],
+    "adapterBound": false,
+    "credentialsIssued": 0,
+    "sqlConnectionsOpened": 0,
+    "applicationRequestsExecuted": 0,
+    "managedProviderProof": "NOT_RUN",
+    "postgresProof": "NOT_RUN",
+    "qa02": "NOT_PASSED",
+    "preparedSpecifications": [
+      {
+        "caseId": "owner-own-published",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "anonymous",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "cross-athlete",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "coach-exact-grant",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "coach-other-marker",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "coach-no-wearable-grant",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "grant-expiry-boundary",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "grant-revoked",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "admin-without-publish-capability",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "booking-does-not-grant-mental",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "blood-selector-intersection",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "pending-grant",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "no-cross-grant-selector-product",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "same-key-same-body",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "same-key-different-body",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "stale-write",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "atomic-rollback",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "ambiguous-vendor-order",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "lab-duplicate",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "partial-does-not-delete",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "corrected-result",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "unknown-accession",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "hrv-method-mismatch",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "missing-is-not-zero",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "accepted-plan-immutable",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reassessment-on-new-result",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "concurrent-redemption",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "consume-repeat",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "release-consumed",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "draft-content",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "capacity-race",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "unavailable-is-not-empty",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "empty-is-success",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "live-config-missing",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "idempotency-replay-after-revoke",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "distinct-events-same-allocation",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "withdrawn-review-projection",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "authorized-exact-observation",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-missing",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-forged",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-expired",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-revoked",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-wrong-authority",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-wrong-audience",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-wrong-environment",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "session-exact-expiry",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "service-on-human-route",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "privilege-downgrade",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "cross-athlete-concealed",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "missing-selector",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "unknown-selector",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "read-is-not-export",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "relationship-revoke",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "narrowing-supersedes",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "legacy-ambiguous-marker-name",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "mental-profile-explicit-selection",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "mental-content-only-cannot-select-profile",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "revoke-wins-protected-write",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "revoke-before-outbox-dispatch",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "revoke-after-external-dispatch",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "crash-after-dispatch-claim",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "completed-replay-old-revision",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "new-key-old-revision",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "stale-plan-content-response",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "revoked-derived-plan-rationale",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "lab-stale-receipt",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "lab-event-collision",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "limited-export-panel-narrative",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "wearable-unknown-time",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "allocation-accounts-isolated",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-new-key-same-target",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "consume-release-race",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "allocation-expiry-boundary",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "release-expired-allocation",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "booking-payment-pending",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "booking-payment-failure",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "booking-payment-unknown",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "uncertain-last-seat",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "canonical-waitlist",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "synthetic-content-approval",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "expiry-reason-preserved",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "no-show-reason-preserved",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "dispatch-revoke-between-read-and-admission",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "dispatch-revoke-between-admission-and-send",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "mental-grant-complete-positive",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "grant-omitted-expiresAt",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "sharing-stop-all-matching",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "sharing-revoke-one-keeps-overlap",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "explicit-null-expiry-approved",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "relationship-omitted-expiry",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "relationship-exact-expiry",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "grant-validFrom-before",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "grant-validFrom-exact",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "legacy-exact-observation-positive",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "plan-response-positive",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "plan-response-same-content-stale-lifecycle",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "plan-response-revoke-first",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "plan-response-response-first",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-multiple-legs-exact-sum",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-reject-wrong-sum",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-reject-exhausted",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-reject-other-beneficiary",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-reject-other-benefit",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-reject-reused-allocation",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "reservation-existing-target-changed-total",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "allocation-environment-isolation",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "consume-second-key-terminal",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "uncertain-expiry-late-verified-success",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "adjustment-business-identity-dedupe",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "garmin-synthetic-label-denied",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "derived-provenance-mixed",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "derived-provenance-observed-only",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "contradictory-manual-provenance",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "wearable-source-versus-internal-revision",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "wearable-unknown-order-correction",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "booking-lifecycle-retains-schedule",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      },
+      {
+        "caseId": "booking-explicit-reschedule-pins-history",
+        "execution": "BLOCKED_DRIVER_BINDING"
+      }
+    ],
+    "selectedRequirements": [
+      {
+        "id": "selected-credential-negatives",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-05/06; local synthetic verification is not managed-provider proof"
+      },
+      {
+        "id": "selected-token-time-boundaries",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-05 actual verifier boundary tests"
+      },
+      {
+        "id": "selected-jwks-and-provider-outage",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-05 verifier/provider boundary; managed behavior separately approved"
+      },
+      {
+        "id": "selected-provider-session-bridge",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-05 plus approved isolated managed Supabase schema/sign-out proof"
+      },
+      {
+        "id": "selected-application-session-limits",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-04/05 durable session and deterministic clock tests"
+      },
+      {
+        "id": "selected-logout-tombstone-refresh",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-04/05 restart proof and separate managed logout/refresh evidence"
+      },
+      {
+        "id": "selected-principal-mapping-bootstrap-mfa",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-05/06 mapping and policy implementation; no invented bootstrap people"
+      },
+      {
+        "id": "selected-postgres-restart-migrations",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-04 actual PostgreSQL evidence; SQL mocks cannot satisfy"
+      },
+      {
+        "id": "selected-postgres-atomicity-and-concurrency",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-04 actual concurrent PostgreSQL transactions and applicable domain integration"
+      },
+      {
+        "id": "selected-postgres-retry-and-uncertain-commit",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-04 commit-loss barriers and actual PostgreSQL reconciliation"
+      },
+      {
+        "id": "selected-postgres-role-and-pool-isolation",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE-04 PostgreSQL privilege/pool proof plus approved managed session-pool/TLS binding"
+      },
+      {
+        "id": "selected-revoke-before-admission",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE/COACH SQL authorization fences and deterministic barriers"
+      },
+      {
+        "id": "selected-revoke-after-admission",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Accepted CORE/COACH admission/publication implementation; no claimed no-send-after-revoke guarantee"
+      },
+      {
+        "id": "selected-managed-provider-proof",
+        "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+        "proofRequired": "Explicit environment approval and TL acceptance of actual managed-provider integration"
+      }
+    ],
+    "coverageNote": "These specification inventories are separate from, and do not execute or reduce, the existing 354-case access matrix.",
+    "matrix": {
+      "total": 354,
+      "runnable": 54,
+      "blocked": 300
+    }
+  },
+  "summaries": [
+    {
+      "timestamp": "2026-09-21T13:56:26.863Z",
+      "commit": "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+      "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+      "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+      "branch": "codex/sprint-qa-release",
+      "dirty": false,
+      "node": "v24.13.0",
+      "npm": "11.6.2",
+      "platform": "darwin/arm64",
+      "lockfileHashes": {
+        "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+        "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+      },
+      "releaseAuthorized": false,
+      "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+      "matrix": {
+        "total": 354,
+        "runnable": 54,
+        "blocked": 300
+      },
+      "integrationBlockers": [
+        "TL-02 1.0.0 FROZEN at 8b85aeac9c4516fd1c5d944c69f2667056fc67fb: Supabase Auth/PostgreSQL test interface selected; actual CORE adapter implementation, accepted proofs and approved managed-environment binding remain pending.",
+        "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+        "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+        "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+        "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+      ],
+      "checks": [
+        {
+          "name": "contracts",
+          "status": "PASS",
+          "durationMs": 418,
+          "commandCount": 1,
+          "exits": [
+            0
+          ],
+          "log": "contracts.log"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-09-21T13:56:27.383Z",
+      "commit": "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+      "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+      "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+      "branch": "codex/sprint-qa-release",
+      "dirty": false,
+      "node": "v24.13.0",
+      "npm": "11.6.2",
+      "platform": "darwin/arm64",
+      "lockfileHashes": {
+        "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+        "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+      },
+      "releaseAuthorized": false,
+      "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+      "matrix": {
+        "total": 354,
+        "runnable": 54,
+        "blocked": 300
+      },
+      "integrationBlockers": [
+        "TL-02 1.0.0 FROZEN at 8b85aeac9c4516fd1c5d944c69f2667056fc67fb: Supabase Auth/PostgreSQL test interface selected; actual CORE adapter implementation, accepted proofs and approved managed-environment binding remain pending.",
+        "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+        "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+        "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+        "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+      ],
+      "checks": [
+        {
+          "name": "security",
+          "status": "FAIL",
+          "durationMs": 95,
+          "commandCount": 1,
+          "exits": [
+            1
+          ],
+          "log": "security.log"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-09-21T13:56:27.576Z",
+      "commit": "fabe264f424e8d0e95ef5a3217f9cc2e02311570",
+      "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+      "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+      "branch": "codex/sprint-qa-release",
+      "dirty": false,
+      "node": "v24.13.0",
+      "npm": "11.6.2",
+      "platform": "darwin/arm64",
+      "lockfileHashes": {
+        "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+        "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+      },
+      "releaseAuthorized": false,
+      "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+      "matrix": {
+        "total": 354,
+        "runnable": 54,
+        "blocked": 300
+      },
+      "integrationBlockers": [
+        "TL-02 1.0.0 FROZEN at 8b85aeac9c4516fd1c5d944c69f2667056fc67fb: Supabase Auth/PostgreSQL test interface selected; actual CORE adapter implementation, accepted proofs and approved managed-environment binding remain pending.",
+        "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+        "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+        "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+        "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+      ],
+      "checks": [
+        {
+          "name": "lint-full",
+          "status": "PASS",
+          "durationMs": 2984,
+          "commandCount": 1,
+          "exits": [
+            0
+          ],
+          "log": "lint-full.log"
+        }
+      ],
+      "fullLint": {
+        "files": 128,
+        "errors": 0,
+        "trackedWarnings": 17,
+        "generatedWarnings": 0,
+        "otherWarnings": 0
+      }
+    }
+  ],
+  "testCounts": {
+    "contracts": {
+      "tests": 33,
+      "pass": 33,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "security": {
+      "tests": 58,
+      "pass": 13,
+      "fail": 45,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "classificationComparison": {
+    "referenceCommit": "ce3fffd13306cd62dfb4e91d4fdcf7548250bc3d",
+    "referencePath": "docs/technical-lead/sprint/evidence/qa02c-symphony-integration/security-classification.json",
+    "exactRecordsSha256": "2b4c8e81c90586639a3771384196cdefa7c116c07562aa9645d988ef48d7195a",
+    "all55IdsStatusesEffectsAndDispositionsMatch": true,
+    "exactA45FailingTestIdsMatch": true,
+    "exactC10PassingTestIdsMatch": true,
+    "counts": {
+      "A": 45,
+      "B": 0,
+      "C": 10
+    },
+    "open": 45,
+    "resolvedFixture": 10,
+    "blockedMatrixCases": 300
+  },
+  "warnings": {
+    "files": 128,
+    "errors": 0,
+    "trackedWarnings": 17,
+    "generatedWarnings": 0,
+    "otherWarnings": 0,
+    "unchangedDiagnosticsFrom": "docs/release/evidence/integration-compatibility.json",
+    "comparison": "Exact file/line/rule/message after normalizing absolute checkout paths",
+    "owners": {
+      "TL": 10,
+      "ATHLETE": 2,
+      "COACH": 2,
+      "WEAR": 2,
+      "LAB": 1
+    },
+    "behavioralReview": 2,
+    "cleanupOrMemoization": 15,
+    "tlReportedGenerated": 1,
+    "note": "TL-generated .expo/types/router.d.ts warning is separate; absent here and not copied, edited or suppressed."
+  },
+  "commands": [
+    {
+      "command": "node ops/qa/run.mjs contracts --output /tmp/imulab-qa-selected-fabe264/contracts",
+      "exitCode": 0,
+      "scope": "Scaffold/contract checks only"
+    },
+    {
+      "command": "node ops/qa/run.mjs security --output /tmp/imulab-qa-selected-fabe264/security",
+      "exitCode": 1,
+      "scope": "Security remains FAIL"
+    },
+    {
+      "command": "node ops/qa/run.mjs lint-full --output /tmp/imulab-qa-selected-fabe264/lint",
+      "exitCode": 0,
+      "scope": "Warnings remain separate"
+    },
+    {
+      "command": "node docs/technical-lead/sprint/checks/classify-security.mjs /tmp/imulab-qa-selected-fabe264/security-classification.json",
+      "exitCode": 0,
+      "scope": "Diagnostic classification, not security acceptance"
+    },
+    {
+      "command": "node --import ./tests/security/network-guard.mjs ops/qa/prepare-selected-adapter.mjs",
+      "exitCode": 2,
+      "scope": "BLOCKED_DRIVER_BINDING; no adapter execution"
+    }
+  ],
+  "rawLogs": [
+    {
+      "path": "/tmp/imulab-qa-selected-fabe264/contracts/contracts.log",
+      "sha256": "25a2de29acb1c75d862852465c3fb57abe3543975f5c1fb34fb196d7d9c82dea"
+    },
+    {
+      "path": "/tmp/imulab-qa-selected-fabe264/security/security.log",
+      "sha256": "d7cc6f1788cfa647c177c724cbbb169bee0559bb930bcb6c603bb2d3c8c77f62"
+    },
+    {
+      "path": "/tmp/imulab-qa-selected-fabe264/lint/lint-full.log",
+      "sha256": "335690868942126e0659f72e8be5cd47dc0eafa8e537a76268e5b127ca60d05a"
+    },
+    {
+      "path": "/tmp/imulab-qa-selected-fabe264/lint/lint-full.json",
+      "sha256": "f4d1ce2e7e70cb87a465bb8db4cf2dda06679760d42e17fd111ac4ea0196e0e4"
+    },
+    {
+      "path": "/tmp/imulab-qa-selected-fabe264/security-classification.json",
+      "sha256": "3661a7c23701bc1050c5b5850682722b10add36c8e2c5953a718aead937b111a"
+    },
+    {
+      "path": "/tmp/imulab-qa-selected-fabe264/preparation.log",
+      "sha256": "6cf43fa173e14832fb4fb61a7caee732fa4a52f9a8cec5d5a5f5578923c3a018"
+    }
+  ],
+  "evidenceBoundary": "Clean exact source run. No PostgreSQL connection, JWT issuance, managed-provider call, runtime binding, service startup, deployment or vendor effect. Contract/scaffold success is not QA-02 acceptance. Temporary logs are reproducible; no fresh full domain/type/device/hosted-CI claim."
+}

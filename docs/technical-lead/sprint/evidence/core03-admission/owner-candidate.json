@@ -1,0 +1,14 @@
+{
+  "base": "bb2fa9bbf303ef0e04c1e79fc322348832ea27a5",
+  "specialistTurn": "01a0f234-a5f8-7a50-a54d-6b1fb75e60c1",
+  "durationMs": 317650,
+  "specialistStatus": "FAILED_USAGE_BEFORE_COMMIT_OR_HANDOFF",
+  "independentlyTestedRuntimeUnchanged": true,
+  "sha256": {
+    "imulab-backend/src/http.mjs": "6319de6a5031cf7bdd1c47813775d0d7542c3f31aa292eb9385f4367fa6e668e",
+    "imulab-backend/src/server.mjs": "682e9b52d820e786e36175aa4e5e624b1d73406ad6c64bf0add842ee92058f0a",
+    "imulab-backend/test/core/admission/controller.test.mjs": "087e6238c5a967a9510bbf6ace13fab2d283beeefce1fc05ae5d057e1a3ae3a7",
+    "imulab-backend/test/core/admission/http.test.mjs": "575093b1654facc30dc3552a9fc83f6101df675f8107e2ac94deaebd3f1347ef",
+    "imulab-backend/test/core/admission/server-probe.mjs": "41c651f1d25c98e75cc66cee3d0d81ec1221586081e9669347476f6a624c6483"
+  }
+}

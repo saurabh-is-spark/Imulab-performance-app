@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "tl-e1-run-reconciliation-v1",
+  "recordedAt": "2026-10-09T19:47:12.312Z",
+  "runId": "b953c99b-d412-4a0f-999b-c4247ee90c91",
+  "approvalSha256": "646cf08a6cfa19fd9b3d3d267bf8e5d2bda4dd8e3d0c19719c240b627b0e158b",
+  "sourceCommit": "11b47e025c0d9170e730c4862b0dfec472b81796",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "report": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run2-report-2026-10-09.json",
+    "sha256": "5028826d7c4dda2aec3edce2d15029711d6711ed8289c3a080b4a8bc1b50fc73",
+    "result": {
+      "schemaVersion": "core-e1-launcher-blocked-v1",
+      "status": "BLOCKED",
+      "reason": "TERMINAL_INPUT_TIMEOUT",
+      "managedCalls": 0,
+      "cleanup": "NOT_NEEDED",
+      "core05Accepted": false
+    }
+  },
+  "ledger": {
+    "runClaim": {
+      "file": "run-b953c99b-d412-4a0f-999b-c4247ee90c91.json",
+      "sha256": "53f5189331ca47d5801345381c5a6c6c6c496f28965a69f34a796d579ad4e12d",
+      "record": {
+        "schemaVersion": "core-e1-approval-claim-v1",
+        "approvalRecordSha256": "646cf08a6cfa19fd9b3d3d267bf8e5d2bda4dd8e3d0c19719c240b627b0e158b",
+        "runId": "b953c99b-d412-4a0f-999b-c4247ee90c91",
+        "sourceCommit": "11b47e025c0d9170e730c4862b0dfec472b81796",
+        "claimedAtMs": 1791574915694,
+        "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+      }
+    },
+    "approvalClaim": {
+      "file": "approval-646cf08a6cfa19fd9b3d3d267bf8e5d2bda4dd8e3d0c19719c240b627b0e158b.json",
+      "sha256": "53f5189331ca47d5801345381c5a6c6c6c496f28965a69f34a796d579ad4e12d",
+      "record": {
+        "schemaVersion": "core-e1-approval-claim-v1",
+        "approvalRecordSha256": "646cf08a6cfa19fd9b3d3d267bf8e5d2bda4dd8e3d0c19719c240b627b0e158b",
+        "runId": "b953c99b-d412-4a0f-999b-c4247ee90c91",
+        "sourceCommit": "11b47e025c0d9170e730c4862b0dfec472b81796",
+        "claimedAtMs": 1791574915694,
+        "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+      }
+    },
+    "outcome": {
+      "file": "outcome-646cf08a6cfa19fd9b3d3d267bf8e5d2bda4dd8e3d0c19719c240b627b0e158b.json",
+      "sha256": "9f11961912ce22e93769c54bcc56137a9de5bb52d099af034a6f19c60377c07a",
+      "record": {
+        "schemaVersion": "core-e1-launcher-outcome-v1",
+        "approvalRecordSha256": "646cf08a6cfa19fd9b3d3d267bf8e5d2bda4dd8e3d0c19719c240b627b0e158b",
+        "reportSha256": null,
+        "exitCode": null,
+        "recordedAtMs": 1791574975706,
+        "cleanup": "SEPARATE_OPERATOR_INVENTORY_REQUIRED"
+      }
+    }
+  },
+  "postRunInventory": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/inventory-after-run2-2026-10-09.json",
+    "observedAt": "2026-10-09T19:46:19.598162+00:00",
+    "sessionCounts": [
+      {
+        "alias": "A",
+        "count": 0
+      },
+      {
+        "alias": "B",
+        "count": 0
+      },
+      {
+        "alias": "canary",
+        "count": 0
+      }
+    ],
+    "sha256": "71e3109c146da171ca7fd2887e9004d7d4da3eb2cdc18eaaa0ffd1a7b8f6bbdd"
+  },
+  "classification": "Operator input timeout before managed dispatch. No provider lifecycle result; no cleanup required. Approval remains consumed and must not be retried or reset.",
+  "independentReview": {
+    "reviewer": "Independent lifecycle_readiness subagent, separate from registered QA",
+    "scope": "Source/report/ledger consistency, no managed actions",
+    "result": "Timeout path precedes operator dispatch; managedCalls zero and null ledger outcome are consistent with the source. Approval is consumed before input."
+  },
+  "nextAction": "Resolve private Terminal input difficulty with the operator before issuing any new bounded run. A new run would require fresh actual receipts and a new one-use approval.",
+  "core05Accepted": false
+}

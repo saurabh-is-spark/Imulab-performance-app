@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "owner": "LAB",
+  "worktree": "/Users/christymarshall/.codex/worktrees/7218/IMULAB_app",
+  "base": "dfc374ce2a405eaaeef3c1cac916c15a7bc1a462",
+  "head": "7894399039f9f14ccbcd1e9798c5b72de42025aa",
+  "checkedFiles": 6,
+  "originalCoverage": 186,
+  "denied": [],
+  "tlReviewRequired": [],
+  "note": "Local path gate only; semantic contract/schema review and exact-commit acceptance evidence are still required."
+}

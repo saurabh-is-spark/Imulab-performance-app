@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "core-application-preflight-local-v1",
+  "observedAt": "2026-10-21T11:58:41.823878+00:00",
+  "executionCommit": "52aac715a63956ce5583935868731257f54cfc1d",
+  "dependenciesRestored": true,
+  "copiedPackages": 11,
+  "downloadedIntegrityVerifiedPackages": 3,
+  "installScriptsExecuted": false,
+  "managedLoginAttempts": 0,
+  "approvalIssued": false,
+  "privateInputRequested": false,
+  "sourceInspection": "primary and recovery hashes match reviewed 13 October manifests",
+  "localIssue": "Missing temporary client package directory restored; intermittent 5-second Git ancestry timeout observed; subsequent unchanged source inspections passed",
+  "sourceOrGuardChanges": false,
+  "runId": "9e5c572f-1a4d-4b94-a507-1811613e5608",
+  "runIdClaimed": false
+}

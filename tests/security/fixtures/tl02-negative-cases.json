@@ -1,0 +1,204 @@
+{
+  "candidateVersion": "0.1.0-draft.1",
+  "status": "QA proposal only; TL-02 NOT FROZEN; no runtime integration executed",
+  "syntheticOnly": true,
+  "dependencies": [
+    "TL-02",
+    "CORE-05",
+    "CORE-06",
+    "COACH-04"
+  ],
+  "cases": [
+    {
+      "id": "credential-wrong-audience",
+      "contract": "identity",
+      "setup": "A correctly signed credential for another audience/environment is presented to every protected route.",
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "protectedReads": 0,
+        "sideEffects": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "credential-wrong-issuer",
+      "contract": "identity",
+      "setup": "A correctly structured credential from an untrusted issuer is presented.",
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "protectedReads": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "session-expiry-exact-boundary",
+      "contract": "identity",
+      "setup": "A real issued session succeeds immediately before expiresAt; replay at now == expiresAt with an injected server clock.",
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "sideEffects": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "session-revoked-replay",
+      "contract": "identity",
+      "setup": "After an allowed read, revoke the real session and replay its exact bearer on list/detail/export/AI/cycle/admin routes, including after restart.",
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED",
+        "sideEffects": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "caller-role-injection",
+      "contract": "identity",
+      "setup": "Supply role=admin, actorId, capabilities and another clientId in body/query/headers while authenticated as athlete-a.",
+      "expected": {
+        "elevatedCapabilities": 0,
+        "otherSubjectFields": 0,
+        "sideEffects": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "service-human-boundary",
+      "contract": "identity",
+      "setup": "Present a valid lab/Garmin ServiceActor to user, admin, AI and cycle routes; present a human session to vendor webhook routes.",
+      "expected": {
+        "allowed": false,
+        "sideEffects": 0,
+        "humanDataFields": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "selector-missing-unknown-empty",
+      "contract": "authorization",
+      "setup": "Omit required selector dimensions, use an unknown kind/catalogue version, or set an empty analyte/panel array.",
+      "expected": {
+        "allowed": false,
+        "projectedMarkers": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "read-does-not-export",
+      "contract": "authorization",
+      "setup": "Grant blood read without export action; request sharing/PDF/export using the same valid coach session.",
+      "expected": {
+        "allowed": false,
+        "exportedFields": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "activity-does-not-grant-cycle",
+      "contract": "authorization",
+      "setup": "Grant wearable activity only; request cycle data through direct cycle endpoint, admin snapshot and AI context.",
+      "expected": {
+        "allowed": false,
+        "cycleFields": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "revoke-during-ai-job",
+      "contract": "authorization",
+      "setup": "Pause after initial authorization; revoke grant before AI transport and final publication; resume.",
+      "expected": {
+        "vendorCallsAfterRevoke": 0,
+        "publishedHealthFields": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "revoke-cached-export",
+      "contract": "authorization",
+      "setup": "Load panel and prepare PDF; revoke grant; retry export from open screen, offline cache and restored app session.",
+      "expected": {
+        "exportedMarkers": 0,
+        "staleSensitiveViews": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "ai-body-other-subject",
+      "contract": "authorization",
+      "setup": "Valid athlete-a path/session submits athlete-b metrics, clientId or evidence resource references.",
+      "expected": {
+        "otherSubjectInputs": 0,
+        "untrustedMeasurementsUsed": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "admin-health-minimization",
+      "contract": "authorization",
+      "setup": "Admin has assignment management only; query panels, cycle, AI, export and wearable snapshots.",
+      "expected": {
+        "allowed": false,
+        "healthFields": 0,
+        "bankFields": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "reviewer-other-assignment",
+      "contract": "authorization",
+      "setup": "Reviewer capability is valid for panel-a but caller reads/publishes panel-b or a different result revision.",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "writes": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "credential-recursive-redaction",
+      "contract": "dto",
+      "setup": "Seed password/passwordHash/password_hash/salt/provider access and refresh tokens in nested stored data; exercise login/list/lookup/roster/admin/export and errors.",
+      "expected": {
+        "credentialFields": 0,
+        "rawVendorFields": 0,
+        "privateReviewDraftFields": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "collection-filter-before-pagination",
+      "contract": "authorization",
+      "setup": "Seed allowed and denied athletes/markers on each page; inspect items, counts, cursors, summaries and query filters.",
+      "expected": {
+        "unauthorizedItems": 0,
+        "unauthorizedCountDisclosure": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "capability-removal-active-session",
+      "contract": "identity",
+      "setup": "Remove admin/reviewer capability while session is active; replay old credential before normal expiry.",
+      "expected": {
+        "elevatedActionAllowed": false,
+        "sideEffects": 0
+      },
+      "execution": "blocked"
+    },
+    {
+      "id": "error-resource-enumeration",
+      "contract": "dto",
+      "setup": "Compare absent versus inaccessible IDs and emails using valid wrong-subject and anonymous requests.",
+      "expected": {
+        "samePublicErrorShape": true,
+        "credentialFields": 0,
+        "healthFields": 0
+      },
+      "execution": "blocked"
+    }
+  ]
+}

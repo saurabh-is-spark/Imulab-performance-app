@@ -1,0 +1,70 @@
+The following is a diff from the previous accessibility tree for Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 432-442, 447-448, 450-452, 454, 456-457, 459, 487-490
+~179 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Secondary Actions: Raise, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~	180 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~					429 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
++							492 container
++								493 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
++								494 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								495 pop-up button Show organizations
++								496 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								497 pop-up button Show organization projects
++								498 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								499 pop-up button Show project branches
++								500 button Connect
++								501 pop-up button Feedback
++								502 pop-up button Search...
++								503 button Help
++								504 button Advisor Center
++								505 button SQL Editor
++								506 button AI Assistant
++								507 pop-up button IMULABUK
++									508 image IMULABUK
++										509 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
++										510 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
++										511 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
++										512 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++										513 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
++										514 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
++										515 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
++										516 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
++										517 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
++										518 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++											519 link Passkeys BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
++									520 heading Auth Hooks, Value: 1
++										521 text Auth Hooks
++									522 text Customize your authentication flow
++									523 link Docs, Value: supabase.com/docs/guides/auth/auth-hooks
++									524 heading Hooks, Value: 2
++										525 text Hooks
++									526 pop-up button Add hook
++									527 image
++									528 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									529 text field (disabled) Schema Schema, Help: imulab_staging_controls
++									530 button Copy
++									531 text Function
++									532 text field (disabled) Function Function, Help: deny_auth_email
++									533 button Copy
++									534 image
++									535 text ENABLED
++									536 pop-up button Open actions for Send Email hook
++									537 image
++									538 text Customize Access Token (JWT) Claims hook Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT. Type Postgres function Schema
++									539 text field (disabled) imulab_staging_session_claims
++									540 button Copy
++									541 text Function
++									542 text field (disabled) custom_access_token_hook
++									543 button Copy
++									544 text DISABLED
++									545 pop-up button Open actions for Customize Access Token (JWT) Claims hook
++							546 container
++								547 button Close banner
++								548 text PREVIEW
++								549 text User growth
++								550 text Track how your user base is trending.
++								551 container
++									552 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
++								553 text Explorer & Notebooks
++								554 text New unified workspace for querying data and chatting with Assistant.
++								555 button Enable Explorer
+The focused UI element is 429 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

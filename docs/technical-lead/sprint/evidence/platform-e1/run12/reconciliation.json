@@ -1,0 +1,24 @@
+{
+  "status": "MANAGED_OBSERVATIONS_COMPLETE_SOURCE_INVENTORY_INCOMPLETE",
+  "runId": "0272738f-0558-41ff-b235-ec762c2962b2",
+  "sourceCommit": "9942a2186dfb899976610b59021927c8cb0ce862",
+  "approvalSha256": "f2497d3cddf044f0a7f15f63277107c6dc2a04f2171457d4e269374e60321880",
+  "reportSha256": "5cbe79e2feb12116967068726cc41e19c63e5bc5ded8cf60d2c5506cad0065c6",
+  "managedCalls": 16,
+  "originalReportStatus": "OBSERVED_NOT_ACCEPTED",
+  "window": {
+    "durationMs": 45000,
+    "openedAtMs": 1791657419139,
+    "scheduledCloseAtMs": 1791657464139,
+    "closedAtMs": 1791657464143,
+    "status": "COMPLETED"
+  },
+  "inventoryComparison": "NOT_CAPTURED_NOT_ACCEPTED",
+  "clockDiagnostic": "A2 original signed milliseconds were 3ms greater than sampled local validator clock; this does not identify historical/future clock skew or establish runtime authority.",
+  "cleanup": "Three cleanup204/exact-token403 pairs, plus fixed-five-fixture final inventory with zero sessions and no canary user. Token hook disabled; email denial enabled.",
+  "qaReview": "PENDING_EXISTING_QA",
+  "core05Accepted": false,
+  "phoneAccepted": false,
+  "approvalConsumed": true,
+  "managedRetryReleased": false
+}

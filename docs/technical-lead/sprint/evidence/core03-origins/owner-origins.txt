@@ -1,0 +1,23 @@
+✔ unset and explicit empty origin configuration fail closed without changing startup shape (1.328667ms)
+✔ exact canonical HTTPS and demo loopback HTTP origins are explicit immutable entries (3.287792ms)
+✔ invalid syntax, duplicates, noncanonical origins and unsafe HTTP fail with one safe message (0.75ms)
+✔ origin configuration bounds entries and raw character length before parsing (0.281541ms)
+✔ invalid origin configuration stops real startup before runtime imports, seeding or worker effects (71.610042ms)
+✔ native and allowed requests preserve behavior; empty policy grants no browser permission (13.920959ms)
+✔ exact origin and port matching deny null, malformed, unknown and spoofed origins before body read (4.06525ms)
+✔ preflight permits only fixed methods and case-insensitive approved headers without dispatch (2.177583ms)
+✔ incomplete, ambiguous and unsupported preflight input denies without reflection or effects (3.971542ms)
+✔ actual duplicate Origin and duplicate preflight fields deny even if individually allowed (0.988167ms)
+✔ Vary preserves other fields, existing Origin and star semantics (1.37525ms)
+✔ safe body and outer-handler errors retain only the admitted request origin and no sensitive logs (125.597709ms)
+✔ concurrent allowed, native and denied requests cannot exchange origin or correlation (33.682791ms)
+✔ direct helpers grant no CORS permission without admission and handler policies snapshot inputs (1.270291ms)
+✔ actual server entrypoint wires environment policy before dispatch and leaves the store unchanged on denials/preflight (62.558458ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1280.941375

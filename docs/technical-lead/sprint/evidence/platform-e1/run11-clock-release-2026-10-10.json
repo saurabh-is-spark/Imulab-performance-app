@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-10",
+  "disposition": "ACCEPTED_LOCAL_NON_AUTHORIZING_COLLECTOR_AND_PIN_ONLY",
+  "candidateCommit": "6a31912f1ce3696cca58d85c406222c8dd13d678",
+  "independentQaCommit": "954fd9f05410bc5524904ef09fbc649a988a9bb2",
+  "independentQaIntegrationCommit": "150606e",
+  "pinReleaseCommit": "9c70d85fb9407f7009988c45d2a57e283109c4bb",
+  "probeSha256": "dad4c2718da30f6c7d2461f0127a70deff45d0ada0dda2c8124df66b8468d240",
+  "scope": "Only the reviewed probe digest literal and its TL ownership description changed in the pin release; protocol pin unchanged.",
+  "testEvidence": {
+    "previousDistinctPassingChecks": 38,
+    "newHeldPinCheck": {
+      "tests": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "combinedDistinctChecksWithPassingEvidence": 39,
+    "newFullSuiteRun": false,
+    "initialFailuresPreserved": true
+  },
+  "cleanLauncherManifest": "PASS_AT_PIN_RELEASE_COMMIT",
+  "managedCalls": 0,
+  "privateEntry": false,
+  "managedRetryReleased": false,
+  "runtimeChanged": false,
+  "core05Accepted": false,
+  "priorRunDisposition": "Run11 remains BLOCKED; its one-use approval is consumed. Hook disabled and zero fixture sessions independently verified. Existing run7/run8 evidence preserved.",
+  "remainingGate": "Separate exact three-session/four-sample database comparison during the fixed 45-second window; no runtime clock binding or D02/D03 adoption follows from local success.",
+  "artifacts": [
+    {
+      "path": "run11-clock-pin-check-2026-10-10.tap",
+      "sha256": "3155efb2587499916c3beb9fe77d498cc38ed09f1aeb561dda240d48469088b3"
+    },
+    {
+      "path": "run11-clock-pin-manifest-2026-10-10.json",
+      "sha256": "6178821c00b0d1c754951cae9fabebb3dfa9c651552f885b173944934bc44df3"
+    }
+  ]
+}

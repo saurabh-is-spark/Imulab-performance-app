@@ -1,0 +1,5 @@
+Observed 2026-10-09T15:27:36.062Z
+Project rmypuzdijophgopiyixy
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings, Secondary Actions: Raise, Integrations | imulab-staging | IMULAB Staging | Supabase – Part of group 🔎 IMULAB bounded identity proof - Google Chrome – Christy (imulab.co)
+										101 text Data API is disabled
+No settings changed.

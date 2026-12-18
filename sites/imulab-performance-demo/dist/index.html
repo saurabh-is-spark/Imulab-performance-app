@@ -1,0 +1,264 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0c0c0b"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Explore the layers of IMULAB in an interactive investor concept: biology, recovery, training, nutrition and mental performance."><link rel="preload" as="image" href="./assets/imulab-knit-layers-v3.png" fetchpriority="high"><link rel="preload" as="image" href="./assets/imulab-fabric-cocoon-v2.png"><title>IMULAB · Your Performance</title><link rel="icon" href="data:,"><style>html{background:#0c0c0b}body{margin:0;padding:24px;background:radial-gradient(ellipse at 50% 60%,#28221c,#0c0c0b 75%);min-height:100svh}*{box-sizing:border-box}@media(max-width:600px){body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}.imu-demo{border-radius:0!important;border-left:0!important;border-right:0!important}}</style></head><body><div class="imu-demo" data-imu-demo data-sprite="./assets/imulab-knit-layers-v3.png" data-cocoon="./assets/imulab-fabric-cocoon-v2.png" role="region" aria-label="IMULAB interactive product concept">
+  <noscript>This interactive concept needs JavaScript. It explores Biology, Recovery, Training, Nutrition and Mental Performance together in one performance plan.</noscript>
+</div>
+<style>
+.imu-demo{--ink:#f1eae2;--muted:#b1aaa3;--line:rgba(239,226,212,.15);--paper:#141310;--accent:#88bed8;width:100%;max-width:1100px;margin:0 auto;color:var(--ink);background:#0c0c0b;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;letter-spacing:0;text-align:left;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:22px;color-scheme:dark;-webkit-font-smoothing:antialiased}
+.imu-demo *,.imu-demo *::before,.imu-demo *::after{box-sizing:border-box}
+.imu-demo [hidden]{display:none!important}
+.imu-demo button,.imu-demo input{font:inherit;letter-spacing:inherit}
+.imu-demo button{appearance:none;-webkit-appearance:none;min-width:0;min-height:44px;margin:0;color:inherit;cursor:pointer;background:none;border:0;border-radius:0;box-shadow:none;text-transform:none;line-height:1.3}
+.imu-demo button::before,.imu-demo button::after{box-shadow:none}
+.imu-demo button:focus-visible,.imu-demo summary:focus-visible,.imu-demo input:focus-visible{outline:2px solid #ead8b9;outline-offset:5px}
+.imu-demo button:disabled{opacity:.4;cursor:default}
+.imu-demo h1,.imu-demo h2,.imu-demo h3,.imu-demo p{font-family:inherit;color:inherit;padding:0;margin:0;text-transform:none;letter-spacing:inherit}
+.imu-demo h1,.imu-demo h2{font-weight:400;letter-spacing:-.045em;line-height:1.08}
+.imu-demo h1{font-size:clamp(34px,5vw,58px)}
+.imu-demo h2{font-size:clamp(25px,3vw,35px)}
+.imu-demo h3{font-size:17px;font-weight:400;line-height:1.4}
+.imu-demo p{line-height:1.65}
+.imu-demo a{color:inherit}
+.imu-demo .imu-header{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:22px 34px 12px}
+.imu-demo .imu-logo{font-size:25px;letter-spacing:.22em;font-weight:300;padding:0;white-space:nowrap}
+.imu-demo .imu-header-right{display:flex;align-items:center;gap:18px}
+.imu-demo .imu-demo-tag{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted)}
+.imu-demo .imu-text-button{padding:8px 0;font-size:12px;color:var(--ink);border-bottom:1px solid var(--line)}
+.imu-demo .imu-nav{display:flex;gap:28px;padding:0 34px;border-bottom:1px solid var(--line)}
+.imu-demo .imu-nav button{font-size:12px;padding:12px 0;color:var(--muted);border-bottom:1px solid transparent}
+.imu-demo .imu-nav button[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+.imu-demo .imu-view{position:relative;min-height:530px}
+.imu-demo .imu-home{padding:25px 28px 28px;background:radial-gradient(ellipse at 40% 78%,rgba(109,74,39,.18),transparent 45%)}
+.imu-demo .imu-home-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:635px;margin:auto;color:var(--muted);font-size:11px}
+.imu-demo .imu-home-meta strong{font-weight:400;color:#ded3c7}
+.imu-demo .imu-stage{position:relative;width:min(100%,550px);aspect-ratio:1/1.08;margin:16px auto 8px;touch-action:pan-y}
+.imu-demo .imu-stage::after{content:"";position:absolute;left:4%;right:21%;bottom:0;height:10%;background:radial-gradient(ellipse,rgba(223,166,105,.17),transparent 68%);filter:blur(12px);pointer-events:none}
+.imu-demo .imu-layer{position:absolute;left:0;width:100%;height:30%;top:calc(var(--i)*17.1%);z-index:calc(6 - var(--i));padding:0;text-align:left;touch-action:pan-y}
+.imu-demo .imu-pebble{position:absolute;top:0;left:-1%;width:76%;aspect-ratio:887/var(--slice-h);filter:drop-shadow(0 13px 8px rgba(0,0,0,.65));transform:translate3d(var(--drag,0px),0,0);transition:transform .52s cubic-bezier(.18,.8,.22,1),filter .52s;pointer-events:none}
+.imu-demo .imu-cutout{position:absolute;inset:0;overflow:hidden}
+.imu-demo .imu-sprite{position:absolute;display:block;width:100%!important;max-width:none!important;height:auto!important;left:0;top:0;transform:translateY(var(--slice-y));user-select:none;-webkit-user-drag:none;pointer-events:none}
+.imu-demo .imu-layer-label{position:absolute;left:79%;right:0;top:48%;font-size:clamp(10px,1.25vw,12px);line-height:1.5;letter-spacing:.12em;text-transform:uppercase;transform:translateY(-50%);color:#dcd3c9;pointer-events:none}
+.imu-demo .imu-layer-label::before{content:"";position:absolute;right:calc(100% + 9px);top:50%;width:22px;height:1px;background:var(--tone);opacity:.9}
+.imu-demo .imu-layer-label::after{content:"";position:absolute;right:calc(100% + 31px);top:calc(50% - 2px);height:5px;width:5px;border-radius:50%;background:var(--tone)}
+.imu-demo .imu-layer:hover,.imu-demo .imu-layer:focus-visible,.imu-demo .imu-layer.imu-dragging{z-index:12}
+@media(hover:hover){.imu-demo .imu-layer:hover .imu-pebble{transform:translate3d(-10px,-12px,0) rotate(-1deg);filter:drop-shadow(0 22px 14px rgba(0,0,0,.7))}.imu-demo .imu-layer:hover .imu-layer-label{color:#fff}}
+.imu-demo .imu-layer:focus-visible .imu-pebble{transform:translate3d(-10px,-12px,0)}
+.imu-demo .imu-layer.imu-dragging .imu-pebble{transition:none;transform:translate3d(var(--drag),-16px,0) rotate(-1deg)}
+.imu-demo .imu-plan-entry{display:flex;align-items:center;justify-content:space-between;gap:15px;width:min(100%,510px);margin:12px auto 0;padding:20px 24px;min-height:67px;border:1px solid rgba(239,226,212,.3);border-radius:50px;background:linear-gradient(120deg,rgba(255,255,255,.03),rgba(222,186,143,.10));text-align:left;font-size:clamp(17px,2.3vw,22px)}
+.imu-demo .imu-plan-entry:hover{background:rgba(222,186,143,.13)}
+.imu-demo .imu-entry-mark{font-size:25px;font-weight:200;letter-spacing:-3px;color:#c5b7a9}
+.imu-demo .imu-hint{text-align:center;font-size:11px;letter-spacing:.03em;color:var(--muted);margin:19px auto 0}
+.imu-demo .imu-fallback{display:none;position:absolute;inset:16% 9% 4%;border-radius:42% 52% 34% 40%;background:var(--tone);box-shadow:inset 0 -20px 30px #0009,inset 0 5px 18px #ffffff22}
+.imu-demo[data-art=missing] .imu-fallback{display:block}
+.imu-demo[data-art=missing] .imu-sprite{display:none}
+.imu-demo .imu-asset-note{font-size:11px;color:#cfb899;text-align:center;margin:12px 0 0}
+.imu-demo .imu-page{padding:28px 40px 36px;max-width:900px;margin:auto;animation:imu-reveal .35s ease both}
+.imu-demo .imu-back{font-size:12px;color:var(--muted);padding:0 0 15px}
+.imu-demo .imu-eyebrow{display:flex;align-items:center;gap:10px;font-size:10px;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);margin-bottom:16px}
+.imu-demo .imu-dot{width:7px;height:7px;background:var(--accent);border-radius:50%;flex:none}
+.imu-demo .imu-deck{max-width:580px;color:#bdb5ad;margin-top:17px;font-size:15px}
+.imu-demo .imu-intro-row{display:grid;grid-template-columns:1fr 160px;align-items:center;gap:15px;margin-bottom:30px}
+.imu-demo .imu-small-pebble{width:160px;position:relative;aspect-ratio:887/var(--slice-h);filter:drop-shadow(0 12px 8px #0008)}
+.imu-demo .imu-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:27px 0 30px}
+.imu-demo .imu-metric{padding:21px 18px 23px 0;min-width:0}
+.imu-demo .imu-metric+.imu-metric{border-left:1px solid var(--line);padding-left:22px}
+.imu-demo .imu-metric strong{display:block;font-size:clamp(23px,3.3vw,32px);font-weight:400;letter-spacing:-.045em;white-space:nowrap}
+.imu-demo .imu-metric span{display:block;font-size:11px;color:var(--muted);margin-top:7px}
+.imu-demo .imu-two-col{display:grid;grid-template-columns:1.08fr 1fr;gap:42px;margin:25px 0}
+.imu-demo .imu-insight p{font-size:14px;color:#c0b7ae;margin-top:12px}
+.imu-demo .imu-chart{margin:18px 0 0}
+.imu-demo .imu-bars{height:108px;display:flex;align-items:end;gap:10px;border-bottom:1px solid var(--line);padding:0 3px}
+.imu-demo .imu-bar{flex:1;max-width:38px;background:var(--accent);opacity:.7;height:var(--bar-height);border-radius:4px 4px 0 0;position:relative}
+.imu-demo .imu-bar:last-child{opacity:1}
+.imu-demo .imu-chart-labels{display:flex;gap:10px;padding:7px 3px 0;color:var(--muted);font-size:10px}
+.imu-demo .imu-chart-labels span{flex:1;max-width:38px;text-align:center}
+.imu-demo .imu-chart-caption{font-size:10px;color:var(--muted);margin-top:10px}
+.imu-demo .imu-related{margin-top:25px}
+.imu-demo .imu-related p{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+.imu-demo .imu-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;margin:0 6px 7px 0;min-height:34px;border:1px solid var(--line);border-radius:30px;font-size:11px;background:#ffffff03}
+.imu-demo .imu-chip:hover{border-color:#d4bd98}
+.imu-demo .imu-source{border-top:1px solid var(--line);margin-top:28px;padding:15px 0;color:var(--muted);font-size:12px}
+.imu-demo .imu-source summary{cursor:pointer;min-height:28px}
+.imu-demo .imu-source p{margin:12px 0 0;max-width:640px}
+.imu-demo .imu-cta{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;min-height:54px;padding:15px 20px;border:1px solid #d1bea4;border-radius:32px;color:#15130f;background:#e8d8c0;font-size:14px;text-align:left;margin-top:25px}
+.imu-demo .imu-cta:hover{background:#f4e7d4}
+.imu-demo .imu-day{display:flex;align-items:center;gap:9px;margin:20px 0 0;font-size:12px;color:#c6bdb4}
+.imu-demo .imu-plan-summary{border-left:2px solid #c6aa81;padding-left:19px;margin:29px 0 22px}
+.imu-demo .imu-plan-summary p{font-size:14px;color:#c6bdb4;margin-top:9px;max-width:650px}
+.imu-demo .imu-plan-progress{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--muted);margin:25px 0 12px}
+.imu-demo .imu-progress-track{height:2px;background:#ffffff15;margin-bottom:12px}
+.imu-demo .imu-progress-fill{height:100%;width:var(--progress,0%);background:#c8b28d;transition:width .3s}
+.imu-demo .imu-action{display:grid;grid-template-columns:28px 1fr;gap:15px;padding:23px 0;border-bottom:1px solid var(--line)}
+.imu-demo .imu-check{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;border:1px solid #857b6f;border-radius:50%;cursor:pointer;display:grid;place-content:center;background:none}
+.imu-demo .imu-check:checked{border-color:#e3d3ba;background:#e3d3ba}
+.imu-demo .imu-check:checked::after{content:"✓";color:#181511;font-size:15px}
+.imu-demo .imu-action label{display:block;font-size:17px;line-height:1.4;cursor:pointer}
+.imu-demo .imu-action p{color:var(--muted);font-size:13px;margin:8px 0 12px}
+.imu-demo .imu-action-complete label{color:#9b958c;text-decoration:line-through;text-decoration-thickness:1px}
+.imu-demo .imu-action .imu-chip{margin-bottom:0;min-height:30px;font-size:10px}
+.imu-demo .imu-profile{display:flex;gap:13px;align-items:center;border:1px solid var(--line);border-radius:13px;padding:15px 18px;margin:24px 0}
+.imu-demo .imu-avatar{width:39px;height:39px;border-radius:50%;background:#49443c;color:#e1d4c1;display:grid;place-items:center;font-size:13px;flex:none}
+.imu-demo .imu-profile p{font-size:12px;color:var(--muted)}
+.imu-demo .imu-profile strong{font-size:13px;font-weight:400;color:var(--ink)}
+.imu-demo .imu-change{padding:23px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px}
+.imu-demo .imu-change h3{font-size:15px}
+.imu-demo .imu-change p{font-size:12px;color:var(--muted);margin-top:5px}
+.imu-demo .imu-change-values{display:flex;align-items:center;gap:17px;white-space:nowrap;font-size:clamp(18px,3vw,27px);font-weight:300;letter-spacing:-.04em}
+.imu-demo .imu-change-values span:first-child{color:#827b73}
+.imu-demo .imu-change-arrow{font-size:15px!important;color:#aaa08f!important}
+.imu-demo .imu-note{font-size:11px;color:var(--muted);margin-top:20px}
+.imu-demo .imu-footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 30px;color:#aca298;font-size:10px}
+.imu-demo .imu-footer button{min-height:32px;color:#b8afa5;font-size:10px;text-decoration:underline;text-underline-offset:4px}
+.imu-demo .imu-tour{position:sticky;bottom:0;z-index:30;background:#e9dcc7;color:#241f18;padding:17px 28px;box-shadow:0 -12px 25px #0005;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.imu-demo .imu-tour small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#655843}
+.imu-demo .imu-tour h2{font-size:20px;line-height:1.25;letter-spacing:-.02em;margin:4px 0 7px}
+.imu-demo .imu-tour p{font-size:12px;line-height:1.5;max-width:570px}
+.imu-demo .imu-tour-buttons{display:flex;flex-wrap:wrap;justify-content:end;gap:7px;align-items:center}
+.imu-demo .imu-tour-buttons button{font-size:11px;border:1px solid #a39175;border-radius:24px;padding:10px 13px}
+.imu-demo .imu-tour-buttons .imu-tour-next{background:#29231b;color:#f7ecda;border-color:#29231b}
+.imu-demo .imu-tour-buttons .imu-tour-close{border-color:transparent;color:#655843}
+.imu-demo .imu-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@keyframes imu-reveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:850px){.imu-demo .imu-home{padding-top:24px}.imu-demo .imu-stage{width:520px;margin-top:6px}.imu-demo .imu-home-meta{max-width:610px}.imu-demo .imu-plan-entry{margin-top:0}}
+@media(max-width:600px){.imu-demo{border-radius:12px}.imu-demo .imu-header{padding:18px 18px 9px}.imu-demo .imu-logo{font-size:22px}.imu-demo .imu-header-right{gap:10px}.imu-demo .imu-demo-tag{display:none}.imu-demo .imu-nav{padding:0 18px;gap:24px}.imu-demo .imu-home{padding:20px 10px 23px}.imu-demo .imu-home-meta{padding:0 8px;font-size:10px}.imu-demo .imu-stage{margin-top:21px}.imu-demo .imu-layer-label{left:78%;font-size:10px;letter-spacing:.07em}.imu-demo .imu-layer-label::before{right:calc(100% + 6px);width:14px}.imu-demo .imu-layer-label::after{right:calc(100% + 20px);width:4px;height:4px}.imu-demo .imu-pebble{width:76%;left:-2%}.imu-demo .imu-plan-entry{width:calc(100% - 18px);padding:17px 20px;min-height:60px}.imu-demo .imu-hint{font-size:10px}.imu-demo .imu-page{padding:20px 22px 27px}.imu-demo .imu-intro-row{grid-template-columns:1fr 70px;gap:5px}.imu-demo .imu-small-pebble{width:80px}.imu-demo .imu-deck{font-size:13px}.imu-demo .imu-metrics{margin:23px 0}.imu-demo .imu-metric{padding:17px 6px 17px 0}.imu-demo .imu-metric+.imu-metric{padding-left:12px}.imu-demo .imu-metric strong{font-size:23px}.imu-demo .imu-metric span{font-size:10px}.imu-demo .imu-two-col{grid-template-columns:1fr;gap:25px}.imu-demo .imu-bars{height:95px}.imu-demo .imu-bar,.imu-demo .imu-chart-labels span{max-width:none}.imu-demo .imu-footer{padding:10px 17px;font-size:9px;gap:8px}.imu-demo .imu-change{grid-template-columns:1fr;gap:11px}.imu-demo .imu-change-values{justify-content:start;font-size:26px}.imu-demo .imu-tour{padding:15px 18px;grid-template-columns:1fr;gap:12px}.imu-demo .imu-tour-buttons{justify-content:start}.imu-demo .imu-tour h2{font-size:19px}.imu-demo .imu-view{min-height:460px}}
+@media(prefers-reduced-motion:reduce){.imu-demo *,.imu-demo *::before,.imu-demo *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Cocoon revision: a continuous material journey, contained in the Shopify block. */
+.imu-demo{position:relative}
+.imu-demo .imu-layer-label{top:44%}
+.imu-demo .imu-layer{height:28%;top:calc(var(--i)*16.5%)}
+.imu-demo .imu-pebble{filter:drop-shadow(0 7px 7px rgba(0,0,0,.52))}
+.imu-demo .imu-environment{position:absolute;inset:0;z-index:-1;overflow:hidden;background:#181210;pointer-events:none;transform-origin:50% 40%}
+.imu-demo .imu-environment>img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;object-position:center;display:block;opacity:.95}
+.imu-demo .imu-dye{position:absolute;inset:0;background:var(--room-tone);mix-blend-mode:color;opacity:.55}
+.imu-demo .imu-shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 47%,#050303a8 0%,#05030390 33%,#05030330 57%,transparent 73%),linear-gradient(#0005,transparent 20%,#0002 85%,#0007)}
+.imu-demo.imu-inside{background:#151210;display:flex;flex-direction:column;height:min(900px,100svh);min-height:650px}
+.imu-demo.imu-inside .imu-view{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#d4c4b04d transparent}
+.imu-demo.imu-inside .imu-header,.imu-demo.imu-inside .imu-nav,.imu-demo.imu-inside .imu-footer{flex-shrink:0}
+.imu-demo.imu-inside .imu-environment>img{object-fit:fill}
+.imu-demo.imu-inside .imu-tour{flex-shrink:0}
+.imu-demo.imu-inside .imu-header,.imu-demo.imu-inside .imu-nav,.imu-demo.imu-inside .imu-footer{background:#09070755;position:relative}
+.imu-demo.imu-inside .imu-nav{border-color:#ffffff15}
+.imu-demo .imu-chamber-content{width:100%;max-width:700px;padding:35px 80px 65px;min-height:820px;animation:none;text-shadow:0 2px 15px #0008}
+.imu-demo .imu-chamber-content .imu-intro-row{display:block;margin:75px 0 22px}
+.imu-demo .imu-chamber-content h1{font-size:clamp(39px,5vw,58px);max-width:440px}
+.imu-demo .imu-chamber-content .imu-deck{font-size:14px;max-width:420px;color:#e1d5cd}
+.imu-demo .imu-chamber-content .imu-metrics{margin:35px 0;border-color:#ffffff33}
+.imu-demo .imu-chamber-content .imu-metric{padding-right:12px}
+.imu-demo .imu-chamber-content .imu-metric strong{font-size:25px}
+.imu-demo .imu-chamber-content .imu-metric span{color:#d3c4bc}
+.imu-demo .imu-chamber-content .imu-two-col{grid-template-columns:1fr;gap:25px}
+.imu-demo .imu-chamber-content .imu-insight>p{color:#e1d5cd}
+.imu-demo .imu-chamber-content .imu-insight h2{font-size:29px}
+.imu-demo .imu-chamber-content .imu-chip{background:#100c0b65;border-color:#ffffff35}
+.imu-demo .imu-chamber-content .imu-source{color:#cbbeb5;border-color:#ffffff33}
+.imu-demo .imu-chamber-content .imu-cta{background:#eadacae8;backdrop-filter:blur(8px);text-shadow:none}
+.imu-demo .imu-portal{position:absolute;inset:0;z-index:100;overflow:hidden;pointer-events:none}
+.imu-demo .imu-portal-shade{position:absolute;inset:0;background:#0c0c0b;opacity:0}
+.imu-demo .imu-traveller{position:absolute;transform-origin:50% 50%;will-change:transform}
+.imu-demo .imu-traveller .imu-pebble{inset:0;width:100%;height:100%;filter:none;transform:none;transition:none}
+.imu-demo.imu-moving button{cursor:progress}
+@media(min-width:850px){.imu-demo.imu-inside .imu-environment>img{object-position:center 55%}.imu-demo .imu-chamber-content{padding-top:25px}.imu-demo .imu-chamber-content .imu-intro-row{margin-top:45px}}
+@media(max-width:600px){.imu-demo .imu-chamber-content{padding:22px 46px 60px;min-height:920px}.imu-demo .imu-chamber-content .imu-intro-row{margin-top:40px}.imu-demo .imu-chamber-content h1{font-size:38px}.imu-demo .imu-chamber-content .imu-metric strong{font-size:20px}.imu-demo .imu-chamber-content .imu-metric+.imu-metric{padding-left:9px}.imu-demo .imu-chamber-content .imu-metric span{font-size:10px}.imu-demo .imu-chamber-content .imu-metric{padding-right:5px}.imu-demo .imu-chamber-content .imu-insight h2{font-size:27px}.imu-demo .imu-chamber-content .imu-back{color:#e0d0c4}}
+</style>
+<link rel="stylesheet" href="./motion.css">
+<script src="./motion.js"></script>
+<script>
+(function(){
+'use strict';
+function boot(scope){
+  var roots=[];
+  if(scope.matches&&scope.matches('[data-imu-demo]'))roots.push(scope);
+  if(scope.querySelectorAll)roots=roots.concat(Array.from(scope.querySelectorAll('[data-imu-demo]')));
+  roots.forEach(init);
+}
+function init(root){
+  if(root.dataset.imuReady==='true')return;
+  root.dataset.imuReady='true';
+  var uid='imu-'+Math.random().toString(36).slice(2,9);
+  var sprite=root.getAttribute('data-sprite')||'';
+  var cocoon=root.getAttribute('data-cocoon')||'';
+  var moving=false, motionId=0;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var state={screen:'home',layer:'recovery',period:'today',checked:{},tour:-1};
+  var drag=null,lastDrag=0,artMissing=false;
+  var layers=[
+    {id:'biology',name:'Biology',tone:'#ef6556',slice:0,height:389,eyebrow:'01 / Your baseline',title:'Know your starting point.',deck:'Your biology adds context to the bigger picture. It is one part of the story.',metrics:[['Reviewed','Example blood panel'],['Optional','Genetic information'],['4 weeks','Example review window']],insight:'Context before conclusions.',body:'In Alex’s sample profile, a reviewed blood panel provides a baseline. Today’s plan responds to the recent sleep, training and self-reported information alongside it.',second:'A considered approach.',secondBody:'Genetic information has not been added in this example. No genetic recommendations or diagnostic conclusions are being simulated.',related:['recovery','training'],source:'Fictional, pre-written profile: an example blood-panel review status and review date. No lab records, genetic results or live clinical service are connected.'},
+    {id:'recovery',name:'Recovery',tone:'#7fb9d5',slice:389,height:392,eyebrow:'02 / Your rhythm',title:'Make room to recover.',deck:'Notice the relationship between your sleep, recent effort and how you feel.',metrics:[['6h 25','Average sleep · 7 days'],['+18%','Training time vs prior week'],['2 / 5','Self-reported energy']],laterMetrics:[['7h 05','Average sleep · later week'],['+4%','Training time vs prior week'],['4 / 5','Self-reported energy']],insight:'Three signals, one priority.',body:'Alex’s example week combines shorter sleep, more training time and low reported energy. The sample plan makes space for an easier day rather than adding another demanding session.',second:'A week in view.',chart:[6.8,6.4,6.1,6.6,6.2,6.5,6.3],chartUnit:'hours of sleep',related:['training','mental'],source:'Illustrative wearable-style sleep log, a fictional training diary and a sample energy check-in. Values are scripted for this demo; no devices are connected.'},
+    {id:'training',name:'Training',tone:'#dba345',slice:781,height:392,eyebrow:'03 / Your practice',title:'Build with intention.',deck:'See your training in the context of the rest of your life.',metrics:[['3','Sessions this week'],['+18%','Training time vs prior week'],['Friday','Next planned quality run']],insight:'Consistency has a rhythm.',body:'Alex is working towards a first half marathon. In this example, a busy training week coincides with shorter sleep, so the plan makes today easier and leaves the next demanding run for later.',second:'More than a training diary.',secondBody:'The same sessions look different when viewed alongside recovery and daily energy. Open the connected layers to see what informs the example plan.',related:['recovery','nutrition'],source:'Fictional training goal, calendar and weekly totals. All sessions and comparisons are examples, not imported activity records.'},
+    {id:'nutrition',name:'Nutrition',tone:'#61b69c',slice:1173,height:390,eyebrow:'04 / Your fuel',title:'Support the everyday.',deck:'Simple routines can fit around a demanding day.',metrics:[['4 / 7','Lunches logged'],['Evening','Usual training time'],['Routine','This week’s focus']],insight:'Make the useful things easier.',body:'Alex’s example diary shows irregular lunches on busy workdays. The sample plan creates a moment for a regular meal alongside the training and recovery priorities.',second:'Part of the whole.',secondBody:'This concept connects eating habits with the wider performance plan. It does not calculate a diet, recommend supplements or simulate a clinical nutrition service.',related:['training','recovery'],source:'Illustrative, self-reported meal routine and training schedule. No food-tracking account, dietary assessment or personal nutritional calculation is connected.'},
+    {id:'mental',name:'Mental Performance',tone:'#b884ae',slice:1563,height:420,eyebrow:'05 / Your headspace',title:'Leave space for focus.',deck:'Your self-reported experience belongs alongside the numbers.',metrics:[['4 / 5','Reported work demands'],['2 / 5','Reported energy'],['5 min','Example reset break']],insight:'Acknowledge the whole day.',body:'In this sample check-in, Alex reports a demanding workweek and low energy. The example plan includes a short pause, with an easier training day already in view.',second:'A human check-in.',secondBody:'The concept gives subjective information a place beside device-style data. These entries are fictional and are not a mental-health assessment.',related:['recovery','training'],source:'Two pre-written self-reported check-in responses. No psychological screening, mental-health diagnosis or live coaching is part of this demo.'}
+  ];
+  layer('training').laterMetrics=[['3','Sessions in the later week'],['+4%','Training time vs prior week'],['Friday','Next planned quality run']];
+  layer('training').laterBody='In the later sample week, training time has changed less and reported sleep and energy are higher. The example plan returns to the scheduled session, with a check-in on how Alex feels beforehand.';
+  layer('mental').laterMetrics=[['4 / 5','Reported work demands'],['4 / 5','Reported energy'],['5 min','Example reset break']];
+  layer('mental').laterBody='Alex reports higher energy in the later fictional check-in. Work demands are still present, so the short reset stays in the example plan.';
+  var steps=[
+    {screen:'home',title:'Start with the whole person.',text:'Alex is a fictional member preparing for a first half marathon. Each tactile layer opens a different part of the same story.'},
+    {screen:'layer',layer:'recovery',title:'Turn information into context.',text:'Sleep, training and a personal check-in are shown together. Explore the sources to see what sits behind this illustrative insight.'},
+    {screen:'layer',layer:'biology',title:'Keep the longer view.',text:'Biology provides a baseline. The demo also makes missing information visible: genetic data is optional and has not been added.'},
+    {screen:'plan',title:'Bring the layers into one plan.',text:'Three clear actions show how the different areas connect. Try checking off an action, then continue.'},
+    {screen:'progress',title:'Show how the plan can evolve.',text:'This later, fictional check-in changes the context. Open the updated plan to explore the proposed experience for yourself.'}
+  ];
+  var todayActions=[
+    {title:'Give today a gentler pace',body:'Example: replace the demanding session with an easy walk and leave the next quality run for Friday.',layers:['recovery','training']},
+    {title:'Make room for a regular lunch',body:'Example: choose a practical meal and put a lunch break in the diary before the evening gets busy.',layers:['nutrition','training']},
+    {title:'Take a five-minute reset',body:'Example: step away from work for a short, screen-free pause before the next part of the day.',layers:['mental','recovery']}
+  ];
+  var laterActions=[
+    {title:'Return to the planned session',body:'In this later example, the scheduled session returns to the plan, with a check-in on how Alex feels beforehand.',layers:['training','recovery']},
+    {title:'Keep the lunch routine going',body:'The regular meal break stays in the example plan, making it one less thing to decide on a busy day.',layers:['nutrition','training']},
+    {title:'Protect a moment of headspace',body:'The five-minute pause remains. A routine can stay useful even when the rest of the plan changes.',layers:['mental','recovery']}
+  ];
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];});}
+  function layer(id){return layers.find(function(x){return x.id===id;})||layers[0];}
+  function slice(l){return '--slice-h:'+l.height+';--slice-y:'+(-l.slice/1774*100)+'%;--tone:'+l.tone;}
+  function art(l,small){return '<span class="'+(small?'imu-small-pebble':'imu-pebble')+'" style="'+slice(l)+'" aria-hidden="true"><span class="imu-cutout"><canvas class="imu-sprite" data-piece="'+l.id+'" width="793" height="'+l.height+'"></canvas><span class="imu-fallback"></span></span></span>';}
+  function paintArt(container){if(!probe||!probe.complete||!probe.naturalWidth)return;container.querySelectorAll('canvas[data-piece]').forEach(function(c){var l=layer(c.dataset.piece);c.getContext('2d').drawImage(probe,0,l.slice,793,l.height,0,0,793,l.height);});}
+  function chip(id){var l=layer(id);return '<button type="button" class="imu-chip" data-layer="'+id+'"><span class="imu-dot" style="background:'+l.tone+'"></span>'+l.name+'</button>';}
+  function home(){return '<div class="imu-home"><div class="imu-home-meta"><strong>Alex’s performance</strong><span>Fictional member · '+(state.period==='later'?'later week':'sample day')+'</span></div><h1 class="imu-live" tabindex="-1" data-heading>Your performance layers</h1><div class="imu-stage" aria-label="Explore your five performance layers">'+layers.map(function(l,i){return '<button type="button" class="imu-layer" style="--i:'+i+';--tone:'+l.tone+'" data-layer="'+l.id+'" aria-label="Explore '+l.name+'">'+'<span class="imu-contact" aria-hidden="true"></span>'+art(l,false)+'<span class="imu-layer-label">'+(l.id==='mental'?'Mental<br>Performance':l.name)+'</span></button>';}).join('')+'</div><button type="button" class="imu-plan-entry" data-go="plan"><span class="imu-entry-mark" aria-hidden="true">ⅠⅡⅢ</span><span>Your Performance Plan</span><span aria-hidden="true">↗</span></button><p class="imu-hint">Touch a layer. Step inside.</p><p class="imu-asset-note" '+(!artMissing?'hidden':'')+'>Visual preview unavailable. Every layer is still open to explore.</p></div>';}
+  function chart(l){var vals=l.chart;return '<div class="imu-chart" role="img" aria-label="Illustrative sleep over seven days: '+vals.join(', ')+' hours"><div class="imu-bars">'+vals.map(function(v){return '<span class="imu-bar" style="--bar-height:'+Math.round(v/8*100)+'%"></span>';}).join('')+'</div><div class="imu-chart-labels">'+['M','T','W','T','F','S','S'].map(function(v){return '<span>'+v+'</span>';}).join('')+'</div><div class="imu-chart-caption">Example week · hours of sleep · scale 0–8h</div></div>';}
+  function detail(){var l=layer(state.layer);var metrics=(state.period==='later'&&l.laterMetrics)?l.laterMetrics:l.metrics;return '<article class="imu-page imu-chamber-content" style="--accent:'+l.tone+'"><button type="button" class="imu-back" data-go="home">← Back to your layers</button><div class="imu-intro-row"><div><div class="imu-eyebrow"><span class="imu-dot"></span>'+'Inside '+l.name+(l.id==='biology'?' / Blood results':'')+'</div><h1 tabindex="-1" data-heading>'+l.title+'</h1></div></div><p class="imu-deck">'+l.deck+'</p><div class="imu-metrics">'+metrics.map(function(m){return '<div class="imu-metric"><strong>'+m[0]+'</strong><span>'+m[1]+'</span></div>';}).join('')+'</div><div class="imu-two-col"><div class="imu-insight"><h2>'+((state.period==='later'&&l.id==='recovery')?'A different moment.':l.insight)+'</h2><p>'+((state.period==='later'&&l.id==='recovery')?'In the later sample check-in, sleep and reported energy are higher and training time has changed less. The example plan returns to the scheduled session while retaining supportive routines.':(state.period==='later'&&l.laterBody?l.laterBody:l.body))+'</p><div class="imu-related"><p>Connected with</p>'+l.related.map(chip).join('')+'</div></div><div class="imu-insight"><h3>'+((state.period==='later'&&l.id==='recovery')?'The original week, for context.':l.second)+'</h3>'+(l.chart?chart(l):'<p>'+l.secondBody+'</p>')+'</div></div><details class="imu-source"><summary>Where this example information comes from</summary><p>'+l.source+'</p></details><button type="button" class="imu-cta" data-go="plan"><span>See how this informs the plan</span><span aria-hidden="true">→</span></button></article>';}
+  function plan(){var later=state.period==='later',actions=later?laterActions:todayActions;var n=actions.filter(function(_,i){return state.checked[state.period+'-'+i];}).length;return '<article class="imu-page"><button type="button" class="imu-back" data-go="home">← Your layers</button><div class="imu-eyebrow">'+(later?'Later check-in / updated example':'Today / a connected view')+'</div><h1 tabindex="-1" data-heading>Your Performance Plan.</h1><p class="imu-deck">'+(later?'The context changes. Your plan moves with it.':'A clear direction, shaped by the different parts of your day.')+'</p><div class="imu-profile"><span class="imu-avatar" aria-hidden="true">A</span><div><strong>Alex · first half marathon</strong><p>Fictional profile · '+(later?'later sample week':'busy workweek, evening training')+'</p></div></div><div class="imu-plan-summary"><h2>'+ (later?'Build on the steadier rhythm.':'Make space for recovery.')+'</h2><p>'+(later?'This illustrative check-in shows more sleep, higher reported energy and a smaller change in training time. The example plan brings back the scheduled session and keeps the helpful daily routines.':'Shorter sleep, increased training time and low reported energy point the example plan towards an easier day. Biology provides the background; nutrition and headspace complete the picture.')+'</p></div><div class="imu-plan-progress"><span>Three example actions</span><span data-count>'+n+' of 3 explored</span></div><div class="imu-progress-track"><div class="imu-progress-fill" style="--progress:'+(n/3*100)+'%"></div></div><div>'+actions.map(function(a,i){var checked=state.checked[state.period+'-'+i];return '<div class="imu-action '+(checked?'imu-action-complete':'')+'"><input class="imu-check" type="checkbox" id="'+uid+'-action-'+i+'" data-check="'+i+'" '+(checked?'checked':'')+'><div><label for="'+uid+'-action-'+i+'">'+a.title+'</label><p>'+a.body+'</p>'+a.layers.map(chip).join('')+'</div></div>';}).join('')+'</div><p class="imu-note">Example plan for a fictional member. These are illustrative product interactions, not personal health advice.</p><button type="button" class="imu-cta" data-go="'+(later?'home':'progress')+'"><span>'+(later?'Explore the layers again':'See a later check-in')+'</span><span aria-hidden="true">→</span></button>'+(later?'<button type="button" class="imu-text-button" data-initial>Return to the initial sample day</button>':'')+'</article>';}
+  function progress(){return '<article class="imu-page"><button type="button" class="imu-back" data-go="plan">← Your plan</button><div class="imu-eyebrow">A later check-in / illustrative follow-up</div><h1 tabindex="-1" data-heading>A changing picture.</h1><p class="imu-deck">A second fictional snapshot shows how new information could change the experience.</p><div class="imu-profile"><span class="imu-avatar" aria-hidden="true">A</span><div><strong>Same Alex. A later sample week.</strong><p>Compare the initial example with a different check-in.</p></div></div>'+[['Average sleep','Seven-day averages','6h 25','7h 05'],['Reported energy','Self-check · 1 low, 5 high','2 / 5','4 / 5'],['Training time change','Compared with each previous week','+18%','+4%']].map(function(x){return '<div class="imu-change"><div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div><div class="imu-change-values"><span>'+x[2]+'</span><span class="imu-change-arrow" aria-hidden="true">→</span><span>'+x[3]+'</span></div></div>';}).join('')+'<div class="imu-plan-summary"><h2>The next step changes.</h2><p>In this example the scheduled session returns, while the meal routine and short reset remain. The experience connects the new information back to the plan.</p></div><p class="imu-note">Illustrative changes, not predicted outcomes or evidence of an IMULAB effect.</p><button type="button" class="imu-cta" data-later><span>Open the updated example plan</span><span aria-hidden="true">→</span></button></article>';}
+  function tour(){if(state.tour<0)return '';var s=steps[state.tour];return '<aside class="imu-tour" aria-label="Guided demo"><div><small>Guided tour · '+(state.tour+1)+' / '+steps.length+'</small><h2>'+s.title+'</h2><p>'+s.text+'</p></div><div class="imu-tour-buttons"><button type="button" data-tour-back '+(state.tour===0?'disabled':'')+'>Back</button><button type="button" class="imu-tour-next" data-tour-next>'+(state.tour===steps.length-1?'Explore freely':'Next →')+'</button><button type="button" class="imu-tour-close" data-tour-close>End tour</button></div></aside>';}
+  function render(focus){root.classList.toggle('imu-at-home',state.screen==='home');root.classList.toggle('imu-inside',state.screen==='layer');root.style.setProperty('--room-tone',layer(state.layer).tone);root.innerHTML=environment()+'<header class="imu-header"><button type="button" class="imu-logo" data-go="home" aria-label="IMULAB home">IMULAB</button><div class="imu-header-right"><span class="imu-demo-tag">Product concept</span><button type="button" class="imu-text-button" data-tour-start>Take the tour ↗</button></div></header><nav class="imu-nav" aria-label="Demo navigation">'+[['home','Your layers'],['plan','Your plan'],['progress','Check-in']].map(function(n){var current=n[0]===state.screen||(n[0]==='home'&&state.screen==='layer');return '<button type="button" data-go="'+n[0]+'" '+(current?'aria-current="page"':'')+'>'+n[1]+'</button>';}).join('')+'</nav><div class="imu-view">'+({home:home,layer:detail,plan:plan,progress:progress}[state.screen]())+'</div>'+tour()+'<footer class="imu-footer"><span>Interactive concept · illustrative data</span><button type="button" data-reset>Restart demo</button></footer><span class="imu-live" role="status" aria-live="polite" data-live></span>';paintArt(root);if(focus){var h=root.querySelector('[data-heading]');if(h){h.focus({preventScroll:true});if(root.getBoundingClientRect().top<0)root.scrollIntoView({block:'start',behavior:'auto'});}}}
+  function environment(){if(state.screen!=='layer')return '';return '<div class="imu-environment" aria-hidden="true"><img src="'+esc(cocoon)+'" alt=""><span class="imu-dye"></span><span class="imu-shade"></span></div>';}
+  function commit(screen,id,keepTour){state.screen=screen;if(id)state.layer=id;if(!keepTour)state.tour=-1;render(true);}
+  function animate(el,frames,opts){if(!el||!el.animate)return Promise.resolve();return el.animate(frames,opts).finished.catch(function(){});}
+  function release(){moving=false;root.removeAttribute('aria-busy');root.classList.remove('imu-moving');root.style.minHeight='';}
+  async function navigate(screen,id,keepTour){
+    if(moving)return;
+    var from=state.screen;
+    if(screen!=='layer'){
+      material.cancel();commit(screen,id,keepTour);
+      if(from==='layer'&&screen==='home')material.returnHome(state.layer);
+      return;
+    }
+    moving=true;var token=++motionId;
+    root.setAttribute('aria-busy','true');root.classList.add('imu-moving');
+    try{await material.enter(layer(id||state.layer),function(){commit('layer',id||state.layer,keepTour);});}
+    finally{if(token===motionId)release();}
+  }
+
+  function showStep(i){state.tour=i;var s=steps[i];state.period='today';navigate(s.screen,s.layer,true);}
+  root.addEventListener('click',function(e){if(moving)return;var b=e.target.closest('button');if(!b||!root.contains(b))return;if(b.hasAttribute('data-layer')){if(Date.now()-lastDrag<400)return;navigate('layer',b.dataset.layer);}else if(b.hasAttribute('data-go'))navigate(b.dataset.go);else if(b.hasAttribute('data-later')){state.period='later';navigate('plan');}else if(b.hasAttribute('data-initial')){state.period='today';navigate('plan');}else if(b.hasAttribute('data-tour-start'))showStep(0);else if(b.hasAttribute('data-tour-next')){if(state.tour===steps.length-1){state.tour=-1;render(true);}else showStep(state.tour+1);}else if(b.hasAttribute('data-tour-back')&&state.tour>0)showStep(state.tour-1);else if(b.hasAttribute('data-tour-close')){state.tour=-1;render(true);}else if(b.hasAttribute('data-reset')){state={screen:'home',layer:'recovery',period:'today',checked:{},tour:-1};render(true);}});
+  root.addEventListener('change',function(e){if(!e.target.matches('[data-check]'))return;state.checked[state.period+'-'+e.target.dataset.check]=e.target.checked;e.target.closest('.imu-action').classList.toggle('imu-action-complete',e.target.checked);var n=[0,1,2].filter(function(i){return state.checked[state.period+'-'+i];}).length;root.querySelector('[data-count]').textContent=n+' of 3 explored';root.querySelector('.imu-progress-fill').style.setProperty('--progress',(n/3*100)+'%');root.querySelector('[data-live]').textContent=n+' of 3 example actions explored.';});
+  root.addEventListener('keydown',function(e){if(e.key==='Escape'&&moving){motionId++;material.cancel();release();commit('home');return;}if(e.key==='Escape'&&state.tour>=0){state.tour=-1;render(true);}});
+  var probe=new Image(),roomProbe=new Image();
+  function preload(image,url){return new Promise(function(resolve){image.onload=function(){var decoded=image.decode?image.decode():Promise.resolve();decoded.catch(function(){}).then(function(){resolve(true);});};image.onerror=function(){resolve(false);};image.src=url;});}
+  root.dataset.art='loading';
+  var artReady=preload(probe,sprite).then(function(ok){artMissing=!ok;root.dataset.art=ok?'ready':'missing';paintArt(root);var note=root.querySelector('.imu-asset-note');if(note)note.hidden=ok;return ok;});
+  var roomReady=preload(roomProbe,cocoon);
+  var material=new window.ImulabMaterialMotion(root,{
+    reduced:function(){return reduced.matches;},busy:function(){return moving;},
+    art:function(l){return art(l,false);},paint:paintArt,cocoon:cocoon,
+    ready:function(){return Promise.all([artReady,roomReady]);},
+    dragged:function(){lastDrag=Date.now();},open:function(id){navigate('layer',id);}
+  });
+  render(false);
+
+}
+boot(document);
+if(!window.__imuInvestorDemoSectionListener){window.__imuInvestorDemoSectionListener=true;document.addEventListener('shopify:section:load',function(e){boot(e.target);});}
+})();
+</script>
+</body></html>

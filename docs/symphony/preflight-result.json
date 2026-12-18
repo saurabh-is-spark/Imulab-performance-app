@@ -1,0 +1,58 @@
+{
+  "kind": "offline_preparation_only",
+  "activation_authorized": false,
+  "coding_dispatch_performed": false,
+  "network_requests_performed": false,
+  "ticket_count": 72,
+  "offline_checks_pass": true,
+  "checks": {
+    "source_and_manifest": "PASS",
+    "disabled_example": "PASS",
+    "import_mapping": "PASS",
+    "codex_binary_pin": "PASS",
+    "symphony_binary_pin": "PASS",
+    "isolated_codex_profile": "NOT_CONFIGURED"
+  },
+  "environment_presence_only": {
+    "IMULAB_TRACKER_READ_TOKEN": false,
+    "IMULAB_TRACKER_WRITE_TOKEN": false,
+    "IMULAB_RUNNER_VERIFY": false,
+    "IMULAB_AGENT_HOME": false,
+    "IMULAB_SOURCE_MIRROR": false,
+    "IMULAB_WORKSPACE_ROOT": false,
+    "IMULAB_RECEIPT_ROOT": false,
+    "IMULAB_CONTROL_FILE": false
+  },
+  "unverified": [
+    "GitHub token validity, scopes, installation and repository protections",
+    "Worker OS isolation, protected control/receipts, credential separation and egress",
+    "Actual runner verifier implementation and quiescence enforcement",
+    "Sanitized source mirror contents and accepted-commit ancestry",
+    "Dedicated runner ChatGPT authentication and model access",
+    "Real GitHub-backed Symphony canary and TL acceptance",
+    "Per-ticket TL release, dependency evidence and applicable TL-02 freeze"
+  ],
+  "note": "PASS covers only the named local check. Presence and offline_checks_pass never permit activation. No credentials are read from files or emitted; no supplied executable is run.",
+  "observed_at": "2026-09-21",
+  "candidate_base_commit": "2255ce150415a313eb616e8cd4b6f69ca4a373d6",
+  "unit_regression_tests_passed": 57,
+  "app_server_schema_check": {
+    "generation_exit": 0,
+    "on-request": true,
+    "workspace-write": true,
+    "workspaceWrite": true,
+    "auth_copied": false,
+    "inference_performed": false
+  },
+  "offline_reconciliation": {
+    "synthetic_snapshot": true,
+    "tickets": 72,
+    "selected": null,
+    "all_control_disabled": true,
+    "remote_mutations": false
+  },
+  "disabled_supervisor_check": {
+    "exit_code": 1,
+    "expected_message": "STOP: Symphony is disabled; complete rollout gates first"
+  }
+}

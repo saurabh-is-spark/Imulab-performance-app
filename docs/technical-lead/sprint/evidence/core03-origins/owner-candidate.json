@@ -1,0 +1,13 @@
+{
+  "owner": "CORE",
+  "branch": "codex/sprint-core-origins",
+  "base": "92b8e0be3b8a04d142284f74ef94ed4ad3f85ef6",
+  "note": "Uncommitted owner implementation preserved after specialist usage interruption; independent TL review pending.",
+  "sha256": {
+    "imulab-backend/src/env.mjs": "59e979d50ede266a5326d0d2d708f2e9e649f912708cb34a77c61358df95ef17",
+    "imulab-backend/src/http.mjs": "4c2679c5d119b501ca1862f9bd4c16c9dfc3d5bbbc4e91d27c550cffde68a0ba",
+    "imulab-backend/src/server.mjs": "6c895e5dde1d6fc4af4ad559520b12b89f05d524214b50b2c9dfbb6ac4c82d4a",
+    "imulab-backend/test/core/origins/origins.test.mjs": "69b8c050f872694a34ef36e8199538d25f179c4185c76a1c1f9549df8f489650",
+    "imulab-backend/test/core/origins/server-probe.mjs": "78549a4fef838050f85e65f0ab7aeadbf0ac75fdeaeaea565864d9392bc9ad88"
+  }
+}

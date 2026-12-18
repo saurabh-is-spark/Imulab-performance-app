@@ -1,0 +1,26 @@
+{
+  "runClaim": {
+    "schemaVersion": "core-e1-approval-claim-v1",
+    "approvalRecordSha256": "509712459d6003f7969054633db005639baf4f5bb8c44c8bbafa9a293379b2d6",
+    "runId": "2b25b958-0231-4554-b730-18f3c8f1c980",
+    "sourceCommit": "4aa2d53624401efec42225fc0f36c7036c534929",
+    "claimedAtMs": 1791625405365,
+    "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+  },
+  "approvalClaim": {
+    "schemaVersion": "core-e1-approval-claim-v1",
+    "approvalRecordSha256": "509712459d6003f7969054633db005639baf4f5bb8c44c8bbafa9a293379b2d6",
+    "runId": "2b25b958-0231-4554-b730-18f3c8f1c980",
+    "sourceCommit": "4aa2d53624401efec42225fc0f36c7036c534929",
+    "claimedAtMs": 1791625405365,
+    "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+  },
+  "outcome": {
+    "schemaVersion": "core-e1-launcher-outcome-v1",
+    "approvalRecordSha256": "509712459d6003f7969054633db005639baf4f5bb8c44c8bbafa9a293379b2d6",
+    "reportSha256": "4dcd8159b460c0d6d9c3237e121db355faa03a658db8088d8675048615fc153b",
+    "exitCode": 0,
+    "recordedAtMs": 1791625438250,
+    "cleanup": "SEPARATE_OPERATOR_INVENTORY_REQUIRED"
+  }
+}

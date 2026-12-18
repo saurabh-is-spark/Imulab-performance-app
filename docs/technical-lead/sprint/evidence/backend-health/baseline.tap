@@ -1,0 +1,168 @@
+TAP version 13
+# Subtest: only literal true and the expected service identify a healthy backend
+ok 1 - only literal true and the expected service identify a healthy backend
+  ---
+  duration_ms: 10.860583
+  type: 'test'
+  ...
+# Subtest: false/string/missing/null/foreign-service payloads fail honestly
+not ok 2 - false/string/missing/null/foreign-service payloads fail honestly
+  ---
+  duration_ms: 1.413417
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:47:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + "Cannot read properties of null (reading 'ok')"
+    - 'Backend health could not be verified.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'Backend health could not be verified.'
+  actual: "Cannot read properties of null (reading 'ok')"
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:54:12)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: network errors are redacted and cleanup does not inspect thrown objects
+not ok 3 - network errors are redacted and cleanup does not inspect thrown objects
+  ---
+  duration_ms: 1.272541
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:60:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   error: 'Network request failed.',
+    -   error: 'Backend health check is unavailable.',
+        ok: false
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    ok: false
+    error: 'Backend health check is unavailable.'
+  actual:
+    ok: false
+    error: 'Network request failed.'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:66:12)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: malformed success JSON cannot expose parser text
+not ok 4 - malformed success JSON cannot expose parser text
+  ---
+  duration_ms: 0.952
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:73:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   error: 'Network request failed.',
+    -   error: 'Backend health check is unavailable.',
+        ok: false
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    ok: false
+    error: 'Backend health check is unavailable.'
+  actual:
+    ok: false
+    error: 'Network request failed.'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:75:10)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: non-success HTTP does not read or expose response body
+ok 5 - non-success HTTP does not read or expose response body
+  ---
+  duration_ms: 0.842583
+  type: 'test'
+  ...
+# Subtest: deadline remains active while response JSON is being read
+not ok 6 - deadline remains active while response JSON is being read
+  ---
+  duration_ms: 0.624541
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:86:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Reading the body must retain its deadline.
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:97:10)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: missing endpoint neither calls fetch nor allocates a timer
+ok 7 - missing endpoint neither calls fetch nor allocates a timer
+  ---
+  duration_ms: 0.333833
+  type: 'test'
+  ...
+# Subtest: a transport that resolves after abort cannot report late healthy success
+not ok 8 - a transport that resolves after abort cannot report late healthy success
+  ---
+  duration_ms: 0.655541
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:110:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   ok: true,
+    +   service: 'imulab-backend'
+    -   error: 'Health check timed out. Confirm backend is running.',
+    -   ok: false
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    ok: false
+    error: 'Health check timed out. Confirm backend is running.'
+  actual:
+    ok: true
+    service: 'imulab-backend'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/docs/technical-lead/sprint/checks/backend-health.test.mjs:116:10)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 3
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 238.20825

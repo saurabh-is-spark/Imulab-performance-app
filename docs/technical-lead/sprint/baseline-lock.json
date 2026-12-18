@@ -1,0 +1,35 @@
+{
+  "acceptedOn": "2026-09-18",
+  "applicationBaseline": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "authority": "User accepted sprint plan, implementation backlog and ownership map; original scope/ownership preserved.",
+  "files": [
+    {
+      "path": "docs/technical-lead/SPRINT_PLAN.md",
+      "sha256": "2f1590e7db5958d2ebc6591ad15dabb474bb8f242cd26c2d7d3913056efc27a4"
+    },
+    {
+      "path": "docs/technical-lead/BACKLOG.md",
+      "sha256": "57d22f4d5391de6b570814822ec645ad47f5aaa914412a41a565687133a02907"
+    },
+    {
+      "path": "docs/technical-lead/OWNERSHIP.md",
+      "sha256": "26dfc2ea0ab27b57080c3756164cdc57b070fdec6755ebd00a7ab43c2825b484"
+    },
+    {
+      "path": "docs/technical-lead/AUDIT.md",
+      "sha256": "314eb62ee6237e0e53b0284eff720f699f81f7a257379da8b3c5f60b75f965ae"
+    },
+    {
+      "path": "docs/technical-lead/word/IMULAB_Seven_Day_Sprint_Plan.docx",
+      "sha256": "519346419ac77ad873e1562ae84cce86654a9e5c2d2932c08ad51e77c8aa0ab9"
+    },
+    {
+      "path": "docs/technical-lead/word/IMULAB_Implementation_Backlog.docx",
+      "sha256": "03a7991d866e00c5bd9d12a124e911894160127c93aa942920bffa52fed8cde7"
+    },
+    {
+      "path": "docs/technical-lead/word/IMULAB_File_Ownership_Map.docx",
+      "sha256": "caf1f92fc22149fa3ab2b06d21c49ab48de192a41046b5ff52252a8205a218b8"
+    }
+  ]
+}

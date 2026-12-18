@@ -1,0 +1,43 @@
+{
+  "kind": "actual unauthenticated model transport allowlist and UID firewall probes; no model turn or credentials",
+  "timestamp": 1790274182,
+  "passed": true,
+  "checks": [
+    {
+      "name": "model_allowed_auth_transport",
+      "passed": true,
+      "exit": 0,
+      "http_codes": [
+        "403",
+        "200"
+      ]
+    },
+    {
+      "name": "model_prohibited_destination",
+      "passed": true,
+      "exit": 56,
+      "http_codes": [
+        "000",
+        "403"
+      ]
+    },
+    {
+      "name": "worker_cannot_reach_broker",
+      "passed": true,
+      "exit": 7,
+      "http_codes": [
+        "000",
+        "000"
+      ]
+    },
+    {
+      "name": "model_cannot_reach_secret_intake",
+      "passed": true,
+      "exit": 7,
+      "http_codes": [
+        "000",
+        "000"
+      ]
+    }
+  ]
+}

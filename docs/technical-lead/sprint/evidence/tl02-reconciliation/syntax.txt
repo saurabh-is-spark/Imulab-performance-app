@@ -1,0 +1,83 @@
+$ node --check imulab-backend/src/auth/userDto.mjs
+
+$ node --check imulab-backend/src/claudeClient.mjs
+
+$ node --check imulab-backend/src/env.mjs
+
+$ node --check imulab-backend/src/garmin.mjs
+
+$ node --check imulab-backend/src/handlers/authHandlers.mjs
+
+$ node --check imulab-backend/src/handlers/garminAuthHandlers.mjs
+
+$ node --check imulab-backend/src/handlers/garminWebhookHandlers.mjs
+
+$ node --check imulab-backend/src/handlers/labOrderHandlers.mjs
+
+$ node --check imulab-backend/src/handlers/labWebhookHandlers.mjs
+
+$ node --check imulab-backend/src/handlers/panelHandlers.mjs
+
+$ node --check imulab-backend/src/handlers/wearableHandlers.mjs
+
+$ node --check imulab-backend/src/http.mjs
+
+$ node --check imulab-backend/src/lab/adapters/alderley.mjs
+
+$ node --check imulab-backend/src/lab/adapters/registry.mjs
+
+$ node --check imulab-backend/src/lab/canonical.mjs
+
+$ node --check imulab-backend/src/lab/check.mjs
+
+$ node --check imulab-backend/src/lab/db.mjs
+
+$ node --check imulab-backend/src/lab/ids.mjs
+
+$ node --check imulab-backend/src/lab/mapToPanel.mjs
+
+$ node --check imulab-backend/src/lab/markerCatalog.mjs
+
+$ node --check imulab-backend/src/lab/performanceBaselineSeed.mjs
+
+$ node --check imulab-backend/src/lab/seed.mjs
+
+$ node --check imulab-backend/src/lab/upsert.mjs
+
+$ node --check imulab-backend/src/router.mjs
+
+$ node --check imulab-backend/src/server.mjs
+
+$ node --check imulab-backend/src/store.mjs
+
+$ node --check imulab-backend/src/wearables/garminReadiness.mjs
+
+$ node --check imulab-backend/src/workers/garminQueueWorker.mjs
+
+$ node --check imulab-backend/test/coach/check-fixtures.mjs
+
+$ node --check imulab-backend/test/coach/grants.fixtures.mjs
+
+$ node --check imulab-backend/test/core/auth.test.mjs
+
+$ node --check imulab-backend/test/core/fixtures/startup-probe.mjs
+
+$ node --check imulab-backend/test/core/startup.test.mjs
+
+$ node --check imulab-backend/test/experts/contracts.test.mjs
+
+$ node --check imulab-backend/test/lab/configured-auth.test.mjs
+
+$ node --check imulab-backend/test/lab/fixtures.test.mjs
+
+$ node --check imulab-backend/test/lab/fixtures/lab-events.mjs
+
+$ node --check imulab-backend/test/lab/nonnumeric-persistence.test.mjs
+
+$ node --check imulab-backend/test/lab/verify-scenario.mjs
+
+$ node --check imulab-backend/test/mental/contracts.test.mjs
+
+$ node --check imulab-backend/test/wearables/wear-01.test.mjs
+
+$ node --check imulab-backend/testClaudeConnection.mjs

@@ -1,0 +1,21 @@
+# CORE-05 scoped release
+
+22 September 2026. TL releases **CORE-05 — Establish trusted sessions** to the registered **IMULAB – CORE** task on `codex/sprint-core-access`. Its CORE-04 predecessor is ACCEPTED at source `4b09e458d6b66b40f492bb386977d5a1595d6aba`, merge `0b8122f28eb5c8903d646fa1d880f4c52663bd3b`, tested integration **`65374f62af7a62a5c00bafac171f338e123c8803`**. Merge the subsequent TL acceptance/notice commit cleanly before starting. Preserve existing work; do not reset another checkout.
+
+The contract remains TL-02 **1.0.0**, frozen at `8b85aeac9c4516fd1c5d944c69f2667056fc67fb`. Follow its exact selected Supabase Auth/PostgreSQL binding, canonical cases and final semantics. This is implementation authorization for CORE-05 only, with synthetic local verification first. It is not ticket acceptance or permission to provision/connect an unapproved managed environment.
+
+## Deliverable and limits
+
+Implement the frozen configured ES256/jose verification, current-provider-user receipt, subject/session binding, immutable internal mappings, application session expiry/tombstones, verified SQL roles/assignments/MFA, audited bootstrap rejection and logout invalidation. Credential configuration comes from explicit trusted configuration; fail closed without it. Never accept request-supplied actors, email matching, prototype credentials/roles, service-role human login or cached authorization as authority.
+
+Use the accepted repository and fresh authority callbacks. Provider/JWKS/getUser calls stay outside business SQL; current session/mapping/fence checks use the same checked-out transaction. No callback may serialize credentials to rows/audit/results or use synthetic trust in runtime. Preserve exact 15-minute token, 12-hour absolute and 30-minute inactivity rules, provider-session anchoring, future-iat bound, receipt expiry and durable revoke semantics. Review stored-result replay/projection with CORE-06 before protected route wiring; an authorized boolean alone never makes a stored DTO safe under a changed grant.
+
+Keep implementation/tests in registered CORE-owned paths. Submit **exact new migration paths, order, ownership and purpose before writing/integrating SQL**; 0001/0002 are accepted immutable history. Provider-owned Auth tables cannot be altered or written. Any narrow session bridge needs a reviewed function owner, fixed search path, exact column/privilege evidence and later real managed-schema proof. Shared package/lock, configuration, router/store/provider/transport and QA files remain with their owners; submit concrete TL patches instead of editing them.
+
+Provide one scoped commit plus ownership, focused regression and actual PostgreSQL evidence. Include valid authorized controls before denial groups; real ES256 negative cases; missing/wrong-subject provider session; provider-only sign-out; JWKS/getUser outages; refresh after application tombstone; exact lifetime boundaries; cross-environment mappings; self-assigned role/bootstrap rejection; and privilege/MFA changes. Distinguish local provider doubles from actual managed-provider evidence. Coordinate adapter interfaces against QA's unbound seven-operation scaffold; do not claim the 117 specs or 300 blocked cases are now runtime-passing.
+
+## Acceptance and next releases
+
+Before **CORE-05 acceptance**, exercise the real managed Supabase session schema/bridge and logout/refresh behavior in a separately approved isolated environment. The company-owned account/project, operations owner, safe secret delivery and actual configuration are still TL-03 dependencies. Prepare the concrete minimal access/provisioning request and local deliverable first; do not invent endpoints, credentials or approval. No secret belongs in chat/Git. No deployment, paid resource or real-user bootstrap is authorized here.
+
+**CORE-06 stays held until accepted CORE-05. CORE-07 stays TL-owned and held; FE-02 remains explicitly held until accepted CORE-07.** Other specialist runtime prerequisites are unchanged. QA may record this storage evidence but its runtime/security gate remains NOT PASSED. CORE-03 stays reserved for the later bounded Symphony canary; no general live dispatch. Main remains untouched and production disabled.

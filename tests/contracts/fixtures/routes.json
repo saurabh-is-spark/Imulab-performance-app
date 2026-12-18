@@ -1,0 +1,227 @@
+{
+  "policyStatus": "QA proposed classification; TL-02/CORE-06 approval required. OPTIONS is CORS preflight, not resource access.",
+  "routes": [
+    {
+      "method": "GET",
+      "pattern": "/admin/wearables/clients",
+      "policy": "protected",
+      "owner": "WEAR"
+    },
+    {
+      "method": "GET",
+      "pattern": "/catalog/products",
+      "policy": "public",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/care-plans",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/panels",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/panels/:param3",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/partners/:param3/consent",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/product-orders",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/wearables",
+      "policy": "protected",
+      "owner": "WEAR"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/wearables/garmin/cycle",
+      "policy": "protected",
+      "owner": "WEAR"
+    },
+    {
+      "method": "GET",
+      "pattern": "/clients/:param1/wearables/sync-status",
+      "policy": "protected",
+      "owner": "WEAR"
+    },
+    {
+      "method": "GET",
+      "pattern": "/health",
+      "policy": "public",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/integrations/garmin/oauth/callback",
+      "policy": "service",
+      "owner": "WEAR"
+    },
+    {
+      "method": "GET",
+      "pattern": "/panels",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/panels/:param1",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/clients",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/clients/:param3/care-plans",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/clients/:param3/panels",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/clients/:param3/product-orders",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/coach-workspace",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/metrics",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/partners/:param1/panels/:param3",
+      "policy": "protected",
+      "owner": "COACH"
+    },
+    {
+      "method": "GET",
+      "pattern": "/users",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/users/by-email",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "GET",
+      "pattern": "/wearables/flags",
+      "policy": "public",
+      "owner": "WEAR"
+    },
+    {
+      "method": "GET",
+      "pattern": "/wearables/providers",
+      "policy": "public",
+      "owner": "WEAR"
+    },
+    {
+      "method": "POST",
+      "pattern": "/auth/login",
+      "policy": "public",
+      "owner": "CORE"
+    },
+    {
+      "method": "POST",
+      "pattern": "/clients/:param1/ai/qa",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "POST",
+      "pattern": "/clients/:param1/ai/recommendations",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "POST",
+      "pattern": "/clients/:param1/ai/summary",
+      "policy": "protected",
+      "owner": "CORE"
+    },
+    {
+      "method": "POST",
+      "pattern": "/clients/:param1/panels",
+      "policy": "protected",
+      "owner": "LAB"
+    },
+    {
+      "method": "POST",
+      "pattern": "/clients/:param1/wearables/garmin/oauth/complete",
+      "policy": "protected",
+      "owner": "WEAR"
+    },
+    {
+      "method": "POST",
+      "pattern": "/clients/:param1/wearables/garmin/oauth/start",
+      "policy": "protected",
+      "owner": "WEAR"
+    },
+    {
+      "method": "POST",
+      "pattern": "/integrations/:param1/reconcile",
+      "policy": "protected",
+      "owner": "LAB"
+    },
+    {
+      "method": "POST",
+      "pattern": "/integrations/:param1/webhooks/results",
+      "policy": "service",
+      "owner": "LAB"
+    },
+    {
+      "method": "POST",
+      "pattern": "/integrations/:param1/webhooks/status",
+      "policy": "service",
+      "owner": "LAB"
+    },
+    {
+      "method": "POST",
+      "pattern": "/integrations/garmin/webhooks/ping",
+      "policy": "service",
+      "owner": "WEAR"
+    },
+    {
+      "method": "POST",
+      "pattern": "/integrations/garmin/webhooks/push",
+      "policy": "service",
+      "owner": "WEAR"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "sentAtMs": 1791657079304,
+  "observedAtMs": 1791657082718,
+  "operation": "single reserved synthetic invitation",
+  "outcome": "Email delivery is disabled in synthetic staging.",
+  "evidence": "email-denial.png",
+  "statusCode": null,
+  "note": "Exact denial displayed in dashboard toast; no separate SMTP audit or numerical status inferred."
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-09-18",
+  "integrationCommit": "db4b487729fb288e435b23f2750a895a3beff0aa",
+  "acceptedFe01Commit": "77306f81024c8a8e8e3ddb58d4ee166b4d2ab2dc",
+  "clientTree": "d75b62f13e29e8e0d7e761afec8c6a3ac2d8ea98",
+  "source": "git archive --format=tar db4b487 imulab-client; extracted into a fresh temporary directory",
+  "node": "v24.13.0",
+  "npm": "11.6.2",
+  "dependencyInstall": {
+    "command": "npm ci --offline --ignore-scripts --no-audit --no-fund",
+    "exitCode": 0
+  },
+  "checks": [
+    {
+      "command": "node node_modules/typescript/bin/tsc --noEmit --pretty false",
+      "exitCode": 2,
+      "errors": 3,
+      "normalizedDiagnostics": [
+        "app/(protected)/(client)/panel/[id].tsx(1535,3): error TS1117: An object literal cannot have multiple properties with the same name.",
+        "app/(protected)/(partner)/clients/client-results.tsx(275,57): error TS2304: Cannot find name 'TrendPoint'.",
+        "lib/markerSystems.ts(109,3): error TS1117: An object literal cannot have multiple properties with the same name."
+      ]
+    },
+    {
+      "command": "CI=1 EXPO_OFFLINE=1 EXPO_NO_DOTENV=1 EXPO_NO_TELEMETRY=1 npm run lint",
+      "exitCode": 1,
+      "errors": 1,
+      "warnings": 4,
+      "normalizedDiagnostics": [
+        "imulab-client/app/(protected)/(client)/panel/[id].tsx",
+        "     6:3  warning  'ScrollView' is defined but never used  @typescript-eslint/no-unused-vars",
+        "  1535:3  error    Duplicate key 'markerRangeOptimal'      no-dupe-keys",
+        "",
+        "imulab-client/app/(protected)/(client)/results.tsx",
+        "  8:10  warning  'HealthScoreBadge' is defined but never used  @typescript-eslint/no-unused-vars",
+        "",
+        "imulab-client/app/(protected)/(client)/stack.tsx",
+        "  78:9  warning  The 'stackItems' logical expression could make the dependencies of useMemo Hook (at line 92) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'stackItems' in its own useMemo() Hook  react-hooks/exhaustive-deps",
+        "",
+        "imulab-client/app/(protected)/(partner)/clients/client-results.tsx",
+        "  143:10  warning  'privacyGateAcknowledged' is assigned a value but never used  @typescript-eslint/no-unused-vars",
+        "",
+        "✖ 5 problems (1 error, 4 warnings)"
+      ]
+    }
+  ],
+  "runtimeChangesInQaWorktree": false,
+  "mergedIntoQaBranch": false,
+  "policyIntegrationStatus": "BLOCKED: TL-02 NOT_FROZEN and CORE/COACH dependencies outstanding",
+  "scope": "Source checks only; no native behavior, backend/security rerun or live service claim"
+}

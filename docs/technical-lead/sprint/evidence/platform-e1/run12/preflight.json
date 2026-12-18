@@ -1,0 +1,14 @@
+{
+  "signup": {
+    "file": "signup.txt",
+    "sha256": "dcbeb601a7aeecf9146251a381757493189bcccb0ce00894d0a34f6651e691ee"
+  },
+  "data-api": {
+    "file": "data-api.txt",
+    "sha256": "27861d8a508fa76ef8ac9cd8bc14f5a1510f4fd2a1736db26c4e14d59e70f995"
+  },
+  "hooks-before": {
+    "file": "hooks-before.txt",
+    "sha256": "0ed6c7142fbceca7a85a4bc0a887b5e85d864e42235f6313c1ad376ddf3dd1eb"
+  }
+}

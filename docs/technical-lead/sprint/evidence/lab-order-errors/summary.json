@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-09-30T16:47:40.565981+00:00",
+  "status": "ACCEPTED_TWO_ORDER_ERROR_BOUNDARIES_ONLY",
+  "release": "dfc374ce2a405eaaeef3c1cac916c15a7bc1a462",
+  "ownerCommit": "7894399039f9f14ccbcd1e9798c5b72de42025aa",
+  "integrationCommit": "2b04c4d2270506b595e472098fd6d9a50252b1c9",
+  "ownerFilesUnchanged": true,
+  "ownerPaths": [
+    "imulab-backend/src/handlers/labOrderHandlers.mjs",
+    "imulab-backend/src/lab/upsert.mjs",
+    "imulab-backend/test/lab/order-errors/HANDOFF.md",
+    "imulab-backend/test/lab/order-errors/failures.mjs",
+    "imulab-backend/test/lab/order-errors/order-errors.test.mjs",
+    "imulab-backend/test/lab/order-errors/server-probe.mjs"
+  ],
+  "testedSha256": {
+    "imulab-backend/src/handlers/labOrderHandlers.mjs": "904cd3849bfc7906080d04731534e019495613aa089bf974d066c93b40e2e667",
+    "imulab-backend/src/lab/upsert.mjs": "3c45e3691f74aa86580553f770fb272a7846bedc535d0564dc676de3f15f367c",
+    "imulab-backend/test/lab/order-errors/HANDOFF.md": "433663f818e4099741618e325cd8ca31cda0f1ab39e2963ce7d5378512a399c8",
+    "imulab-backend/test/lab/order-errors/failures.mjs": "123419aa4af798d4610c92f58e4d1430f1fe8f75df7414f32fa48c0f7612d36c",
+    "imulab-backend/test/lab/order-errors/order-errors.test.mjs": "22a1c2e37d6973c028d582b0b3982d98b24a4899b5c15661ccb90706971a0240",
+    "imulab-backend/test/lab/order-errors/server-probe.mjs": "fe54d59d27d2e65e576644ae208610da70c17ba3d276d940de6ddf51662031fb",
+    "docs/technical-lead/sprint/checks/lab-order-errors-integration.mjs": "be1ed59c2dc8c4e6c6fcbd3ca283779255f75193220a9682a5faf6a373e8bd38",
+    "imulab-backend/src/http.mjs": "6319de6a5031cf7bdd1c47813775d0d7542c3f31aa292eb9385f4367fa6e668e",
+    "imulab-backend/src/router.mjs": "e7a0b21b8891dd09eedf128f94e64cf9fc8e284c8b2821a9e01dcccbe8edc0e8",
+    "imulab-backend/src/server.mjs": "682e9b52d820e786e36175aa4e5e624b1d73406ad6c64bf0add842ee92058f0a"
+  },
+  "baseline": {
+    "passed": 1,
+    "failed": 10
+  },
+  "tlIndependentExactCandidate": {
+    "passed": 11,
+    "failed": 0,
+    "cleanupPassed": true
+  },
+  "ownerReportedResults": {
+    "focusedHttp": 15,
+    "labRegressions": 41,
+    "existingCore": 16,
+    "backendCheck": "PASS",
+    "evidence": "imulab-backend/test/lab/order-errors/HANDOFF.md"
+  },
+  "tlPostIntegrationResults": {
+    "labRuntimeRegressions": 2,
+    "existingCore": 16,
+    "backendCheck": "PASS",
+    "failures": 0
+  },
+  "governance": {
+    "baselineFilesVerified": 7,
+    "frozenArtifactsVerified": 7,
+    "originalOwnershipAssignments": 186,
+    "preservedBranches": {
+      "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+      "codex/sprint-core-access": "975adda5c2dd8293b8fec1666cd33142544902fc",
+      "codex/sprint-bloods": "87bc1971a580f2c092cc344019cb8ac0458f167b"
+    },
+    "ownerPathGate": "owner-ownership.json"
+  },
+  "specialistExecution": {
+    "turnId": "01a0f32e-bde1-7342-9dbb-91c270354fde",
+    "status": "COMPLETED",
+    "durationMs": 351939,
+    "committedByOwner": true,
+    "tlImplementationChanges": false
+  },
+  "wholeCore03Accepted": false,
+  "lab04or05Accepted": false,
+  "remoteOrderSuccessClaimed": false,
+  "knownHeldLifecycle": [
+    "outbound-before-local-persistence",
+    "local201-after-provider-throw",
+    "raw-outbound-append-before-storage-failure"
+  ],
+  "securityWaivers": [],
+  "downstreamReleased": false,
+  "managedProjectChanged": false,
+  "productionEnabled": false,
+  "symphonyDispatchUsed": false,
+  "newPaidResource": false
+}

@@ -1,0 +1,123 @@
+The following is a diff from the previous accessibility tree for Window: "Sign In / Providers | Authentica…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 760-770, 775-776, 778-780, 782, 784-785, 787, 815-830
+~0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Secondary Actions: Raise, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~					757 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
++							832 container
++								833 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
++								834 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								835 pop-up button Show organizations
++								836 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								837 pop-up button Show organization projects
++								838 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								839 pop-up button Show project branches
++								840 button Connect
++								841 pop-up button Feedback
++								842 pop-up button Search...
++								843 button Help
++								844 button Advisor Center
++								845 button SQL Editor
++								846 button AI Assistant
++								847 pop-up button IMULABUK
++									848 image IMULABUK
++										849 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
++										850 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
++										851 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
++										852 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++										853 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
++										854 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
++										855 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
++										856 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
++										857 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
++										858 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++											859 link Passkeys BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
++									860 heading Sign In / Providers, Value: 1
++										861 text Sign In / Providers
++									862 text Configure authentication providers and login methods for your users
++									863 container Secondary Actions: Cancel
++										864 link Supabase Auth, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
++										865 link Third-Party Auth, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/third-party
++									866 heading User Signups, Value: 2
++										867 text User Signups
++									868 container
++										869 switch Allow new users to sign up, Value: off
++										870 text Allow new users to sign up If this is disabled, new users will not be able to sign up to your application
++									871 container
++										872 switch Allow manual linking, Value: off
++										873 text Allow manual linking Enable
++										874 link manual linking APIs, Value: supabase.com/docs/guides/auth/auth-identity-linking#manual-linking-beta
++										875 text for your project
++									876 container
++										877 switch Allow anonymous sign-ins, Value: off
++										878 text Allow anonymous sign-ins Enable
++										879 link anonymous sign-ins, Value: supabase.com/docs/guides/auth/auth-anonymous
++										880 text for your project
++									881 container
++										882 switch Confirm email, Value: on
++										883 text Confirm email Users will need to confirm their email address before signing in for the first time
++									884 button (disabled) Save changes
++									885 heading Auth Providers, Value: 2
++										886 text Auth Providers
++									887 text Authenticate your users through a suite of providers and login methods
++									888 button Email auth icon Email ENABLED
++									889 button Phone auth icon Phone DISABLED
++									890 button SAML 2.0 auth icon SAML 2.0 DISABLED
++									891 button Web3 Wallet auth icon Web3 Wallet DISABLED
++									892 button Apple auth icon Apple DISABLED
++									893 button Azure auth icon Azure DISABLED
++									894 button Bitbucket auth icon Bitbucket DISABLED
++									895 button Discord auth icon Discord DISABLED
++									896 button Facebook auth icon Facebook DISABLED
++									897 button Figma auth icon Figma DISABLED
++									898 button GitHub auth icon GitHub DISABLED
++									899 button GitLab auth icon GitLab DISABLED
++									900 button Google auth icon Google DISABLED
++									901 button Kakao auth icon Kakao DISABLED
++									902 button KeyCloak auth icon KeyCloak DISABLED
++									903 button LinkedIn (OIDC) auth icon LinkedIn (OIDC) DISABLED
++									904 button Notion auth icon Notion DISABLED
++									905 button Twitch auth icon Twitch DISABLED
++									906 button X / Twitter (OAuth 2.0) auth icon X / Twitter (OAuth 2.0) DISABLED
++									907 button Twitter (Deprecated) auth icon Twitter (Deprecated) DISABLED
++									908 button Slack (OIDC) auth icon Slack (OIDC) DISABLED
++									909 button Slack (Deprecated) auth icon Slack (Deprecated) DISABLED
++									910 button Spotify auth icon Spotify DISABLED
++									911 button WorkOS auth icon WorkOS DISABLED
++									912 button Zoom auth icon Zoom DISABLED
++									913 heading Custom Providers, Value: 2
++										914 text Custom Providers
++									915 text NEW
++									916 text Configure OAuth/OIDC providers for this project using your own issuer or endpoints.
++									917 link Docs, Value: supabase.com/docs/guides/auth/custom-oauth-providers
++									918 container
++										919 text field (settable) Search custom providers
++										920 image
++									921 pop-up button Provider Type
++									922 pop-up button Status
++									923 button New Provider
++									924 container
++										925 table
++											926 row
++												927 column header
++													928 button NAME
++												929 column header
++													930 button IDENTIFIER
++												931 column header
++													932 button TYPE
++												933 column header
++													934 text ENABLED
++												935 column header
++											936 row
++												937 cell 0-4
++													938 text No custom providers found
++							939 container
++								940 button Close banner
++								941 text PREVIEW
++								942 text User growth
++								943 text Track how your user base is trending.
++								944 container
++									945 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
++								946 text Explorer & Notebooks
++								947 text New unified workspace for querying data and chatting with Assistant.
++								948 button Enable Explorer
+The focused UI element is 757 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers

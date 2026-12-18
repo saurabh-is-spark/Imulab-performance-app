@@ -1,0 +1,396 @@
+{
+  "generatedAt": "2026-09-29T09:20:09.586Z",
+  "candidate": "5a07ba0e421a177ee67712bdf4a21b2dcdcb1789",
+  "archive": "/private/tmp/imulab-qa-core05-5a07ba0.EjYYYK",
+  "postgresVersions": [
+    "postgres (PostgreSQL) 18.4"
+  ],
+  "qaSourceHead": "c611bd46f92b30fc55f91d79c6eb7da9ae1b8211",
+  "qaDirty": true,
+  "qaSourceFiles": {
+    "tests/security/core05-bridge-independent.mjs": "3803a3c2b8fb37ff77cb206c00cb3b0bbda28a510fc97a4bb3f9ec46f04053d4",
+    "tests/security/core05-local-network-guard.mjs": "d7d44970532b906ca8c4fe04720cb293009657ab6090b9b6bf027fb8614d3d9d"
+  },
+  "tooling": {
+    "node": "v24.13.0",
+    "packages": {
+      "pg": "8.23.0",
+      "@embedded-postgres/darwin-arm64": "18.4.0-beta.17",
+      "jose": "6.2.12",
+      "@supabase/auth-js": "2.117.1",
+      "tslib": "2.8.1"
+    },
+    "lockSha256": {
+      "/private/tmp/imulab-core04-tools": "4fcdd4465681a9ac97ee4b8f90e582fd9998da7ff235e5ecc2375c425f7b08d1",
+      "/private/tmp/imulab-core05-tools": "8d93bc2f43f81917a9980ed6434a90366a42d27d9afec5aa103224d78edec623"
+    }
+  },
+  "status": "NEEDS_FIX",
+  "results": [
+    {
+      "id": "QA-BRIDGE-MAINTAIN",
+      "matrixIds": [
+        "BR-03",
+        "BR-04",
+        "BR-15"
+      ],
+      "status": "NEEDS_FIX",
+      "observations": {
+        "healthyControl": true,
+        "variants": [
+          {
+            "role": "imulab_session_bridge",
+            "effectiveMaintain": true,
+            "preflight": {
+              "accepted": true
+            },
+            "migrate": {
+              "accepted": true
+            },
+            "grantRuntime": {
+              "accepted": true
+            },
+            "application": {
+              "accepted": true
+            },
+            "stateUnchanged": false,
+            "maintenanceIdentity": {
+              "session_user": "core04_migrator",
+              "current_user": "imulab_session_bridge"
+            },
+            "maintenanceScope": "Trusted admin SET LOCAL ROLE: effective authority only, not an assumption-path proof",
+            "maintenanceCommand": {
+              "accepted": true
+            }
+          },
+          {
+            "role": "core04_runtime",
+            "effectiveMaintain": true,
+            "preflight": {
+              "accepted": true
+            },
+            "migrate": {
+              "accepted": true
+            },
+            "grantRuntime": {
+              "accepted": true
+            },
+            "application": {
+              "accepted": true
+            },
+            "stateUnchanged": false,
+            "maintenanceIdentity": {
+              "session_user": "core04_runtime",
+              "current_user": "core04_runtime"
+            },
+            "maintenanceScope": "Actual runtime LOGIN; no additional schema grants",
+            "maintenanceCommand": {
+              "accepted": false,
+              "code": "42501"
+            }
+          }
+        ]
+      },
+      "failure": {
+        "code": "ERR_ASSERTION",
+        "message": "Excess MAINTAIN privilege was accepted by a bridge validation boundary"
+      },
+      "cleanup": true,
+      "durationMs": 937
+    },
+    {
+      "id": "QA-BRIDGE-GUARD-METADATA",
+      "matrixIds": [
+        "BR-09",
+        "BR-11",
+        "BR-15"
+      ],
+      "status": "NEEDS_FIX",
+      "observations": {
+        "healthyControl": true,
+        "variants": [
+          {
+            "statement": "ALTER FUNCTION imulab_private.assert_session_bridge(name) RESET ALL",
+            "preflight": {
+              "accepted": true
+            },
+            "migrate": {
+              "accepted": true
+            },
+            "grantRuntime": {
+              "accepted": true
+            },
+            "application": {
+              "accepted": true
+            },
+            "stateUnchanged": false
+          },
+          {
+            "statement": "ALTER FUNCTION imulab_private.assert_session_bridge(name) SET search_path = public, pg_catalog",
+            "preflight": {
+              "accepted": true
+            },
+            "migrate": {
+              "accepted": true
+            },
+            "grantRuntime": {
+              "accepted": true
+            },
+            "application": {
+              "accepted": true
+            },
+            "stateUnchanged": false
+          },
+          {
+            "statement": "ALTER FUNCTION imulab_private.assert_session_bridge(name) SET row_security = on",
+            "preflight": {
+              "accepted": true
+            },
+            "migrate": {
+              "accepted": true
+            },
+            "grantRuntime": {
+              "accepted": true
+            },
+            "application": {
+              "accepted": true
+            },
+            "stateUnchanged": false
+          }
+        ]
+      },
+      "failure": {
+        "code": "ERR_ASSERTION",
+        "message": "Invoker guard configuration drift was accepted by a bridge validation boundary"
+      },
+      "cleanup": true,
+      "durationMs": 850
+    },
+    {
+      "id": "QA-BRIDGE-BOUND-CALLER",
+      "matrixIds": [
+        "BR-07",
+        "BR-09",
+        "BR-10"
+      ],
+      "status": "PASS",
+      "observations": {
+        "healthyControl": true,
+        "login": {
+          "session_user": "qa_bridge_intruder",
+          "current_user": "qa_bridge_intruder",
+          "superuser": false
+        },
+        "spoofedCallerDenied": true,
+        "originalRuntimeGrantLossDoesNotRebind": true,
+        "guardExtraGranteeRejected": true,
+        "rollbackAndRecovery": true
+      },
+      "cleanup": true,
+      "durationMs": 779
+    },
+    {
+      "id": "QA-BRIDGE-RLS-AND-LOGIN-BOUNDARIES",
+      "matrixIds": [
+        "BR-01",
+        "BR-02",
+        "BR-06",
+        "BR-09",
+        "BR-10"
+      ],
+      "status": "PASS",
+      "observations": {
+        "healthyControl": true,
+        "logins": [
+          {
+            "session_user": "core04_runtime",
+            "current_user": "core04_runtime"
+          },
+          {
+            "session_user": "anon",
+            "current_user": "anon"
+          },
+          {
+            "session_user": "authenticated",
+            "current_user": "authenticated"
+          }
+        ],
+        "exactProjectionAndNegativePairs": true
+      },
+      "cleanup": true,
+      "durationMs": 771
+    },
+    {
+      "id": "QA-BRIDGE-WARM-PRIVILEGE-LOSS",
+      "matrixIds": [
+        "BR-13",
+        "BR-14"
+      ],
+      "status": "PASS",
+      "observations": {
+        "healthyControl": true,
+        "losses": [
+          {
+            "label": "SELECT",
+            "warm503": true,
+            "fresh503": true,
+            "stateUnchanged": true,
+            "recovered": true
+          },
+          {
+            "label": "auth-USAGE",
+            "warm503": true,
+            "fresh503": true,
+            "stateUnchanged": true,
+            "recovered": true
+          },
+          {
+            "label": "private-USAGE",
+            "warm503": true,
+            "fresh503": true,
+            "stateUnchanged": true,
+            "recovered": true
+          },
+          {
+            "label": "EXECUTE",
+            "warm503": true,
+            "fresh503": true,
+            "stateUnchanged": true,
+            "recovered": true
+          },
+          {
+            "label": "BYPASSRLS",
+            "warm503": true,
+            "fresh503": true,
+            "stateUnchanged": true,
+            "recovered": true
+          }
+        ]
+      },
+      "cleanup": true,
+      "durationMs": 888
+    },
+    {
+      "id": "QA-BRIDGE-EFFECTIVE-AND-FUTURE-GRANTS",
+      "matrixIds": [
+        "BR-03",
+        "BR-05",
+        "BR-08",
+        "BR-12",
+        "BR-15"
+      ],
+      "status": "PASS",
+      "observations": {
+        "healthyControl": true,
+        "variants": [
+          {
+            "label": "PUBLIC-extra-column",
+            "allBoundariesReject": true,
+            "rollbackAndRecovery": true
+          },
+          {
+            "label": "future-PUBLIC-table",
+            "allBoundariesReject": true,
+            "rollbackAndRecovery": true
+          },
+          {
+            "label": "null-ACL-definer",
+            "allBoundariesReject": true,
+            "rollbackAndRecovery": true
+          },
+          {
+            "label": "ADMIN-only",
+            "allBoundariesReject": true,
+            "rollbackAndRecovery": true
+          }
+        ]
+      },
+      "cleanup": true,
+      "durationMs": 881
+    },
+    {
+      "id": "QA-BRIDGE-TEMP-RESOLUTION",
+      "matrixIds": [
+        "BR-11"
+      ],
+      "status": "PASS",
+      "observations": {
+        "healthyControl": true,
+        "bridgeVisibleTempSchemas": [
+          "pg_temp_2"
+        ],
+        "rejectedBySchemaInventory": true,
+        "sameConnection503": true,
+        "stateUnchanged": true,
+        "limit": "Safe inventory denial, not successful authorization with hostile temporary objects; caller TEMPORARY was granted solely for this synthetic probe. A different pooled connection need not reject.",
+        "restartAndRecovery": true
+      },
+      "cleanup": true,
+      "durationMs": 1027
+    },
+    {
+      "id": "QA-BRIDGE-INSTALLATION-OBSERVER",
+      "matrixIds": [
+        "BR-16",
+        "BR-18",
+        "BR-21"
+      ],
+      "status": "PASS",
+      "observations": {
+        "observer": {
+          "session_user": "qa_install_observer",
+          "current_user": "qa_install_observer"
+        },
+        "boundaries": [
+          {
+            "point": "after-original-0004-before-commit",
+            "visible": false,
+            "callable": false
+          }
+        ],
+        "committedObserverDenied": true,
+        "limit": "Observed original 0004 after its SQL batch and before commit, plus after commit; did not instrument inside the immutable SQL batch."
+      },
+      "cleanup": true,
+      "durationMs": 815
+    }
+  ],
+  "counts": {
+    "probes": 8,
+    "pass": 6,
+    "needsFix": 2
+  },
+  "sourceIntegrity": {
+    "verifiedFiles": 74,
+    "unchangedBeforeAndAfter": true,
+    "migrationSha256": {
+      "0001_repository.sql": "34b09e82bb2549e8c72e00e8c7dd3eb4e42f2678006abb6f36741456fa324926",
+      "0002_legacy_records.sql": "ba7e3de84d1f5f507ee4dc83c8f3046137a2f39b3022f7cd67ffd5fc86211b55",
+      "0003_trusted_sessions.sql": "cb96f40eeb72db48548108bd4d49d0b16eccfe5f1b4670b36c6b24fa25588347",
+      "0004_provider_session_bridge.sql": "fb6b5cfac52876c9d2c83445fe7f822df71d5ac5fbf2a2c181ee7e9e1d6ea961"
+    }
+  },
+  "cleanup": {
+    "clusters": 8,
+    "allRemoved": true
+  },
+  "network": {
+    "tcpListeners": false,
+    "managedConnections": 0,
+    "nonFixtureTransportAttempts": 0
+  },
+  "canonicalQa": {
+    "rerun": false,
+    "changed": false,
+    "A": 45,
+    "C": 10,
+    "blocked": 300,
+    "security": "NOT_PASSED"
+  },
+  "limits": [
+    "Actual disposable PostgreSQL with local provider doubles only",
+    "Independent probes supplement, not replace, candidate suite results",
+    "No managed operator or provider compatibility claim",
+    "No CORE-05 acceptance, downstream release or QA adapter binding"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "user": { "id": "3", "name": "Synthetic athlete", "email": "athlete@example.invalid", "role": "client", "avatarUrl": null },
+  "session": { "token": "synthetic-demo-token", "user": { "id": "3", "name": "Synthetic athlete", "email": "athlete@example.invalid", "role": "client", "avatarUrl": null } },
+  "garminDefinition": { "provider": "garmin", "label": "Garmin", "description": "Untrusted legacy readiness", "availabilityStatus": "live", "featureState": "enabled", "capabilities": { "readDailyHealth": true, "readActivities": true, "readActivityFiles": true, "pushWorkouts": true, "pushCourses": true, "readWomensHealth": true } },
+  "garminFlag": { "provider": "garmin", "state": "enabled", "visibleToRoles": ["client"] },
+  "garminInsight": { "clientId": "3", "provider": "garmin", "connection": { "status": "connected", "externalUserId": "synthetic-provider-id" }, "metrics": [{ "value": 10 }] },
+  "garminSync": { "clientId": "3", "provider": "garmin", "state": "healthy", "lastSyncedAt": "2026-01-01T00:00:00.000Z" },
+  "garminUnavailableReason": "Garmin is unavailable. Partner approval, secure account authorization, and verified data sync are not yet established."
+}

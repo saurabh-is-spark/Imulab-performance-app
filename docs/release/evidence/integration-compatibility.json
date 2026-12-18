@@ -1,0 +1,503 @@
+{
+  "timestamp": "2026-09-18T17:07:36.558Z",
+  "commit": "facecfb0878725a8760f6d147fbb455f105df81e",
+  "applicationSnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+  "branch": "codex/sprint-qa-release",
+  "dirty": false,
+  "node": "v24.13.0",
+  "npm": "11.6.2",
+  "platform": "darwin/arm64",
+  "lockfileHashes": {
+    "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+    "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+  },
+  "releaseAuthorized": false,
+  "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+  "matrix": {
+    "total": 354,
+    "runnable": 54,
+    "blocked": 300
+  },
+  "integrationBlockers": [
+    "TL-02: approve safe DTO allowlists, error/collection-denial semantics, actor roles/capabilities, cycle and export policies.",
+    "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+    "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+    "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+    "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+  ],
+  "checks": [
+    {
+      "name": "type",
+      "status": "PASS",
+      "durationMs": 2029,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "node node_modules/typescript/bin/tsc --noEmit --pretty false"
+      ]
+    },
+    {
+      "name": "lint",
+      "status": "PASS",
+      "durationMs": 1083,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "npm run lint"
+      ]
+    },
+    {
+      "name": "lint-full",
+      "status": "PASS",
+      "durationMs": 2606,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "node node_modules/eslint/bin/eslint.js . --no-cache --format json --output-file /tmp/imulab-qa-facecfb/lint-full.json"
+      ]
+    },
+    {
+      "name": "syntax",
+      "status": "PASS",
+      "durationMs": 667,
+      "commandCount": 42,
+      "exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "commands": [
+        "node --check imulab-backend/src/auth/userDto.mjs",
+        "node --check imulab-backend/src/claudeClient.mjs",
+        "node --check imulab-backend/src/env.mjs",
+        "node --check imulab-backend/src/garmin.mjs",
+        "node --check imulab-backend/src/handlers/authHandlers.mjs",
+        "node --check imulab-backend/src/handlers/garminAuthHandlers.mjs",
+        "node --check imulab-backend/src/handlers/garminWebhookHandlers.mjs",
+        "node --check imulab-backend/src/handlers/labOrderHandlers.mjs",
+        "node --check imulab-backend/src/handlers/labWebhookHandlers.mjs",
+        "node --check imulab-backend/src/handlers/panelHandlers.mjs",
+        "node --check imulab-backend/src/handlers/wearableHandlers.mjs",
+        "node --check imulab-backend/src/http.mjs",
+        "node --check imulab-backend/src/lab/adapters/alderley.mjs",
+        "node --check imulab-backend/src/lab/adapters/registry.mjs",
+        "node --check imulab-backend/src/lab/canonical.mjs",
+        "node --check imulab-backend/src/lab/check.mjs",
+        "node --check imulab-backend/src/lab/db.mjs",
+        "node --check imulab-backend/src/lab/ids.mjs",
+        "node --check imulab-backend/src/lab/mapToPanel.mjs",
+        "node --check imulab-backend/src/lab/markerCatalog.mjs",
+        "node --check imulab-backend/src/lab/performanceBaselineSeed.mjs",
+        "node --check imulab-backend/src/lab/seed.mjs",
+        "node --check imulab-backend/src/lab/upsert.mjs",
+        "node --check imulab-backend/src/router.mjs",
+        "node --check imulab-backend/src/server.mjs",
+        "node --check imulab-backend/src/store.mjs",
+        "node --check imulab-backend/src/wearables/garminReadiness.mjs",
+        "node --check imulab-backend/src/workers/garminQueueWorker.mjs",
+        "node --check imulab-backend/test/coach/check-fixtures.mjs",
+        "node --check imulab-backend/test/coach/grants.fixtures.mjs",
+        "node --check imulab-backend/test/core/auth.test.mjs",
+        "node --check imulab-backend/test/core/fixtures/startup-probe.mjs",
+        "node --check imulab-backend/test/core/startup.test.mjs",
+        "node --check imulab-backend/test/experts/contracts.test.mjs",
+        "node --check imulab-backend/test/lab/configured-auth.test.mjs",
+        "node --check imulab-backend/test/lab/fixtures.test.mjs",
+        "node --check imulab-backend/test/lab/fixtures/lab-events.mjs",
+        "node --check imulab-backend/test/lab/nonnumeric-persistence.test.mjs",
+        "node --check imulab-backend/test/lab/verify-scenario.mjs",
+        "node --check imulab-backend/test/mental/contracts.test.mjs",
+        "node --check imulab-backend/test/wearables/wear-01.test.mjs",
+        "node --check imulab-backend/testClaudeConnection.mjs"
+      ]
+    },
+    {
+      "name": "lab",
+      "status": "PASS",
+      "durationMs": 759,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "npm run check"
+      ],
+      "testCounts": {
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "name": "contracts",
+      "status": "PASS",
+      "durationMs": 397,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "node --test tests/contracts/dto.test.mjs tests/contracts/inventory.test.mjs tests/contracts/isolation.test.mjs tests/contracts/matrix.test.mjs tests/contracts/provider-projections.test.mjs"
+      ],
+      "testCounts": {
+        "tests": 22,
+        "pass": 22,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "name": "security",
+      "status": "FAIL",
+      "durationMs": 107,
+      "commandCount": 1,
+      "exits": [
+        1
+      ],
+      "commands": [
+        "node --test tests/security/regression.test.mjs"
+      ],
+      "testCounts": {
+        "tests": 58,
+        "pass": 3,
+        "fail": 55,
+        "skipped": 0,
+        "todo": 0
+      },
+      "observedStatusCounts": {
+        "200": 35,
+        "201": 2,
+        "400": 2,
+        "403": 6,
+        "500": 6,
+        "503": 4
+      }
+    },
+    {
+      "name": "audit",
+      "status": "OBSERVED",
+      "durationMs": 217,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "node tests/security/audit-probe.mjs"
+      ]
+    }
+  ],
+  "fullLint": {
+    "files": 128,
+    "errors": 0,
+    "trackedWarnings": 17,
+    "generatedWarnings": 0,
+    "otherWarnings": 0
+  },
+  "auditObservations": [
+    {
+      "method": "GET",
+      "path": "/panels",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 2,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/clients/athlete-a/panels",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 1,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "authorization": "absent",
+      "status": 403,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/users/by-email",
+      "authorization": "absent",
+      "status": 403,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/partners/coach-a/clients",
+      "authorization": "absent",
+      "status": 403,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/admin/wearables/clients",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 0,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/clients/athlete-a/wearables/garmin/cycle",
+      "authorization": "absent",
+      "status": 200,
+      "credentialFieldCount": 0,
+      "cachedCycleExposed": false
+    },
+    {
+      "path": "/clients/athlete-a/panels",
+      "authorization": "forged",
+      "status": 200
+    },
+    {
+      "path": "/partners/coach-a/clients/athlete-a/panels",
+      "scope": "systems",
+      "status": 200,
+      "itemCount": 0
+    },
+    {
+      "revokedPartnerStatus": 200,
+      "revokedPartnerResultCount": 0,
+      "alternativeAnonymousStatus": 200,
+      "alternativeAnonymousClientResultCount": 1
+    }
+  ],
+  "labOwnerSuite": {
+    "command": "node --import ./tests/security/network-guard.mjs --test imulab-backend/test/lab/*.test.mjs imulab-client/test/lab/*.test.mjs",
+    "exitCode": 0,
+    "testCounts": {
+      "tests": 41,
+      "pass": 41,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "scope": "Fixture, adapter and presentation coverage only; not LAB-04/05 integration acceptance"
+  },
+  "warningDiagnostics": [
+    {
+      "file": "imulab-client/app/(protected)/(client)/results.tsx",
+      "owner": "LAB",
+      "line": 8,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "message": "'HealthScoreBadge' is defined but never used.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/app/(protected)/(client)/stack.tsx",
+      "owner": "COACH",
+      "line": 78,
+      "severity": 1,
+      "ruleId": "react-hooks/exhaustive-deps",
+      "message": "The 'stackItems' logical expression could make the dependencies of useMemo Hook (at line 92) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'stackItems' in its own useMemo() Hook.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/app/(protected)/(partner)/clients/client-results.tsx",
+      "owner": "COACH",
+      "line": 143,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "message": "'privacyGateAcknowledged' is assigned a value but never used.",
+      "qaPriority": "P2 behavioral review"
+    },
+    {
+      "file": "imulab-client/auth/AuthContext.tsx",
+      "owner": "ATHLETE",
+      "line": 208,
+      "severity": 1,
+      "ruleId": "react-hooks/exhaustive-deps",
+      "message": "React Hook useMemo has a missing dependency: 'updateSessionUser'. Either include it or remove the dependency array.",
+      "qaPriority": "P2 behavioral review"
+    },
+    {
+      "file": "imulab-client/lib/mockDb.ts",
+      "owner": "TL",
+      "line": 30,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/lib/mockDb.ts",
+      "owner": "TL",
+      "line": 71,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/lib/mockDb.ts",
+      "owner": "TL",
+      "line": 72,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/lib/tabBarStyles.ts",
+      "owner": "ATHLETE",
+      "line": 1,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "message": "'StyleSheet' is defined but never used.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/lib/types.ts",
+      "owner": "TL",
+      "line": 572,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/api.ts",
+      "owner": "TL",
+      "line": 32,
+      "severity": 1,
+      "ruleId": "import/no-duplicates",
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/api.ts",
+      "owner": "TL",
+      "line": 50,
+      "severity": 1,
+      "ruleId": "import/no-duplicates",
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/deviceHealth.ts",
+      "owner": "WEAR",
+      "line": 137,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/deviceHealth.ts",
+      "owner": "WEAR",
+      "line": 143,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 68,
+      "severity": 1,
+      "ruleId": "import/no-duplicates",
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 85,
+      "severity": 1,
+      "ruleId": "import/no-duplicates",
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 346,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 2381,
+      "severity": 1,
+      "ruleId": "@typescript-eslint/array-type",
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup or memoization efficiency"
+    }
+  ],
+  "warningComparison": {
+    "qaTracked": 17,
+    "qaGenerated": 0,
+    "tlReportedTracked": 17,
+    "tlReportedGenerated": 1,
+    "tlReport": "/tmp/imulab-integration-eslint.json",
+    "generatedFile": ".expo/types/router.d.ts",
+    "generatedRule": "Unused eslint-disable directive",
+    "note": "Generated file was inspected through the TL report only; never copied, edited or suppressed. Ticket acceptance is separate from warnings."
+  },
+  "rawLogs": {
+    "location": "/tmp/imulab-qa-facecfb",
+    "retention": "Local temporary logs; reproduce with the recorded commands. Original baseline and FE-01 evidence remain unchanged."
+  },
+  "sourcePolicy": {
+    "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+    "applicationSourcesMatch": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+    "qaEditsOnly": true,
+    "originalAuditSha256": "545b0b12bbb312903eec1c9b5b529b875926842718141d0df2e878a54fa567d4"
+  }
+}

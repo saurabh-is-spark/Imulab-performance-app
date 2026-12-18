@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "qa-nonauthorizing-clock-collector-review-v1",
+  "date": "2026-10-10",
+  "candidate": "6a31912f1ce3696cca58d85c406222c8dd13d678",
+  "parent": "d8afcd2a397e3678736dcf81962803d7580e8a12",
+  "disposition": "ACCEPTED_LOCAL_NONAUTHORIZING_COLLECTOR_ONLY",
+  "blockingSourceFindings": [],
+  "sourceHashes": {
+    "probe.mjs": "dad4c2718da30f6c7d2461f0127a70deff45d0ada0dda2c8124df66b8468d240",
+    "session-anchor-candidate/rejection-diagnostic.test.mjs": "2c92069f7db32a7067c22500cfc987fbf1488eb346bdc0aa379738b4fa39b09d",
+    "session-anchor-candidate/session-anchor.test.mjs": "de12b463b8c13a829fcdb0b627c866b7c209a2208a3c32915fdba2e1d986597d"
+  },
+  "verification": {
+    "scopeFiles": 3,
+    "unchangedSupportingFiles": 16,
+    "jwtVerifierByteIdentical": true,
+    "inventoryWindowByteIdentical": true,
+    "requestScheduleAndCleanupByteIdentical": true,
+    "operatorPinUnchanged": "a1d20ec1e498e94b50dc8c3b9ef7aad38213705a8ef8c98b13e54e00436e3012",
+    "operatorPinMatchesCandidate": false
+  },
+  "suppliedEvidence": {
+    "attribution": "Existing TL local executions; QA inspected source, original outputs and hashes without rerunning. Metadata was uncommitted in the TL checkout at review and is preserved verbatim here. TL reports the probe implementation did not change between runs; four fixture assertions were corrected.",
+    "metadataSha256": "3759ef0f1137cc53ef4477ad2b8d15eac973a08d6cc3206908add3283cbc9092",
+    "metadataBytes": "{\n  \"candidateCommit\": \"6a31912f1ce3696cca58d85c406222c8dd13d678\",\n  \"probeSha256\": \"dad4c2718da30f6c7d2461f0127a70deff45d0ada0dda2c8124df66b8468d240\",\n  \"initialResult\": {\n    \"tests\": 39,\n    \"passed\": 34,\n    \"failed\": 5\n  },\n  \"correctionResult\": {\n    \"tests\": 4,\n    \"passed\": 4,\n    \"failed\": 0\n  },\n  \"disposition\": \"38 distinct checks pass using retained initial and focused correction evidence; one operator-release pin assertion is intentionally still held until independent QA acceptance. Do not report all39 passing yet.\",\n  \"testCorrections\": \"Three new assertions compared the observed clock to the later cleanup clock; now compare the captured observation. JWT fixture cases now use actual issued iat rather than initial fixture time. Probe implementation unchanged between the two runs.\",\n  \"operatorPinUpdated\": false,\n  \"managedCalls\": 0,\n  \"managedRetryReleased\": false,\n  \"runtimeChanged\": false,\n  \"independentReview\": \"PENDING_QA\",\n  \"logs\": [\n    {\n      \"path\": \"run11-clock-local-initial-2026-10-10.tap\",\n      \"sha256\": \"17d1ef23ae24b409d4760d698cbc8e62bf502523384d32534bcf689cebf8c89c\"\n    },\n    {\n      \"path\": \"run11-clock-local-corrected-2026-10-10.tap\",\n      \"sha256\": \"27f95d304726d7b3d0b5c79612e7009b54c21b43841294d017275f19c3f43e13\"\n    }\n  ]\n}\n",
+    "initial": {
+      "tests": 39,
+      "passed": 34,
+      "failed": 5,
+      "skipped": 0,
+      "cancelled": 0,
+      "durationMs": 109.110792,
+      "sha256": "17d1ef23ae24b409d4760d698cbc8e62bf502523384d32534bcf689cebf8c89c",
+      "output": "✔ anchor diagnostic: UUID before missing claim (11.889125ms)\n✔ anchor diagnostic: missing (1.386667ms)\n✔ anchor diagnostic: null (0.90025ms)\n✔ anchor diagnostic: arbitrary string (0.645042ms)\n✔ anchor diagnostic: negative fraction before negative (0.60075ms)\n✔ anchor diagnostic: unsafe integer before future (0.627125ms)\n✔ anchor diagnostic: negative (1.216417ms)\n✖ anchor collector: one millisecond after local clock is diagnostic, never source/runtime acceptance (1.212084ms)\n✖ anchor collector: after both independent clocks is diagnostic, never source/runtime acceptance (0.813708ms)\n✖ anchor collector: after issuance second only is diagnostic, never source/runtime acceptance (0.800584ms)\n✔ anchor diagnostic: accepted boundary zero adds no diagnostic (0.784708ms)\n✔ anchor diagnostic: accepted boundary equal to validator clock adds no diagnostic (0.650292ms)\n✔ anchor diagnostic: accepted boundary equal to issuance-second end adds no diagnostic (0.614541ms)\n✔ anchor diagnostic: earlier subject rejection gets no anchor subtype (0.49625ms)\n✔ anchor diagnostic: other modes bypass anchor checks without extra clock reads (3.968833ms)\n✔ session-anchor: fixed window, canonical digests, stable refresh, normal cleanup only (11.153542ms)\n✔ session-anchor: distinct sessions may share an original millisecond (2.551875ms)\n✔ session-anchor: invalid original-ms undefined denies and cleans known issuance (0.720042ms)\n✔ session-anchor: invalid original-ms null denies and cleans known issuance (0.567417ms)\n✔ session-anchor: invalid original-ms 1900000000000 denies and cleans known issuance (0.593208ms)\n✔ session-anchor: invalid original-ms -1 denies and cleans known issuance (0.717291ms)\n✔ session-anchor: invalid original-ms 1.5 denies and cleans known issuance (0.741833ms)\n✔ session-anchor: invalid original-ms 9007199254740992 denies and cleans known issuance (0.584167ms)\n✔ session-anchor: clock disagreement collection still requires separate source proof and cleans all sessions (1.610541ms)\n✖ session-anchor: diagnostic collection does not relax ordinary JWT temporal validation (4.730125ms)\n✔ session-anchor: refresh original-ms conflict fails without a second login or logout experiment (1.432875ms)\n✔ session-anchor: signed subject mismatch denies (1.388375ms)\n✔ session-anchor: signed session mismatch denies (2.403333ms)\n✔ session-anchor: signed malformed-session mismatch denies (0.635792ms)\n✔ session-anchor: window cancel still cleans up and requires independent inventory (1.277125ms)\n✔ session-anchor: window failure still cleans up and requires independent inventory (1.0935ms)\n✔ session-anchor: failed cleanup remains reconciliation-required (1.225459ms)\n✔ session-anchor: no hook proof or managed timing injection cannot reach transport (0.36075ms)\n✔ session-anchor: managed branch waits exactly 45 seconds using virtual timers, never a local callback (6.503875ms)\n✔ session-anchor: launcher consumes the existing non-secret bundle and three hidden inputs (1.0815ms)\n✖ session-anchor: source pins match the changed probe and unchanged reviewed hook verification (2.172667ms)\n✔ session-anchor: hook receipt must be fresh, source-bound, enabled and exact reviewed verification (2.505709ms)\n✔ session-anchor: managed transport retains fixed HTTPS origin, route and 32-request ceiling (3.10175ms)\n✔ session-anchor: previous modes keep their original schedules and no extra receipts/window (5.245542ms)\nℹ tests 39\nℹ suites 0\nℹ pass 34\nℹ fail 5\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 109.110792\n\n✖ failing tests:\n\ntest at imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:75:4\n✖ anchor collector: one millisecond after local clock is diagnostic, never source/runtime acceptance (1.212084ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  + actual - expected\n  \n  + 1900000002000\n  - 1900000005000\n             ^\n  \n      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:86:10)\n      at async Test.run (node:internal/test_runner/test:1113:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 1900000002000,\n    expected: 1900000005000,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:75:4\n✖ anchor collector: after both independent clocks is diagnostic, never source/runtime acceptance (0.813708ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  + actual - expected\n  \n  + 1900000002000\n  - 1900000005000\n             ^\n  \n      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:86:10)\n      at async Test.run (node:internal/test_runner/test:1113:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 1900000002000,\n    expected: 1900000005000,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:75:4\n✖ anchor collector: after issuance second only is diagnostic, never source/runtime acceptance (0.800584ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  + actual - expected\n  \n  + 1900000002000\n  - 1900000005000\n             ^\n  \n      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs:86:10)\n      at async Test.run (node:internal/test_runner/test:1113:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 1900000002000,\n    expected: 1900000005000,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:161:1\n✖ session-anchor: diagnostic collection does not relax ordinary JWT temporal validation (4.730125ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  + actual - expected\n  \n  + 'OBSERVED_NOT_ACCEPTED'\n  - 'BLOCKED'\n  \n      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:170:12)\n      at async Test.run (node:internal/test_runner/test:1113:7)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 'OBSERVED_NOT_ACCEPTED',\n    expected: 'BLOCKED',\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\ntest at imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:299:1\n✖ session-anchor: source pins match the changed probe and unchanged reviewed hook verification (2.172667ms)\n  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n  \n    assert.ok(operator.includes(`hashes.harnessSha256 !== \"${manifest().harnessSha256}\"`))\n  \n      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs:302:10)\n      at Test.runInAsyncScope (node:async_hooks:214:14)\n      at Test.run (node:internal/test_runner/test:1106:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)\n      at Test.postRun (node:internal/test_runner/test:1235:19)\n      at Test.run (node:internal/test_runner/test:1163:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: false,\n    expected: true,\n    operator: '==',\n    diff: 'simple'\n  }\n"
+    },
+    "corrected": {
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "durationMs": 55.176,
+      "sha256": "27f95d304726d7b3d0b5c79612e7009b54c21b43841294d017275f19c3f43e13",
+      "output": "✔ anchor collector: one millisecond after local clock is diagnostic, never source/runtime acceptance (6.076875ms)\n✔ anchor collector: after both independent clocks is diagnostic, never source/runtime acceptance (1.604959ms)\n✔ anchor collector: after issuance second only is diagnostic, never source/runtime acceptance (1.3375ms)\n✔ session-anchor: diagnostic collection does not relax ordinary JWT temporal validation (7.158417ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 55.176\n"
+    },
+    "distinctPassingChecks": 38,
+    "remainingChecks": [
+      {
+        "name": "session-anchor: source pins match the changed probe and unchanged reviewed hook verification",
+        "state": "HELD_OPERATOR_PIN_NOT_PASS",
+        "reason": "The candidate grant deliberately leaves the operator pin unchanged pending QA acceptance and controlled TL release."
+      }
+    ],
+    "all39Passed": false
+  },
+  "limits": {
+    "qaTestsRun": 0,
+    "qaManagedCalls": 0,
+    "additionalAgents": 0,
+    "dependencyInstalls": 0,
+    "credentialsAccessed": false,
+    "sourceAuthorityAccepted": false,
+    "runtimeClockSemanticsAccepted": false,
+    "core05Accepted": false,
+    "phoneAccepted": false,
+    "managedRetryReleased": false,
+    "requiredBeforeAnyFutureManagedExecution": "Controlled operator source-pin release/check, fresh source-bound approval and actual receipts, and a separately specifically authorized managed attempt. Exact same-database inventory comparison and timing reconciliation remain mandatory for limited source-provenance evidence; runtime temporal acceptance is separate."
+  }
+}

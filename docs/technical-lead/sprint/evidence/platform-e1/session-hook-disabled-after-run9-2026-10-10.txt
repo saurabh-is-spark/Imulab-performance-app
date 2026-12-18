@@ -1,0 +1,21 @@
+Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Secondary Actions: Raise, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+				5 button (disabled) Forward
+					28 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+											90 link Auth Hooks BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+									94 heading Auth Hooks, Value: 1
+										95 text Auth Hooks
+									96 text Customize your authentication flow
+									102 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
+									103 text field (disabled) Schema Schema, Help: imulab_staging_controls
+									106 text field (disabled) Function Function, Help: deny_auth_email
+									109 text ENABLED
+									110 pop-up button Open actions for Send Email hook
+									112 text Customize Access Token (JWT) Claims hook Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT. Type Postgres function Schema
+									113 text field (disabled) imulab_staging_session_claims
+									116 text field (disabled) custom_access_token_hook
+									118 text DISABLED
+									119 pop-up button Open actions for Customize Access Token (JWT) Claims hook
+							130 text Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase
+The focused UI element is 28 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

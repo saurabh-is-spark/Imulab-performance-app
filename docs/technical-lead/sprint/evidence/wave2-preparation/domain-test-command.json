@@ -1,0 +1,31 @@
+{
+  "testedHead": "07d7da0037f8026e261578448d3bcc2038522228",
+  "dirty": false,
+  "command": [
+    "node",
+    "--test",
+    "docs/technical-lead/sprint/checks/core-integration.test.mjs",
+    "imulab-backend/test/coach/frozen-contract.test.mjs",
+    "imulab-backend/test/commerce/com02-com03.spec.test.mjs",
+    "imulab-backend/test/core/auth.test.mjs",
+    "imulab-backend/test/core/startup.test.mjs",
+    "imulab-backend/test/experts/contracts.test.mjs",
+    "imulab-backend/test/experts/frozen-contracts.test.mjs",
+    "imulab-backend/test/lab/configured-auth.test.mjs",
+    "imulab-backend/test/lab/fixtures.test.mjs",
+    "imulab-backend/test/lab/frozen-alignment.test.mjs",
+    "imulab-backend/test/lab/nonnumeric-persistence.test.mjs",
+    "imulab-backend/test/mental/contracts.test.mjs",
+    "imulab-backend/test/mental/frozen-contracts.test.mjs",
+    "imulab-backend/test/wearables/wear-01.test.mjs",
+    "imulab-backend/test/wearables/wear-02/fixtures.test.mjs",
+    "imulab-client/test/commerce/recommendation-suppression.test.mjs",
+    "imulab-client/test/lab/review-pdf.test.mjs",
+    "imulab-client/test/wearables/wear-01.test.mjs"
+  ],
+  "environment": {
+    "COMMERCE_VERIFY_INTEGRATED": "1"
+  },
+  "exitCode": 0,
+  "timestamp": "2026-09-21T14:17:57.973330+00:00"
+}

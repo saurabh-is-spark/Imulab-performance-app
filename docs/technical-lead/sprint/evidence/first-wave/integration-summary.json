@@ -1,0 +1,57 @@
+{
+  "testedCommit": "1862e369d502e4b583e93f5d774c70dc968d60f1",
+  "testedTree": "881a57887f95ab6604bbb8ee6ed5baad618c092b",
+  "branch": "codex/sprint-integration",
+  "cleanAtTest": true,
+  "domainRegressions": {
+    "tests": 158,
+    "passed": 158,
+    "failed": 0
+  },
+  "qaContracts": {
+    "tests": 22,
+    "passed": 22
+  },
+  "security": {
+    "tests": 58,
+    "pass": 3,
+    "fail": 55,
+    "skipped": 0
+  },
+  "qaMatrix": {
+    "runnable": 54,
+    "blocked": 300
+  },
+  "additionalChecks": {
+    "backendSyntaxAndCanonical": "PASS",
+    "fullClientTypecheck": "PASS",
+    "focusedCommerceExpertMentalStrictTypecheck": "PASS",
+    "coachUiHarness": "PASS",
+    "coachFixtureExpectations": {
+      "reads": 70,
+      "mutations": 25,
+      "cacheSteps": 5
+    },
+    "fullEslint": {
+      "errors": 0,
+      "sourceWarnings": 17,
+      "generatedWarnings": 1
+    }
+  },
+  "releaseAuthorized": false,
+  "productionEnabled": false,
+  "contractState": "NOT_FROZEN",
+  "mainCommit": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "limits": [
+    "Synthetic fixture checks do not prove runtime authorization, database concurrency or vendor correctness.",
+    "Native-device rendering/signing/staging not exercised.",
+    "Security is intentionally retained as a failing acceptance gate, not waived."
+  ],
+  "commands": [
+    "COMMERCE_VERIFY_INTEGRATED=1 node --test docs/technical-lead/sprint/checks/core-integration.test.mjs imulab-backend/test/core/*.test.mjs imulab-backend/test/lab/*.test.mjs imulab-backend/test/wearables/*.test.mjs imulab-backend/test/mental/*.test.mjs imulab-backend/test/experts/*.test.mjs imulab-client/test/lab/*.test.mjs imulab-client/test/wearables/*.test.mjs imulab-client/test/commerce/*.test.mjs",
+    "node ops/qa/run.mjs all --output /tmp/imulab-tl-final-qa",
+    "node imulab-backend/test/coach/check-fixtures.mjs",
+    "node imulab-client/test/coach/check-ui.mjs",
+    "node imulab-client/node_modules/typescript/bin/tsc --noEmit --strict --target es2022 --module esnext --moduleResolution bundler --allowImportingTsExtensions --skipLibCheck imulab-client/lib/mentalPerformanceTypes.ts imulab-client/lib/expertSessionTypes.ts imulab-backend/test/mental/fixtures.ts imulab-backend/test/experts/fixtures.ts imulab-client/test/commerce/fixtures/catalogue.ts"
+  ]
+}

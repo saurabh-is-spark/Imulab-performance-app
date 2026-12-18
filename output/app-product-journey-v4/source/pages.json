@@ -1,0 +1,528 @@
+[
+  {
+    "id": "01-home",
+    "screen": "home",
+    "section": "Start here",
+    "title": "Your performance",
+    "intro": "Open a layer or your Performance Plan.",
+    "notes": [
+      [
+        "Tap a layer",
+        "The pebble and its label open the same area."
+      ],
+      [
+        "Move into the fabric",
+        "The selected colour stays at the edges of each page."
+      ],
+      [
+        "Open your plan",
+        "Results, daily actions and appointments come together here."
+      ]
+    ],
+    "screen_caption": "Home / the five connected layers",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "02-blood-results",
+    "screen": "blood_results",
+    "section": "01 / Biology",
+    "title": "Blood results",
+    "intro": "Your measurements, with two distinct range comparisons.",
+    "notes": [
+      [
+        "Scan the panel",
+        "See the result, units and position for each marker."
+      ],
+      [
+        "Compare both ranges",
+        "Standard and performance bands remain separate. A result can be inside one and outside the other."
+      ],
+      [
+        "Open a marker",
+        "Tap for full ranges, history and the clinical review."
+      ]
+    ],
+    "screen_caption": "Biology / blood results",
+    "status": "Illustrative results and lab intervals. Performance ranges are draft examples; clinical review pending.",
+    "source": [
+      "Reference: MedlinePlus / Understanding lab results",
+      "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/"
+    ]
+  },
+  {
+    "id": "03-marker-detail",
+    "screen": "marker_detail",
+    "section": "01 / Biology",
+    "title": "Standard and\nperformance",
+    "intro": "Compare your result with the laboratory and draft performance ranges.",
+    "notes": [
+      [
+        "Standard reference",
+        "The laboratory's supplied interval stays visible."
+      ],
+      [
+        "IMULAB performance",
+        "An additional range for selected markers, intended to support wellbeing and performance."
+      ],
+      [
+        "Check the evidence",
+        "“Why this range?” opens its rationale, relevant context and review status."
+      ]
+    ],
+    "screen_caption": "Biology / Vitamin D / standard and performance",
+    "status": "Illustrative results and lab intervals. Performance ranges are draft examples; clinical review pending.",
+    "source": [
+      "Evidence context: Endocrine Society / vitamin D guideline",
+      "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease"
+    ]
+  },
+  {
+    "id": "04-result-trend",
+    "screen": "result_trend",
+    "section": "01 / Biology",
+    "title": "Blood trends",
+    "intro": "Compare results across dates.",
+    "notes": [
+      [
+        "Follow the change",
+        "Ferritin falls from 49 to 24 µg/L in this example."
+      ],
+      [
+        "Keep ranges visible",
+        "The chart marks both lower limits; the full intervals sit below it."
+      ],
+      [
+        "Act on the review",
+        "Add the clinician follow-up to your Performance Plan."
+      ]
+    ],
+    "screen_caption": "Biology / trend and next step",
+    "status": "Illustrative results and lab intervals. Performance ranges are draft examples; clinical review pending.",
+    "source": [
+      "Evidence context: ferritin / athlete-specific consensus",
+      "https://pubmed.ncbi.nlm.nih.gov/26512429/"
+    ]
+  },
+  {
+    "id": "05-methylation",
+    "screen": "methylation",
+    "section": "01 / Biology",
+    "title": "Nutrient pathways",
+    "intro": "A concept for blood markers and genetic context.",
+    "notes": [
+      [
+        "Read measured nutrients",
+        "B12, folate and homocysteine retain their units and reference information."
+      ],
+      [
+        "Keep test types separate",
+        "A genetic variant is not a nutrient level or a direct methylation measurement."
+      ],
+      [
+        "Open the report",
+        "Review the findings with a clinician before changing your plan."
+      ]
+    ],
+    "screen_caption": "Biology / methylation and nutrient context",
+    "status": "Proposed test concept. Draft performance range; clinical review pending. Genetic context does not measure nutrient status.",
+    "source": [
+      "Reference: MedlinePlus / MTHFR gene testing",
+      "https://medlineplus.gov/lab-tests/mthfr-gene-test/"
+    ]
+  },
+  {
+    "id": "06-recovery",
+    "screen": "recovery",
+    "section": "02 / Recovery",
+    "title": "Wearable overview",
+    "intro": "Last night, alongside your usual values.",
+    "notes": [
+      [
+        "See the essentials",
+        "Sleep duration, resting heart rate and HRV at a glance."
+      ],
+      [
+        "Check the source",
+        "The measurement period and latest sync stay visible."
+      ],
+      [
+        "Add how you feel",
+        "Your check-in gives the numbers context."
+      ]
+    ],
+    "screen_caption": "Recovery / wearable summary",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "07-wearable-trend",
+    "screen": "wearable_trend",
+    "section": "02 / Recovery",
+    "title": "Wearable trends",
+    "intro": "One metric, with a personal baseline.",
+    "notes": [
+      [
+        "Explore your history",
+        "View nightly HRV in milliseconds."
+      ],
+      [
+        "See missing data",
+        "A missing night remains a gap; it is never filled with a guess."
+      ],
+      [
+        "Share a useful trend",
+        "Add this view to a coach check-in with your permission."
+      ]
+    ],
+    "screen_caption": "Recovery / HRV history",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "08-training",
+    "screen": "training",
+    "section": "03 / Training",
+    "title": "Today's training",
+    "intro": "A session you can understand before you start.",
+    "notes": [
+      [
+        "See the week",
+        "Today's run sits alongside strength, intervals and rest."
+      ],
+      [
+        "Follow the session",
+        "Duration, effort and the three stages are visible."
+      ],
+      [
+        "Log the outcome",
+        "Record effort and feedback for your coach."
+      ]
+    ],
+    "screen_caption": "Training / today's session",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "09-nutrition",
+    "screen": "nutrition",
+    "section": "04 / Nutrition",
+    "title": "Your nutrition plan",
+    "intro": "Food choices linked to your goals and routine.",
+    "notes": [
+      [
+        "Work around training",
+        "Meals and snacks sit beside the planned session."
+      ],
+      [
+        "Understand the plan",
+        "Open the goals, preferences and reviewed results behind it."
+      ],
+      [
+        "Get support",
+        "Book a nutrition consultation from this layer."
+      ]
+    ],
+    "screen_caption": "Nutrition / personal plan",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "10-food-day",
+    "screen": "food_day",
+    "section": "04 / Nutrition",
+    "title": "Meals for the day",
+    "intro": "A practical food plan, with room to adapt.",
+    "notes": [
+      [
+        "Open a meal",
+        "See portions, ingredients and allergens."
+      ],
+      [
+        "Choose a swap",
+        "Replace a meal while keeping your preferences in view."
+      ],
+      [
+        "Build a shopping list",
+        "Add the ingredients from your chosen meals."
+      ]
+    ],
+    "screen_caption": "Nutrition / meals and shopping",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "11-maya",
+    "screen": "maya_compact",
+    "section": "05 / Mental Performance",
+    "title": "Mental fitness\nwith Maya",
+    "intro": "Meet Maya and start an included practice.",
+    "notes": [
+      [
+        "Get to know Maya",
+        "See her introduction, background and approach."
+      ],
+      [
+        "Start with your plan",
+        "Included practices are clearly marked."
+      ],
+      [
+        "Explore more access",
+        "Upgrade for more content, event preparation and live sessions."
+      ]
+    ],
+    "screen_caption": "Mental Performance / join Maya",
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya.",
+    "source": [
+      "Maya's official website",
+      "https://mayaraichoora.com/"
+    ]
+  },
+  {
+    "id": "12-mental-practice",
+    "screen": "mental_practice",
+    "section": "05 / Mental Performance",
+    "title": "Daily visualisation",
+    "intro": "A focused player for a short practice.",
+    "notes": [
+      [
+        "Press play",
+        "Pause, skip back or follow the transcript."
+      ],
+      [
+        "Stay with the practice",
+        "The knit remains at the periphery while controls stay clear."
+      ],
+      [
+        "Add it to your day",
+        "Save the session to your Performance Plan."
+      ]
+    ],
+    "screen_caption": "Mental Performance / guided practice",
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya."
+  },
+  {
+    "id": "13-connected-plan",
+    "screen": "connected_plan",
+    "section": "Your Performance Plan",
+    "title": "Your connected plan",
+    "intro": "One place for the next action in every layer.",
+    "notes": [
+      [
+        "Know what is next",
+        "See today's session, meals, practice and clinical follow-up."
+      ],
+      [
+        "Return to the detail",
+        "Tap an item to reopen its layer."
+      ],
+      [
+        "Book in-person support",
+        "Choose a Performance Centre and service."
+      ]
+    ],
+    "screen_caption": "Your Performance Plan / actions and services",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "14-member-progress",
+    "screen": "member_progress",
+    "section": "The member benefit",
+    "title": "Progress and sharing",
+    "intro": "See what you have done and choose what your coach sees.",
+    "notes": [
+      [
+        "Track consistency",
+        "Review completed sessions, practices and check-ins."
+      ],
+      [
+        "Control access",
+        "Wearables, blood results and mental activity have separate permissions."
+      ],
+      [
+        "Keep support relevant",
+        "Your coach sees the information you choose to share."
+      ]
+    ],
+    "screen_caption": "Member / progress and sharing",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "15-coach-client",
+    "screen": "coach_client",
+    "section": "The coach benefit",
+    "title": "The coach view",
+    "intro": "Shared information for a better conversation.",
+    "notes": [
+      [
+        "See the context",
+        "Training, energy and sleep appear together."
+      ],
+      [
+        "Respect each role",
+        "The clinical team manages blood-result follow-up."
+      ],
+      [
+        "Review the plan",
+        "The coach can propose a change with the member."
+      ]
+    ],
+    "screen_caption": "Coach / consented client record",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "16-coach-plan",
+    "screen": "coach_plan",
+    "section": "The shared plan",
+    "title": "Agree a change",
+    "intro": "A clear proposal before the plan changes.",
+    "notes": [
+      [
+        "Compare sessions",
+        "Current and proposed duration sit side by side."
+      ],
+      [
+        "Explain the adjustment",
+        "The coach adds a short personal message."
+      ],
+      [
+        "Let the member respond",
+        "Alex can accept or reply. The agreed plan stays active meanwhile."
+      ]
+    ],
+    "screen_caption": "Coach / propose a plan update",
+    "status": "Product concept / fictional member data."
+  },
+  {
+    "id": "17-choose-centre",
+    "screen": "choose_centre",
+    "section": "Book a Performance Centre / 1 of 5",
+    "title": "Find a centre",
+    "intro": "Book support from your Performance Plan.",
+    "notes": [
+      [
+        "Choose a location",
+        "Search a place and filter by service."
+      ],
+      [
+        "Compare the offering",
+        "See available services and the next appointment."
+      ],
+      [
+        "Open the centre",
+        "View its location and select what you need."
+      ]
+    ],
+    "screen_caption": "Booking / choose a centre",
+    "status": "Concept booking flow / example centre, availability, services and prices. No booking or payment is made."
+  },
+  {
+    "id": "18-choose-service",
+    "screen": "choose_service",
+    "section": "Book a Performance Centre / 2 of 5",
+    "title": "Choose a service",
+    "intro": "Clear options before selecting a time.",
+    "notes": [
+      [
+        "See what is included",
+        "The blood-test service includes collection and a clinician report."
+      ],
+      [
+        "Mental fitness in the centre",
+        "A proposed Maya-trained coaching team could deliver sessions, subject to agreement."
+      ],
+      [
+        "Check the price",
+        "Review the service details before continuing."
+      ]
+    ],
+    "screen_caption": "Booking / select a service",
+    "status": "Concept booking flow / example centre, availability, services and prices. No booking or payment is made."
+  },
+  {
+    "id": "19-appointment",
+    "screen": "appointment",
+    "section": "Book a Performance Centre / 3 of 5",
+    "title": "Choose a time",
+    "intro": "Date, availability and time zone in one view.",
+    "notes": [
+      [
+        "Select a day",
+        "Choose from the centre's available dates."
+      ],
+      [
+        "Select a slot",
+        "See the local time and appointment duration."
+      ],
+      [
+        "Review the booking",
+        "Confirm the service and location before payment."
+      ]
+    ],
+    "screen_caption": "Booking / date and appointment",
+    "status": "Concept booking flow / example centre, availability, services and prices. No booking or payment is made."
+  },
+  {
+    "id": "20-booking-review",
+    "screen": "booking_review",
+    "section": "Book a Performance Centre / 4 of 5",
+    "title": "Review and pay",
+    "intro": "Everything needed for the booking decision.",
+    "notes": [
+      [
+        "Check the appointment",
+        "Service, centre, date and time remain together."
+      ],
+      [
+        "Confirm the total",
+        "The full price appears above the payment action."
+      ],
+      [
+        "Review the terms",
+        "Cancellation terms appear before confirmation."
+      ]
+    ],
+    "screen_caption": "Booking / review and payment",
+    "status": "Concept booking flow / example centre, availability, services and prices. No booking or payment is made."
+  },
+  {
+    "id": "21-booking-confirmed",
+    "screen": "booking_confirmed",
+    "section": "Book a Performance Centre / 5 of 5",
+    "title": "Booking confirmed",
+    "intro": "Your appointment, with the practical next steps.",
+    "notes": [
+      [
+        "See the confirmation",
+        "The date, time, centre and payment status are visible."
+      ],
+      [
+        "Prepare for the visit",
+        "Open directions, preparation and calendar options."
+      ],
+      [
+        "Manage the booking",
+        "Return here to review or change the appointment."
+      ]
+    ],
+    "screen_caption": "Booking / confirmation and follow-through",
+    "status": "Concept booking flow / example centre, availability, services and prices. No booking or payment is made."
+  },
+  {
+    "id": "22-plan-with-booking",
+    "screen": "plan_with_booking",
+    "section": "The connected experience",
+    "title": "Back in your plan",
+    "intro": "The appointment sits beside your daily actions.",
+    "notes": [
+      [
+        "Keep it in view",
+        "The confirmed booking appears on the correct day."
+      ],
+      [
+        "Open the details",
+        "Return to directions, preparation and booking management."
+      ],
+      [
+        "Continue the journey",
+        "New results will return to Biology for review."
+      ]
+    ],
+    "screen_caption": "Your Performance Plan / booked appointment",
+    "status": "Concept booking flow / example centre, availability, services and prices. No booking or payment is made."
+  }
+]

@@ -1,0 +1,340 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "IMULAB Staging Pro":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - generic: IMULAB Staging
+    - generic: Pro
+  - button "Show organizations":
+  - link "imulab-staging":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "imulab-staging"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: ⌘K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "IMULABUK":
+    - img "IMULABUK"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/advisors/security
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "Authentication" [level=4]
+  - menu "Sidebar":
+    - list:
+      - generic: Manage
+      - link "Users":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+        - menuitem "Users":
+          - generic: Users
+      - link "OAuth Apps":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/oauth-apps
+        - menuitem "OAuth Apps":
+          - generic: OAuth Apps
+      - generic: Notifications
+      - link "Emails":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/templates
+        - menuitem "Emails":
+          - generic: Emails
+      - generic: Configuration
+      - link "Policies":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/database/policies
+        - menuitem "Policies":
+          - generic "Policies":
+            - generic: Policies
+      - link "Sign In / Providers":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/providers
+        - menuitem "Sign In / Providers":
+          - generic: Sign In / Providers
+      - link "Passkeys Beta":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
+        - menuitem "Passkeys Beta":
+          - generic: Passkeys
+          - generic: Beta
+      - link "OAuth Server Beta":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/oauth-server
+        - menuitem "OAuth Server Beta":
+          - generic: OAuth Server
+          - generic: Beta
+      - link "Sessions":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/sessions
+        - menuitem "Sessions":
+          - generic: Sessions
+      - link "Rate Limits":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/rate-limits
+        - menuitem "Rate Limits":
+          - generic: Rate Limits
+      - link "Multi-Factor":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/mfa
+        - menuitem "Multi-Factor":
+          - generic: Multi-Factor
+      - link "URL Configuration":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/url-configuration
+        - menuitem "URL Configuration":
+          - generic: URL Configuration
+      - link "Attack Protection":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/protection
+        - menuitem "Attack Protection":
+          - generic: Attack Protection
+      - link "Auth Hooks Beta":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+        - menuitem "Auth Hooks Beta":
+          - generic: Auth Hooks
+          - generic: Beta
+      - link "Audit Logs":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/audit-logs
+        - menuitem "Audit Logs":
+          - generic: Audit Logs
+      - link "Performance":
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/performance
+        - menuitem "Performance":
+          - generic: Performance
+  - separator [disabled]:
+  - main:
+    - heading "Sign In / Providers" [level=1]
+    - paragraph: Configure authentication providers and login methods for your users
+    - navigation:
+      - menu:
+        - link "Supabase Auth":
+          - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/providers
+        - link "Third-Party Auth":
+          - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/third-party
+    - heading "User Signups" [level=2]
+    - switch "Allow new users to sign up"
+    - checkbox
+    - generic: Allow new users to sign up
+    - generic: If this is disabled, new users will not be able to sign up to your application
+    - switch "Allow manual linking"
+    - checkbox
+    - generic: Allow manual linking
+    - text: Enable
+    - link "manual linking APIs":
+      - /url: https://supabase.com/docs/guides/auth/auth-identity-linking#manual-linking-beta
+    - text: for your project
+    - switch "Allow anonymous sign-ins"
+    - checkbox
+    - generic: Allow anonymous sign-ins
+    - text: Enable
+    - link "anonymous sign-ins":
+      - /url: https://supabase.com/docs/guides/auth/auth-anonymous
+    - text: for your project
+    - switch "Confirm email" [checked]
+    - checkbox [checked]
+    - generic: Confirm email
+    - generic: Users will need to confirm their email address before signing in for the first time
+    - button "Save changes" [disabled]:
+      - generic: Save changes
+    - heading "Auth Providers" [level=2]
+    - generic: Authenticate your users through a suite of providers and login methods
+    - button "Email auth icon Email Enabled":
+      - img "Email auth icon"
+      - generic: Email
+      - generic: Enabled
+    - button "Phone auth icon Phone Disabled":
+      - img "Phone auth icon"
+      - generic: Phone
+      - generic: Disabled
+    - button "SAML 2.0 auth icon SAML 2.0 Disabled":
+      - img "SAML 2.0 auth icon"
+      - generic: SAML 2.0
+      - generic: Disabled
+    - button "Web3 Wallet auth icon Web3 Wallet Disabled":
+      - img "Web3 Wallet auth icon"
+      - generic: Web3 Wallet
+      - generic: Disabled
+    - button "Apple auth icon Apple Disabled":
+      - img "Apple auth icon"
+      - generic: Apple
+      - generic: Disabled
+    - button "Azure auth icon Azure Disabled":
+      - img "Azure auth icon"
+      - generic: Azure
+      - generic: Disabled
+    - button "Bitbucket auth icon Bitbucket Disabled":
+      - img "Bitbucket auth icon"
+      - generic: Bitbucket
+      - generic: Disabled
+    - button "Discord auth icon Discord Disabled":
+      - img "Discord auth icon"
+      - generic: Discord
+      - generic: Disabled
+    - button "Facebook auth icon Facebook Disabled":
+      - img "Facebook auth icon"
+      - generic: Facebook
+      - generic: Disabled
+    - button "Figma auth icon Figma Disabled":
+      - img "Figma auth icon"
+      - generic: Figma
+      - generic: Disabled
+    - button "GitHub auth icon GitHub Disabled":
+      - img "GitHub auth icon"
+      - generic: GitHub
+      - generic: Disabled
+    - button "GitLab auth icon GitLab Disabled":
+      - img "GitLab auth icon"
+      - generic: GitLab
+      - generic: Disabled
+    - button "Google auth icon Google Disabled":
+      - img "Google auth icon"
+      - generic: Google
+      - generic: Disabled
+    - button "Kakao auth icon Kakao Disabled":
+      - img "Kakao auth icon"
+      - generic: Kakao
+      - generic: Disabled
+    - button "KeyCloak auth icon KeyCloak Disabled":
+      - img "KeyCloak auth icon"
+      - generic: KeyCloak
+      - generic: Disabled
+    - button "LinkedIn (OIDC) auth icon LinkedIn (OIDC) Disabled":
+      - img "LinkedIn (OIDC) auth icon"
+      - generic: LinkedIn (OIDC)
+      - generic: Disabled
+    - button "Notion auth icon Notion Disabled":
+      - img "Notion auth icon"
+      - generic: Notion
+      - generic: Disabled
+    - button "Twitch auth icon Twitch Disabled":
+      - img "Twitch auth icon"
+      - generic: Twitch
+      - generic: Disabled
+    - button "X / Twitter (OAuth 2.0) auth icon X / Twitter (OAuth 2.0) Disabled":
+      - img "X / Twitter (OAuth 2.0) auth icon"
+      - generic: X / Twitter (OAuth 2.0)
+      - generic: Disabled
+    - button "Twitter (Deprecated) auth icon Twitter (Deprecated) Disabled":
+      - img "Twitter (Deprecated) auth icon"
+      - generic: Twitter (Deprecated)
+      - generic: Disabled
+    - button "Slack (OIDC) auth icon Slack (OIDC) Disabled":
+      - img "Slack (OIDC) auth icon"
+      - generic: Slack (OIDC)
+      - generic: Disabled
+    - button "Slack (Deprecated) auth icon Slack (Deprecated) Disabled":
+      - img "Slack (Deprecated) auth icon"
+      - generic: Slack (Deprecated)
+      - generic: Disabled
+    - button "Spotify auth icon Spotify Disabled":
+      - img "Spotify auth icon"
+      - generic: Spotify
+      - generic: Disabled
+    - button "WorkOS auth icon WorkOS Disabled":
+      - img "WorkOS auth icon"
+      - generic: WorkOS
+      - generic: Disabled
+    - button "Zoom auth icon Zoom Disabled":
+      - img "Zoom auth icon"
+      - generic: Zoom
+      - generic: Disabled
+    - heading "Custom Providers" [level=2]
+    - generic: New
+    - generic: Configure OAuth/OIDC providers for this project using your own issuer or endpoints.
+    - link "Docs":
+      - /url: https://supabase.com/docs/guides/auth/custom-oauth-providers
+      - generic: Docs
+    - textbox "Search custom providers"
+    - button "Provider Type":
+      - generic: Provider Type
+    - button "Status":
+      - generic: Status
+    - button "New Provider":
+      - generic: New Provider
+    - table:
+      - rowgroup:
+        - row "Name Identifier Type Enabled":
+          - columnheader "Name":
+            - button "Name":
+              - text: Name
+          - columnheader "Identifier":
+            - button "Identifier":
+              - text: Identifier
+          - columnheader "Type":
+            - button "Type":
+              - text: Type
+          - columnheader "Enabled"
+          - columnheader
+      - rowgroup:
+        - row "No custom providers found":
+          - cell "No custom providers found":
+            - paragraph: No custom providers found
+- button "Close banner":
+- generic: Preview
+- paragraph: User growth
+- paragraph: Track how your user base is trending.
+- paragraph:
+  - generic: select
+  - generic: date_trunc('week', last_sign_in_at) as week,
+  - generic: count(distinct id) as active_users
+- paragraph: Explorer & Notebooks
+- paragraph: New unified workspace for querying data and chatting with Assistant.
+- button "Enable Explorer":
+  - generic: Enable Explorer
+- alert: Sign In / Providers | Authentication | Supabase

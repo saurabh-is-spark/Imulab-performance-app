@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-09-30T16:25:03.363986+00:00",
+  "status": "ACCEPTED_LOCAL_ADMISSION_SLICE_ONLY",
+  "wholeCore03Accepted": false,
+  "releaseAndTlClassifier": "bb2fa9bbf303ef0e04c1e79fc322348832ea27a5",
+  "sourceCommit": "597361f909eca02ff72159e2a5f7169475c3c710",
+  "integrationCommit": "9f2c6782d19215ab1d45100adcc71bf010ae8ff2",
+  "ownerFilesUnchanged": true,
+  "immutableSnapshotMatchesIntegratedRuntime": true,
+  "runtimeAndTestSha256": {
+    "imulab-backend/src/http.mjs": "6319de6a5031cf7bdd1c47813775d0d7542c3f31aa292eb9385f4367fa6e668e",
+    "imulab-backend/src/server.mjs": "682e9b52d820e786e36175aa4e5e624b1d73406ad6c64bf0add842ee92058f0a",
+    "imulab-backend/src/router.mjs": "e7a0b21b8891dd09eedf128f94e64cf9fc8e284c8b2821a9e01dcccbe8edc0e8",
+    "imulab-backend/src/env.mjs": "59e979d50ede266a5326d0d2d708f2e9e649f912708cb34a77c61358df95ef17",
+    "imulab-backend/test/core/admission/controller.test.mjs": "087e6238c5a967a9510bbf6ace13fab2d283beeefce1fc05ae5d057e1a3ae3a7",
+    "imulab-backend/test/core/admission/http.test.mjs": "575093b1654facc30dc3552a9fc83f6101df675f8107e2ac94deaebd3f1347ef",
+    "imulab-backend/test/core/admission/server-probe.mjs": "41c651f1d25c98e75cc66cee3d0d81ec1221586081e9669347476f6a624c6483",
+    "docs/technical-lead/sprint/checks/core03-admission-integration.mjs": "c2648497e105aa12fc3b329f1f5718f0304219f880862b138e01193d0ccaf52a"
+  },
+  "regressions": {
+    "admission": 16,
+    "existingOrigins": 15,
+    "existingTransport": 15,
+    "existingCore": 16,
+    "backendCheck": "PASS",
+    "failures": 0
+  },
+  "independentChecks": {
+    "candidate-independent": {
+      "passed": 7,
+      "failed": 0,
+      "cleanupPassed": true
+    },
+    "origin-regression": {
+      "passed": 20,
+      "failed": 0,
+      "cleanupPassed": true
+    },
+    "router-errors": {
+      "passed": 19,
+      "failed": 0,
+      "cleanupPassed": true
+    },
+    "transport": {
+      "passed": 6,
+      "failed": 0,
+      "cleanupPassed": true
+    }
+  },
+  "baseline": {
+    "passed": 0,
+    "failed": 7
+  },
+  "governance": {
+    "baselineFilesVerified": 7,
+    "frozenArtifactsVerified": 7,
+    "originalOwnershipAssignments": 186,
+    "preservedBranches": {
+      "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+      "codex/sprint-core-access": "975adda5c2dd8293b8fec1666cd33142544902fc",
+      "codex/sprint-core-origins": "4e157b4abc48ccabe9f6f4f1504963228dc64973",
+      "codex/sprint-core-request-bounds": "357e892795ee53a2e39cac500025715ff8ff91d4"
+    },
+    "ownerGate": "owner-ownership.json"
+  },
+  "execution": {
+    "specialistTurn": "01a0f234-a5f8-7a50-a54d-6b1fb75e60c1",
+    "specialistDurationMs": 317650,
+    "specialistHandoffReturned": false,
+    "specialistUsageFailure": true,
+    "tlPreservedAndCommitted": true,
+    "applicationOrTestRepairs": false,
+    "permissionReviewTimeout": true,
+    "singlePermittedRetry": "PASSED",
+    "newBroadAgentRun": false,
+    "localArchiveHarnessCorrection": "Python extractall compatibility, prior to candidate test execution; no app changes"
+  },
+  "securityGate": "NOT_PASSED",
+  "securityWaivers": [],
+  "wholeCore05Accepted": false,
+  "downstreamReleased": false,
+  "productionEnabled": false,
+  "managedProjectChanged": false,
+  "symphonyGeneralDispatchEnabled": false
+}

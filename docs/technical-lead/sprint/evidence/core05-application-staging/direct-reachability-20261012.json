@@ -1,0 +1,12 @@
+{
+  "observedAtUtc": "2026-10-12T06:14:35.099268+00:00",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "port": 5432,
+  "purpose": "Credential-free direct-endpoint reachability only",
+  "applicationBytesSent": 0,
+  "authenticationAttempts": 0,
+  "resolvedFamilies": [
+    "IPv6"
+  ],
+  "tcp": "CONNECTED"
+}

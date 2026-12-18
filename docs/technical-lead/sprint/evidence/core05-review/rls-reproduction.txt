@@ -1,0 +1,5 @@
+PASS: valid synthetic session authorized before RLS
+CONTROL: provider session exists; RLS enabled with zero policies
+{"validSessionDenied":true,"errorCode":"AUTHENTICATION_REQUIRED","errorName":"RepositoryError"}
+{"applicationSession":{"revoked":true,"revocation_reason":"provider_revoked"}}
+REPRODUCED: RLS-hidden provider row denies valid session and persists provider_revoked tombstone

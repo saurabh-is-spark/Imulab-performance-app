@@ -1,0 +1,7 @@
+{
+  "observedAt": "2026-10-10T17:52:58.699Z",
+  "stage": "post-run read-only inventory preparation",
+  "error": "42601 unterminated dollar-quoted string at $verify$, LINE112",
+  "cause": "Editor replacement retained prior SQL content; cleared using select-all/delete before inserting the fixed inventory query again.",
+  "managedAuthRetry": false
+}

@@ -1,0 +1,1 @@
+  - generic: "Failed to invite user: Failed to make POST request to \"https://rmypuzdijophgopiyixy.supabase.co/auth/v1/invite\". Check your project's Auth logs for more information. Error message: Email delivery is disabled in synthetic staging."

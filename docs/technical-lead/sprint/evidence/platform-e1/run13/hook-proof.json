@@ -1,0 +1,10 @@
+{
+  "hook-enabled": {
+    "file": "hook-enabled.txt",
+    "sha256": "e9397471cb1760b62d3fd0e1da9934b0c3d8d864369637770de4d042988bf5a0"
+  },
+  "hook-verifier": {
+    "file": "hook-verifier.txt",
+    "sha256": "8566db0b7a374651d212dfe3c4ac123ed93377f910df014d9a81039091483e29"
+  }
+}

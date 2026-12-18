@@ -1,0 +1,14 @@
+✔ receipt validation happens without credentials; files cannot sneak credentials into the launcher (1.623375ms)
+✔ fixed fixture digests reject swapped or altered identities before private entry (0.384583ms)
+✔ out-of-band approval binds exact receipt bytes, source, runtime, mode, project and fixture aliases (3.348041ms)
+✔ unsafe approval types, destinations, deadlines and credential classes block without network (1.312667ms)
+✔ hook enablement is not a canary; dedicated pre-inventory is not post-run cleanup (1.508542ms)
+✔ new wrapper and transport compose with the accepted probe using offline doubles only (13.465292ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 167.609458

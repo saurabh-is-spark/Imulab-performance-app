@@ -1,0 +1,6 @@
+Supabase dashboard Users search on project rmypuzdijophgopiyixy. Exact synthetic address filter. No loading indicator; Refresh enabled. This establishes no matching visible account, not a comprehensive session inventory.
+										77 text field (settable) Value: e1-email-canary-20261009@imulab.invalid, Placeholder: Search by email
+										81 button Refresh
+												96 text No users in your project There are currently no users who signed up to your project
+										97 text Total: 10 user s  (estimated)
+The focused UI element is 77 text field (settable) Value: e1-email-canary-20261009@imulab.invalid, Placeholder: Search by email

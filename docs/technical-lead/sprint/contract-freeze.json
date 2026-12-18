@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "status": "FROZEN",
+  "date": "2026-09-21",
+  "publication": "The immutable commit containing this manifest is recorded in TL-02_FREEZE_NOTICE.md.",
+  "reviewedPlatformCommit": "ff86b14994e4ad22994e7be34e6be4fac33022e3",
+  "decisions": {
+    "D-01": "User-directed no-verified-estate planning; preserve Expo/Node, historical AWS unverified",
+    "D-02": "Supabase Auth; exact credential/current-session/mapping binding selected",
+    "D-03": "Supabase PostgreSQL/pg; serializable fenced repository and migration binding selected"
+  },
+  "ownerReview": {
+    "CORE": "Exact ff86b14 platform binding ACKNOWLEDGED on 21 September via registered task; no blocking correction",
+    "LAB": "655dbe8 plus cffbb76 acknowledgement; domain semantics unchanged",
+    "COACH": "867fc36 plus cffbb76 acknowledgement; domain semantics unchanged",
+    "WEAR": "3df08a5 plus cffbb76 acknowledgement; domain semantics unchanged, Garmin held",
+    "COMMERCE": "36d0b0f plus cffbb76 acknowledgement; domain semantics unchanged, approved supplier fixtures empty",
+    "EXPERIENCE": "e2c1be7 plus cffbb76 acknowledgement; domain semantics unchanged, rights/availability held",
+    "QA": "a002494/4475666 accepted; A45 OPEN/C10 RESOLVED_FIXTURE; no security waiver"
+  },
+  "fixtures": {
+    "uniqueSpecifications": 117,
+    "supplemental": 80,
+    "kind": "synthetic desired outcomes and normalization",
+    "runtimeExecution": "NOT_ACCEPTED",
+    "selectedAdapter": "TL-02_PLATFORM_BINDING.md"
+  },
+  "security": {
+    "gate": "NOT_PASSED",
+    "passingAssertions": 13,
+    "failingAssertions": 45,
+    "blockedMatrixCases": 300,
+    "waivers": []
+  },
+  "ownership": {
+    "originalAssignments": 186,
+    "sharedEditor": "TL",
+    "baselineFilesPreserved": 7
+  },
+  "runtimeDispatch": "Only tickets explicitly released in TL-02_FREEZE_NOTICE.md may begin; acceptance dependencies and FE-02 hold remain",
+  "externalActions": {
+    "paidResources": "USER_APPROVAL_REQUIRED",
+    "deployment": "USER_APPROVAL_REQUIRED",
+    "productionEnabled": false,
+    "symphonyLiveDispatch": false
+  },
+  "artifacts": [
+    {
+      "path": "docs/technical-lead/sprint/CONTRACTS.md",
+      "sha256": "af090694e58b2076697fac516bc57d46d8df6de79eeb95b2c21a33b4b3c2a52a"
+    },
+    {
+      "path": "docs/technical-lead/sprint/TL-02_RECONCILIATION.md",
+      "sha256": "3d90206c2a78ad75d071682d59b8ee2c57b2e285fae9c7784492dd242955776e"
+    },
+    {
+      "path": "docs/technical-lead/sprint/TL-02_FINAL_SEMANTICS.md",
+      "sha256": "512713dca66adab801a853cf5f9cb363a627472f77cba02cd59315097f02b77c"
+    },
+    {
+      "path": "docs/technical-lead/sprint/TL-02_PLATFORM_BINDING.md",
+      "sha256": "f116436a06535d382b1fb9d5bb3143e811f19e8acca08cc4849a87e1147f9382"
+    },
+    {
+      "path": "docs/technical-lead/sprint/contract-fixtures.json",
+      "sha256": "1cfdff0cb384337a8f6585d0f18d74275eced3ee8924145d43a14228ba6462b4"
+    },
+    {
+      "path": "docs/technical-lead/sprint/contract-review-cases.json",
+      "sha256": "2a49fd01d71709e1f5913eddee6f2771238d26e6718c91bc6ca072337b31a949"
+    },
+    {
+      "path": "docs/technical-lead/sprint/checks/validate-contract-fixtures.mjs",
+      "sha256": "3d8f9d5724ed3380af659baf78ad465ca2ac4aae4232ce6360a5c7f0f4c9536b"
+    }
+  ]
+}

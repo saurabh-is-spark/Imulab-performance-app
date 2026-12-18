@@ -1,0 +1,30 @@
+{
+  "observedAtUtc": "2026-10-29T15:49:59.138Z",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "port": 5432,
+  "executionContext": "Codex permitted unsandboxed standalone probe, not user Terminal",
+  "environmentKeyNames": [
+    "PATH",
+    "__CF_USER_TEXT_ENCODING"
+  ],
+  "nodeVersion": "v24.13.0",
+  "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+  "caSha256": "700723581420dd1ac98fd7e9ac529f0ef210eadcaf87fc868a3ad7d114c2f3b7",
+  "timeoutMs": 5000,
+  "connectionAttempts": 0,
+  "lookupInvocations": 0,
+  "authenticationAttempts": 0,
+  "startupPacketsSent": 0,
+  "sqlQueries": 0,
+  "sslRequestBytes": 0,
+  "stage": "LOOKUP",
+  "lookupOptions": {
+    "hints": 1024,
+    "all": true
+  },
+  "status": "FAILED",
+  "errorCode": "LOOKUP_OPTIONS_MISMATCH",
+  "elapsedMs": 3,
+  "socketDestroyed": true,
+  "tlsSocketDestroyed": null
+}

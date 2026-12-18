@@ -1,0 +1,6 @@
+~					9 text field (settable) Address and search bar, Placeholder: Ask Google or type a URL, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=3ee84134-4271-4625-97f2-618c631de539
++									382 container 403: Email delivery is disabled in synthetic staging.
++										383 text 403: EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.
++											396 text Request started 10/10/2026, 12:36:27
++											405 pop-up button Log ID 3ee84134-4271-4625-97f2-618c631de539
++											406 pop-up button Status 403
