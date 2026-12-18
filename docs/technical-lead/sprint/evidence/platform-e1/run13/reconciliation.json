@@ -1,0 +1,57 @@
+{
+  "disposition": "MATCHING_SOURCE_VALUES_OBSERVED_TIMING_GATE_NOT_PASSED",
+  "executedSource": "8dbcca8c93b64edfeff5d27554c680814e615aec",
+  "runId": "24b3cbb3-5d50-4c6d-b35e-23f335d9ac7c",
+  "originalReportStatus": "OBSERVED_NOT_ACCEPTED",
+  "reportSha256": "3a4d682f32be59a2d8c5666bee9a482780ae09ca45b9619144d8e60f94357a27",
+  "csvSha256": "a34faaede96a33a4f967e4c2db0f26ad25821b4106d2595ab6eed38b08451d25",
+  "probeCalls": 16,
+  "independentRows": 3,
+  "sampleComparisons": [
+    {
+      "sample": "A1",
+      "subjectSessionOriginalAndValidityMatch": true
+    },
+    {
+      "sample": "A2",
+      "subjectSessionOriginalAndValidityMatch": true
+    },
+    {
+      "sample": "B1",
+      "subjectSessionOriginalAndValidityMatch": true
+    },
+    {
+      "sample": "A1-refreshed",
+      "subjectSessionOriginalAndValidityMatch": true
+    }
+  ],
+  "refreshStable": true,
+  "localTiming": {
+    "openedAtMs": 1791659310191,
+    "sentAtMs": 1791659322663,
+    "receivedAtMs": 1791659355261,
+    "closedAtMs": 1791659355192,
+    "receiveLateByMs": 69,
+    "entireIntervalInsideWindow": false
+  },
+  "confirmedCollectionDefect": "Browser accessibility exposed only four visible table headers; capture loop waited for all six and finished 69ms after the actual window close. CSV downloaded from the same existing result retained all six columns without rerunning SQL.",
+  "dbObservedAt": [
+    "2026-10-10 19:08:43.143251+00",
+    "2026-10-10 19:08:43.143272+00",
+    "2026-10-10 19:08:43.143273+00"
+  ],
+  "clockLimit": "Database observation times are a separate clock; no common-clock bound is inferred.",
+  "independentQaReview": "PENDING_ACCOUNT_USAGE_LIMIT",
+  "cleanup": {
+    "tokenHookDisabledAtMs": 1791659402984,
+    "finalInventoryCapturedAtMs": 1791659472489,
+    "tokenHook": "disabled",
+    "emailDenial": "enabled",
+    "fixtureSessionRows": 0,
+    "fixtureCount": 5,
+    "canaryUsers": 0
+  },
+  "retryReleased": false,
+  "core05Accepted": false,
+  "phoneAccepted": false
+}

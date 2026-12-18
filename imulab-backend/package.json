@@ -1,0 +1,21 @@
+{
+  "name": "imulab-garmin-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "IMULAB Garmin integration backend scaffold",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "dev:watch": "node --watch src/server.mjs",
+    "start": "node src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/env.mjs && node --check src/router.mjs && node --check src/store.mjs && node --check src/garmin.mjs && node --check src/http.mjs && node --check src/handlers/garminAuthHandlers.mjs && node --check src/handlers/garminWebhookHandlers.mjs && node --check src/handlers/wearableHandlers.mjs && node --check src/workers/garminQueueWorker.mjs && node --check src/lab/canonical.mjs && node --check src/lab/upsert.mjs && node --check src/lab/adapters/alderley.mjs && node src/lab/check.mjs && npm run test:core",
+    "test:core": "node --test test/core/*.test.mjs",
+    "test:core:persistence": "node --test test/core/persistence/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "expo": "^55.0.5",
+    "jose": "6.2.12",
+    "pg": "8.23.0"
+  }
+}

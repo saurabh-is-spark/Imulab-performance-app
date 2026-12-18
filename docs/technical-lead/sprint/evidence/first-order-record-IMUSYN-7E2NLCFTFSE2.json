@@ -1,0 +1,16 @@
+{
+  "kind": "alderley_first_synthetic_order",
+  "sampleId": "IMUSYN-7E2NLCFTFSE2",
+  "panel": "ProEdge",
+  "testPanel": "AST+GGT+GLU+IN+FERR+VITD+ALT+ALP+ALB+HBA1",
+  "sampleTaken": "2026-11-05T09:00:00Z",
+  "host": "hppcb8osge.execute-api.eu-west-2.amazonaws.com",
+  "payloadSha256": "dafc297b6faa8bc3599c6e9cb8b2c5d138e36c596af9404705cf9056a1d35153",
+  "sentAt": "2026-11-04T14:40:32.949Z",
+  "answeredAt": "2026-11-04T14:40:35.349Z",
+  "httpStatus": 201,
+  "outcome": "accepted",
+  "vendorMessage": "Order created successfully.",
+  "vendorSampleId": "IMUSYN-7E2NLCFTFSE2",
+  "approvedBy": "IMULAB Test"
+}

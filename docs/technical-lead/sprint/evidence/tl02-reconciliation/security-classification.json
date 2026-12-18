@@ -1,0 +1,1426 @@
+{
+  "generatedAt": "2026-09-18T17:30:39.287Z",
+  "inspectedCommit": "991c090893a6e5ca34d1a88b2b7d81187c4bfc91",
+  "runtimeChanged": false,
+  "execution": "isolated QA router harness; synthetic store and SDK; network blocked",
+  "counts": {
+    "A": 45,
+    "B": 0,
+    "C": 10
+  },
+  "totalFailures": 55,
+  "blockedMatrixCases": 300,
+  "securityGate": "NOT_PASSED",
+  "waivers": [],
+  "failures": [
+    {
+      "id": "GET /admin/wearables/clients :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /admin/wearables/clients",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Admin route lacks verified actor; an empty stub is not authentication.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /admin/wearables/clients :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /admin/wearables/clients",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Admin route lacks verified actor; an empty stub is not authentication.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/care-plans :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/care-plans",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client plan route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/care-plans :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/care-plans",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client plan route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/panels",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client list returns synthetic private markers without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/panels",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client list returns synthetic private markers without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/panels/:param3",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client detail returns synthetic private markers without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/panels/:param3",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client detail returns synthetic private markers without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/partners/:param3/consent :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/partners/:param3/consent",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Consent metadata is selected by path IDs without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/partners/:param3/consent :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/partners/:param3/consent",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Consent metadata is selected by path IDs without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/product-orders :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/product-orders",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client order route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/product-orders :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/product-orders",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Client order route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/wearables :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/wearables",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Protected wearable route lacks authentication; current projection is held/empty.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/wearables :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/wearables",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Protected wearable route lacks authentication; current projection is held/empty.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/wearables/garmin/cycle :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/wearables/garmin/cycle",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Protected cycle route lacks authentication; current cached measurements are suppressed.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/wearables/garmin/cycle :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/wearables/garmin/cycle",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Protected cycle route lacks authentication; current cached measurements are suppressed.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/wearables/sync-status :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/wearables/sync-status",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Protected status route lacks authentication; current statuses do not establish data access.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /clients/:param1/wearables/sync-status :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /clients/:param1/wearables/sync-status",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Protected status route lacks authentication; current statuses do not establish data access.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /panels :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /panels",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Global list returns both synthetic athletes without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /panels :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /panels",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Global list returns both synthetic athletes without a verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /panels/:param1 :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /panels/:param1",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Global detail alias bypasses actor authentication.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /panels/:param1 :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /panels/:param1",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Global detail alias bypasses actor authentication.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 403,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Explicit interim 403 roster lockdown conflicts with generic 401 fixture.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 403,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Explicit interim 403 roster lockdown conflicts with generic 401 fixture.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/care-plans :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients/:param3/care-plans",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Partner plan route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/care-plans :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients/:param3/care-plans",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Partner plan route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/panels :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients/:param3/panels",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "COACH-04"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Path partner ID impersonates a grantee; consent lookup is not authentication.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/panels :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients/:param3/panels",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "COACH-04"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Path partner ID impersonates a grantee; consent lookup is not authentication.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/product-orders :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients/:param3/product-orders",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Partner order route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/product-orders :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/clients/:param3/product-orders",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Partner order route lacks authentication; empty stub.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/coach-workspace :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/coach-workspace",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Supplied partner ID yields workspace projection without verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/coach-workspace :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/coach-workspace",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Supplied partner ID yields workspace projection without verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/metrics :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/metrics",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Supplied partner ID yields counts without verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/metrics :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/metrics",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Supplied partner ID yields counts without verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/panels/:param3",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "COACH-04"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Partner/global detail alias checks path-ID consent without verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /partners/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /partners/:param1/panels/:param3",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "COACH-04"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Partner/global detail alias checks path-ID consent without verified actor.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /users :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /users",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 403,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Explicit interim 403 enumeration lockdown conflicts with generic 401 fixture.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /users :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /users",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 403,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Explicit interim 403 enumeration lockdown conflicts with generic 401 fixture.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /users/by-email :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "GET /users/by-email",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 403,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Explicit interim 403 lookup lockdown conflicts with generic 401 fixture.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "GET /users/by-email :: forged denies before data or vendor work [CORE-06]",
+      "route": "GET /users/by-email",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 403,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Explicit interim 403 lookup lockdown conflicts with generic 401 fixture.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/ai/qa :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/ai/qa",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 500,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "CORE-12",
+        "CORE-03"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized request reaches SDK stub; its exception causes 500, not authentication denial.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/ai/qa :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/ai/qa",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 500,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "CORE-12",
+        "CORE-03"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized request reaches SDK stub; its exception causes 500, not authentication denial.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/ai/recommendations :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/ai/recommendations",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 500,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "CORE-12",
+        "CORE-03"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized request reaches SDK stub; its exception causes 500, not authentication denial.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/ai/recommendations :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/ai/recommendations",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 500,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "CORE-12",
+        "CORE-03"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized request reaches SDK stub; its exception causes 500, not authentication denial.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/ai/summary :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/ai/summary",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 500,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "CORE-12",
+        "CORE-03"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized request reaches SDK stub; its exception causes 500, not authentication denial.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/ai/summary :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/ai/summary",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 500,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "CORE-12",
+        "CORE-03"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized request reaches SDK stub; its exception causes 500, not authentication denial.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/panels",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 201,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "LAB-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized order request changes synthetic persisted state.",
+      "effects": {
+        "stateChanged": true,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/panels",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 201,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "LAB-06"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Unauthorized order request changes synthetic persisted state.",
+      "effects": {
+        "stateChanged": true,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/complete :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/wearables/garmin/oauth/complete",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 503,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Uniform held Garmin 503 precedes work; generic 401 fixture is incompatible.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/complete :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/wearables/garmin/oauth/complete",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 503,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Uniform held Garmin 503 precedes work; generic 401 fixture is incompatible.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/start :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/wearables/garmin/oauth/start",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 503,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Uniform held Garmin 503 precedes work; generic 401 fixture is incompatible.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/start :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /clients/:param1/wearables/garmin/oauth/start",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 503,
+      "category": "C",
+      "tickets": [
+        "QA-02",
+        "TL-02"
+      ],
+      "owner": "QA (TL contract review)",
+      "reason": "Uniform held Garmin 503 precedes work; generic 401 fixture is incompatible.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /integrations/:param1/reconcile :: anonymous denies before data or vendor work [CORE-06]",
+      "route": "POST /integrations/:param1/reconcile",
+      "scenario": "anonymous",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 400,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "LAB-04"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Missing vendor secret is accepted; body validation returns 400 after the auth gap.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "POST /integrations/:param1/reconcile :: forged denies before data or vendor work [CORE-06]",
+      "route": "POST /integrations/:param1/reconcile",
+      "scenario": "forged",
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 400,
+      "category": "A",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "LAB-04"
+      ],
+      "owner": "CORE (TL wiring; domain integration as listed)",
+      "reason": "Missing vendor secret is accepted; body validation returns 400 after the auth gap.",
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "status": "OPEN",
+      "waived": false
+    },
+    {
+      "id": "revoked grant cannot be bypassed by an anonymous client/global result URL [CORE-06/COACH-04]",
+      "category": "A",
+      "owner": "CORE + COACH; TL route integration",
+      "tickets": [
+        "CORE-05",
+        "CORE-06",
+        "COACH-04"
+      ],
+      "expectedStatuses": [
+        401
+      ],
+      "observedStatus": 200,
+      "reason": "Revoked consent is bypassed by alternate unauthenticated client/global URLs.",
+      "alternateUrls": [
+        {
+          "url": "/clients/athlete-a/panels",
+          "status": 200,
+          "privateMarkerSentinel": true
+        },
+        {
+          "url": "/clients/athlete-a/panels/panel-a",
+          "status": 200,
+          "privateMarkerSentinel": true
+        },
+        {
+          "url": "/panels/panel-a",
+          "status": 200,
+          "privateMarkerSentinel": true
+        },
+        {
+          "url": "/panels?clientId=athlete-a",
+          "status": 200,
+          "privateMarkerSentinel": true
+        }
+      ],
+      "status": "OPEN",
+      "waived": false
+    }
+  ]
+}

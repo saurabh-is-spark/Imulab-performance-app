@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "kind": "direct app-server synthetic coding canary, not tracker rollout approval",
+  "model": "gpt-6-astra",
+  "files": [
+    "CANARY.md"
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "clientInfo": {
+          "name": "imulab_symphony_smoke",
+          "version": "1.0"
+        },
+        "capabilities": {
+          "experimentalApi": true
+        }
+      }
+    },
+    {
+      "method": "initialized",
+      "params": {}
+    },
+    {
+      "id": 2,
+      "method": "thread/start",
+      "params": {
+        "cwd": "/private/tmp/imulab-symphony-smoke/coding-canary",
+        "ephemeral": true,
+        "persistExtendedHistory": false
+      }
+    },
+    {
+      "id": 3,
+      "method": "turn/start",
+      "params": {
+        "threadId": "01a0b582-a554-77f3-b1ab-d37becc4d3f9",
+        "input": [
+          {
+            "type": "text",
+            "text": "Synthetic Symphony ticket SYM-001. Create only CANARY.md in the current empty directory, with exactly IMULAB_STANDARD_OK followed by a newline. Use apply_patch. Do not read any other files, access network, run shell commands, or request permissions. Then stop."
+          }
+        ]
+      }
+    }
+  ],
+  "completion": {
+    "method": "turn/completed",
+    "params": {
+      "threadId": "01a0b582-a554-77f3-b1ab-d37becc4d3f9",
+      "turn": {
+        "id": "01a0b582-a56d-71c2-84fa-3a8e0e2fdb26",
+        "items": [
+          {
+            "type": "agentMessage",
+            "id": "msg_027085e149c96369016aad715a107887d28261670f04fa2c5d",
+            "text": "Created CANARY.md with exactly `IMULAB_STANDARD_OK` followed by a newline.",
+            "phase": "final_answer",
+            "memoryCitation": null,
+            "delivery": null,
+            "questions": null
+          }
+        ],
+        "itemsView": "summary",
+        "status": "completed",
+        "error": null,
+        "startedAt": 1789751633,
+        "completedAt": 1789751642,
+        "durationMs": 9392
+      }
+    },
+    "emittedAtMs": 1789751642655
+  }
+}

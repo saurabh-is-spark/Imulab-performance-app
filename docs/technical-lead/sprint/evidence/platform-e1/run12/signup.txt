@@ -1,0 +1,65 @@
+The following is a diff from the previous accessibility tree for Window: "Sign In / Providers | Authentica…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
++									522 container
++										523 switch Allow new users to sign up, Value: off
++										524 text Allow new users to sign up If this is disabled, new users will not be able to sign up to your application
++									525 container
++										526 switch Allow manual linking, Value: off
++										527 text Allow manual linking Enable
++										528 link manual linking APIs, Value: supabase.com/docs/guides/auth/auth-identity-linking#manual-linking-beta
++										529 text for your project
++									530 container
++										531 switch Allow anonymous sign-ins, Value: off
++										532 text Allow anonymous sign-ins Enable
++										533 link anonymous sign-ins, Value: supabase.com/docs/guides/auth/auth-anonymous
++										534 text for your project
++									535 container
++										536 switch Confirm email, Value: on
++										537 text Confirm email Users will need to confirm their email address before signing in for the first time
++									538 button (disabled) Save changes
++									539 button Email auth icon Email ENABLED
++									540 button Phone auth icon Phone DISABLED
++									541 button SAML 2.0 auth icon SAML 2.0 DISABLED
++									542 button Web3 Wallet auth icon Web3 Wallet DISABLED
++									543 button Apple auth icon Apple DISABLED
++									544 button Azure auth icon Azure DISABLED
++									545 button Bitbucket auth icon Bitbucket DISABLED
++									546 button Discord auth icon Discord DISABLED
++									547 button Facebook auth icon Facebook DISABLED
++									548 button Figma auth icon Figma DISABLED
++									549 button GitHub auth icon GitHub DISABLED
++									550 button GitLab auth icon GitLab DISABLED
++									551 button Google auth icon Google DISABLED
++									552 button Kakao auth icon Kakao DISABLED
++									553 button KeyCloak auth icon KeyCloak DISABLED
++									554 button LinkedIn (OIDC) auth icon LinkedIn (OIDC) DISABLED
++									555 button Notion auth icon Notion DISABLED
++									556 button Twitch auth icon Twitch DISABLED
++									557 button X / Twitter (OAuth 2.0) auth icon X / Twitter (OAuth 2.0) DISABLED
++									558 button Twitter (Deprecated) auth icon Twitter (Deprecated) DISABLED
++									559 button Slack (OIDC) auth icon Slack (OIDC) DISABLED
++									560 button Slack (Deprecated) auth icon Slack (Deprecated) DISABLED
++									561 button Spotify auth icon Spotify DISABLED
++									562 button WorkOS auth icon WorkOS DISABLED
++									563 button Zoom auth icon Zoom DISABLED
++									564 container
++										565 text field (settable) Search custom providers
++										566 image
++									567 pop-up button Provider Type
++									568 pop-up button Status
++									569 button New Provider
++									570 container
++										571 table
++											572 row
++												573 column header
++													574 button NAME
++												575 column header
++													576 button IDENTIFIER
++												577 column header
++													578 button TYPE
++												579 column header
++													580 text ENABLED
++												581 column header
++											582 row
++												583 cell 0-4
++													584 text No custom providers found
+The focused UI element is 429 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers

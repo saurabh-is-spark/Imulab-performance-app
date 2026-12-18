@@ -1,0 +1,23 @@
+✔ empty, whitespace, JSON primitives and the exact byte limit remain valid (2.660458ms)
+✔ streamed limit counts UTF-8 bytes, not characters or chunks (1.090875ms)
+✔ already decoded and non-byte streams cannot obscure wire-byte limits (0.422042ms)
+✔ known oversize fails before reading; malformed and misleading lengths fail (0.995ms)
+✔ malformed JSON and malformed UTF-8 never expose parser detail (0.394875ms)
+✔ only bounded internal configuration is accepted; headers cannot raise limits (0.373875ms)
+✔ absolute deadline ends a drip stream and bounds teardown without an end event (1085.381292ms)
+✔ success, stream errors and premature close clear read timers and listeners (1.126875ms)
+✔ actual HTTP exact/chunked controls and 413/400 denials recover with unique correlation (15.9995ms)
+✔ actual HTTP stalled, slow and too-short declared bodies reach an absolute deadline (306.368583ms)
+✔ actual HTTP client abort settles the read without effects or leaked sockets (42.970083ms)
+✔ actual parser and handler failures omit sensitive detail from responses and logs (4.791625ms)
+✔ legacy caller masking remains explicit pending the TL router adapter (1.457708ms)
+✔ safe response helpers avoid repeat writes and never trust inbound correlation (0.173916ms)
+✔ duplicate parser failures produce one safe response and clear their close timer (0.22725ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2531.176042

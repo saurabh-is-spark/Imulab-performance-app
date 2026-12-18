@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "core-application-binding-retirement-v1",
+  "runId": "5ab11197-73b8-4dff-8ea2-5f3954b9a302",
+  "approvalSha256": "8ac0555ed99e77e05ffe5b66d14e98c5c6c99873bb79daa439a55acf98e79e54",
+  "retiredAt": "2026-10-12T07:03:45.608Z",
+  "launcherPath": "/private/tmp/imulab-staging-check-5ab11197/start.sh",
+  "retiredPath": "/private/tmp/imulab-staging-check-5ab11197/start.sh.retired",
+  "launcherSha256": "3d0a040391480d6c9688a819f5402c57f384f9ad5a68ce0b33f365990a668965",
+  "state": "CONSUMED_RETIRED_NO_RETRY",
+  "saved": [
+    {
+      "file": "direct-result-20261012.json",
+      "sha256": "55eeba1149cd3ac6fcb4ac88955ab8a909bc8ba4fbc1ea7dc06d5b5df72f69e9"
+    },
+    {
+      "file": "direct-run-claim-20261012.json",
+      "sha256": "b75ab52c7980c76701d1ee29e493170a7c6a052758b00f4b8456391a6cd0e26d"
+    },
+    {
+      "file": "direct-approval-claim-20261012.json",
+      "sha256": "b75ab52c7980c76701d1ee29e493170a7c6a052758b00f4b8456391a6cd0e26d"
+    },
+    {
+      "file": "direct-outcome-20261012.json",
+      "sha256": "90600426c4cabbc11933944380c4545cac645a5e676199d7fc6f42ebf953b70e"
+    }
+  ],
+  "independentInventory": "PENDING"
+}

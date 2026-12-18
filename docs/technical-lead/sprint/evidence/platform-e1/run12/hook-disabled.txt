@@ -1,0 +1,114 @@
+The following is a diff from the previous accessibility tree for Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 308-312, 315-321, 323, 326-342
+~0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Secondary Actions: Raise, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+~					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Placeholder: Ask Google or type a URL
+~					203 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+~							307 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks#main
++							308 container
++								309 link Supabase Back to organization home, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								310 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								311 pop-up button Show organizations
++								312 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								313 pop-up button Show organization projects
++								314 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								315 pop-up button Show project branches
++								316 button Connect
++								317 pop-up button Feedback
++								318 pop-up button Search...
++								319 button Help
++								320 button Advisor Center
++								321 button SQL Editor
++								322 button AI Assistant
++								323 pop-up button IMULABUK
++									324 image IMULABUK
++							325 container
++								326 container
++									327 content list
++										328 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++										329 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
++										330 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
++									331 content list
++										332 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
++										333 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++										334 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
++										335 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
++										336 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
++										337 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
++									338 content list
++										339 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
++										340 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
++										341 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
++										342 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++									343 content list
++										344 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
++								345 pop-up button Sidebar control
++							346 container
++								347 container
++									348 heading Authentication, Value: 4
++										349 text Authentication
++									350 container Sidebar, Secondary Actions: Cancel
++										351 content list
++											352 text MANAGE
++											353 link Users, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++											354 link OAuth Apps, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/oauth-apps
++											355 text NOTIFICATIONS
++											356 link Emails, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/templates
++											357 text CONFIGURATION
++											358 link Policies, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/policies
++											359 link Sign In / Providers, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
++											360 link Passkeys BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
++											361 link OAuth Server BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/oauth-server
++											362 link Sessions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/sessions
++											363 link Rate Limits, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/rate-limits
++											364 link Multi-Factor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/mfa
++											365 link URL Configuration, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/url-configuration
++											366 link Attack Protection, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/protection
++											367 link Auth Hooks BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
++											368 link Audit Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/audit-logs
++											369 link Performance, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/performance
++								370 container
++									371 heading Auth Hooks, Value: 1
++										372 text Auth Hooks
++									373 text Customize your authentication flow
++									374 link Docs, Value: supabase.com/docs/guides/auth/auth-hooks
++									375 heading Hooks, Value: 2
++										376 text Hooks
++									377 pop-up button Add hook
++									378 image
++									379 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									380 text field (disabled) Schema Schema, Help: imulab_staging_controls
++									381 button Copy
++									382 text Function
++									383 text field (disabled) Function Function, Help: deny_auth_email
++									384 button Copy
++									385 image
++									386 text ENABLED
++									387 pop-up button Open actions for Send Email hook
++									388 image
++									389 text Customize Access Token (JWT) Claims hook Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT. Type Postgres function Schema
++									390 text field (disabled) imulab_staging_session_claims
++									391 button Copy
++									392 text Function
++									393 text field (disabled) custom_access_token_hook
++									394 button Copy
++									395 text DISABLED
++									396 pop-up button Open actions for Customize Access Token (JWT) Claims hook
++							397 container
++								398 button Close banner
++								399 text PREVIEW
++								400 text User growth
++								401 text Track how your user base is trending.
++								402 container
++									403 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
++								404 text Explorer & Notebooks
++								405 text New unified workspace for querying data and chatting with Assistant.
++								406 button Enable Explorer
++							407 container Notifications alt+T
++								408 content list
++									409 container
++										410 button Close toast
++										411 image
++										412 text Successfully updated Customize Access Token (JWT) Claims hook.
++							306 text Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase
+The focused UI element is 203 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

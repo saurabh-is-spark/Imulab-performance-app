@@ -1,0 +1,15 @@
+{
+  "candidate": "dfc91087b7850244b5203e2448fd77091b2f2e6d",
+  "commands": [
+    {
+      "name": "corrected-candidate-suite",
+      "exitCode": 0,
+      "durationSeconds": 34.856
+    },
+    {
+      "name": "corrected-independent",
+      "exitCode": 0,
+      "durationSeconds": 6.743
+    }
+  ]
+}

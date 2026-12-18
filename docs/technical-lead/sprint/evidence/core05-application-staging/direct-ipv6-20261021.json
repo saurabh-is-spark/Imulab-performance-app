@@ -1,0 +1,15 @@
+{
+  "observedAtUtc": "2026-10-21T16:21:34.827Z",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "port": 5432,
+  "purpose": "One explicit IPv6 TCP attempt to the DNS-resolved staging host, avoiding failed OS family selection; no application bytes",
+  "timeoutMs": 5000,
+  "authenticationAttempts": 0,
+  "applicationBytesSent": 0,
+  "connectionAttempts": 1,
+  "stage": "TCP_IPV6",
+  "status": "FAILED",
+  "code": "EHOSTUNREACH",
+  "elapsedMs": 92,
+  "socketDestroyed": true
+}

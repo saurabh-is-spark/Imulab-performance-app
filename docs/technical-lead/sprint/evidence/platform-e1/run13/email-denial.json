@@ -1,0 +1,9 @@
+{
+  "observedAtMs": 1791659058466,
+  "requestDisplayedAt": "10/10/2026, 20:02:52 Europe/London",
+  "path": "/invite",
+  "status": 403,
+  "message": "Email delivery is disabled in synthetic staging.",
+  "basis": "Actual Supabase Auth log for the single invitation; no repeat submission",
+  "noIndependentSmtpAudit": true
+}

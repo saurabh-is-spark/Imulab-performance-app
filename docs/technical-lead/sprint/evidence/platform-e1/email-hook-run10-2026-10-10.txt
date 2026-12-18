@@ -1,0 +1,9 @@
+1 AXWebArea Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+				84 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
+				85 text field (disabled) Schema Schema, Help: imulab_staging_controls, ID: schema
+				91 text ENABLED
+				92 pop up button (collapsed) Description: Open actions for Send Email hook, ID: radix-_r_41_, Secondary Actions: Expand
+				95 text field (disabled) Description: imulab_staging_session_claims, ID: schema
+				98 text field (disabled) Description: custom_access_token_hook, ID: functionName
+				100 text DISABLED
+The focused UI element is 1 AXWebArea Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

@@ -1,0 +1,85 @@
+{
+  "status": "BLOCKED_NOT_ACTIVE",
+  "base": "659177704f994cd87aae87d6c66defcb0e7082cf",
+  "main_unchanged": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "tl02_freeze": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+  "vm": {
+    "name": "imulab-symphony",
+    "root": "/Users/Shared/imulab-symphony",
+    "state": "running",
+    "host_filesystem_mounts_observed": 0,
+    "cpus": 2,
+    "memory_gib": 2,
+    "disk_gib": 6,
+    "kernel_current_boot": "6.8.0-142-generic"
+  },
+  "offline_regressions": {
+    "passed": 123,
+    "exit_code": 0,
+    "log": "offline-tests.txt",
+    "os_and_github_boundaries_mocked": true
+  },
+  "os_probe_results": {
+    "passed": 20,
+    "failed": 0,
+    "report": "linux-probes-followup.json",
+    "previous_failed_report": "linux-probes.json",
+    "actual_model_turn": false,
+    "isolation_accepted": false
+  },
+  "credentials": {
+    "repository_admin_access": "specialist_verified",
+    "reader_app": "not_created",
+    "controller_app": "not_created",
+    "browser_control": "restored",
+    "dedicated_model_login": "not_configured",
+    "github_account_verification": "user_completed",
+    "intake": "installed_loopback_root_only_no_keys"
+  },
+  "approval": {
+    "apparmor_exception": "approved_and_installed_after_renewed_user_authorization",
+    "global_userns_restriction": 1,
+    "setup_link_transfer": "rejected_pending_specific_user_approval",
+    "setup_link_disclosed": false
+  },
+  "canary": {
+    "engineering_ticket": "CORE-03",
+    "tracked_control_plane_run": false,
+    "engineering_run": false,
+    "live_dispatch_enabled": false
+  },
+  "artifacts": {
+    "linux-probes.json": "b4e9a45901b6cbb4a9d1f0639d11fc6e1e83de93b843f7aa053cda72dec3800e",
+    "offline-tests.txt": "c62e42d6e9190284c67365156d5a1d93b2b1a7d7dcc47947f6cb7fd291c49228",
+    "linux-probes-followup.json": "91e9511798e41abd527d08a634dcde1fa4076d1e426e3b4455502a17c6e42cbc",
+    "firewall-probes.json": "fc4a2965f9e4adee83bf8995ddc27d1435db8bc5a289bb7aa62beb87c70a4e68",
+    "followup-tests.txt": "bd472b8a888ffdac8766f6a9696c77e87ec38bbf76d1516d089998352beb7db2",
+    "model-egress-probes.json": "f67f84e9c7ff5c9cfcf74b4375046358417ad4ed21d1b0fa86b0edac0e86c3eb",
+    "operational-inventory.json": "e12f71a20c8bcaa0ed5dc712541ab16d92cb676d8493d3432ab68ae8a2d13bb6"
+  },
+  "previous_summary_base": "ae8f7879a857d75533da5ed5580d6b8732386dd7",
+  "firewall_controls": {
+    "passed": 6,
+    "failed": 0,
+    "report": "firewall-probes.json",
+    "model_egress": "only_127.0.0.1:8890_then_fixed_HTTPS_destinations",
+    "worker_egress": "deny_all"
+  },
+  "intake_regressions": {
+    "passed": 11,
+    "independent_review": "three_findings_corrected",
+    "actual_github_conversion": false
+  },
+  "followup_regressions": {
+    "passed": 139,
+    "exit_code": 0,
+    "log": "followup-tests.txt",
+    "actual_github_conversion": false
+  },
+  "model_proxy": {
+    "installed": true,
+    "actual_transport_checks_passed": 4,
+    "report": "model-egress-probes.json",
+    "authenticated_model_access": false
+  }
+}

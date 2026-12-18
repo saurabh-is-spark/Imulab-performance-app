@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-09-30T09:58:49.215Z",
+  "root": "/Users/christymarshall/Desktop/IMULAB_app",
+  "testedMaxBodyBytes": 1048576,
+  "mode": "explicit disposable demo runtime for transport only; no staging/provider acceptance",
+  "providerTransportBlocked": true,
+  "inheritedCredentials": false,
+  "results": [
+    {
+      "name": "malformed login body retains safe validation response",
+      "status": "FAIL",
+      "code": "ERR_ASSERTION",
+      "reason": "Expected values to be strictly equal:"
+    },
+    {
+      "name": "known oversized length fails before waiting for body",
+      "status": "FAIL",
+      "code": "ASSERTION_OR_TRANSPORT",
+      "reason": "TL_RESPONSE_DEADLINE"
+    },
+    {
+      "name": "chunked oversized login retains413 through handler catch",
+      "status": "FAIL",
+      "code": "ERR_ASSERTION",
+      "reason": "Expected values to be strictly equal:"
+    },
+    {
+      "name": "AI route does not remap malformed body to500 or echo parser text",
+      "status": "FAIL",
+      "code": "ERR_ASSERTION",
+      "reason": "Expected values to be strictly equal:"
+    },
+    {
+      "name": "safe server-generated correlation identifiers differ per request",
+      "status": "FAIL",
+      "code": "ERR_ASSERTION",
+      "reason": "Expected values to be strictly equal:"
+    },
+    {
+      "name": "submitted credentials and health marker absent from logs",
+      "status": "PASS",
+      "observation": {
+        "markerAbsent": true
+      },
+      "healthyAfter": true
+    }
+  ],
+  "passed": 1,
+  "failed": 5,
+  "childExited": true,
+  "temporaryRemoved": true
+}

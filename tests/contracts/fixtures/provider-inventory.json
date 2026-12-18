@@ -1,0 +1,469 @@
+{
+  "baseline": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+  "description": "Reviewed integration inventory. Route presence, unavailable operations, isolated demo and stubs are separate from functional/authenticated coverage; none is a passing integration claim.",
+  "methods": [
+    {
+      "name": "authenticate",
+      "method": "POST",
+      "path": "/auth/login",
+      "coverage": "demo-only",
+      "routePresence": "present"
+    },
+    {
+      "name": "getUserByEmail",
+      "method": "GET",
+      "path": "/users/by-email",
+      "coverage": "disabled-server",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPanelsByClientId",
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPanelById",
+      "method": "GET",
+      "path": "/panels/audit",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPanelForClientById",
+      "method": "GET",
+      "path": "/clients/3/panels/audit",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPanelForPartnerById",
+      "method": "GET",
+      "path": "/partners/2/panels/audit",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPanelsForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/panels",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPanels",
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getUsersByRole",
+      "method": "GET",
+      "path": "/users",
+      "coverage": "disabled-server",
+      "routePresence": "present"
+    },
+    {
+      "name": "updateUserProfilePhoto",
+      "method": "PUT",
+      "path": "/users/audit/profile-photo",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "linkClientToPartnerByIds",
+      "method": "POST",
+      "path": "/admin/links",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "linkClientToPartner",
+      "method": "POST",
+      "path": "/clients/link-partner",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "assignClientToPartner",
+      "method": "POST",
+      "path": "/admin/links",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getClientsByPartnerId",
+      "method": "GET",
+      "path": "/partners/2/clients",
+      "coverage": "disabled-server",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPartnerClientInvites",
+      "method": "GET",
+      "path": "/partners/2/client-invites",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "createPartnerClientInvite",
+      "method": "POST",
+      "path": "/partners/2/client-invites",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getPartnerMetrics",
+      "method": "GET",
+      "path": "/partners/2/metrics",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "createPanelForClient",
+      "method": "POST",
+      "path": "/clients/3/panels",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getProductsCatalog",
+      "method": "GET",
+      "path": "/catalog/products",
+      "coverage": "stub",
+      "routePresence": "present"
+    },
+    {
+      "name": "getCarePlansForClient",
+      "method": "GET",
+      "path": "/clients/3/care-plans",
+      "coverage": "stub",
+      "routePresence": "present"
+    },
+    {
+      "name": "getCarePlansForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/care-plans",
+      "coverage": "stub",
+      "routePresence": "present"
+    },
+    {
+      "name": "createAutoCarePlanDraft",
+      "method": "POST",
+      "path": "/partners/2/clients/3/care-plans/auto-draft",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "rebuildCarePlanDraftWithAi",
+      "method": "POST",
+      "path": "/partners/2/care-plans/audit/ai-rebuild",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "updatePartnerCarePlanDraft",
+      "method": "PATCH",
+      "path": "/partners/2/care-plans/audit",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "sendCarePlanToClient",
+      "method": "POST",
+      "path": "/partners/2/care-plans/audit/send",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "respondToCarePlan",
+      "method": "POST",
+      "path": "/clients/3/care-plans/audit/response",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "purchaseCarePlanProducts",
+      "method": "POST",
+      "path": "/clients/3/care-plans/audit/purchase",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getProductOrdersForClient",
+      "method": "GET",
+      "path": "/clients/3/product-orders",
+      "coverage": "stub",
+      "routePresence": "present"
+    },
+    {
+      "name": "getProductOrdersForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/product-orders",
+      "coverage": "stub",
+      "routePresence": "present"
+    },
+    {
+      "name": "getPartnerCommissionSummary",
+      "method": "GET",
+      "path": "/partners/2/commissions/summary",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getPartnerCommissionLedger",
+      "method": "GET",
+      "path": "/partners/2/commissions/ledger",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getAdminCommissionLedger",
+      "method": "GET",
+      "path": "/admin/commissions/ledger",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "markCommissionsPaid",
+      "method": "POST",
+      "path": "/admin/commissions/mark-paid",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getPartnerCoachWorkspace",
+      "method": "GET",
+      "path": "/partners/2/coach-workspace",
+      "coverage": "placeholder",
+      "routePresence": "present"
+    },
+    {
+      "name": "updatePartnerCoachProfile",
+      "method": "PATCH",
+      "path": "/partners/2/coach-profile",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "updatePartnerPayoutBankDetails",
+      "method": "PATCH",
+      "path": "/partners/2/payout-bank-details",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getPartnerNotifications",
+      "method": "GET",
+      "path": "/partners/2/notifications",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "markPartnerNotificationsRead",
+      "method": "POST",
+      "path": "/partners/2/notifications/mark-read",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "sendAdminEmailBroadcast",
+      "method": "POST",
+      "path": "/admin/email-broadcasts",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getAdminEmailBroadcasts",
+      "method": "GET",
+      "path": "/admin/email-broadcasts",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getPartnerDirectoryProfile",
+      "method": "GET",
+      "path": "/partners/2/directory-profile",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "preparePartnerDirectoryProfile",
+      "method": "POST",
+      "path": "/partners/2/directory-profile/prepare",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getWebsiteDirectoryExport",
+      "method": "GET",
+      "path": "/website-directory/export",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "updatePartnerSubscriptionPlan",
+      "method": "PUT",
+      "path": "/partners/2/subscription",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getDataSharingConsent",
+      "method": "GET",
+      "path": "/clients/3/partners/2/consent",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "upsertDataSharingConsent",
+      "method": "PUT",
+      "path": "/clients/3/partners/2/consent",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "revokeDataSharingConsent",
+      "method": "POST",
+      "path": "/clients/3/partners/2/consent/revoke",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "sharePanelWithPartner",
+      "method": "POST",
+      "path": "/clients/3/panels/audit/share",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getAuditEventsForClient",
+      "method": "GET",
+      "path": "/clients/3/audit-events",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getAuditEventsForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/audit-events",
+      "coverage": "missing",
+      "routePresence": "missing"
+    },
+    {
+      "name": "getWearableProviders",
+      "method": "GET",
+      "path": "/wearables/providers",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getWearableProviderFlags",
+      "method": "GET",
+      "path": "/wearables/flags",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getWearableInsightForClient",
+      "method": "GET",
+      "path": "/clients/3/wearables",
+      "coverage": "held-projection",
+      "routePresence": "present"
+    },
+    {
+      "name": "connectWearableProviderForClient",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/connect",
+      "coverage": "disabled-before-http",
+      "routePresence": "missing",
+      "provider": "garmin",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/connect",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "disconnectWearableProviderForClient",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/disconnect",
+      "coverage": "disabled-before-http",
+      "routePresence": "missing",
+      "provider": "garmin",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/disconnect",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "beginWearableCloudConnection",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/oauth/start",
+      "coverage": "disabled-before-http",
+      "routePresence": "present",
+      "provider": "garmin",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/oauth/start",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "completeWearableCloudConnection",
+      "method": "POST",
+      "path": "/clients/3/wearables/garmin/oauth/complete",
+      "coverage": "disabled-before-http",
+      "routePresence": "present",
+      "provider": "garmin",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/oauth/complete",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "getWearableSyncStatusesForClient",
+      "method": "GET",
+      "path": "/clients/3/wearables/sync-status",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getWearableAdminSnapshots",
+      "method": "GET",
+      "path": "/admin/wearables/clients",
+      "coverage": "stub",
+      "routePresence": "present"
+    },
+    {
+      "name": "getClientAiSummary",
+      "method": "POST",
+      "path": "/clients/3/ai/summary",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getClientAiRecommendations",
+      "method": "POST",
+      "path": "/clients/3/ai/recommendations",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "getClientAiQaAnswer",
+      "method": "POST",
+      "path": "/clients/3/ai/qa",
+      "coverage": "routed-unverified",
+      "routePresence": "present"
+    },
+    {
+      "name": "logOnboardingPolicyAcceptance",
+      "coverage": "noop"
+    }
+  ],
+  "originalBaseline": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe"
+}

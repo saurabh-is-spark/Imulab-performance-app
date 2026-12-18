@@ -1,0 +1,21 @@
+{
+  "runId": "b2af4f63-76f0-4bd1-9a79-d029e23473fd",
+  "sourceCommit": "ff866a11e161ca798e680ad030ae694761132467",
+  "reportSha256": "ddc44aad0a97bf13be26ed55d1f5ec8d84e47d880793a3379267d212fb380663",
+  "status": "BLOCKED_BEFORE_PROVIDER_DISPATCH",
+  "reason": "PROTECTED_BINDING_INVALID",
+  "providerLoginAttempted": false,
+  "approvalConsumed": true,
+  "retryReleased": false,
+  "hookDisabled": true,
+  "emailDenialEnabled": true,
+  "fixtureSessionsAfter": 0,
+  "inventoryObservedAt": "2026-10-10T17:52:59.083192+00:00",
+  "ledgerLimitation": "Launcher failed before child dispatch; outcome report hash and exit code are null. Retain original blocked report separately, do not invent linkage fields.",
+  "independentReview": "ACCEPTABLE_WITH_LEDGER_LIMITATION",
+  "core05Accepted": false,
+  "probeManagedAuthCalls": 0,
+  "separateStagingOperations": "Approved synthetic email-denial invitation and dashboard configuration/read-only verification occurred outside the launcher; managedCalls0 is not a claim of no staging actions.",
+  "qaSourceCommit": "e7cb48ffe6b41bfc077ae193882bd8b366b48c51",
+  "qaIntegrationCommit": "12646c3"
+}

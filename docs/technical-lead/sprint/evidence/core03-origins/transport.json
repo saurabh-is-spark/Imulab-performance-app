@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-09-30T11:40:18.153Z",
+  "root": "/Users/christymarshall/Desktop/IMULAB_app",
+  "testedMaxBodyBytes": 262144,
+  "mode": "explicit disposable demo runtime for transport only; no staging/provider acceptance",
+  "providerTransportBlocked": true,
+  "inheritedCredentials": false,
+  "results": [
+    {
+      "name": "malformed login body retains safe validation response",
+      "status": "PASS",
+      "observation": {
+        "actualStatus": 400,
+        "expectedStatus": 400,
+        "structuredError": true,
+        "matchesExpectedCode": true,
+        "submittedMarkerEchoed": false,
+        "safeRequestId": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "known oversized length fails before waiting for body",
+      "status": "PASS",
+      "observation": {
+        "actualStatus": 413,
+        "expectedStatus": 413,
+        "structuredError": true,
+        "matchesExpectedCode": true,
+        "submittedMarkerEchoed": false,
+        "safeRequestId": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "chunked oversized login retains413 through handler catch",
+      "status": "PASS",
+      "observation": {
+        "actualStatus": 413,
+        "expectedStatus": 413,
+        "structuredError": true,
+        "matchesExpectedCode": true,
+        "submittedMarkerEchoed": false,
+        "safeRequestId": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "AI route does not remap malformed body to500 or echo parser text",
+      "status": "PASS",
+      "observation": {
+        "actualStatus": 400,
+        "expectedStatus": 400,
+        "structuredError": true,
+        "matchesExpectedCode": true,
+        "submittedMarkerEchoed": false,
+        "safeRequestId": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "safe server-generated correlation identifiers differ per request",
+      "status": "PASS",
+      "observation": {
+        "distinct": true
+      },
+      "healthyAfter": true
+    },
+    {
+      "name": "submitted credentials and health marker absent from logs",
+      "status": "PASS",
+      "observation": {
+        "markerAbsent": true
+      },
+      "healthyAfter": true
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "childExited": true,
+  "temporaryRemoved": true
+}

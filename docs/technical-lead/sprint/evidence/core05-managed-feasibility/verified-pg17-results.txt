@@ -1,0 +1,16 @@
+✔ CORE-05 managed-shaped nullable creation time permits valid sessions but never activates a null-time session (962.919083ms)
+ℹ postgres (PostgreSQL) 17.6
+✔ CORE-05 PUBLIC schema and TEMP privileges cannot be removed from just the bridge role (817.728041ms)
+ℹ postgres (PostgreSQL) 17.6
+✔ CORE-05 93 PUBLIC invoker routines remain effective after role-only revocation; invoker metadata is not a safety proof (892.640875ms)
+ℹ postgres (PostgreSQL) 17.6
+✔ CORE-05 managed-shaped non-bootstrap installer retains a real ADMIN path that only privileged cleanup removes (796.403ms)
+ℹ postgres (PostgreSQL) 17.6
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3541.034459

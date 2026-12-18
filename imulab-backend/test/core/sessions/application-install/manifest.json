@@ -1,0 +1,22 @@
+{
+  "acceptedCommit": "24075d00c8d10b298924a8ea3c3273edfbb817df",
+  "target": {
+    "projectRef": "rmypuzdijophgopiyixy",
+    "environment": "staging",
+    "database": "postgres",
+    "owner": "postgres",
+    "serverVersion": "170006",
+    "runtimeRole": "imulab_session_runtime",
+    "operatorRole": "imulab_identity_operator"
+  },
+  "sourceHashes": {
+    "src/persistence/migrate.mjs": "2e008fd40266b955ea09737aec9092c050fbbe8f16ff0db547b466956dc05642",
+    "src/persistence/errors.mjs": "54151a7995357a251fbdcc441e723594f3cc7980dd55c118322d3dc5315d1950",
+    "src/persistence/migrations/0001_repository.sql": "34b09e82bb2549e8c72e00e8c7dd3eb4e42f2678006abb6f36741456fa324926",
+    "src/persistence/migrations/0002_legacy_records.sql": "ba7e3de84d1f5f507ee4dc83c8f3046137a2f39b3022f7cd67ffd5fc86211b55",
+    "src/persistence/migrations/0003_trusted_sessions.sql": "7d18406f61131212749aabb422457c10b00fc1452409c6790fc5cd0e6ff7f121"
+  },
+  "applicationMetadataSha256": "7248fa89942d082c04df64c57ee59d05e5ef47784077ccb292658791dc76a06b",
+  "installSqlSha256": "6bb4f38786c9b988ff76f22126170807651c029fed4aaa7865002b9cb2bf5a1f",
+  "verifySqlSha256": "f284c746688f9535fb4bbf6c152764f558458435af4497e227a4b72f35ce8d37"
+}

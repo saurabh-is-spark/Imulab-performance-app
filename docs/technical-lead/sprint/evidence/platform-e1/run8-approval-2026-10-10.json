@@ -1,0 +1,49 @@
+{
+  "approval": {
+    "schemaVersion": "core-e1-operator-approval-v1",
+    "runId": "2b25b958-0231-4554-b730-18f3c8f1c980",
+    "projectRef": "rmypuzdijophgopiyixy",
+    "mode": "logout-global",
+    "issuedAtMs": 1791625360229,
+    "expiresAtMs": 1791626260229,
+    "source": {
+      "sourceCommit": "4aa2d53624401efec42225fc0f36c7036c534929",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "0d9ef81c613182beed64db151b42e6940b60e73f56c4352bb44f56cd6e3b9bde",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "files": {
+        "imulab-backend/test/core/platform-e1/launch.sh": "a3500589a9754ded1205356d7441f190bca421a857b0296598ad7062157118da",
+        "imulab-backend/test/core/platform-e1/launcher.mjs": "f633b90b3a7dff784fc56c40d5fe7ee54bf45134373c0ec0c88430688f3e0a9e",
+        "imulab-backend/test/core/platform-e1/approval-ledger.mjs": "a7472f42fdc17dd249249953d23909da383d90c8ac815a05eaa3008ff2ddf867",
+        "imulab-backend/test/core/platform-e1/terminal-input.mjs": "1e40e5fcbb6b06165b21c264d0d5d5b5267c0f22aeb41014f60f5e85e378cba9",
+        "imulab-backend/test/core/platform-e1/operator.mjs": "548ee4a7a77d807231ed63760f1e3f079b28c624081271df6cfe7cd0a402190b",
+        "imulab-backend/test/core/platform-e1/operator-policy.mjs": "103d6231c1ff29a5324e3caf5fe496871507bc8fab0a2385b66d29350a4224db",
+        "imulab-backend/test/core/platform-e1/private-input.mjs": "3cd34ecf634554e351707cd70d543eaccc66ee1eb85054d7b094e4c208a05713",
+        "imulab-backend/test/core/platform-e1/managed-transport.mjs": "cb8cd61c27df72eedf63605313c31bf978738bd023261ef9d3390cb6dadba137",
+        "imulab-backend/test/core/platform-e1/probe.mjs": "0d9ef81c613182beed64db151b42e6940b60e73f56c4352bb44f56cd6e3b9bde",
+        "tests/security/platform-e1/protocol.json": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+        "imulab-backend/package-lock.json": "1fe0495ec4379b43a18a41944dae30cefb9886b3a90593b358adb276422c926b"
+      },
+      "nodeVersion": "v24.13.0",
+      "nodeExecutableSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287"
+    },
+    "identities": {
+      "A": "219b35ca783c5f9fc7c2dcc8ff16b9bedbe9908d45dc4f13091bc289c3954cbf",
+      "B": "c3170e6f123441aa6b9cae37f7c1c14e4b79a8f48bab811fe88edc2640f899cc"
+    },
+    "receipts": {
+      "preflight": "4ce38c353d024a1fc54ccdfa7a09bcbad5052a2a6de106374fd2b6c64d791f3f",
+      "noEmail": "ff691a6a5939acebc689d36e3139a1295a5b1b2b64b01b6301a4f2b9e88047bf",
+      "inventoryBefore": "a65cd6f1d60a3e02978f961ccbbf5c0d2413db3f094a702a4a564dc5e9a63b97"
+    },
+    "cleanup": "separate-operator-inventory-required"
+  },
+  "approvalSha256": "509712459d6003f7969054633db005639baf4f5bb8c44c8bbafa9a293379b2d6",
+  "receiptFreshnessDeadline": "2026-10-10T09:55:35.422Z",
+  "executionStatus": "NOT_RUN",
+  "authority": "TL accepts independently reviewed correction c25fa2d, QA bbcb5c3 integrated7917da5, fresh managed safeguards/denial/inventory and user readiness; one synthetic logout-global run only. No CORE-05/runtime acceptance.",
+  "bundlePath": "/private/tmp/imulab-e1-run8-20261010.json",
+  "reportPath": "/private/tmp/imulab-e1-run8-report-2b25b958.json",
+  "fixtureInventoryEvidence": "inventory-before-run8-2026-10-10.json",
+  "sourceAttestation": "QA bbcb5c3 independently accepted exact parser correction and hash pin with two focused passing regressions. Accepted pinned bootstrap verifies current committed source and Node. Fixture bindings match fresh managed inventory."
+}

@@ -1,0 +1,15 @@
+# Application check stopped before password entry
+
+28 October 2026. Run `763f30af-7d0c-49b7-b901-812dd088b952` returned `PROOF_FAILED`, `dispatched:false`, exit 2 before displaying a password prompt. No run/approval/outcome ledger entry exists. The original result and launcher are preserved; its executable is retired.
+
+TL reproduced a defect in the shell wrapper: `cd` in `/bin/sh` exports `OLDPWD` after the initial clean environment has been created. The accepted `checkHost` allowlist correctly rejects this with `CLEAN_STARTUP_REQUIRED`. The application operator maps that startup error to its generic `PROOF_FAILED`. This is not evidence of a wrong password or a failed provider login. It does not explain the separate 21 October database-connection failures.
+
+The correction is one wrapper change: launch Node with `/usr/bin/env -i PATH=/usr/bin:/bin` **after** changing directory. Keep the accepted guard and all reviewed runtime, privilege, source, dependency and time limits unchanged.
+
+A local diagnostic using the actual accepted pre-input functions reproduced the old failure and passed host validation, approval-file reading, source inspection, approval validation and stdin/stderr TTY checks with the corrected wrapper. Both checks ran in a real PTY, with zero password reads, ledger claims or managed requests. The diagnostic has no call to claim, credential input or execution. This establishes launcher readiness only.
+
+The temporary hook is restored disabled. The three normal read-only postflight checks pass. Final inventory matches the initial inventory except timestamp: zero provider/application sessions, restricted connections and locks; restricted roles remain disabled and expired. No conditional recovery is warranted. The 27 October window had separately expired unclaimed and was retired before this preparation.
+
+Evidence: `evidence/core05-application-staging/run-20261028-763f30af/`. `launcher-corrected-template.sh` is a non-executable review template retaining the old paths, not a released command. Independent QA accepted this wrapper correction only in turn 01a181e4-e617-7321-bb6a-52c74204523c. QA independently reproduced the host rejection/pass and verified the exact template SHA-256 630791e4e479077d0ab1e07834e55172e900c06edcf341848e35d63b19de08ae. The review is recorded in qa-launcher-review.json and does not establish managed application acceptance. Any replacement must preserve the old failed result and use a fresh output directory and fresh time window after acceptance. The user-authorised managed application sequence has not dispatched today.
+
+Preflight bookkeeping: the dashboard initially appended the read-only installation script to the old editor text and rejected it with SQL syntax error 42601. TL cleared the editor and submitted the exact reviewed script successfully. Four manual submissions therefore occurred for three successful preflight checks; the rejected submission and actual counts are preserved. No schema, privilege or runtime change was made by that editor error.

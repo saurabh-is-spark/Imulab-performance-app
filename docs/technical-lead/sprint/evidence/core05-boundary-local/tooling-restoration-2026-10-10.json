@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-10-10T09:55:30.820Z",
+  "kind": "LOCAL_TOOLING_SMOKE_ONLY",
+  "managedCalls": 0,
+  "runtimeChanges": 0,
+  "postgres": "postgres (PostgreSQL) 17.6",
+  "pg": "8.23.0",
+  "toolRoot": "/private/tmp/imulab-boundary-tools-20261010",
+  "binaryDirectory": "/private/tmp/imulab-boundary-tools-20261010/node_modules/@embedded-postgres/darwin-arm64/native/bin",
+  "installScripts": false,
+  "hydration": "Inspected script and validated all 17 link entries remain inside native package",
+  "packageLockSha256": "6e725fd3083a3db2d2ff81e0767a27d2a785eeed4b0fdc56683f54c64194aa03",
+  "binaries": {
+    "postgres": "d320e40670e5d3c4e6cedd613571432fa55b4e231f1daa2e575f30790c7eca56",
+    "pg_ctl": "d05105b37976495801e20ad20bec22383971ccb02fc7457f31e13edd4d49ec30",
+    "initdb": "db69a674d0c64881538390e94edde6f0460667f2eef4973ffbb524245b099b85"
+  },
+  "facts": {
+    "version": "170006",
+    "listen": "",
+    "socket_permissions": "0700",
+    "runtime": "core04_runtime",
+    "rolsuper": false,
+    "rolbypassrls": false
+  },
+  "clusterRemoved": true,
+  "tests": "helper startup, accepted migrations, runtime role/no TCP/socket isolation, teardown only; not candidate or CORE-05 acceptance",
+  "initialInstallFailure": "Separate empty npm configs required; first attempt stopped before download; corrected install succeeded",
+  "limits": "Public npm platform package is local test tooling only. Fresh lock records resolved transitive dependencies; not a production binary recommendation."
+}

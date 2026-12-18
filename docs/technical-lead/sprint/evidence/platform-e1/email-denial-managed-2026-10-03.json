@@ -1,0 +1,82 @@
+{
+  "recordedAt": "2026-10-03T15:44:12.476489+00:00",
+  "project": "rmypuzdijophgopiyixy",
+  "organization": "jmqomwigqnlmtjjvqwot",
+  "approvedSqlCommit": "9fdb5a49ffac2ca80d05a5ecb2f18f9e7cbc2311",
+  "approvedSqlSha256": "17b40f820992be352c692e4c1f7cd0f245b3e60272f44540a2459c92bf84efcd",
+  "qaSource": "0fcc4cffbdecc2ecbe13f771bae2d2eee72bcc3c",
+  "qaIntegration": "c072131",
+  "preflight": {
+    "serverVersion": 170006,
+    "operator": "postgres",
+    "targetSchemaAbsent": true,
+    "relevantDefaults": "Only function defaults in public/storage; no global/custom-schema grants observed",
+    "transitiveRelevantRoles": [
+      {
+        "role": "postgres",
+        "ownerSet": true,
+        "authSet": false
+      },
+      {
+        "role": "supabase_admin",
+        "ownerSet": true,
+        "authSet": true,
+        "superuser": true
+      },
+      {
+        "role": "supabase_auth_admin",
+        "ownerSet": false,
+        "authSet": true
+      }
+    ],
+    "authRowsRead": false
+  },
+  "installation": {
+    "status": "INSTALLED_POST_READ_VERIFIED",
+    "schema": "imulab_staging_controls",
+    "function": "deny_auth_email(event jsonb)",
+    "operator": "postgres",
+    "owner": "postgres",
+    "securityDefiner": false,
+    "volatility": "i",
+    "settings": [
+      "search_path=\"\""
+    ],
+    "schemaAcl": "{postgres=UC/postgres,supabase_auth_admin=U/postgres}",
+    "functionAcl": "{postgres=X/postgres,supabase_auth_admin=X/postgres}",
+    "functionSource": "\n SELECT '{\"error\":{\"http_code\":403,\"message\":\"Email delivery is disabled in synthetic staging.\"}}'::jsonb;\n",
+    "authEffectivePrivileges": {
+      "schemaUsage": true,
+      "schemaCreate": false,
+      "execute": true,
+      "executeGrantOption": false
+    },
+    "providerReadWriteRoles": "pg_read_all_data, pg_write_all_data, supabase_etl_admin and supabase_read_only_user have schema USAGE through existing provider authority, but no function EXECUTE or schema CREATE",
+    "otherEffectiveExecutors": [
+      "postgres",
+      "supabase_admin"
+    ],
+    "constantNullResult": {
+      "error": {
+        "http_code": 403,
+        "message": "Email delivery is disabled in synthetic staging."
+      }
+    },
+    "constantSyntheticResult": {
+      "error": {
+        "http_code": 403,
+        "message": "Email delivery is disabled in synthetic staging."
+      }
+    },
+    "executionNote": "UI editor had preceding approved read-only preflight transactions. One schema/function creation transaction followed; no duplicate DDL was run. Separate clean read-only post-install query verified committed objects. SQL formatting differs from file; function trimmed source and all privileges checked."
+  },
+  "binding": {
+    "status": "PENDING"
+  },
+  "managedEmailCanary": "NOT_RUN",
+  "identityLifecycle": "NOT_RUN",
+  "providerOwnedSchemaChanged": false,
+  "roleCreationOrBypassGrant": false,
+  "productionChanged": false,
+  "secretsReadOrLogged": false
+}

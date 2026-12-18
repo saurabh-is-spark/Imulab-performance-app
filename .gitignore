@@ -1,0 +1,16 @@
+# Monorepo-style ignores for local development
+**/node_modules/
+**/.expo/
+**/.DS_Store
+**/*.log
+
+# Local env files
+imulab-garmin-backend/.env
+imulab-backend/.env
+imulab-backend/data/*.json
+
+# Client local env files
+imulab-client/.env
+imulab-client/.env.save
+responses.create(...)
+responses_create_.code-search

@@ -1,0 +1,36 @@
+✔ bootstrap pins Node before execution, clears preload/debug environment, and lowers both core limits (986.308542ms)
+✔ non-secret bundle files are bounded, owned, regular, non-symlink and non-writable by others (1.145459ms)
+✔ receipt validation happens without credentials; files cannot sneak credentials into the launcher (0.875084ms)
+✔ committed launcher rejects missing receipts and non-TTY execution before any credential/ledger access (2110.279542ms)
+✔ durable one-use ledger keeps only digests/aliases and never releases a claim after failure (27.081792ms)
+✔ symlinked/shared ledger directories and traversal-shaped claims fail closed (1.051667ms)
+✔ simultaneous independent processes cannot consume one approval twice (44.500917ms)
+✔ real PTY step progress stays private across editing, multiline paste, cancellation and timeout (311.199709ms)
+▶ input deadlines retain the static stopped step and enforce 120-second fields within 420 seconds total
+  ✔ field (1.478209ms)
+  ✔ total (0.746584ms)
+  ✔ queued-late-input (0.317791ms)
+  ✔ cancel (0.401875ms)
+✔ input deadlines retain the static stopped step and enforce 120-second fields within 420 seconds total (3.542959ms)
+✔ actual operator child receives a private descriptor, rejects malformed synthetic input, and emits no secret (240.004417ms)
+✔ operator source-check Git subprocesses cannot inherit the live private credential descriptor (712.248417ms)
+✔ out-of-band approval binds exact receipt bytes, source, runtime, mode, project and fixture aliases (2.881792ms)
+✔ unsafe approval types, destinations, deadlines and credential classes block without network (1.327542ms)
+✔ hook enablement is not a canary; dedicated pre-inventory is not post-run cleanup (1.422625ms)
+✔ fixed transport rejects URL normalization tricks, unsupported routes/methods and extra headers before HTTPS (0.931667ms)
+✔ HTTPS uses explicit certificate checks, fixed SNI, no agent/proxy override and safe headers (5.283417ms)
+✔ redirects, oversized bodies, compression and raw network errors stay bounded and redacted (1.512416ms)
+✔ 32-call budget and serial-only deadline forbid retries and overlapping requests (7.230541ms)
+✔ new wrapper and transport compose with the accepted probe using offline doubles only (13.405666ms)
+✔ private input accepts only an owned ephemeral descriptor and never CLI/environment credentials (145.173167ms)
+✔ private input byte cap, fatal UTF-8 and EOF deadline fail closed (3066.4525ms)
+✔ unsafe runtime settings are rejected before reading any private descriptor (275.934667ms)
+✔ native HTTP debug and startup options cannot disclose private-pipe credentials before runtime rejection (127.526916ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4635.111583

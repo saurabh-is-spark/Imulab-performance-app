@@ -1,0 +1,79 @@
+The following is a diff from the previous accessibility tree for Window: "Integrations | imulab-staging | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 432-442, 447-448, 450-452, 454, 456-457, 459, 463-483
+~179 standard window Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings, Secondary Actions: Raise
+~	180 container Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
+~					429 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
++							485 container
++								486 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
++								487 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								488 pop-up button Show organizations
++								489 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								490 pop-up button Show organization projects
++								491 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								492 pop-up button Show project branches
++								493 button Connect
++								494 pop-up button Feedback
++								495 pop-up button Search...
++								496 button Help
++								497 button Advisor Center
++								498 button SQL Editor
++								499 button AI Assistant
++								500 pop-up button IMULABUK
++									501 image IMULABUK
++										502 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
++										503 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
++										504 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
++										505 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++										506 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
++										507 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
++										508 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
++										509 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
++										510 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
++										511 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++							512 container
++								513 container
++									514 heading Integrations, Value: 4
++										515 text Integrations
++									516 link Explore all, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++									517 container
++										518 text INSTALLED ·  2
++									519 link Data API, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
++									520 link Vault, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/vault/overview
++									521 text RESOURCES
++									522 link Integrations docs, Value: supabase.com/docs/guides/integrations
++									523 link Build an integration, Value: supabase.com/docs/guides/integrations/build-a-supabase-oauth-integration
++								524 container
++									525 container breadcrumb
++										526 content list
++											527 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++											528 container
++												529 link (disabled) Data API
++													530 text Data API
++												531 text INSTALLED
++									532 link Docs, Value: supabase.com/docs/guides/api
++									533 button (disabled) Installed
++									534 image
++									535 heading Data API, Value: 1
++										536 text Data API
++									537 text OFFICIAL Auto-generate an API directly from your database schema
++									538 container Secondary Actions: Cancel
++										539 link Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
++										540 link Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
++										541 link Docs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/docs
++									542 image
++									543 text Data API is disabled
++									544 container
++										545 text Enable the Data API in the
++										546 link Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
++										547 text tab to  configure settings .
++							548 container
++								549 button Close banner
++								550 text PREVIEW
++								551 text User growth
++								552 text Track how your user base is trending.
++								553 container
++									554 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
++								555 text Explorer & Notebooks
++								556 text New unified workspace for querying data and chatting with Assistant.
++								557 button Enable Explorer
+The focused UI element is 429 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings

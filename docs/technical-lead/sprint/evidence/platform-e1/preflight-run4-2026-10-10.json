@@ -1,0 +1,22 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observations": [
+    {
+      "kind": "signup",
+      "observedAt": "2026-10-10T08:00:57.699Z",
+      "text": "Actual staging screenshot shows Allow new users to sign up OFF (grey switch, thumb left).",
+      "screenshot": "signup-run4-2026-10-10.png",
+      "screenshotSha256": "a00b2c227d29e48c157779e2751a96a4efb60636d7ce8b82f04c47d892b90d84"
+    },
+    {
+      "kind": "dataApi",
+      "observedAt": "2026-10-10T08:01:19.549Z",
+      "text": "\t\t\t\t\t\t\t\t\t\t107 switch Enable Data API, Value: off\n\t\t\t\t\t\t\t\t\t\t111 text No schemas can be queried With this setting disabled, you will not be able to query any schemas via the Data API. You will see errors from the Postgrest endpoint"
+    },
+    {
+      "kind": "emailHook",
+      "observedAt": "2026-10-10T08:01:29.368Z",
+      "text": "\t\t\t\t\t\t\t\t\t102 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema\n\t\t\t\t\t\t\t\t\t103 text field (disabled) Schema, Help: imulab_staging_controls\n\t\t\t\t\t\t\t\t\t106 text field (disabled) Function, Help: deny_auth_email\n\t\t\t\t\t\t\t\t\t109 text ENABLED\n\t\t\t\t\t\t\t\t\t110 pop-up button Open actions for Send Email hook"
+    }
+  ]
+}

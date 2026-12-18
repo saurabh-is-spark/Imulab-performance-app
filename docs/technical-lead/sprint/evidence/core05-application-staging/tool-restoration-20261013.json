@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "core-application-tool-restoration-v1",
+  "date": "2026-10-13",
+  "toolRoot": "/private/tmp/imulab-boundary-tools-20261010",
+  "reason": "Temporary directory absent after storage cleanup",
+  "sourceLock": "docs/technical-lead/sprint/evidence/core05-boundary-local/tooling-lock-2026-10-10.json",
+  "sourceLockSha256": "6e725fd3083a3db2d2ff81e0767a27d2a785eeed4b0fdc56683f54c64194aa03",
+  "copiedExistingPackages": 11,
+  "downloadedPinnedArchives": {
+    "pg-cloudflare": "1.4.1",
+    "pg-connection-string": "2.14.1",
+    "pg-protocol": "1.16.1"
+  },
+  "downloadOrigin": "https://registry.npmjs.org",
+  "archiveIntegrity": "saved SHA-512 SRI matched before safe extraction",
+  "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+  "matchesAcceptedDependencyHash": true,
+  "installScriptsExecuted": false,
+  "repositoryDependenciesChanged": false,
+  "embeddedPostgresRestored": false,
+  "managedCalls": 0,
+  "runtimeTestsRepeated": 0
+}

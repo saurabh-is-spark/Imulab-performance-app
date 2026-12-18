@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-09-30T11:42:01.651794+00:00",
+  "status": "ACCEPTED_ORIGIN_SLICE_ONLY",
+  "wholeCore03Accepted": false,
+  "sourceCommit": "4e157b4abc48ccabe9f6f4f1504963228dc64973",
+  "integrationCommit": "ef94ee76256d2976e16baeb42b2784cad1ab669c",
+  "tlRouterIntegration": "58eef2d4459516be75aff638a66bd44931503dd6",
+  "ownerCandidateUnchanged": true,
+  "focusedOriginTests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "transportRegressionTests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "coreRegressionTests": {
+    "passed": 16,
+    "failed": 0
+  },
+  "backendCheck": "PASS",
+  "independentChecks": {
+    "baseline": {
+      "passed": 1,
+      "failed": 19,
+      "childExited": true,
+      "temporaryRemoved": true
+    },
+    "integration": {
+      "passed": 20,
+      "failed": 0,
+      "childExited": true,
+      "temporaryRemoved": true
+    },
+    "router-errors": {
+      "passed": 19,
+      "failed": 0,
+      "childExited": true,
+      "temporaryRemoved": true
+    },
+    "transport": {
+      "passed": 6,
+      "failed": 0,
+      "childExited": true,
+      "temporaryRemoved": true
+    }
+  },
+  "testedSha256": {
+    "imulab-backend/src/env.mjs": "59e979d50ede266a5326d0d2d708f2e9e649f912708cb34a77c61358df95ef17",
+    "imulab-backend/src/http.mjs": "4c2679c5d119b501ca1862f9bd4c16c9dfc3d5bbbc4e91d27c550cffde68a0ba",
+    "imulab-backend/src/server.mjs": "6c895e5dde1d6fc4af4ad559520b12b89f05d524214b50b2c9dfbb6ac4c82d4a",
+    "imulab-backend/test/core/origins/origins.test.mjs": "69b8c050f872694a34ef36e8199538d25f179c4185c76a1c1f9549df8f489650",
+    "imulab-backend/test/core/origins/server-probe.mjs": "78549a4fef838050f85e65f0ab7aeadbf0ac75fdeaeaea565864d9392bc9ad88",
+    "imulab-backend/src/router.mjs": "c1c216803d25a4ce08b91aafafea945f05453d4096ab505e3bc32904fc4f1a30",
+    "imulab-backend/.env.example": "ea61611c5b8df49d23c0614c723660b9f5a7812811299f3378764fba7ce4dc94",
+    "docs/technical-lead/sprint/checks/core03-origin-integration.mjs": "0e3ca67ef913dbfd9cf577bf34c8b2d72f8ec8c56a3d1c0f666fef42d50b5635",
+    "docs/technical-lead/sprint/checks/core03-router-error-probe.mjs": "c4e6cbdcff28fdaa1d8d11a87ec03ebfff07eb6d200757b4e42a65f7e12417c2",
+    "docs/technical-lead/sprint/checks/core03-http-integration.mjs": "b197c11bd4c74f577afc50c34a54be5222579af8a34d505cbdf9126ad03e5c5e"
+  },
+  "governance": {
+    "baselineFilesVerified": 7,
+    "frozenArtifactsVerified": 7,
+    "originalOwnershipAssignments": 186,
+    "preservedBranches": {
+      "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+      "codex/sprint-core-access": "975adda5c2dd8293b8fec1666cd33142544902fc",
+      "codex/sprint-core-request-bounds": "357e892795ee53a2e39cac500025715ff8ff91d4"
+    },
+    "ownerPathGate": "owner-ownership.json"
+  },
+  "execution": {
+    "specialistTurn": "01a0f212-3a05-7710-adaf-ad9528a6785f",
+    "durationMs": 321675,
+    "endedOnUsageLimit": true,
+    "tlCodeOrTestRepairs": false,
+    "newSpecialistTurn": false,
+    "purchases": false
+  },
+  "securityGate": "NOT_PASSED",
+  "securityWaivers": [],
+  "downstreamReleased": false,
+  "managedProjectChanged": false,
+  "productionEnabled": false,
+  "regressionTranscripts": {
+    "owner-origins.txt": {
+      "command": "node --test imulab-backend/test/core/origins/*.test.mjs",
+      "exitCode": 0
+    },
+    "owner-transport.txt": {
+      "command": "node --test imulab-backend/test/core/request-bounds/*.test.mjs",
+      "exitCode": 0
+    },
+    "owner-backend.txt": {
+      "command": "npm --prefix imulab-backend run check",
+      "exitCode": 0
+    }
+  }
+}

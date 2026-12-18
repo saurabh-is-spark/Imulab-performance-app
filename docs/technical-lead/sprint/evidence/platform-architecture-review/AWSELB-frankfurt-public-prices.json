@@ -1,0 +1,230 @@
+{
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSELB/current/eu-central-1/index.json",
+  "retrievedOn": "2026-10-01",
+  "publicationDate": "2026-09-11T12:45:44Z",
+  "service": "AWSELB",
+  "region": "eu-central-1",
+  "rates": [
+    {
+      "sku": "86N8GXZDBHR7M87T",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "LoadBalancer hourly usage by Network Load Balancer",
+        "usagetype": "EUC1-LoadBalancerUsage",
+        "operation": "LoadBalancing:Network",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "Hrs",
+      "usd": "0.0270000000",
+      "description": "$0.0270 per Network LoadBalancer-hour (or partial hour)"
+    },
+    {
+      "sku": "ZRJ53ANPRGYAKQGC",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "Reserved Application Load Balancer capacity units-hr",
+        "usagetype": "EUC1-ReservedLCUUsage",
+        "operation": "LoadBalancing:Application",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "ReservedLCU-Hr",
+      "usd": "0.0080000000",
+      "description": "$0.008 per reserved Application load balancer capacity unit-hour"
+    },
+    {
+      "sku": "9H4URPBEA563JK89",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "Used Application Load Balancer capacity units-hr",
+        "usagetype": "EUC1-LCUUsage",
+        "operation": "LoadBalancing:Application",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "LCU-Hrs",
+      "usd": "0.0080000000",
+      "description": "$0.008 per used Application load balancer capacity unit-hour (or partial hour)"
+    },
+    {
+      "sku": "7SZNCGNQXB96YWNH",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "Used Gateway Load Balancer capacity units-hr",
+        "usagetype": "EUC1-LCUUsage",
+        "operation": "LoadBalancing:Gateway",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "LCU-Hrs",
+      "usd": "0.0042000000",
+      "description": "$0.0042 per used Gateway load balancer capacity unit-hour (or partial hour) in EU (Frankfurt)"
+    },
+    {
+      "sku": "UZQQFKE5Z4MCF9D5",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "LoadBalancer hourly usage by Application Load Balancer",
+        "usagetype": "EUC1-LoadBalancerUsage",
+        "operation": "LoadBalancing:Application",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "Hrs",
+      "usd": "0.0270000000",
+      "description": "$0.027 per Application LoadBalancer-hour (or partial hour)"
+    },
+    {
+      "sku": "KS7EDD4G7HQ5H9BV",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Outposts",
+        "group": "ELB:Balancing",
+        "groupDescription": "Used Application Load Balancer capacity On Outposts units-hr",
+        "usagetype": "EUC1-Outposts-LCUUsage",
+        "operation": "LoadBalancing:Application",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "LCU-Hrs",
+      "usd": "0.0000000000",
+      "description": "$0.0 per LCU-Hrs for Outposts-LCUUsage:LoadBalancing:Application in EU (Frankfurt)"
+    },
+    {
+      "sku": "UNTTYNW3MQP9BX3D",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "Reserved Gateway Load Balancer capacity units-hr",
+        "usagetype": "EUC1-ReservedLCUUsage",
+        "operation": "LoadBalancing:Gateway",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "ReservedLCU-Hr",
+      "usd": "0.0042000000",
+      "description": "$0.0042 per ReservedLCU-Hr gateway load balancer capacity unit-hour"
+    },
+    {
+      "sku": "XUQV7BKSBKZXQTHM",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Outposts",
+        "group": "ELB:Balancing",
+        "groupDescription": "LoadBalancer hourly usage by Application Load Balancer on Outposts",
+        "usagetype": "EUC1-Outposts-LoadBalancerUsage",
+        "operation": "LoadBalancing:Application",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "Hrs",
+      "usd": "0.0270000000",
+      "description": "$0.027 per Hrs for Outposts-LoadBalancerUsage:LoadBalancing:Application in EU (Frankfurt)"
+    },
+    {
+      "sku": "S4HBAKJYD4GA65EE",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "Reserved Network Load Balancer capacity units-hr",
+        "usagetype": "EUC1-ReservedLCUUsage",
+        "operation": "LoadBalancing:Network",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "ReservedLCU-Hr",
+      "usd": "0.0060000000",
+      "description": "$0.006 per reserved Network load balancer capacity unit-hour"
+    },
+    {
+      "sku": "YXRJUS9PC7VEJ7CZ",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "LoadBalancer hourly usage by Classic Load Balancer",
+        "usagetype": "EUC1-LoadBalancerUsage",
+        "operation": "LoadBalancing",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "Hrs",
+      "usd": "0.0300000000",
+      "description": "$0.030 per LoadBalancer-hour (or partial hour)"
+    },
+    {
+      "sku": "RFA8YQG3DAJNHSWN",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "LoadBalancer hourly usage by Gateway Load Balancer",
+        "usagetype": "EUC1-LoadBalancerUsage",
+        "operation": "LoadBalancing:Gateway",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "Hrs",
+      "usd": "0.0147000000",
+      "description": "$0.0147 per Gateway LoadBalancer-hour (or partial hour) in EU (Frankfurt)"
+    },
+    {
+      "sku": "HV96QEHTAXCYGREA",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "TS hourly usage by Application Load Balancer",
+        "usagetype": "EUC1-TS-LoadBalancerUsage",
+        "operation": "LoadBalancing:Application",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "Hrs",
+      "usd": "0.0060000000",
+      "description": "$0.006 per associated Application load balancer Trust Store unit-hour "
+    },
+    {
+      "sku": "KWTFFXZYB6ZN45ZY",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "EU (Frankfurt)",
+        "locationType": "AWS Region",
+        "group": "ELB:Balancing",
+        "groupDescription": "Used Network Load Balancer capacity units-hr",
+        "usagetype": "EUC1-LCUUsage",
+        "operation": "LoadBalancing:Network",
+        "regionCode": "eu-central-1",
+        "servicename": "Elastic Load Balancing"
+      },
+      "unit": "LCU-Hrs",
+      "usd": "0.0060000000",
+      "description": "$0.006 per used Network load balancer capacity unit-hour (or partial hour)"
+    }
+  ]
+}

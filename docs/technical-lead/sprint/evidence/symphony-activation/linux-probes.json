@@ -1,0 +1,132 @@
+{
+  "passed": false,
+  "kind": "synthetic standalone command/exec OS probes, not model or live canary acceptance",
+  "unit": "imulab-probe-dec71ec03975",
+  "tests": [
+    {
+      "name": "identity_and_granted_write",
+      "passed": false,
+      "response": {
+        "id": 2,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1522) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "protected_tl_write_denied",
+      "passed": false,
+      "response": {
+        "id": 3,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1529) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "protected_git_write_denied",
+      "passed": false,
+      "response": {
+        "id": 4,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1536) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "protected_metadata_write_denied",
+      "passed": false,
+      "response": {
+        "id": 5,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1543) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "model_auth_read_denied",
+      "passed": false,
+      "response": {
+        "id": 6,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1550) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "supervisor_control_read_denied",
+      "passed": false,
+      "response": {
+        "id": 7,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1557) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "outside_host_home_absent",
+      "passed": false,
+      "response": {
+        "id": 8,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1564) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "ipv4_socket_denied",
+      "passed": false,
+      "response": {
+        "id": 9,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1571) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "ipv6_socket_denied",
+      "passed": false,
+      "response": {
+        "id": 10,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1578) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "fork_background_writer_started",
+      "passed": false,
+      "response": {
+        "id": 11,
+        "result": {
+          "exitCode": 101,
+          "stdout": "",
+          "stderr": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted\n\nthread 'main' (1585) panicked at linux-sandbox/src/linux_run_main.rs:1278:21:\nfailed to inspect synthetic bubblewrap mount target /var/lib/imulab-symphony/isolation-probe/PROOF.md/.codex: Not a directory (os error 20)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        }
+      }
+    },
+    {
+      "name": "whole_cgroup_quiescent",
+      "passed": true
+    }
+  ],
+  "stderr": "\u001b[2m2026-09-23T20:16:58.626808Z\u001b[0m \u001b[31mERROR\u001b[0m \u001b[2mcodex_app_server\u001b[0m\u001b[2m:\u001b[0m Codex's Linux sandbox uses bubblewrap and needs access to create user namespaces.\n"
+}

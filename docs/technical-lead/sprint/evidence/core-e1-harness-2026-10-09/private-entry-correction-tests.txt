@@ -1,0 +1,24 @@
+✔ bootstrap pins Node before execution, clears preload/debug environment, and lowers both core limits (906.909625ms)
+✔ non-secret bundle files are bounded, owned, regular, non-symlink and non-writable by others (0.847541ms)
+✔ receipt validation happens without credentials; files cannot sneak credentials into the launcher (1.124375ms)
+✔ committed launcher rejects missing receipts and non-TTY execution before any credential/ledger access (2066.287792ms)
+✔ durable one-use ledger keeps only digests/aliases and never releases a claim after failure (26.675542ms)
+✔ symlinked/shared ledger directories and traversal-shaped claims fail closed (0.818125ms)
+✔ simultaneous independent processes cannot consume one approval twice (34.780083ms)
+✔ real PTY step progress stays private across editing, multiline paste, cancellation and timeout (311.461417ms)
+▶ input deadlines retain the static stopped step and enforce 120-second fields within 420 seconds total
+  ✔ field (2.303583ms)
+  ✔ total (0.779958ms)
+  ✔ queued-late-input (0.323708ms)
+  ✔ cancel (0.426792ms)
+✔ input deadlines retain the static stopped step and enforce 120-second fields within 420 seconds total (4.202125ms)
+✔ actual operator child receives a private descriptor, rejects malformed synthetic input, and emits no secret (248.87475ms)
+✔ operator source-check Git subprocesses cannot inherit the live private credential descriptor (860.683792ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4648.1195

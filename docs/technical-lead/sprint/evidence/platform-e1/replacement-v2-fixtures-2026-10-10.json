@@ -1,0 +1,21 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "status": "VERIFIED_CONFIRMED_UNBANNED_ZERO_SESSIONS",
+  "observations": [
+    {
+      "alias": "A",
+      "email": "e1-athlete-a-20261010-v2@imulab.invalid",
+      "subject": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+      "observedAt": "2026-10-10T08:44:43.726Z",
+      "source": "Actual Supabase Users table after user-completed private password entry and submission"
+    },
+    {
+      "alias": "B",
+      "email": "e1-athlete-b-20261010-v2@imulab.invalid",
+      "subject": "df80f9df-efc7-4500-99af-b558ce200f65",
+      "observedAt": "2026-10-10T08:45:38.606Z",
+      "source": "Actual Supabase Users table after user-completed private password entry and submission"
+    }
+  ],
+  "inventoryEvidence": "replacement-v2-inventory-2026-10-10.json"
+}

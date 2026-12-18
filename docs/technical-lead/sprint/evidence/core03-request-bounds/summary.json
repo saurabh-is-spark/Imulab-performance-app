@@ -1,0 +1,44 @@
+{
+  "date": "2026-09-30",
+  "disposition": "ACCEPTED_BOUNDED_TRANSPORT_SLICE_ONLY",
+  "wholeCore03Accepted": false,
+  "sourceCommit": "357e892795ee53a2e39cac500025715ff8ff91d4",
+  "cherryPick": "73a3180f3f10c3484eb356bd6520311b1db7b2b8",
+  "tlRouterPatch": "Included with this evidence; tested exact blobs below",
+  "testedBlobs": {
+    "imulab-backend/src/http.mjs": "d070ad9f3baa3355d6d50fd8a8208a85428a6e050f5f41de43ea634a67612650",
+    "imulab-backend/src/server.mjs": "1e9a4ee82fbb289414dc2d9c4bb7f759d20642f299fc566ff2901de706f5408d",
+    "imulab-backend/src/router.mjs": "69f07632321e40c5792c0e294fc70946a7ba3fde874858edbf1065f7b3a923ab",
+    "imulab-backend/test/core/auth.test.mjs": "cf2a61946ebe8ecf7e95516cb3ef4bc181efdb4e65f0b5bac5a8efa40fe26e4d",
+    "imulab-backend/test/core/request-bounds/request-bounds.test.mjs": "2083e10dbd8b0befe294b0d2ad80a3d1874563927e1a871e6a9609d4b9a74a8a",
+    "docs/technical-lead/sprint/checks/core03-http-integration.mjs": "b197c11bd4c74f577afc50c34a54be5222579af8a34d505cbdf9126ad03e5c5e"
+  },
+  "checks": {
+    "focusedTransport": {
+      "pass": 15,
+      "fail": 0
+    },
+    "existingCore": {
+      "pass": 16,
+      "fail": 0
+    },
+    "existingIntegration": {
+      "pass": 14,
+      "fail": 0
+    },
+    "independentActualServer": {
+      "pass": 6,
+      "fail": 0
+    },
+    "backendSyntaxAndLabAdapter": "PASS",
+    "ownerGate": "PASS 5 files",
+    "baselineHashes": 7,
+    "freezeArtifactHashes": 7
+  },
+  "initialEnvironmentFailure": "Default sandbox denied loopback listen (EPERM); preserved in focused-sandbox-denial.txt. Authorized loopback execution then passed. Not an application waiver.",
+  "core05Integrated": false,
+  "productionEnabled": false,
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "securityMatrixRerun": false,
+  "securityWaivers": []
+}

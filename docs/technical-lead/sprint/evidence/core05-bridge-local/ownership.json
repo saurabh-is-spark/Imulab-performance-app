@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "owner": "CORE",
+  "worktree": "/Users/christymarshall/Desktop/IMULAB_app",
+  "base": "d6ff472d36333fcd4842a2baeb355c0c6fda9bc5",
+  "head": "5a07ba0e421a177ee67712bdf4a21b2dcdcb1789",
+  "checkedFiles": 23,
+  "originalCoverage": 186,
+  "denied": [],
+  "tlReviewRequired": [
+    "imulab-backend/src/persistence/migrations/0003_trusted_sessions.sql",
+    "imulab-backend/src/persistence/migrations/0004_provider_session_bridge.sql"
+  ],
+  "note": "Local path gate only; semantic contract/schema review and exact-commit acceptance evidence are still required."
+}

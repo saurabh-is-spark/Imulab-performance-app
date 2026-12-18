@@ -1,0 +1,29 @@
+{
+  "observedAt": "2026-09-25 10:51 UTC",
+  "scope": "Account-wide, not attributable to IMULAB or a cash-cost report",
+  "ordinaryUsageAllowed": true,
+  "planType": "plus",
+  "fiveHour": {
+    "usedPercent": 5,
+    "windowDurationMins": 300,
+    "resetsAt": 1790351483
+  },
+  "weekly": {
+    "usedPercent": 73,
+    "windowDurationMins": 10080,
+    "resetsAt": 1790775061
+  },
+  "credits": {
+    "hasCredits": false,
+    "unlimited": false,
+    "balance": "0"
+  },
+  "resetCreditsAvailable": 0,
+  "priorSnapshot": "usage-snapshot.json",
+  "currentUsageBlock": false,
+  "imulabAttributedUsage": "UNKNOWN",
+  "actualCashSpend": "UNKNOWN",
+  "newPurchasesThisReconciliation": 0,
+  "approvedInfrastructureEstimate": "USD 32/month before checkout/taxes/FX; no new resource creation recorded",
+  "externalServiceCosts": "UNKNOWN"
+}

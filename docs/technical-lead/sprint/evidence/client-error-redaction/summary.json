@@ -1,0 +1,38 @@
+{
+  "date": "2026-09-30",
+  "baseline": "dff15ace36d28cd8bf4b0de370910ace684199d4",
+  "baselineTests": {
+    "pass": 2,
+    "fail": 11
+  },
+  "candidateTests": {
+    "focusedPass": 13,
+    "unchangedProviderPass": 14,
+    "fail": 0
+  },
+  "typecheck": "PASS",
+  "focusedLint": "PASS",
+  "networkUsed": false,
+  "nativeOrManagedProof": false,
+  "baselineHashesPreserved": 7,
+  "freezeHashesPreserved": 7,
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "files": [
+    {
+      "path": "imulab-client/services/providers/httpBackend.ts",
+      "sha256": "e6a9dd4bb4964624f95f2b44237242dcf7ee2f2c262749812c203dd2f68530ca"
+    },
+    {
+      "path": "docs/technical-lead/sprint/checks/client-error-redaction.test.mjs",
+      "sha256": "0d62684b4096cac885f5e860c99f9d38140b8546f57984f3b303e1062956788f"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/client-error-redaction/baseline.tap",
+      "sha256": "603e83d454340f6f574462d9e37912823d2efe9f78b0849897278f6271b7a003"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/client-error-redaction/combined.tap",
+      "sha256": "62cd74fe30fbfcd032bc00760fc83abfe80f2f964b9dd6ca69b9670629ab581e"
+    }
+  ]
+}

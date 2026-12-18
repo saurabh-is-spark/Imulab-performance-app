@@ -1,0 +1,13 @@
+{
+  "observedAtUtc": "2026-10-27T17:30:19.863274+00:00",
+  "sourceCommit": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+  "workingTreeClean": true,
+  "runIdsUnclaimed": [
+    "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2",
+    "ee926bc9-3b90-44c9-8479-6e18fbff6999"
+  ],
+  "reviewedManifestReceiptSha256": "4fe473eb766cd697d352e10fee6840eebd8632e9d739a64519ebe7f846667c8a",
+  "networkReceiptSha256": "c536ec86eaf01591f5277ae6d3f25cbd82723d4d75b188a541217372bdc72c49",
+  "reusedReviewedEvidence": true,
+  "managedCalls": 0
+}

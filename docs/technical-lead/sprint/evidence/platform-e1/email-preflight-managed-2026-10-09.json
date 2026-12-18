@@ -1,0 +1,84 @@
+{
+  "project": "rmypuzdijophgopiyixy",
+  "observedDate": "2026-10-09",
+  "queryId": "cf5022a6-529a-456a-a0e2-57b89877a474",
+  "source": "Supabase SQL Editor result downloaded via UI; no Auth rows",
+  "csvSha256": "6fdf95681ee53653b28225d4c79f66701e64e092ffa991ba68fa55ce3dfaaa29",
+  "verification": {
+    "operator": "postgres",
+    "settings": [
+      "search_path=\"\""
+    ],
+    "schema_acl": "{postgres=UC/postgres,supabase_auth_admin=U/postgres}",
+    "volatility": "i",
+    "function_acl": "{postgres=X/postgres,supabase_auth_admin=X/postgres}",
+    "schema_owner": "postgres",
+    "function_owner": "postgres",
+    "effective_roles": [
+      {
+        "role": "pg_read_all_data",
+        "execute": false,
+        "schema_usage": true,
+        "schema_create": false,
+        "execute_grant_option": false
+      },
+      {
+        "role": "pg_write_all_data",
+        "execute": false,
+        "schema_usage": true,
+        "schema_create": false,
+        "execute_grant_option": false
+      },
+      {
+        "role": "postgres",
+        "execute": true,
+        "schema_usage": true,
+        "schema_create": true,
+        "execute_grant_option": true
+      },
+      {
+        "role": "supabase_admin",
+        "execute": true,
+        "schema_usage": true,
+        "schema_create": true,
+        "execute_grant_option": true
+      },
+      {
+        "role": "supabase_auth_admin",
+        "execute": true,
+        "schema_usage": true,
+        "schema_create": false,
+        "execute_grant_option": false
+      },
+      {
+        "role": "supabase_etl_admin",
+        "execute": false,
+        "schema_usage": true,
+        "schema_create": false,
+        "execute_grant_option": false
+      },
+      {
+        "role": "supabase_read_only_user",
+        "execute": false,
+        "schema_usage": true,
+        "schema_create": false,
+        "execute_grant_option": false
+      }
+    ],
+    "function_source": "\n  SELECT '{\"error\":{\"http_code\":403,\"message\":\"Email delivery is disabled in synthetic staging.\"}}'::jsonb;\n",
+    "security_definer": false,
+    "constant_null_result": {
+      "error": {
+        "message": "Email delivery is disabled in synthetic staging.",
+        "http_code": 403
+      }
+    },
+    "constant_synthetic_result": {
+      "error": {
+        "message": "Email delivery is disabled in synthetic staging.",
+        "http_code": 403
+      }
+    }
+  },
+  "independentReview": "PASS constant body/ACL review; direct function calls are not Auth-path canary proof"
+}

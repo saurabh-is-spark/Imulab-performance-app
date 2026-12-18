@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "core-application-binding-independent-observation-v1",
+  "runId": "5ab11197-73b8-4dff-8ea2-5f3954b9a302",
+  "source": "Authenticated Supabase SQL Editor, native Chrome, read-only transaction",
+  "queryUrl": "https://supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/699be62f-788a-4331-93f7-1feda508e9f3",
+  "querySha256": "8ab4854b9d4e05cef6d1231cf4fad2786acb359bbbee676623c1e1a2db9fb0b8",
+  "csvSha256": "3219f28221c49eb173703ed5a875b4b8e9d78d71b7700613ade6be16826807b5",
+  "observation": {
+    "roles": [
+      {
+        "name": "imulab_identity_operator",
+        "inherit": false,
+        "can_login": false,
+        "superuser": false,
+        "bypass_rls": false,
+        "create_role": false,
+        "valid_until": "-infinity"
+      },
+      {
+        "name": "imulab_session_runtime",
+        "inherit": false,
+        "can_login": false,
+        "superuser": false,
+        "bypass_rls": false,
+        "create_role": false,
+        "valid_until": "-infinity"
+      }
+    ],
+    "database": "postgres",
+    "observer": "postgres",
+    "guard_locks": [],
+    "observed_at": "2026-10-12T07:04:27.543509+00:00",
+    "related_backends": [],
+    "synthetic_counts": {
+      "audit": 1,
+      "users": 1,
+      "fences": 1,
+      "mappings": 1,
+      "sessions": 0,
+      "approvals": 1,
+      "principals": 1
+    }
+  },
+  "newAuthTests": 0,
+  "managedWrites": 0
+}

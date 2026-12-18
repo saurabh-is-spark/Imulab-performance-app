@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "tl-e1-run-reconciliation-v1",
+  "recordedAt": "2026-10-10T08:41:25.815542+00:00",
+  "runId": "43da41f9-5a82-49ad-9ead-efdab701ec28",
+  "approvalSha256": "22f6c3e0618c53afff109b73eb0df39895f09f5033ae80583ac88e3471709710",
+  "sourceCommit": "ba93dd1fefed41d620d4d7b72bda0aa1595034f9",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "report": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run5-report-2026-10-10.json",
+    "sha256": "ddc44aad0a97bf13be26ed55d1f5ec8d84e47d880793a3379267d212fb380663",
+    "result": {
+      "schemaVersion": "core-e1-launcher-blocked-v1",
+      "status": "BLOCKED",
+      "reason": "PROTECTED_BINDING_INVALID",
+      "managedCalls": 0,
+      "cleanup": "NOT_NEEDED",
+      "core05Accepted": false
+    }
+  },
+  "ledger": {
+    "runClaim": {
+      "file": "run-43da41f9-5a82-49ad-9ead-efdab701ec28.json",
+      "sha256": "611cabe4779700f735cf4b15ff7db6978b5fe5cfd1ee0d492396a47789053159",
+      "record": {
+        "schemaVersion": "core-e1-approval-claim-v1",
+        "approvalRecordSha256": "22f6c3e0618c53afff109b73eb0df39895f09f5033ae80583ac88e3471709710",
+        "runId": "43da41f9-5a82-49ad-9ead-efdab701ec28",
+        "sourceCommit": "ba93dd1fefed41d620d4d7b72bda0aa1595034f9",
+        "claimedAtMs": 1791621526573,
+        "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+      }
+    },
+    "approvalClaim": {
+      "file": "approval-22f6c3e0618c53afff109b73eb0df39895f09f5033ae80583ac88e3471709710.json",
+      "sha256": "611cabe4779700f735cf4b15ff7db6978b5fe5cfd1ee0d492396a47789053159",
+      "record": {
+        "schemaVersion": "core-e1-approval-claim-v1",
+        "approvalRecordSha256": "22f6c3e0618c53afff109b73eb0df39895f09f5033ae80583ac88e3471709710",
+        "runId": "43da41f9-5a82-49ad-9ead-efdab701ec28",
+        "sourceCommit": "ba93dd1fefed41d620d4d7b72bda0aa1595034f9",
+        "claimedAtMs": 1791621526573,
+        "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+      }
+    },
+    "outcome": {
+      "file": "outcome-22f6c3e0618c53afff109b73eb0df39895f09f5033ae80583ac88e3471709710.json",
+      "sha256": "930c63bc508f645d4b2468da2f69e36a72b4410b1233331d554cd453ea46f2da",
+      "record": {
+        "schemaVersion": "core-e1-launcher-outcome-v1",
+        "approvalRecordSha256": "22f6c3e0618c53afff109b73eb0df39895f09f5033ae80583ac88e3471709710",
+        "reportSha256": null,
+        "exitCode": null,
+        "recordedAtMs": 1791621557766,
+        "cleanup": "SEPARATE_OPERATOR_INVENTORY_REQUIRED"
+      }
+    }
+  },
+  "elapsedSinceClaimMs": 31193,
+  "classification": "Local credential-format rejection before network dispatch; no managed lifecycle result. Consumed approval cannot be retried/reset. Null ledger outcome matches this pre-dispatch failure path.",
+  "operatorFollowup": "User confirms one or both replacement passwords are shorter than 12 characters, then elects to change both privately. No password read or requested. This explains a failing validation condition but does not prove every other credential condition passes.",
+  "independentReview": {
+    "reviewer": "/root/run4_source_check, separate from registered QA",
+    "result": "No three-field mapping defect; fixed fixture identity fields valid. PROTECTED_BINDING_INVALID is local validation of key format or password bounds, before dispatch; no provider authentication result."
+  },
+  "postRunInventory": {
+    "status": "VERIFIED",
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/replacement-v2-inventory-2026-10-10.json",
+    "sha256": "ae994dd2b4ad8a47b01406a9b22c1cc79216bce51e260bc5889dbab8c97171de",
+    "observedAt": "2026-10-10T08:46:42.824227+00:00",
+    "priorASessions": 0,
+    "priorBSessions": 0,
+    "canarySessions": 0
+  },
+  "nextAction": "User completes supported private password changes; TL verifies actual account state/read-only inventory, fresh safeguards and denial receipt before issuing new exact-source approval. Do not weaken the test boundary or reuse consumed approval.",
+  "core05Accepted": false
+}

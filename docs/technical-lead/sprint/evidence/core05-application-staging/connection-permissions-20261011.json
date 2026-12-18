@@ -1,0 +1,27 @@
+{
+  "roles": [
+    {
+      "role": "imulab_identity_operator",
+      "can_login": false,
+      "catalog_usage": true,
+      "activity_select": true,
+      "database_connect": true,
+      "backend_pid_execute": true,
+      "current_database_execute": true,
+      "activity_function_execute": true
+    },
+    {
+      "role": "imulab_session_runtime",
+      "can_login": false,
+      "catalog_usage": true,
+      "activity_select": true,
+      "database_connect": true,
+      "backend_pid_execute": true,
+      "current_database_execute": true,
+      "activity_function_execute": true
+    }
+  ],
+  "database": "postgres",
+  "observer": "postgres",
+  "observed_at": "2026-10-11T22:18:15.143872+00:00"
+}

@@ -1,0 +1,20 @@
+✔ prompt predicates preserve existing private-binding formats and boundaries (0.841417ms)
+✔ real PTY step progress stays private across editing, multiline paste, cancellation and timeout (346.353625ms)
+✔ real PTY rejects the named field immediately and accepts a private correction without consuming trailing pasted fields (160.769041ms)
+✔ dedicated-terminal exec prevents late sentinel execution after success, cancellation and timeout (1232.651292ms)
+▶ input deadlines retain the static stopped step and enforce 120-second fields within 420 seconds total
+  ✔ field (1.766167ms)
+  ✔ total (0.439958ms)
+  ✔ queued-late-input (0.448166ms)
+  ✔ cancel (0.461042ms)
+  ✔ invalid-format (0.384833ms)
+  ✔ queued-late-correction (0.64775ms)
+✔ input deadlines retain the static stopped step and enforce 120-second fields within 420 seconds total (4.68675ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1971.242625

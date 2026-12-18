@@ -1,0 +1,603 @@
+{
+  "evidenceClass": "local_injected",
+  "managedCalls": 0,
+  "evidence": [
+    {
+      "schemaVersion": "core-e1-observations-v1",
+      "status": "OBSERVED_NOT_ACCEPTED",
+      "reason": "API_OBSERVATIONS_ONLY",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "4afcc7835406115cd688c2bcd22ccc4d05c730c4788798279e020c8381d870e2",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "evidenceClass": "local_injected",
+      "providerVersion": "unknown",
+      "managedCalls": 0,
+      "transportCalls": 16,
+      "observations": [
+        {
+          "sequence": 1,
+          "operation": "jwks",
+          "providerStatus": 200,
+          "elapsedMs": 26,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 2,
+          "operation": "login-A1",
+          "providerStatus": 200,
+          "elapsedMs": 27,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 3,
+          "operation": "current-A1",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 4,
+          "operation": "login-A2",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 5,
+          "operation": "current-A2",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 6,
+          "operation": "login-B1",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 7,
+          "operation": "current-B1",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 8,
+          "operation": "refresh-A1",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 9,
+          "operation": "current-A1-refreshed",
+          "providerStatus": 200,
+          "elapsedMs": 28,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 10,
+          "operation": "current-A1-original",
+          "providerStatus": 200,
+          "elapsedMs": 29,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 11,
+          "operation": "cleanup-A1",
+          "providerStatus": 204,
+          "elapsedMs": 29,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 12,
+          "operation": "current-cleanup-A1",
+          "providerStatus": 401,
+          "elapsedMs": 29,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 13,
+          "operation": "cleanup-A2",
+          "providerStatus": 204,
+          "elapsedMs": 29,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 14,
+          "operation": "current-cleanup-A2",
+          "providerStatus": 401,
+          "elapsedMs": 29,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 15,
+          "operation": "cleanup-B1",
+          "providerStatus": 204,
+          "elapsedMs": 29,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 16,
+          "operation": "current-cleanup-B1",
+          "providerStatus": 401,
+          "elapsedMs": 29,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        }
+      ],
+      "cleanup": {
+        "status": "ACKNOWLEDGED_NOT_INVENTORIED",
+        "residualResourceCount": null
+      },
+      "originalSessionStart": "BLOCKED_UNPROVEN_SUPPORTED_SOURCE",
+      "transactionCurrentAuthority": "BLOCKED_NO_APP_ADAPTER",
+      "applicationStatus": null,
+      "applicationChanges": null,
+      "core05Accepted": false,
+      "sourceCommit": "7a38992d20b3060d0cd09ad97bbcf1eec5d5398f",
+      "mode": "observe",
+      "refresh": {
+        "subjectStable": true,
+        "sessionStable": true,
+        "twoDevicesDistinct": true,
+        "refreshTokenChanged": true,
+        "amrUnchanged": true,
+        "amrIsTrustedOriginalStart": false
+      }
+    },
+    {
+      "schemaVersion": "core-e1-observations-v1",
+      "status": "OBSERVED_NOT_ACCEPTED",
+      "reason": "API_OBSERVATIONS_ONLY",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "4afcc7835406115cd688c2bcd22ccc4d05c730c4788798279e020c8381d870e2",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "evidenceClass": "local_injected",
+      "providerVersion": "unknown",
+      "managedCalls": 0,
+      "transportCalls": 22,
+      "observations": [
+        {
+          "sequence": 1,
+          "operation": "jwks",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 2,
+          "operation": "login-A1",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 3,
+          "operation": "current-A1",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 4,
+          "operation": "login-A2",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 5,
+          "operation": "current-A2",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 6,
+          "operation": "login-B1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 7,
+          "operation": "current-B1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 8,
+          "operation": "refresh-A1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 9,
+          "operation": "current-A1-refreshed",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 10,
+          "operation": "current-A1-original",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 11,
+          "operation": "logout-local",
+          "providerStatus": 204,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 12,
+          "operation": "current-A1-original-after-logout",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 13,
+          "operation": "current-A1-refreshed-after-logout",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 14,
+          "operation": "current-A2-after-logout",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 15,
+          "operation": "current-B1-after-logout",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 16,
+          "operation": "refresh-A1-after-logout",
+          "providerStatus": 400,
+          "elapsedMs": 1,
+          "safeCode": "refresh_token_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 17,
+          "operation": "cleanup-A1",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 18,
+          "operation": "current-cleanup-A1",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 19,
+          "operation": "cleanup-A2",
+          "providerStatus": 204,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 20,
+          "operation": "current-cleanup-A2",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 21,
+          "operation": "cleanup-B1",
+          "providerStatus": 204,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 22,
+          "operation": "current-cleanup-B1",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        }
+      ],
+      "cleanup": {
+        "status": "ACKNOWLEDGED_NOT_INVENTORIED",
+        "residualResourceCount": null
+      },
+      "originalSessionStart": "BLOCKED_UNPROVEN_SUPPORTED_SOURCE",
+      "transactionCurrentAuthority": "BLOCKED_NO_APP_ADAPTER",
+      "applicationStatus": null,
+      "applicationChanges": null,
+      "core05Accepted": false,
+      "sourceCommit": "7a38992d20b3060d0cd09ad97bbcf1eec5d5398f",
+      "mode": "logout-local",
+      "refresh": {
+        "subjectStable": true,
+        "sessionStable": true,
+        "twoDevicesDistinct": true,
+        "refreshTokenChanged": true,
+        "amrUnchanged": true,
+        "amrIsTrustedOriginalStart": false
+      },
+      "logout": {
+        "scope": "local",
+        "originalTokenDeniedOnline": true,
+        "refreshedTokenDeniedOnline": true,
+        "otherDevicePreserved": true,
+        "otherIdentityPreserved": true,
+        "refreshDenied": true,
+        "signatureMayRemainValid": true
+      }
+    },
+    {
+      "schemaVersion": "core-e1-observations-v1",
+      "status": "OBSERVED_NOT_ACCEPTED",
+      "reason": "API_OBSERVATIONS_ONLY",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "4afcc7835406115cd688c2bcd22ccc4d05c730c4788798279e020c8381d870e2",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "evidenceClass": "local_injected",
+      "providerVersion": "unknown",
+      "managedCalls": 0,
+      "transportCalls": 22,
+      "observations": [
+        {
+          "sequence": 1,
+          "operation": "jwks",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 2,
+          "operation": "login-A1",
+          "providerStatus": 200,
+          "elapsedMs": 0,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 3,
+          "operation": "current-A1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 4,
+          "operation": "login-A2",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 5,
+          "operation": "current-A2",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 6,
+          "operation": "login-B1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 7,
+          "operation": "current-B1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 8,
+          "operation": "refresh-A1",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 9,
+          "operation": "current-A1-refreshed",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 10,
+          "operation": "current-A1-original",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 11,
+          "operation": "logout-global",
+          "providerStatus": 204,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 12,
+          "operation": "current-A1-original-after-logout",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 13,
+          "operation": "current-A1-refreshed-after-logout",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 14,
+          "operation": "current-A2-after-logout",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 15,
+          "operation": "current-B1-after-logout",
+          "providerStatus": 200,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 16,
+          "operation": "refresh-A1-after-logout",
+          "providerStatus": 400,
+          "elapsedMs": 1,
+          "safeCode": "refresh_token_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 17,
+          "operation": "cleanup-A1",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 18,
+          "operation": "current-cleanup-A1",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 19,
+          "operation": "cleanup-A2",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 20,
+          "operation": "current-cleanup-A2",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        },
+        {
+          "sequence": 21,
+          "operation": "cleanup-B1",
+          "providerStatus": 204,
+          "elapsedMs": 1,
+          "safeCode": null,
+          "retryAfter": null
+        },
+        {
+          "sequence": 22,
+          "operation": "current-cleanup-B1",
+          "providerStatus": 401,
+          "elapsedMs": 1,
+          "safeCode": "session_not_found",
+          "retryAfter": null
+        }
+      ],
+      "cleanup": {
+        "status": "ACKNOWLEDGED_NOT_INVENTORIED",
+        "residualResourceCount": null
+      },
+      "originalSessionStart": "BLOCKED_UNPROVEN_SUPPORTED_SOURCE",
+      "transactionCurrentAuthority": "BLOCKED_NO_APP_ADAPTER",
+      "applicationStatus": null,
+      "applicationChanges": null,
+      "core05Accepted": false,
+      "sourceCommit": "7a38992d20b3060d0cd09ad97bbcf1eec5d5398f",
+      "mode": "logout-global",
+      "refresh": {
+        "subjectStable": true,
+        "sessionStable": true,
+        "twoDevicesDistinct": true,
+        "refreshTokenChanged": true,
+        "amrUnchanged": true,
+        "amrIsTrustedOriginalStart": false
+      },
+      "logout": {
+        "scope": "global",
+        "originalTokenDeniedOnline": true,
+        "refreshedTokenDeniedOnline": true,
+        "otherDevicePreserved": false,
+        "otherIdentityPreserved": true,
+        "refreshDenied": true,
+        "signatureMayRemainValid": true
+      }
+    }
+  ]
+}

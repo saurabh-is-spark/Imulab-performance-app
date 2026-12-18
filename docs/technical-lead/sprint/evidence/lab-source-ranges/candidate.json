@@ -1,0 +1,43 @@
+{
+  "sourceSha256": "1f3812bf23203969d99ce33059dca3d32562761d76b8ad85676f6c4d81de69df",
+  "results": [
+    {
+      "name": "vitamin D alternate unit/source high",
+      "status": "PASS"
+    },
+    {
+      "name": "folate source normal",
+      "status": "PASS"
+    },
+    {
+      "name": "ferritin source normal",
+      "status": "PASS"
+    },
+    {
+      "name": "missing range does not acquire IMULAB range",
+      "status": "PASS"
+    },
+    {
+      "name": "nonnumeric result retains range without performance invention",
+      "status": "PASS"
+    },
+    {
+      "name": "unaffected marker control",
+      "status": "PASS"
+    },
+    {
+      "name": "compatibility export preserves frozen historical fields without mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "historical projection preserves stored fields without rewriting cache or disk",
+      "status": "PASS"
+    }
+  ],
+  "pass": 8,
+  "fail": 0,
+  "temporaryStoreRemoved": true,
+  "actualLocalModules": true,
+  "authenticatedIngressVerified": false,
+  "clinicalApproval": false
+}

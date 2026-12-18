@@ -1,0 +1,10 @@
+{
+  "scope": "Local disposable non-network process only; no credentials or staging call",
+  "observedAtMs": 1791657652433,
+  "lookupExitCode": 0,
+  "ownChildMatched": true,
+  "matchCount": 1,
+  "stderr": "",
+  "elapsedMs": 16,
+  "authorization": "Scoped escalated local process lookup; this is not a managed retry or browser readiness proof"
+}

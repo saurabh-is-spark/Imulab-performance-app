@@ -1,0 +1,4 @@
+exact_run_label,id,label_present,role,state,timestamp
+1,2868e8f8-ac07-453f-b159-ed3a88914e3f,1,imulab_session_runtime,auth_scram_final_wait,2026-10-11T21:47:03.513676
+0,8b08571e-2136-43f0-b97b-acb3d9107663,0,imulab_session_runtime,,2026-10-11T21:47:04.014324
+1,6657bfdc-bdee-43a2-be72-ecf16cb87f65,1,imulab_session_runtime,connecting,2026-10-11T21:47:04.014452

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "core05-readonly-log-evidence-v1",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "runId": "538e1270-6073-46e6-80e9-cfd44a9598d7",
+  "windowStartUtc": "2026-10-11T21:46:40Z",
+  "windowEndUtc": "2026-10-11T21:47:15Z",
+  "retrievedOnUtc": "2026-10-11",
+  "source": "Authenticated Supabase dashboard SQL Editor, Logs query source",
+  "artifacts": [
+    {
+      "file": "continuation-logs-metadata-20261011.csv",
+      "sha256": "1005ffd5f7a81d2aa5724d163daedd3a34737908c10f231a725e2a3fd8cbdc11",
+      "originalDownload": "Supabase Snippet Untitled query (11).csv",
+      "rows": 14
+    },
+    {
+      "file": "continuation-logs-pooler-20261011.csv",
+      "sha256": "da00334348f96aaa757817015ed5d75ad551fb0cc0f0c0c419a9f02612563908",
+      "originalDownload": "Supabase Snippet Untitled query (12).csv",
+      "rows": 8
+    },
+    {
+      "file": "continuation-logs-classification-20261011.csv",
+      "sha256": "be7e51315c4f9553a050f41962fd8f6d3ffaf0b7074bed8bf51baaa7a80530ab",
+      "originalDownload": "Supabase Snippet Untitled query (13).csv",
+      "rows": 3
+    },
+    {
+      "file": "continuation-logs-correlation-20261011.csv",
+      "sha256": "bc8703e9aa48899eeab48ffa6993595474e66347883731c7641a7669fd8a818d",
+      "originalDownload": "Supabase Snippet Untitled query (14).csv",
+      "rows": 3
+    }
+  ],
+  "rawMessagesExported": false,
+  "credentialsExported": false,
+  "newAuthenticationAttempts": 0,
+  "managedMutations": 0,
+  "queries": {
+    "file": "continuation-logs-queries-20261011.sql",
+    "sha256": "259ed0f9c7aeeee7d96d3c4028b21e54d38b0dc89b79d70b7c2b183d62f7022f",
+    "count": 6
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "approval": {
+    "schemaVersion": "core-e1-operator-approval-v1",
+    "runId": "6e75338a-77a7-4cb7-90a2-a5878b6fac33",
+    "projectRef": "rmypuzdijophgopiyixy",
+    "mode": "logout-local",
+    "issuedAtMs": 1791560112216,
+    "expiresAtMs": 1791561012216,
+    "source": {
+      "sourceCommit": "cc248f956566262be00ada886be5b1bd9c759bbd",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "9d2592f0f48cdaaf0311b2038a81563fc32633ce2a75c5f5d8d78c8f085984cb",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "files": {
+        "imulab-backend/test/core/platform-e1/launch.sh": "a3500589a9754ded1205356d7441f190bca421a857b0296598ad7062157118da",
+        "imulab-backend/test/core/platform-e1/launcher.mjs": "d8d414bb9a199756022a562aed45f4a17d4c1136089ec6d775453cd79d85f62f",
+        "imulab-backend/test/core/platform-e1/approval-ledger.mjs": "a7472f42fdc17dd249249953d23909da383d90c8ac815a05eaa3008ff2ddf867",
+        "imulab-backend/test/core/platform-e1/terminal-input.mjs": "d1c1d913b2abc97f0888469e856a23c7bfcd52a62d065ceafd9c3ef0475e6922",
+        "imulab-backend/test/core/platform-e1/operator.mjs": "33ac7c05eba3b152aee69907056688aeabb7f66a247f4b7b7b6a91b45effd30f",
+        "imulab-backend/test/core/platform-e1/operator-policy.mjs": "103d6231c1ff29a5324e3caf5fe496871507bc8fab0a2385b66d29350a4224db",
+        "imulab-backend/test/core/platform-e1/private-input.mjs": "3cd34ecf634554e351707cd70d543eaccc66ee1eb85054d7b094e4c208a05713",
+        "imulab-backend/test/core/platform-e1/managed-transport.mjs": "cb8cd61c27df72eedf63605313c31bf978738bd023261ef9d3390cb6dadba137",
+        "imulab-backend/test/core/platform-e1/probe.mjs": "9d2592f0f48cdaaf0311b2038a81563fc32633ce2a75c5f5d8d78c8f085984cb",
+        "tests/security/platform-e1/protocol.json": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+        "imulab-backend/package-lock.json": "1fe0495ec4379b43a18a41944dae30cefb9886b3a90593b358adb276422c926b"
+      },
+      "nodeVersion": "v24.13.0",
+      "nodeExecutableSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287"
+    },
+    "identities": {
+      "A": "bdc3dfdd4632709752250ddc8c1ed131adefbe8fcca8451d30fa717d94c696c2",
+      "B": "b478b3df9d989dd48733024977ae0c8ddebc3e7af512ae072993e7cbe97771f4"
+    },
+    "receipts": {
+      "preflight": "b1b79947c5c6fceed07c2d5a24246db5923b5179e6a28c145bdd246089e6a9fe",
+      "noEmail": "d69ea3f3bce40b1a3898f927c67463c1c6595a80b735230fd46acc8109be5e5c",
+      "inventoryBefore": "6f73e5847a6687edf5863a4f920de0419d97f5f96f4fe52d64ff3e04c4dc7ce7"
+    },
+    "cleanup": "separate-operator-inventory-required"
+  },
+  "approvalSha256": "f6ebb2cd9bc218338637e0dfe1c45ec23f34a0bba7ad0a0523b0dbcf312e1418",
+  "receiptFreshnessDeadline": "2026-10-09T15:40:29.024Z",
+  "executionStatus": "NOT_RUN",
+  "authority": "TL reviewed exact source, actual managed observations, synthetic identity allowlist and logout-local scope. No runtime acceptance."
+}

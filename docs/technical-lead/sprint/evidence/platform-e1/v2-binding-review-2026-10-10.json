@@ -1,0 +1,13 @@
+{
+  "sourceCommit": "318cf4483ff9f75007f62f7cb06c12b48afbb84f",
+  "integrationCommit": "d30e1ce",
+  "scope": "Three files, six literal fixture mapping lines replaced; no behavior/gate changes",
+  "review": "TL independently compared CORE-authored diff with actual Users table and read-only inventory; all emails/UUIDs match. Additional child review failed on usage and is not claimed or retried.",
+  "checks": {
+    "ownership": "PASS, 3 CORE files",
+    "focusedFixtureDigest": "PASS, 1 test on source and integration; unchanged wider suite not repeated"
+  },
+  "classification": "TEST_TOOL_ONLY",
+  "managedAccepted": false,
+  "core05Accepted": false
+}

@@ -1,0 +1,33 @@
+{
+  "classification": "TEST_TOOL_INTEGRATION_ONLY",
+  "core05Accepted": false,
+  "sourceCommits": [
+    "93fec5d038dc4fcb493f5ecf656ce2f55ceff805",
+    "fefc6ff95a5ab47e525555d213ca5011852ac1de"
+  ],
+  "integrationCommits": [
+    "42982a5",
+    "3c8f2d9c30b5a8675ef144d51704ee1f3f4b33aa"
+  ],
+  "independentReview": {
+    "reviewer": "/root/run4_source_check",
+    "threeEntryCorrection": "ACCEPTED; independently ran 29 affected checks",
+    "replacementBindings": "ACCEPTED; exact emails/UUIDs agree across source, tests, documentation and authoritative managed inventory; behavior unchanged"
+  },
+  "integrationTests": {
+    "command": "node --test imulab-backend/test/core/platform-e1/launcher.test.mjs imulab-backend/test/core/platform-e1/operator.test.mjs",
+    "pass": 29,
+    "fail": 0,
+    "skipped": 0,
+    "exitCode": 0,
+    "durationMs": 6081.098459
+  },
+  "ownership": {
+    "correctionFiles": 4,
+    "bindingFiles": 3,
+    "status": "PASS"
+  },
+  "authority": "Dedicated synthetic staging verification only; user performs private credential entry; frozen/runtime/provider privilege gates unchanged",
+  "next": "Fresh preflight, email-denial canary and inventory; source-bound one-use approval; managed lifecycle; separate post-inventory and QA review",
+  "secretHandling": "No credential values read, stored or included; only nonsecret synthetic bindings in source; dedicated double-exec terminal closes instead of returning to an interactive shell"
+}

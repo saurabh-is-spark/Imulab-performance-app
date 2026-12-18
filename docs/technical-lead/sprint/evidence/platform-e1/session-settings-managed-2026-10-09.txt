@@ -1,0 +1,23 @@
+Observed 2026-10-09T15:10:01.009Z
+Project rmypuzdijophgopiyixy
+Read-only dashboard observation. No settings changed.
+										72 heading User Sessions, Value: 1
+											73 text User Sessions
+										74 text Configure settings for access tokens, refresh tokens, and user sessions
+										75 heading User Sessions, Value: 2
+											76 text User Sessions
+											78 switch Enforce single session per user, Value: off
+											79 text Enforce single session per user If enabled, all but a user's most recently active session will be terminated.
+											81 stepper (settable, float) Time-box user sessions, Value: 0
+											83 text Time-box user sessions The amount of time before a user is forced to sign in again. Use 0 for never. Maximum 8760 hours (1 year).
+											85 stepper (settable, float) Inactivity timeout, Value: 0
+											87 text Inactivity timeout The amount of time a user needs to be inactive to be forced to sign in again. Use 0 for never. Maximum 8760 hours (1 year).
+										88 button (disabled) Save changes
+											92 stepper (settable, float) Access token expiry time, Value: 900
+											94 text Access token expiry time How long access tokens are valid for before they must be refreshed. Recommendation: 3600 seconds.
+										95 button (disabled) Save changes
+											99 switch Detect and revoke potentially compromised refresh tokens, Value: on
+											100 text Detect and revoke potentially compromised refresh tokens Prevent replay attacks from potentially compromised refresh tokens.
+											102 stepper (settable, float) Refresh token reuse interval, Value: 10
+											104 text Refresh token reuse interval Time interval where the same refresh token can be used multiple times to request for an access token. Recommendation: 10 seconds. Maximum 300 seconds (5 minutes).
+										105 button (disabled) Save changes

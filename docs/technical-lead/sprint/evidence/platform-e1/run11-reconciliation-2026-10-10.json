@@ -1,0 +1,31 @@
+{
+  "runId": "f588aaeb-00dd-4914-897e-3401f140d076",
+  "sourceCommit": "078483ed51b78c59fc94344c8afe5d266367c46a",
+  "reportSha256": "5ff99e39b5458049529f818456b974457678fecdd24d3579c87bc378909a1f60",
+  "status": "BLOCKED",
+  "reason": "SESSION_ANCHOR_INVALID",
+  "failureSubtype": "AFTER_VALIDATOR_CLOCK",
+  "failingSessionAlias": "B1",
+  "probeManagedAuthCalls": 12,
+  "logins200": [
+    "A1",
+    "A2",
+    "B1"
+  ],
+  "currentUser200": [
+    "A1",
+    "A2"
+  ],
+  "refreshAttempted": false,
+  "inventoryWindowReached": false,
+  "hookDisabled": true,
+  "emailDenialEnabled": true,
+  "fixtureSessionsAfter": 0,
+  "cleanupInventoryObservedAt": "2026-10-10T18:11:32.036767+00:00",
+  "approvalConsumed": true,
+  "retryReleased": false,
+  "independentReview": "RECONCILED_BLOCKED_NO_RUNTIME_ACCEPTANCE",
+  "core05Accepted": false,
+  "qaSourceCommit": "a0dab3cb1e478c3024cc4b4b6b3e2d9add2995de",
+  "qaIntegrationCommit": "a77dc2c"
+}

@@ -1,0 +1,206 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "IMULAB Staging Pro":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - generic: IMULAB Staging
+    - generic: Pro
+  - button "Show organizations":
+  - link "imulab-staging":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "imulab-staging"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: ⌘K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "IMULABUK":
+    - img "IMULABUK"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/advisors/security
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "SQL Editor" [level=4]
+  - generic: Search queries
+  - textbox "Search queries..."
+  - button:
+  - button "Create a new query":
+  - button "Shared":
+    - generic: Shared
+  - button "Favorites":
+    - generic: Favorites
+  - button "PRIVATE" [expanded]:
+    - generic: PRIVATE
+  - tree "private-snippets":
+    - generic "Untitled query":
+      - generic: Untitled query
+  - button "Logs":
+    - generic: Logs
+  - button "Reference" [expanded]:
+    - generic: Reference
+  - link "templates":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy/sql/templates
+    - text: templates
+  - link "examples":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy/sql/examples
+    - text: examples
+  - link "View running queries":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy/observability/connections
+    - generic: View running queries
+  - separator:
+  - main:
+    - button "Collapse sidebar":
+      - generic: Collapse sidebar
+    - tablist:
+      - tab "Untitled query" [selected]:
+        - generic: Untitled query
+      - button "Close tab":
+      - separator
+      - button:
+    - status
+    - generic: Unsaved edits
+    - button "More actions":
+    - 'button "Query source: Database"':
+      - generic: Database
+    - button "Save":
+      - generic: Save
+      - generic: ⌘S
+    - button "Run":
+      - generic: Run
+      - generic: ⌘↵
+    - code:
+      - generic: "127"
+      - generic: "128"
+      - generic: "129"
+      - generic: "130"
+      - generic: "131"
+      - generic: "132"
+      - generic: 
+      - generic: "133"
+      - generic: "134"
+      - generic: "135"
+      - generic: "136"
+      - generic: "137"
+      - generic: OR pg_catalog.has_schema_privilege(candidate.oid,namespace_oid,'CREATE')
+      - generic: OR pg_catalog.has_function_privilege(candidate.oid,function_oid,'EXECUTE'))) THEN
+      - generic: RAISE EXCEPTION 'Unexpected direct or effective hook privileges' USING ERRCODE = '55000';
+      - generic: END IF;
+      - generic: END
+      - generic: $verify$;
+      - generic: SELECT 'CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF' AS package_status,
+      - generic: pg_catalog.encode(pg_catalog.sha256(pg_catalog.convert_to(prosrc,'UTF8')),'hex') AS hook_body_sha256
+      - generic: FROM pg_catalog.pg_proc WHERE oid='imulab_staging_session_claims.custom_access_token_hook(jsonb)'::regprocedure;
+      - generic: ROLLBACK;
+      - textbox "Editor content" [active]: END IF; END $verify$; SELECT 'CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF' AS package_status, pg_catalog.encode(pg_catalog.sha256(pg_catalog.convert_to(prosrc,'UTF8')),'hex') AS hook_body_sha256 FROM pg_catalog.pg_proc WHERE oid='imulab_staging_session_claims.custom_access_token_hook(jsonb)'::regprocedure; ROLLBACK;
+      - generic: "88"
+      - generic: 
+      - generic: "110"
+      - generic: 
+      - list:
+        - generic: BEGIN
+        - generic: IF EXISTS (SELECT 1 FROM pg_catalog.pg_namespace AS namespace,
+    - separator:
+    - tablist:
+      - tab "Results" [selected]:
+        - generic: Results
+      - tab "Chart":
+        - generic: Chart
+      - button "1 row":
+        - paragraph:
+          - generic: 1 row
+      - button "Export":
+        - generic: Export
+    - grid:
+      - row "package_status hook_body_sha256":
+        - columnheader "package_status":
+          - generic: package_status
+        - columnheader "hook_body_sha256":
+          - generic: hook_body_sha256
+      - row "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046 View full cell content":
+        - gridcell "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF":
+          - generic: CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF
+        - gridcell "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046 View full cell content":
+          - text: 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046
+          - button "View full cell content":
+- button "Close banner":
+- generic: Preview
+- paragraph: User growth
+- paragraph: Track how your user base is trending.
+- paragraph:
+  - generic: select
+  - generic: date_trunc('week', last_sign_in_at) as week,
+  - generic: count(distinct id) as active_users
+- paragraph: Explorer & Notebooks
+- paragraph: New unified workspace for querying data and chatting with Assistant.
+- button "Enable Explorer":
+  - generic: Enable Explorer
+- alert: SQL Editor | imulab-staging | IMULAB Staging | Supabase
+- alert
+- alert

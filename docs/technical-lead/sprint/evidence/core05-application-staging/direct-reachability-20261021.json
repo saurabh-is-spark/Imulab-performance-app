@@ -1,0 +1,17 @@
+{
+  "observedAtUtc": "2026-10-21T16:20:19.901Z",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "port": 5432,
+  "purpose": "One credential-free DNS/TCP observation; no PostgreSQL startup, TLS or authentication",
+  "timeoutMs": 5000,
+  "applicationBytesSent": 0,
+  "authenticationAttempts": 0,
+  "connectionAttempts": 0,
+  "resolvedFamilies": [],
+  "stage": "DNS",
+  "nonInternalNonLinkLocalIPv6Present": false,
+  "status": "FAILED",
+  "code": "ENOTFOUND",
+  "elapsedMs": 89,
+  "socketDestroyed": null
+}

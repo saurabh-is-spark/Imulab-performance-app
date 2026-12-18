@@ -1,0 +1,330 @@
+Window: "Unified Logs | imulab-staging | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), Secondary Actions: Raise, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=abdd9b6b-5bd3-47a4-a5fa-a0bc76fa7152
+	1 container Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=abdd9b6b-5bd3-47a4-a5fa-a0bc76fa7152
+		2 container
+			3 toolbar
+				4 button Back
+				5 button Reload
+				6 container
+					7 pop-up button View site information
+					8 text field (settable) Address and search bar, Placeholder: Ask Google or type a URL, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=abdd9b6b-5bd3-47a4-a5fa-a0bc76fa7152
+					9 button Install Supabase Studio
+					10 button Bookmark this tab
+				11 pop-up button Extensions
+				12 pop-up button Hidden toolbar buttons
+				13 pop-up button Finish update
+			14 toolbar Bookmarks
+				15 toolbar Saved tab groups
+					16 saved tab group button  🔎 IMULAB staging verification group – Opened
+					17 button Tab groups
+				18 splitter Separator
+				19 bookmark button Corporate Health
+				20 pop-up button Menu containing hidden bookmarks
+				21 bookmark folder button All Bookmarks
+				22 splitter Separator
+			23 container
+				24 scroll area
+					25 HTML content Unified Logs | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=abdd9b6b-5bd3-47a4-a5fa-a0bc76fa7152
+						26 container
+							27 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth#main
+							28 container
+								29 button I imulab-staging main
+								30 button Connect
+								31 pop-up button IMULABUK
+									32 image IMULABUK
+								33 button Open menu, Help: Menu dropdown button
+							34 container Floating toolbar
+								35 container
+									36 button
+									37 button Help
+									38 button Advisor Center
+									39 button SQL Editor
+									40 button AI Assistant
+							41 container
+								42 text Logs
+								43 text BETA
+								44 button Reset
+								45 text NEW
+								46 button Dismiss banner
+								47 heading Introducing unified logs, Value: 3
+									48 text Introducing unified logs
+								49 button More information
+								50 button Time Range
+								51 container Time Range
+									52 pop-up button Last 60 minutes
+								53 button Log Type
+								54 button 1
+								55 container Log Type
+									56 container
+										57 image
+										58 text field (settable) Search
+									59 container
+										60 Tick box API Gateway Expand 29, Value: 0
+										61 container
+											62 text API Gateway
+											63 button Expand
+											64 text 29
+										65 Tick box Postgres Expand 146, Value: 0
+										66 container
+											67 text Postgres
+											68 button Expand
+											69 text 146
+										70 Tick box PostgREST 560, Value: 0
+										71 container
+											72 text PostgREST 560
+										73 Tick box Auth 12, Value: 1
+											74 image
+										75 container
+											76 text Auth 12
+										77 Tick box Storage 8, Value: 0
+										78 container
+											79 text Storage 8
+										80 Tick box Edge Function 0, Value: 0
+										81 container
+											82 text Edge Function 0
+										83 Tick box Realtime 0, Value: 0
+										84 container
+											85 text Realtime 0
+										86 Tick box Supavisor 0, Value: 0
+										87 container
+											88 text Supavisor 0
+										89 Tick box PgBouncer 481, Value: 0
+										90 container
+											91 text PgBouncer 481
+										92 Tick box Compute 0, Value: 0
+										93 container
+											94 text Compute 0
+								95 button Level
+								96 container Level
+									97 container
+										98 Tick box Success 2xx 8, Value: 0
+										99 container
+											100 text Success 2xx 8
+										101 Tick box Warning 4xx 4, Value: 0
+										102 container
+											103 text Warning 4xx 4
+										104 Tick box Error 5xx 0, Value: 0
+										105 container
+											106 text Error 5xx 0
+								107 button User
+								108 button Status
+								109 button Method
+								110 button Pathname
+								111 image
+								112 image
+								113 image
+								114 image
+								115 heading Capture your logs, Value: 3
+									116 text Capture your logs
+								117 text Send logs to your preferred observability or storage platform.
+								118 link Go to Log Drains, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/log-drains
+								119 splitter 0
+								120 container
+									121 image
+									122 image
+									123 button Change property from Log Type
+									124 text field (settable) Operator for Log Type, Value: =
+									125 text field (settable) Value for Log Type, Value: auth
+									126 button Remove Log Type filter
+									127 text field (settable) Add more filters...
+								128 pop-up button Open filters
+								129 button Refresh logs
+								130 combo box (settable)
+								131 pop-up button Download logs
+								132 button Live
+								133 container
+									134 container
+										135 text 08:39 08:46 08:53 09:00 09:07 09:14 09:21 09:28 09:36
+									136 pop-up button
+								137 container
+									138 container
+										139 table
+											140 row
+												141 column header
+												142 column header
+													143 text DATE
+												144 column header
+												145 column header
+											146 row
+												147 cell
+													148 Tick box Select log, Value: 1
+														149 image
+												150 cell
+													151 text 10 Oct 26 09:36:11
+												152 cell
+													153 image auth
+												154 cell
+													155 text 403
+											156 row
+												157 cell
+													158 Tick box Select log, Value: 0
+												159 cell
+													160 text 10 Oct 26 09:36:11
+												161 cell
+													162 image auth
+												163 cell
+													164 text 403
+											165 row
+												166 cell
+													167 Tick box Select log, Value: 0
+												168 cell
+													169 text 10 Oct 26 09:35:30
+												170 cell
+													171 image auth
+												172 cell
+													173 text 200
+											174 row
+												175 cell
+													176 Tick box Select log, Value: 0
+												177 cell
+													178 text 10 Oct 26 09:29:48
+												179 cell
+													180 image auth
+												181 cell
+													182 text 200
+											183 row
+												184 cell
+													185 Tick box Select log, Value: 0
+												186 cell
+													187 text 10 Oct 26 09:26:13
+												188 cell
+													189 image auth
+												190 cell
+													191 text 200
+											192 row
+												193 cell
+													194 Tick box Select log, Value: 0
+												195 cell
+													196 text 10 Oct 26 09:22:54
+												197 cell
+													198 image auth
+												199 cell
+													200 text 200
+											201 row
+												202 cell
+													203 Tick box Select log, Value: 0
+												204 cell
+													205 text 10 Oct 26 09:22:31
+												206 cell
+													207 image auth
+												208 cell
+													209 text 200
+											210 row
+												211 cell
+													212 Tick box Select log, Value: 0
+												213 cell
+													214 text 10 Oct 26 09:05:44
+												215 cell
+													216 image auth
+												217 cell
+													218 text 200
+											219 row
+												220 cell
+													221 Tick box Select log, Value: 0
+												222 cell
+													223 text 10 Oct 26 09:01:51
+												224 cell
+													225 image auth
+												226 cell
+													227 text 403
+											228 row
+												229 cell
+													230 Tick box Select log, Value: 0
+												231 cell
+													232 text 10 Oct 26 09:01:51
+												233 cell
+													234 image auth
+												235 cell
+													236 text 403
+											237 row
+												238 cell
+													239 Tick box Select log, Value: 0
+												240 cell
+													241 text 10 Oct 26 08:59:16
+												242 cell
+													243 image auth
+												244 cell
+													245 text 200
+											246 row
+												247 cell
+													248 Tick box Select log, Value: 0
+												249 cell
+													250 text 10 Oct 26 08:55:11
+												251 cell
+													252 image auth
+												253 cell
+													254 text 200
+											255 row
+												256 cell 0-3
+													257 container
+														258 text No more data to load ( 12 of 12 rows)
+									259 splitter 43.925
+									260 container 403: Email delivery is disabled in synthetic staging.
+										261 text 403: EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.
+									262 button Copy selected logs
+									263 button Explain with AI
+									264 button (disabled) Previous log
+									265 button Next log
+									266 pop-up button
+									267 button Clear selection
+									268 tab group
+										269 tab (selected) Overview, Value: 1
+										270 tab (settable, integer) Raw JSON, Value: 0
+									271 container Overview
+										272 container
+											273 image
+											274 text Request started 10/10/2026, 09:36:11
+										275 button Network
+										276 container
+											277 pop-up button Host db-rmypuzdijophgopiyixy
+											278 pop-up button Method POST
+											279 pop-up button Path /invite
+											280 pop-up button Client —
+										281 button Authentication
+										282 container
+											283 pop-up button Log ID abdd9b6b-5bd3-47a4-a5fa-a0bc76fa7152
+											284 pop-up button Status 403
+											285 pop-up button Auth Path /invite
+											286 pop-up button Referer http://localhost:3000
+									287 text ⇧↑ ⇧↓ Extend selection
+							288 container
+								289 button Close banner
+								290 text PREVIEW
+								291 text User growth
+								292 text Track how your user base is trending.
+								293 container
+									294 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								295 text Explorer & Notebooks
+								296 text New unified workspace for querying data and chatting with Assistant.
+								297 button Enable Explorer
+							298 text Unified Logs | imulab-staging | IMULAB Staging | Supabase
+			299 pop-up button Tab search
+			300 container
+				301 tab group
+					302 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					303 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					304 tab (settable, boolean) New Project | Supabase, Value: off
+					305 tab (settable, boolean) Google Docs, Value: off
+					306 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					307 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					308 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					309 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					310 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+			311 button New tab
+			312 button Open Gemini in Chrome
+	313 close button
+	314 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	315 minimise button
+316 menu bar
+	317 Chrome
+	318 File
+	319 Edit
+	320 View
+	321 History
+	322 Bookmarks
+	323 Profiles
+	324 Tab
+	325 Window
+	326 Help
+
+The focused UI element is 146 row

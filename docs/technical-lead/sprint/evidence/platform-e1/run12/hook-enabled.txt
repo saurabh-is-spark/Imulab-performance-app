@@ -1,0 +1,26 @@
+The following is a diff from the previous accessibility tree for Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
++									576 heading Hooks, Value: 2
++										577 text Hooks
++									578 pop-up button Add hook
++									579 image
++									580 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									581 text field (disabled) Schema Schema, Help: imulab_staging_controls
++									582 button Copy
++									583 text Function
++									584 text field (disabled) Function Function, Help: deny_auth_email
++									585 button Copy
++									586 image
++									587 text ENABLED
++									588 pop-up button Open actions for Send Email hook
++									589 image
++									590 text Customize Access Token (JWT) Claims hook Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT. Type Postgres function Schema
++									591 text field (disabled) imulab_staging_session_claims
++									592 button Copy
++									593 text Function
++									594 text field (disabled) custom_access_token_hook
++									595 button Copy
++									596 image
++									597 text ENABLED
++									598 pop-up button Open actions for Customize Access Token (JWT) Claims hook
+~					569 tab (selected, settable, boolean) Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 341 MB, Value: on
+The focused UI element is 485 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

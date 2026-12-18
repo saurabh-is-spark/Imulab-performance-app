@@ -1,0 +1,211 @@
+Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d, Secondary Actions: Raise, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d, Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d, Placeholder: Ask Google or type a URL
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging check group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/1e876dcb-5ed5-4881-b311-27c1431f223d#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 container
+									71 heading SQL Editor, Value: 4
+										72 text SQL Editor
+									73 text Search queries
+									74 text field (settable) Search queries...
+									75 pop-up button
+										76 image
+									77 image
+									78 pop-up button Create a new query
+									79 button SHARED, Help: Shared
+									80 button FAVORITES, Help: Favorites
+									81 button PRIVATE
+									82 outline private-snippets
+										83 container
+											84 image
+											85 text Untitled query
+									86 button LOGS, Help: Logs
+									87 button REFERENCE, Help: Reference
+									88 link Templates, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/templates
+									89 link Examples, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql/examples
+									90 link View running queries, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability/connections
+								91 splitter 28.35
+								92 container
+									93 button Collapse sidebar
+									94 tab group
+										95 container
+											96 tab (selected) Untitled query, Value: 1
+												97 image
+												98 text Untitled query
+											99 button Close tab
+										100 splitter
+										101 button
+									102 text Unsaved edits
+									103 pop-up button More actions
+									104 pop-up button Query source: Database
+									105 button Save
+									106 button Run
+									107 container
+										108 editor (settable) Editor content, Value: WHERE user_id IN ('d9cba130-64e3-4a90-87c1-70a362e0b3d6'::uuid,
+  'df80f9df-efc7-4500-99af-b558ce200f65'::uuid)
+ORDER BY athlete_alias,session_sha256;
+ROLLBACK;
+
+										109 container
+											110 text 6 
+											111 content list
+												112 container
+													113 text SELECT
+													114 text  clock_timestamp
+													115 text (
+													116 text )
+													117 text  
+													118 text AS
+													119 text  observed_at
+													120 text ,
+									121 splitter 50
+									122 container
+										123 tab group
+											124 tab (selected) Results, Value: 1
+											125 tab (settable, integer) Chart, Value: 0
+											126 button 3 rows
+											127 pop-up button Export
+										128 table
+											129 row observed_at athlete_alias subject_sha256 session_sha256
+												130 column header
+													131 text observed_at
+												132 column header
+													133 text athlete_alias
+												134 column header
+													135 text subject_sha256
+												136 column header
+													137 text session_sha256
+											138 row 2026-10-10 19:08:43.143251+00 A e124087df4e8fca94c551bee1c66cd4b6322370ebb7bd9be9e13e248204bf8af View full cell content d18b43879e133faa7dae29474f7ccd85882dbe64503edb27ab3b0e61ae580df7 View full cell content
+												139 cell
+													140 text 2026-10-10 19:08:43.143251+00
+												141 cell
+													142 text A
+												143 cell
+													144 container
+														145 text e124087df4e8fca94c551bee1c66cd4b6322370ebb7bd9be9e13e248204bf8af
+														146 button View full cell content
+												147 cell
+													148 container
+														149 text d18b43879e133faa7dae29474f7ccd85882dbe64503edb27ab3b0e61ae580df7
+														150 button View full cell content
+											151 row 2026-10-10 19:08:43.143272+00 A e124087df4e8fca94c551bee1c66cd4b6322370ebb7bd9be9e13e248204bf8af View full cell content f5154593ef94caaa82a90cc58e4eebcf49ae4453649016cefd84f7eb35a0c4a5 View full cell content
+												152 cell
+													153 text 2026-10-10 19:08:43.143272+00
+												154 cell
+													155 text A
+												156 cell
+													157 container
+														158 text e124087df4e8fca94c551bee1c66cd4b6322370ebb7bd9be9e13e248204bf8af
+														159 button View full cell content
+												160 cell
+													161 container
+														162 text f5154593ef94caaa82a90cc58e4eebcf49ae4453649016cefd84f7eb35a0c4a5
+														163 button View full cell content
+											164 row 2026-10-10 19:08:43.143273+00 B 60a3b3d0ce10f6f3d79e75533c44e2ea1fca67329cdb287dbc2ce2b36b9336ac View full cell content 1a4c5f9e0ba638ddce1f6fdb976ea108dc7a2716471822d6073143fdef17ca56 View full cell content
+												165 cell
+													166 text 2026-10-10 19:08:43.143273+00
+												167 cell
+													168 text B
+												169 cell
+													170 container
+														171 text 60a3b3d0ce10f6f3d79e75533c44e2ea1fca67329cdb287dbc2ce2b36b9336ac
+														172 button View full cell content
+												173 cell
+													174 container
+														175 text 1a4c5f9e0ba638ddce1f6fdb976ea108dc7a2716471822d6073143fdef17ca56
+														176 button View full cell content
+							177 text SQL Editor | imulab-staging | IMULAB Staging | Supabase
+			178 pop-up button Tab search
+			179 container
+				180 tab group
+					181 tab (selected, settable, boolean) Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Memory usage - 340 MB, Value: on
+						182 button Close
+					183 tab (settable, boolean) Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 360 MB, Value: off
+						184 button Close
+			185 button New tab
+			186 button Open Gemini in Chrome
+	187 close button
+	188 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	189 minimise button
+190 menu bar
+	191 Chrome
+	192 File
+	193 Edit
+	194 View
+	195 History
+	196 Bookmarks
+	197 Profiles
+	198 Tab
+	199 Window
+	200 Help
+
+The focused UI element is 108 editor (settable) Editor content, Value: WHERE user_id IN ('d9cba130-64e3-4a90-87c1-70a362e0b3d6'::uuid,
+  'df80f9df-efc7-4500-99af-b558ce200f65'::uuid)
+ORDER BY athlete_alias,session_sha256;
+ROLLBACK;

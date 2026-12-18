@@ -1,0 +1,14 @@
+# Dedicated Symphony home only. Do not merge this into the desktop configuration.
+# No access-program field at all, including no "standard" programme override.
+model = "gpt-6-astra"
+model_reasoning_effort = "low"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+allow_login_shell = false
+web_search = "disabled"
+[agents]
+enabled = false
+[sandbox_workspace_write]
+network_access = false
+exclude_slash_tmp = true
+exclude_tmpdir_env_var = true

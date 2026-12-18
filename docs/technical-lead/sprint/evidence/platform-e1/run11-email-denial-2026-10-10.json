@@ -1,0 +1,13 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAtMs": 1791655516431,
+  "attempt": "single reserved synthetic invitation through existing dashboard form",
+  "providerTime": "2026-10-10T18:04:18Z",
+  "providerRows": [
+    "10 Oct 26 19:04:18403POST/invite403: Email delivery is disabled in synthetic staging.",
+    "10 Oct 26 19:04:18403POST/inviteEmail delivery is disabled in synthetic staging."
+  ],
+  "status": 403,
+  "outcome": "Email delivery is disabled in synthetic staging.",
+  "note": "Two provider log rows for the one UI submission; no repeat invitation. Linked by route/time to the bounded operator action. No SMTP audit inferred."
+}

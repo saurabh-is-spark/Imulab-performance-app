@@ -1,0 +1,13 @@
+{
+  "base": "bb2fa9bbf303ef0e04c1e79fc322348832ea27a5",
+  "scope": "Immutable backend archive with exact candidate runtime overlay; TL classifier already included in base.",
+  "runtimeSha256": {
+    "imulab-backend/src/http.mjs": "6319de6a5031cf7bdd1c47813775d0d7542c3f31aa292eb9385f4367fa6e668e",
+    "imulab-backend/src/server.mjs": "682e9b52d820e786e36175aa4e5e624b1d73406ad6c64bf0add842ee92058f0a",
+    "imulab-backend/src/router.mjs": "e7a0b21b8891dd09eedf128f94e64cf9fc8e284c8b2821a9e01dcccbe8edc0e8",
+    "imulab-backend/src/env.mjs": "59e979d50ede266a5326d0d2d708f2e9e649f912708cb34a77c61358df95ef17"
+  },
+  "probeSha256": "c2648497e105aa12fc3b329f1f5718f0304219f880862b138e01193d0ccaf52a",
+  "exitCode": 0,
+  "snapshotRemoved": true
+}

@@ -1,0 +1,15 @@
+diff --git a/imulab-backend/package.json b/imulab-backend/package.json
+--- a/imulab-backend/package.json
++++ b/imulab-backend/package.json
+@@ -12,7 +12,9 @@
+-    "test:core": "node --test test/core/*.test.mjs"
++    "test:core": "node --test test/core/*.test.mjs",
++    "test:core:persistence": "node --test test/core/persistence/*.test.mjs"
+   },
+   "dependencies": {
+     "@anthropic-ai/sdk": "^0.78.0",
+-    "expo": "^55.0.5"
++    "expo": "^55.0.5",
++    "pg": "8.23.0"
+   }
+ }

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "tl-e1-run-reconciliation-v1",
+  "recordedAt": "2026-10-10T09:27:10.009352+00:00",
+  "runId": "88fa9dba-8e1e-448d-bfd1-1a5c6668697d",
+  "approvalSha256": "9a25a47b04389e6f0b9dc06832297f8076f28bba0db495ec73cbe0689a35cbf2",
+  "sourceCommit": "e4627a35b175eaf602601bcf57e60d5730249fa0",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "report": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run7-report-2026-10-10.json",
+    "sha256": "a33004e87f986ebae0198cb927c734e25b9d64c059a9deb4d4d456a040ad84d2",
+    "status": "OBSERVED_NOT_ACCEPTED",
+    "reason": "API_OBSERVATIONS_ONLY",
+    "managedCalls": 22
+  },
+  "ledger": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run7-ledger-2026-10-10.json",
+    "consistent": true,
+    "consumed": true,
+    "exitCode": 0
+  },
+  "independentInventory": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/inventory-after-run7-2026-10-10.json",
+    "sha256": "2d771b6aaddf20541c1053b85ef669831720ea2572658e1814e2e094d1619612",
+    "observedAt": "2026-10-10T09:26:39.385074+00:00",
+    "namedFixtureSessionRows": 0,
+    "scope": "Zero session rows for the five named fixture aliases at this timestamp; accounts/identities intentionally remain. Not a project-wide or refresh-token-table inventory."
+  },
+  "localLogoutObservations": {
+    "scope": "local",
+    "originalTokenDeniedOnline": true,
+    "refreshedTokenDeniedOnline": true,
+    "otherDevicePreserved": true,
+    "otherIdentityPreserved": true,
+    "refreshDenied": true,
+    "signatureMayRemainValid": true
+  },
+  "originalReportUnchanged": true,
+  "sourceHold": "RELEASED_AFTER_CONSUMED_RUN_AND_RECONCILIATION",
+  "core05Accepted": false,
+  "remaining": [
+    "QA verification of run7 evidence",
+    "Separate global-logout schedule",
+    "G1 transaction-current provider/application authority",
+    "G2 trusted original-session-start provenance",
+    "CORE-05 runtime acceptance and recorded downstream phone dependencies"
+  ],
+  "cost": "No new resources/services purchased. Coding cost unknown. Provider call duration is not billable agent effort."
+}

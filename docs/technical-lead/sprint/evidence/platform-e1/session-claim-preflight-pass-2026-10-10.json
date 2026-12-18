@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "tl-managed-preflight-result-v1",
+  "date": "2026-10-10",
+  "recordedAt": "2026-10-10T10:31:00Z",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "sourceCommit": "d66942b2445b9a569158ea6421f6f0387f89e622",
+  "sourcePath": "imulab-backend/test/core/platform-e1/managed-hook-candidate/preflight.sql",
+  "sourceSha256": "dea23b9d01b362ac6b56e57993760cafcb14dd7f41233689157e12de089a8c21",
+  "execution": "Authenticated dashboard SQL editor, exact hash-verified read-only transaction",
+  "result": {
+    "package_status": "CANDIDATE_PREFLIGHT_PASSED_NOT_AUTHORIZED",
+    "operator": "postgres",
+    "postgres": "17.6",
+    "fixture_a": "d9cba130-64e3-4a90-87c1-70a362e0b3d6",
+    "fixture_b": "df80f9df-efc7-4500-99af-b558ce200f65"
+  },
+  "managedMutation": false,
+  "installerExecuted": false,
+  "hookActivated": false,
+  "limits": "Catalog-only result. Fixture IDs in output are script literals, not an account inventory. Does not prove hook execution, provider issuance/refresh, configured-hook ACLs, user approval or CORE-05 acceptance. The earlier failed preflight remains preserved separately."
+}

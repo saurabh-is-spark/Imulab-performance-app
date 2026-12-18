@@ -1,0 +1,1065 @@
+{
+  "contractVersion": "1.0.0",
+  "status": "FROZEN",
+  "syntheticOnly": true,
+  "notice": "Synthetic desired outcomes only; never implementation test results. Policy cases explicitly reference base in contract-review-cases.json and case replacements. Transitions retain intent summaries for adapter design. Both documents are frozen specifications; session/store execution starts only after their implementation tickets are dispatched and is not claimed by normalization.",
+  "examples": {
+    "identity": {
+      "subjectId": "subject-athlete-a",
+      "sessionId": "session-a",
+      "role": "client",
+      "capabilities": [
+        "profile.read.self",
+        "blood.read.self"
+      ],
+      "authenticatedAt": "2026-09-18T09:00:00Z",
+      "expiresAt": "2026-09-18T10:00:00Z",
+      "clientId": "client-a"
+    },
+    "authorizationGrant": {
+      "grantId": "grant-a-coach",
+      "clientId": "client-a",
+      "granteeSubjectId": "subject-coach-a",
+      "scope": "blood",
+      "selector": {
+        "kind": "blood",
+        "panelIds": [
+          "panel-a-1"
+        ],
+        "analyteKeys": [
+          "b12_total"
+        ],
+        "observationIds": [
+          "observation-b12-total-1"
+        ]
+      },
+      "actions": [
+        "read"
+      ],
+      "status": "active",
+      "revision": 1,
+      "approvedAt": "2026-09-18T09:00:00Z",
+      "expiresAt": "2026-09-25T09:00:00Z",
+      "revokedAt": null,
+      "relationshipId": "relationship-a-coach",
+      "approvedBy": "subject-athlete-a",
+      "validFrom": "2026-09-18T09:00:00Z"
+    },
+    "bloodResult": {
+      "schemaVersion": "1",
+      "panelId": "panel-a-1",
+      "clientId": "client-a",
+      "revision": 1,
+      "labId": "lab-synthetic",
+      "accessionId": "accession-synthetic-a",
+      "sourceRevision": "source-r1",
+      "reportState": "partial",
+      "collected": {
+        "value": "2026-09-17",
+        "precision": "date",
+        "timeZone": null
+      },
+      "receivedAt": "2026-09-18T09:00:00Z",
+      "markers": [
+        {
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "sourceAnalyteCode": "TOTAL_B12",
+          "valueRaw": "420",
+          "valueNumeric": 420,
+          "comparator": "eq",
+          "unit": "pmol/L",
+          "sourceReference": {
+            "text": "Synthetic reference only",
+            "low": null,
+            "high": null,
+            "unit": "pmol/L"
+          },
+          "sourceStatus": null,
+          "provenance": {
+            "eventId": "lab-event-1",
+            "sourceRevision": "source-r1"
+          }
+        }
+      ],
+      "review": {
+        "status": "unreviewed"
+      }
+    },
+    "wearableSummary": {
+      "schemaVersion": "1",
+      "summaryId": "wearable-a-1",
+      "clientId": "client-a",
+      "revision": 1,
+      "provider": "synthetic",
+      "sourceRecordId": "wear-source-1",
+      "metric": "hrv",
+      "method": "rmssd",
+      "value": null,
+      "unit": "ms",
+      "period": {
+        "startAt": "2026-09-17T22:00:00Z",
+        "endAt": "2026-09-18T06:00:00Z",
+        "timeZone": "Europe/London"
+      },
+      "observedAt": null,
+      "receivedAt": "2026-09-18T09:00:00Z",
+      "availability": "missing",
+      "missingReason": "not_measured",
+      "manual": false,
+      "consentScope": "wearables.hrv",
+      "provenance": {
+        "eventId": "wear-event-1",
+        "kind": "synthetic",
+        "containsSynthetic": true
+      },
+      "observedAtMissingReason": "not_measured",
+      "sourceRevision": null,
+      "sourceRevisionMissingReason": "not_applicable"
+    },
+    "performancePlanEvidence": {
+      "schemaVersion": "1",
+      "planId": "plan-a",
+      "clientId": "client-a",
+      "revision": 1,
+      "status": "draft",
+      "authorSubjectId": "subject-coach-a",
+      "createdAt": "2026-09-18T09:00:00Z",
+      "sentAt": null,
+      "respondedAt": null,
+      "reviewState": "pending",
+      "reviewerSubjectId": null,
+      "reviewedAt": null,
+      "items": [],
+      "evidence": [
+        {
+          "kind": "blood",
+          "resourceId": "panel-a-1",
+          "revision": 1,
+          "observationIds": [
+            "observation-b12-total-1"
+          ],
+          "capturedAt": "2026-09-18T09:00:00Z",
+          "rationale": "Synthetic traceability example; review pending.",
+          "ruleVersion": null
+        }
+      ],
+      "reassessment": {
+        "status": "required",
+        "triggerType": "new_result",
+        "sourceId": "panel-a-1",
+        "sourceInternalRevision": 1,
+        "sourceRevision": null
+      },
+      "contentVersionId": "plan-a-content-1",
+      "contentVersion": 1
+    },
+    "entitlement": {
+      "entitlementId": "entitlement-a",
+      "clientId": "client-a",
+      "benefitType": "session",
+      "benefitCode": "synthetic-session",
+      "quantity": 1,
+      "validFrom": "2026-09-18T09:00:00Z",
+      "validUntil": "2026-10-18T09:00:00Z",
+      "tierId": "synthetic-tier",
+      "policyVersion": "synthetic-policy-1",
+      "source": {
+        "kind": "approved_manual",
+        "referenceId": "synthetic-approved-adjustment",
+        "allocationKey": "synthetic:manual-authority:adjustment-1:session:client-a"
+      },
+      "revision": 1
+    },
+    "expertContent": {
+      "content": {
+        "contentId": "content-synthetic",
+        "version": 1,
+        "status": "draft",
+        "expertId": "expert-synthetic",
+        "title": "Synthetic draft content",
+        "contentRef": "fixture://content-synthetic/1",
+        "rightsRef": null,
+        "approvedBy": null,
+        "approvedAt": null,
+        "approvalScope": "synthetic"
+      },
+      "slot": {
+        "slotId": "slot-synthetic",
+        "expertId": "expert-synthetic",
+        "startAt": "2026-10-25T01:30:00Z",
+        "endAt": "2026-10-25T02:00:00Z",
+        "displayTimeZone": "Europe/London",
+        "capacity": 1,
+        "approvalMode": "request",
+        "deliveryMode": "remote",
+        "revision": 1,
+        "scheduleVersionId": "schedule-synthetic-1",
+        "scheduleVersion": 1,
+        "offeringRef": {
+          "sessionTypeId": "offering-synthetic",
+          "version": 1
+        },
+        "availabilityRef": {
+          "availabilityId": "availability-synthetic",
+          "version": 1
+        },
+        "termsRef": {
+          "policyId": "terms-synthetic",
+          "version": 1
+        },
+        "bufferBeforeMinutes": 0,
+        "bufferAfterMinutes": 0
+      }
+    },
+    "apiError": {
+      "error": {
+        "code": "DEPENDENCY_UNAVAILABLE",
+        "message": "This capability is temporarily unavailable.",
+        "requestId": "request-synthetic",
+        "retryable": true
+      }
+    },
+    "config": {
+      "environment": "staging",
+      "dataMode": "synthetic",
+      "mockFallbackAllowed": false,
+      "enabledOptionalCapabilities": []
+    }
+  },
+  "reviewVariants": [
+    {
+      "status": "unreviewed"
+    },
+    {
+      "status": "published",
+      "reviewId": "review-synthetic",
+      "revision": 1,
+      "authorSubjectId": "subject-reviewer",
+      "authorDisplayName": "Synthetic Reviewer",
+      "publishedAt": "2026-09-18T09:00:00Z",
+      "reviewedPanelRevision": 1,
+      "text": "Synthetic review fixture; no clinical advice."
+    },
+    {
+      "status": "stale",
+      "reviewId": "review-synthetic",
+      "revision": 1,
+      "reviewedPanelRevision": 1,
+      "currentPanelRevision": 2,
+      "reason": "result_corrected"
+    },
+    {
+      "status": "withdrawn",
+      "reviewId": "review-synthetic",
+      "revision": 2,
+      "withdrawnAt": "2026-09-18T09:10:00Z"
+    }
+  ],
+  "policyCases": [
+    {
+      "id": "owner-own-published",
+      "actor": "athlete-a",
+      "resourceOwner": "client-a",
+      "scope": "blood",
+      "expected": {
+        "httpStatus": 200,
+        "projection": "published_fields_only"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "athlete-a",
+        "sessionRef": "athlete-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      }
+    },
+    {
+      "id": "anonymous",
+      "actor": null,
+      "expected": {
+        "httpStatus": 401,
+        "code": "UNAUTHENTICATED"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": null,
+        "sessionRef": null,
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      }
+    },
+    {
+      "id": "cross-athlete",
+      "actor": "athlete-a",
+      "resourceOwner": "client-b",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "athlete-a",
+        "sessionRef": "athlete-a",
+        "action": "blood.read",
+        "resourceRef": "blood-b"
+      }
+    },
+    {
+      "id": "coach-exact-grant",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "scope": "blood",
+      "panelId": "panel-a-1",
+      "analyteKey": "b12_total",
+      "expected": {
+        "httpStatus": 200
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resource": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        }
+      }
+    },
+    {
+      "id": "coach-other-marker",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "scope": "blood",
+      "analyteKey": "b12_active",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resource": {
+          "type": "blood",
+          "panelId": "panel-a-1",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-active-1",
+          "analyteKey": "b12_active",
+          "publicationState": "result_available_review_unreviewed"
+        }
+      }
+    },
+    {
+      "id": "coach-no-wearable-grant",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "scope": "wearables",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "wearables.read",
+        "resourceRef": "wearable-a"
+      }
+    },
+    {
+      "id": "grant-expiry-boundary",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "now": "2026-09-25T09:00:00Z",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "sessionExpiresAt": "2026-09-25T10:00:00Z",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "sessions",
+          "idField": "sessionId",
+          "id": "session-coach-a",
+          "changes": {
+            "expiresAt": "2026-09-25T10:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grant-revoked",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "status": "revoked",
+            "revision": 2,
+            "revokedAt": "2026-09-18T09:05:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "admin-without-publish-capability",
+      "actor": "admin-no-review",
+      "action": "review.publish",
+      "expected": {
+        "httpStatus": 403,
+        "code": "FORBIDDEN"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "admin-no-review",
+        "sessionRef": "admin-no-review",
+        "action": "review.publish",
+        "resourceRef": "review-a"
+      }
+    },
+    {
+      "id": "booking-does-not-grant-mental",
+      "actor": "expert-a",
+      "hasBooking": true,
+      "scope": "mental",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "expert-a",
+        "sessionRef": "expert-a",
+        "action": "mental.read",
+        "resourceRef": "mental-a"
+      },
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "grants",
+          "records": []
+        }
+      ]
+    },
+    {
+      "id": "blood-selector-intersection",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "scope": "blood",
+      "panelId": "panel-a-2",
+      "analyteKey": "b12_total",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resource": {
+          "type": "blood",
+          "panelId": "panel-a-2",
+          "clientId": "client-a",
+          "revision": 1,
+          "observationId": "observation-b12-total-1",
+          "analyteKey": "b12_total",
+          "publicationState": "result_available_review_unreviewed"
+        }
+      }
+    },
+    {
+      "id": "pending-grant",
+      "actor": "coach-a",
+      "grantRef": "grant-a-coach",
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resourceRef": "blood-a"
+      },
+      "setupEdits": [
+        {
+          "op": "patchRecord",
+          "collection": "grants",
+          "idField": "grantId",
+          "id": "grant-a-coach",
+          "changes": {
+            "status": "pending",
+            "approvedAt": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-cross-grant-selector-product",
+      "actor": "coach-a",
+      "scope": "blood",
+      "request": {
+        "actorRef": "coach-a",
+        "sessionRef": "coach-a",
+        "action": "blood.read",
+        "resource": {
+          "type": "blood",
+          "revision": 1,
+          "panelId": "panel-a-1",
+          "observationId": "observation-b12-active-1",
+          "analyteKey": "b12_active",
+          "clientId": "client-a"
+        }
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "setupRef": "base",
+      "positiveControls": [
+        {
+          "request": {
+            "actorRef": "coach-a",
+            "sessionRef": "coach-a",
+            "action": "blood.read",
+            "resource": {
+              "type": "blood",
+              "clientId": "client-a",
+              "revision": 1,
+              "panelId": "panel-a-1",
+              "observationId": "observation-b12-total-1",
+              "analyteKey": "b12_total"
+            }
+          },
+          "expected": {
+            "httpStatus": 200
+          }
+        },
+        {
+          "request": {
+            "actorRef": "coach-a",
+            "sessionRef": "coach-a",
+            "action": "blood.read",
+            "resource": {
+              "type": "blood",
+              "clientId": "client-a",
+              "revision": 1,
+              "panelId": "panel-a-2",
+              "observationId": "observation-b12-active-2",
+              "analyteKey": "b12_active"
+            }
+          },
+          "expected": {
+            "httpStatus": 200
+          }
+        }
+      ],
+      "setupEdits": [
+        {
+          "op": "replaceCollection",
+          "collection": "grants",
+          "records": [
+            {
+              "grantId": "grant-union-1",
+              "clientId": "client-a",
+              "granteeSubjectId": "subject-coach-a",
+              "scope": "blood",
+              "selector": {
+                "kind": "blood",
+                "panelIds": [
+                  "panel-a-1"
+                ],
+                "analyteKeys": [
+                  "b12_total"
+                ],
+                "observationIds": "all"
+              },
+              "actions": [
+                "read"
+              ],
+              "status": "active",
+              "revision": 1,
+              "approvedAt": "2026-09-18T09:00:00Z",
+              "expiresAt": "2026-09-25T09:00:00Z",
+              "revokedAt": null,
+              "relationshipId": "relationship-a-coach",
+              "approvedBy": "subject-athlete-a",
+              "validFrom": "2026-09-18T09:00:00Z"
+            },
+            {
+              "grantId": "grant-union-2",
+              "clientId": "client-a",
+              "granteeSubjectId": "subject-coach-a",
+              "scope": "blood",
+              "selector": {
+                "kind": "blood",
+                "panelIds": [
+                  "panel-a-2"
+                ],
+                "analyteKeys": [
+                  "b12_active"
+                ],
+                "observationIds": "all"
+              },
+              "actions": [
+                "read"
+              ],
+              "status": "active",
+              "revision": 1,
+              "approvedAt": "2026-09-18T09:00:00Z",
+              "expiresAt": "2026-09-25T09:00:00Z",
+              "revokedAt": null,
+              "relationshipId": "relationship-a-coach",
+              "approvedBy": "subject-athlete-a",
+              "validFrom": "2026-09-18T09:00:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transitionCases": [
+    {
+      "id": "same-key-same-body",
+      "contract": "repository",
+      "input": {
+        "operation": "order.create",
+        "idempotencyKey": "fixture-order-a",
+        "requestFingerprint": "fixture-fingerprint-a",
+        "priorFingerprint": "fixture-fingerprint-a"
+      },
+      "expected": {
+        "replayStoredResult": true,
+        "newExternalEffects": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "same-key-different-body",
+      "contract": "repository",
+      "input": {
+        "operation": "order.create",
+        "idempotencyKey": "fixture-order-a",
+        "requestFingerprint": "fixture-fingerprint-b",
+        "priorFingerprint": "fixture-fingerprint-a"
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "IDEMPOTENCY_CONFLICT"
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "stale-write",
+      "contract": "repository",
+      "input": {
+        "expectedRevision": 1,
+        "storedRevision": 2
+      },
+      "expected": {
+        "httpStatus": 409,
+        "code": "REVISION_CONFLICT",
+        "writes": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "atomic-rollback",
+      "contract": "repository",
+      "input": {
+        "failAt": "outbox.append"
+      },
+      "expected": {
+        "businessWrites": 0,
+        "auditWrites": 0,
+        "outboxWrites": 0,
+        "idempotencyResultWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "ambiguous-vendor-order",
+      "contract": "repository",
+      "input": {
+        "sent": true,
+        "acknowledgement": "timeout",
+        "vendorIdempotency": false
+      },
+      "expected": {
+        "state": "reconciliation_required",
+        "automaticResends": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "lab-duplicate",
+      "contract": "blood",
+      "input": {
+        "eventId": "lab-event-1",
+        "previouslyApplied": true
+      },
+      "expected": {
+        "newObservations": 0,
+        "newNotifications": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "partial-does-not-delete",
+      "contract": "blood",
+      "input": {
+        "existingObservationIds": [
+          "obs-total",
+          "obs-active"
+        ],
+        "incomingObservationIds": [
+          "obs-total"
+        ],
+        "reportState": "partial"
+      },
+      "expected": {
+        "retainedObservationIds": [
+          "obs-total",
+          "obs-active"
+        ]
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "corrected-result",
+      "contract": "blood",
+      "input": {
+        "priorRevision": 1,
+        "reportState": "corrected",
+        "reviewedPanelRevision": 1
+      },
+      "expected": {
+        "newRevision": 2,
+        "preservePrior": true,
+        "currentReviewApplicable": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "unknown-accession",
+      "contract": "blood",
+      "input": {
+        "trustedOrderMatch": false,
+        "nameAndDobMatch": true
+      },
+      "expected": {
+        "state": "quarantined",
+        "clientAttachmentWrites": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "hrv-method-mismatch",
+      "contract": "wearables",
+      "input": {
+        "leftMethod": "sdnn",
+        "rightMethod": "rmssd",
+        "unit": "ms"
+      },
+      "expected": {
+        "mergeTrend": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "missing-is-not-zero",
+      "contract": "wearables",
+      "input": {
+        "availability": "missing",
+        "value": null
+      },
+      "expected": {
+        "plotZero": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "accepted-plan-immutable",
+      "contract": "plans",
+      "input": {
+        "status": "accepted",
+        "action": "overwriteItems"
+      },
+      "expected": {
+        "httpStatus": 409,
+        "newVersionRequired": true
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "reassessment-on-new-result",
+      "contract": "plans",
+      "input": {
+        "planStatus": "accepted",
+        "trigger": "new_result"
+      },
+      "expected": {
+        "reassessment": "required",
+        "overwriteAcceptedVersion": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "concurrent-redemption",
+      "contract": "entitlements",
+      "input": {
+        "availableQuantity": 1,
+        "concurrentReservations": [
+          {
+            "key": "reserve-a",
+            "quantity": 1
+          },
+          {
+            "key": "reserve-b",
+            "quantity": 1
+          }
+        ]
+      },
+      "expected": {
+        "successfulReservations": 1,
+        "availableQuantity": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "commerce-reserved"
+    },
+    {
+      "id": "consume-repeat",
+      "contract": "entitlements",
+      "input": {
+        "reservationId": "reservation-a",
+        "idempotencyKey": "consume-a",
+        "previouslyApplied": true
+      },
+      "expected": {
+        "additionalConsumption": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "commerce-reserved"
+    },
+    {
+      "id": "release-consumed",
+      "contract": "entitlements",
+      "input": {
+        "reservationStatus": "consumed",
+        "action": "release"
+      },
+      "expected": {
+        "httpStatus": 409,
+        "requiresCompensatingAdjustment": true
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "commerce-reserved"
+    },
+    {
+      "id": "draft-content",
+      "contract": "expert_content",
+      "input": {
+        "contentStatus": "draft",
+        "action": "publishToAthlete"
+      },
+      "expected": {
+        "allowed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "capacity-race",
+      "contract": "expert_content",
+      "input": {
+        "capacity": 1,
+        "concurrentInstantBookings": 2
+      },
+      "expected": {
+        "confirmed": 1,
+        "oversold": 0
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "unavailable-is-not-empty",
+      "contract": "api",
+      "input": {
+        "dependencyAvailable": false
+      },
+      "expected": {
+        "httpStatus": 503,
+        "code": "DEPENDENCY_UNAVAILABLE",
+        "mockFallback": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "empty-is-success",
+      "contract": "api",
+      "input": {
+        "dependencyAvailable": true,
+        "authorizedCount": 0
+      },
+      "expected": {
+        "httpStatus": 200,
+        "body": {
+          "items": [],
+          "nextCursor": null
+        }
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "live-config-missing",
+      "contract": "config",
+      "input": {
+        "environment": "production",
+        "apiBaseUrl": null
+      },
+      "expected": {
+        "promotionAllowed": false,
+        "mockFallback": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "idempotency-replay-after-revoke",
+      "contract": "repository",
+      "input": {
+        "sameIdempotencyIdentity": true,
+        "sameRequestFingerprint": true,
+        "currentlyAuthorized": false
+      },
+      "expected": {
+        "httpStatus": 404,
+        "code": "NOT_FOUND",
+        "replayStoredHealthResponse": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    },
+    {
+      "id": "distinct-events-same-allocation",
+      "contract": "entitlements",
+      "input": {
+        "verifiedEvents": [
+          "payment-event-a",
+          "payment-event-b"
+        ],
+        "allocationKey": "synthetic-account:period-1:session:client-a",
+        "benefitQuantity": 1
+      },
+      "expected": {
+        "allocationsCreated": 1,
+        "totalQuantity": 1
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "commerce-reserved"
+    },
+    {
+      "id": "withdrawn-review-projection",
+      "contract": "blood",
+      "input": {
+        "reviewState": "withdrawn",
+        "resultAuthorized": true
+      },
+      "expected": {
+        "resultAvailable": true,
+        "reviewTextExposed": false,
+        "privateWithdrawalReasonExposed": false
+      },
+      "execution": "BLOCKED_DRIVER_BINDING",
+      "fixtureKind": "historical-intent-summary",
+      "setupRef": "base"
+    }
+  ],
+  "policySetupSource": "contract-review-cases.json#/setups/base",
+  "fixtureSchemaVersion": "fixture-input-v1"
+}

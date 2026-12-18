@@ -1,0 +1,8 @@
+
+/Users/christymarshall/Desktop/IMULAB_app/imulab-client/services/api.ts
+  32:8   warning  '/Users/christymarshall/Desktop/IMULAB_app/imulab-client/lib/types.ts' imported multiple times  import/no-duplicates
+  50:45  warning  '/Users/christymarshall/Desktop/IMULAB_app/imulab-client/lib/types.ts' imported multiple times  import/no-duplicates
+
+✖ 2 problems (0 errors, 2 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+

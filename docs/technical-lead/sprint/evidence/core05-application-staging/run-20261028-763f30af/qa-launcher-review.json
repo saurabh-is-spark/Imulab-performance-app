@@ -1,0 +1,10 @@
+{
+  "observedAtUtc": "2026-10-28T09:46:46.307078+00:00",
+  "threadId": "01a0b53e-0376-7561-83cc-0799b9378026",
+  "turnId": "01a181e4-e617-7321-bb6a-52c74204523c",
+  "cursor": "4f4d65f3-7e0a-4333-aecc-a02c65e3da34:2",
+  "decision": "ACCEPTED_LAUNCHER_CORRECTION_ONLY",
+  "templateSha256": "630791e4e479077d0ab1e07834e55172e900c06edcf341848e35d63b19de08ae",
+  "independentResult": "Independent paired host check: original rejects startup; corrected passes with both core-dump limits disabled. PTY pre-input evidence reviewed and approval digest independently matches launcher pin. CORE clean at 310f6ad0; no guards/runtime changed. No templates, credentials, claims or managed calls executed by QA.",
+  "notManagedAcceptance": true
+}

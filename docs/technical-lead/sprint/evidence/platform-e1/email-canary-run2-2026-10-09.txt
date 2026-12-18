@@ -1,0 +1,10 @@
+Observed 2026-10-09T19:33:36.578Z
+Submitted once 2026-10-09T19:32:38.806Z
+Displayed time uses Europe/London.
+0 standard window Unified Logs | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), Secondary Actions: Raise, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs?filter=log_type:eq:auth&id=cef8e23f-5b19-4368-bdb5-09326f450533
+									222 container Email delivery is disabled in synthetic staging.
+											236 text Request started 09/10/2026, 20:32:39
+											240 pop-up button Method POST
+											241 pop-up button Path /invite
+											246 pop-up button Status 403
+											247 pop-up button Auth Path /invite

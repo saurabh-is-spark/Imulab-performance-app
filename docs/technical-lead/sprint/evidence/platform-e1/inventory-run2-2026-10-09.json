@@ -1,0 +1,43 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "queryId": "3b0248ca-0d44-48f5-82ab-ccc8168934b4",
+  "queryPath": "docs/technical-lead/sprint/checks/staging-e1-fixture-inventory.sql",
+  "source": "Actual read-only SQL Editor result",
+  "result": {
+    "fixtures": [
+      {
+        "alias": "A",
+        "subjects": [
+          {
+            "subject": "3f675df1-2401-4d2d-901c-b377260243fa",
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "B",
+        "subjects": [
+          {
+            "subject": "66815a9e-65ef-433b-8edd-94d8722f162b",
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "canary",
+        "subjects": [],
+        "user_count": 0,
+        "session_row_count": 0,
+        "identity_row_count": 0
+      }
+    ],
+    "operator": "postgres",
+    "observed_at": "2026-10-09T19:34:38.430759+00:00"
+  }
+}

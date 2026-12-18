@@ -1,0 +1,57 @@
+{
+  "date": "2026-09-20",
+  "testedIntegrationCommit": "cd252b466d939c2304689f39ba404360d928aa5f",
+  "qaSourceCommit": "a00249438419d794dc2f8263dfc249fe33af369c",
+  "qaMergeCommit": "4e0c5eaf736896bb3f469f353cd97dba3b221d7c",
+  "symphonySourceCommit": "2255ce150415a313eb616e8cd4b6f69ca4a373d6",
+  "symphonyMergeCommit": "cd252b466d939c2304689f39ba404360d928aa5f",
+  "qa02cDisposition": "ACCEPTED fixture correction only",
+  "qa02Disposition": "NOT_PASSED",
+  "symphonyDisposition": "ACCEPTED disabled preparation only; activation not approved",
+  "security": {
+    "tests": 58,
+    "pass": 13,
+    "fail": 45,
+    "waivers": [],
+    "blockedMatrixCases": 300,
+    "exactOriginalA45FailuresPreserved": true,
+    "exactOriginalC10AssertionsPass": true
+  },
+  "contractTests": {
+    "pass": 25,
+    "fail": 0
+  },
+  "symphonyTests": {
+    "pass": 50,
+    "fail": 0
+  },
+  "backlogComparison": {
+    "tickets": 72,
+    "originalFieldsCompared": 9,
+    "differences": 0,
+    "parsedDependenciesMatch": true
+  },
+  "ownership": {
+    "originalAssignmentsPreserved": 186,
+    "newExplicitTlPaths": 23
+  },
+  "offlineReconciliation": {
+    "selected": null,
+    "blockedTickets": 72
+  },
+  "integrationTlAdjustments": {
+    "disabledControlExampleSha256": "6ce7a09e3e3623373a49df4e26dfa116ff032afff93e289fe84f9d33039ddf04",
+    "ownershipMapSha256": "8e7bffb5e1d016b3e64c0cde965984ab1f8156add76f0e887bad343aee432338",
+    "classificationScriptSha256": "0eae92d139d106b0398e17710c0d0528d10dade753316825ee2db65d0ba9d119"
+  },
+  "appTreesUnchangedFrom": "c0718e03c3afdb56cc776e387ed257cb43166f60",
+  "contractFreeze": "NOT_FROZEN",
+  "liveDispatchEnabled": false,
+  "productionEnabled": false,
+  "mainCommit": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "limits": [
+    "Local synthetic controls only; no real GitHub, runner isolation, credentials or app-server canary executed.",
+    "No new application tests needed for unchanged client/backend trees; earlier native/runtime release limitations persist.",
+    "Security failures remain a failing gate; fixture correction is not a runtime repair."
+  ]
+}

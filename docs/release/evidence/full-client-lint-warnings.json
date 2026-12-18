@@ -1,0 +1,310 @@
+{
+  "date": "2026-09-18",
+  "scope": "Full client ESLint warnings and current-baseline compile blockers only",
+  "qaCommit": "c1093d7aa5b3c5e76a5e22cf81fdd7dac60b22cf",
+  "qaApplicationBaseline": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "acceptedSnapshotCommit": "db4b487729fb288e435b23f2750a895a3beff0aa",
+  "observedIntegrationHead": "084157ccb59047442cbc8f0ddda2c6a94c5083e1",
+  "acceptedClientTree": "d75b62f13e29e8e0d7e761afec8c6a3ac2d8ea98",
+  "clientTreeMatchesObservedIntegrationHead": true,
+  "integrationWorkingTree": "Contains uncommitted TL shared changes; excluded from test input and left untouched",
+  "node": "v24.13.0",
+  "npm": "11.6.2",
+  "command": "node node_modules/eslint/bin/eslint.js . --no-cache --format json --output-file <temporary-report.json>",
+  "eslintExitCode": 1,
+  "qaResult": {
+    "files": 115,
+    "errors": 13,
+    "warnings": 18
+  },
+  "acceptedClientResult": {
+    "files": 115,
+    "errors": 2,
+    "warnings": 18
+  },
+  "warnings": [
+    {
+      "file": "imulab-client/app/(protected)/(client)/panel/[id].tsx",
+      "owner": "LAB",
+      "line": 6,
+      "column": 3,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "severity": 1,
+      "message": "'ScrollView' is defined but never used.",
+      "qaPriority": "P3 cleanup",
+      "category": "Unused import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/app/(protected)/(client)/results.tsx",
+      "owner": "LAB",
+      "line": 8,
+      "column": 10,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "severity": 1,
+      "message": "'HealthScoreBadge' is defined but never used.",
+      "qaPriority": "P3 cleanup",
+      "category": "Unused import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/app/(protected)/(client)/stack.tsx",
+      "owner": "COACH",
+      "line": 78,
+      "column": 9,
+      "ruleId": "react-hooks/exhaustive-deps",
+      "severity": 1,
+      "message": "The 'stackItems' logical expression could make the dependencies of useMemo Hook (at line 92) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'stackItems' in its own useMemo() Hook.",
+      "qaPriority": "P3 cleanup",
+      "category": "Memoization churn; no incorrect result demonstrated",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/app/(protected)/(partner)/clients/client-results.tsx",
+      "owner": "COACH",
+      "line": 143,
+      "column": 10,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "severity": 1,
+      "message": "'privacyGateAcknowledged' is assigned a value but never used.",
+      "qaPriority": "P2 review",
+      "category": "Consent UX state is assigned but unread; server authorization is a separate requirement",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/auth/AuthContext.tsx",
+      "owner": "ATHLETE",
+      "line": 208,
+      "column": 5,
+      "ruleId": "react-hooks/exhaustive-deps",
+      "severity": 1,
+      "message": "React Hook useMemo has a missing dependency: 'updateSessionUser'. Either include it or remove the dependency array.",
+      "qaPriority": "P2 review",
+      "category": "Auth callback dependency review; no new auth defect proven",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/lib/mockDb.ts",
+      "owner": "TL",
+      "line": 30,
+      "column": 32,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/lib/mockDb.ts",
+      "owner": "TL",
+      "line": 71,
+      "column": 57,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/lib/mockDb.ts",
+      "owner": "TL",
+      "line": 72,
+      "column": 16,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/lib/tabBarStyles.ts",
+      "owner": "ATHLETE",
+      "line": 1,
+      "column": 20,
+      "ruleId": "@typescript-eslint/no-unused-vars",
+      "severity": 1,
+      "message": "'StyleSheet' is defined but never used.",
+      "qaPriority": "P3 cleanup",
+      "category": "Unused import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/lib/types.ts",
+      "owner": "TL",
+      "line": 564,
+      "column": 23,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/api.ts",
+      "owner": "TL",
+      "line": 32,
+      "column": 8,
+      "ruleId": "import/no-duplicates",
+      "severity": 1,
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup",
+      "category": "Duplicate import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/api.ts",
+      "owner": "TL",
+      "line": 49,
+      "column": 45,
+      "ruleId": "import/no-duplicates",
+      "severity": 1,
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup",
+      "category": "Duplicate import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/deviceHealth.ts",
+      "owner": "WEAR",
+      "line": 137,
+      "column": 26,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/deviceHealth.ts",
+      "owner": "WEAR",
+      "line": 143,
+      "column": 32,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 67,
+      "column": 8,
+      "ruleId": "import/no-duplicates",
+      "severity": 1,
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup",
+      "category": "Duplicate import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 84,
+      "column": 45,
+      "ruleId": "import/no-duplicates",
+      "severity": 1,
+      "message": "'imulab-client/lib/types.ts' imported multiple times.",
+      "qaPriority": "P3 cleanup",
+      "category": "Duplicate import cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 346,
+      "column": 32,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    },
+    {
+      "file": "imulab-client/services/providers/mockBackend.ts",
+      "owner": "TL",
+      "line": 2432,
+      "column": 34,
+      "ruleId": "@typescript-eslint/array-type",
+      "severity": 1,
+      "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead.",
+      "qaPriority": "P3 cleanup",
+      "category": "Type-style cleanup",
+      "ticketAcceptance": "Tracked independently; warning alone does not reopen or satisfy first-wave acceptance"
+    }
+  ],
+  "acceptedClientErrors": [
+    {
+      "file": "imulab-client/app/(protected)/(client)/panel/[id].tsx",
+      "owner": "LAB",
+      "line": 1535,
+      "column": 3,
+      "ruleId": "no-dupe-keys",
+      "severity": 2,
+      "message": "Duplicate key 'markerRangeOptimal'."
+    },
+    {
+      "file": "imulab-client/lib/markerSystems.ts",
+      "owner": "LAB",
+      "line": 109,
+      "column": 3,
+      "ruleId": "no-dupe-keys",
+      "severity": 2,
+      "message": "Duplicate key 'hba1c'."
+    }
+  ],
+  "currentQaTypecheck": {
+    "command": "node node_modules/typescript/bin/tsc --noEmit --pretty false",
+    "exitCode": 2,
+    "diagnostics": [
+      {
+        "file": "imulab-client/app/(protected)/(client)/panel/[id].tsx",
+        "line": 1535,
+        "code": "TS1117",
+        "owner": "LAB",
+        "ticket": "LAB-01",
+        "issue": "Duplicate markerRangeOptimal"
+      },
+      {
+        "file": "imulab-client/lib/markerSystems.ts",
+        "line": 109,
+        "code": "TS1117",
+        "owner": "LAB",
+        "ticket": "LAB-01",
+        "issue": "Duplicate hba1c"
+      },
+      {
+        "file": "imulab-client/app/(protected)/(partner)/clients/client-results.tsx",
+        "line": 275,
+        "code": "TS2304",
+        "owner": "COACH",
+        "ticket": "COACH-01",
+        "issue": "Missing TrendPoint"
+      }
+    ]
+  },
+  "coverageExplanation": {
+    "expoDefaultInputs": [
+      "src",
+      "app",
+      "components"
+    ],
+    "source": "imulab-client/node_modules/expo/node_modules/@expo/cli/build/src/lint/lintAsync.js:90",
+    "omittedDirectoriesWithFindings": [
+      "auth",
+      "lib",
+      "services"
+    ],
+    "additionalWarnings": 14,
+    "additionalErrorsAfterFe01": 1
+  },
+  "noRuntimeOrSharedChanges": true,
+  "releaseAuthorized": false
+}

@@ -1,0 +1,183 @@
+{
+  "timestamp": "2026-09-18T16:26:28.934Z",
+  "commit": "3885ad0ada8083227bf1387b484980e80ed8c6eb",
+  "branch": "codex/sprint-qa-release",
+  "dirty": false,
+  "node": "v24.13.0",
+  "npm": "11.6.2",
+  "platform": "darwin/arm64",
+  "lockfileHashes": {
+    "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+    "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+  },
+  "releaseAuthorized": false,
+  "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+  "matrix": {
+    "total": 354,
+    "runnable": 54,
+    "blocked": 300
+  },
+  "integrationBlockers": [
+    "TL-02: approve safe DTO allowlists, error/collection-denial semantics, actor roles/capabilities, cycle and export policies.",
+    "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+    "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+    "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+    "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+  ],
+  "checks": [
+    {
+      "name": "type",
+      "status": "FAIL",
+      "durationMs": 2093,
+      "commandCount": 1,
+      "exits": [
+        2
+      ],
+      "commands": [
+        "node node_modules/typescript/bin/tsc --noEmit --pretty false"
+      ]
+    },
+    {
+      "name": "lint",
+      "status": "FAIL",
+      "durationMs": 1113,
+      "commandCount": 1,
+      "exits": [
+        1
+      ],
+      "commands": [
+        "npm run lint"
+      ]
+    },
+    {
+      "name": "syntax",
+      "status": "PASS",
+      "durationMs": 438,
+      "commandCount": 27,
+      "exits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "commands": [
+        "node --check imulab-backend/src/claudeClient.mjs",
+        "node --check imulab-backend/src/env.mjs",
+        "node --check imulab-backend/src/garmin.mjs",
+        "node --check imulab-backend/src/handlers/authHandlers.mjs",
+        "node --check imulab-backend/src/handlers/garminAuthHandlers.mjs",
+        "node --check imulab-backend/src/handlers/garminWebhookHandlers.mjs",
+        "node --check imulab-backend/src/handlers/labOrderHandlers.mjs",
+        "node --check imulab-backend/src/handlers/labWebhookHandlers.mjs",
+        "node --check imulab-backend/src/handlers/panelHandlers.mjs",
+        "node --check imulab-backend/src/handlers/wearableHandlers.mjs",
+        "node --check imulab-backend/src/http.mjs",
+        "node --check imulab-backend/src/lab/adapters/alderley.mjs",
+        "node --check imulab-backend/src/lab/adapters/registry.mjs",
+        "node --check imulab-backend/src/lab/canonical.mjs",
+        "node --check imulab-backend/src/lab/check.mjs",
+        "node --check imulab-backend/src/lab/db.mjs",
+        "node --check imulab-backend/src/lab/ids.mjs",
+        "node --check imulab-backend/src/lab/mapToPanel.mjs",
+        "node --check imulab-backend/src/lab/markerCatalog.mjs",
+        "node --check imulab-backend/src/lab/performanceBaselineSeed.mjs",
+        "node --check imulab-backend/src/lab/seed.mjs",
+        "node --check imulab-backend/src/lab/upsert.mjs",
+        "node --check imulab-backend/src/router.mjs",
+        "node --check imulab-backend/src/server.mjs",
+        "node --check imulab-backend/src/store.mjs",
+        "node --check imulab-backend/src/workers/garminQueueWorker.mjs",
+        "node --check imulab-backend/testClaudeConnection.mjs"
+      ]
+    },
+    {
+      "name": "lab",
+      "status": "PASS",
+      "durationMs": 456,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "npm run check"
+      ]
+    },
+    {
+      "name": "contracts",
+      "status": "PASS",
+      "durationMs": 293,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "node --test tests/contracts/dto.test.mjs tests/contracts/inventory.test.mjs tests/contracts/isolation.test.mjs tests/contracts/matrix.test.mjs"
+      ],
+      "testCounts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "name": "security",
+      "status": "FAIL",
+      "durationMs": 103,
+      "commandCount": 1,
+      "exits": [
+        1
+      ],
+      "commands": [
+        "node --test tests/security/regression.test.mjs"
+      ],
+      "testCounts": {
+        "tests": 58,
+        "pass": 0,
+        "fail": 58,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "name": "audit",
+      "status": "OBSERVED",
+      "durationMs": 166,
+      "commandCount": 1,
+      "exits": [
+        0
+      ],
+      "commands": [
+        "node --import tests/security/harness.mjs tests/security/fixtures/audit-probe.mjs"
+      ]
+    }
+  ],
+  "rawLogs": {
+    "location": "/tmp/imulab-qa-3885ad0",
+    "retention": "Local temporary files; rerun commands to recreate. No raw response or credential values are included in this committed summary."
+  }
+}

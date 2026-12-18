@@ -1,0 +1,10 @@
+Observed through Supabase native accessibility UI on 2026-10-09. Project rmypuzdijophgopiyixy. One submitted synthetic invitation. Matching two log entries (not two requests).
+
+														161 text 09 Oct 26 15:13:45
+														165 text 403
+														169 text /invite
+														171 text Email delivery is disabled in synthetic staging.
+														176 text 09 Oct 26 15:13:45
+														180 text 403
+														184 text /invite
+														186 text 403: Email delivery is disabled in synthetic staging.

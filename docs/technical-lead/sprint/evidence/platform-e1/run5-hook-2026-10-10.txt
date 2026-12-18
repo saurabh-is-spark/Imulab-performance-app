@@ -1,0 +1,101 @@
+Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Secondary Actions: Raise, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button Reload
+				6 container
+					7 pop-up button View site information
+					8 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Placeholder: Ask Google or type a URL
+					9 button Install Supabase Studio
+					10 button Bookmark this tab
+				11 pop-up button Extensions
+				12 pop-up button Hidden toolbar buttons
+				13 pop-up button Finish update
+			14 toolbar Bookmarks
+				15 toolbar Saved tab groups
+					16 saved tab group button  🔎 IMULAB staging verification group – Opened
+					17 button Tab groups
+				18 splitter Separator
+				19 bookmark button Corporate Health
+				20 pop-up button Menu containing hidden bookmarks
+				21 bookmark folder button All Bookmarks
+				22 splitter Separator
+			23 container
+				24 scroll area
+					25 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+						26 container
+							27 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks#main
+							28 container
+								29 button I imulab-staging main
+								30 button Connect
+								31 pop-up button IMULABUK
+									32 image IMULABUK
+								33 button Open menu, Help: Menu dropdown button
+							34 container Floating toolbar
+								35 container
+									36 button
+									37 button Help
+									38 button Advisor Center
+									39 button SQL Editor
+									40 button AI Assistant
+							41 container
+								42 heading Auth Hooks, Value: 1
+									43 text Auth Hooks
+								44 text Customize your authentication flow
+								45 link Docs, Value: supabase.com/docs/guides/auth/auth-hooks
+								46 heading Hooks, Value: 2
+									47 text Hooks
+								48 pop-up button Add hook
+								49 image
+								50 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
+								51 text field (disabled) Schema, Help: imulab_staging_controls
+								52 button Copy
+								53 text Function
+								54 text field (disabled) Function, Help: deny_auth_email
+								55 button Copy
+								56 image
+								57 text ENABLED
+								58 pop-up button Open actions for Send Email hook
+							59 container
+								60 button Close banner
+								61 text PREVIEW
+								62 text User growth
+								63 text Track how your user base is trending.
+								64 container
+									65 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								66 text Explorer & Notebooks
+								67 text New unified workspace for querying data and chatting with Assistant.
+								68 button Enable Explorer
+							69 text Auth Hooks | Authentication | Supabase
+			70 pop-up button Tab search
+			71 container
+				72 tab group
+					73 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					74 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					75 tab (settable, boolean) New Project | Supabase, Value: off
+					76 tab (settable, boolean) Google Docs, Value: off
+					77 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					78 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					79 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					80 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					81 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+			82 button New tab
+			83 button Open Gemini in Chrome
+	84 close button
+	85 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	86 minimise button
+87 menu bar
+	88 Chrome
+	89 File
+	90 Edit
+	91 View
+	92 History
+	93 Bookmarks
+	94 Profiles
+	95 Tab
+	96 Window
+	97 Help
+
+The focused UI element is 25 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

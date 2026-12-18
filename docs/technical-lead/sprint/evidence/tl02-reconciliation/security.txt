@@ -1,0 +1,909 @@
+$ node --test tests/security/regression.test.mjs
+✖ GET /admin/wearables/clients :: anonymous denies before data or vendor work [CORE-06] (1.621667ms)
+✖ GET /admin/wearables/clients :: forged denies before data or vendor work [CORE-06] (0.364542ms)
+✖ GET /clients/:param1/care-plans :: anonymous denies before data or vendor work [CORE-06] (0.254667ms)
+✖ GET /clients/:param1/care-plans :: forged denies before data or vendor work [CORE-06] (0.233208ms)
+✖ GET /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06] (0.380916ms)
+✖ GET /clients/:param1/panels :: forged denies before data or vendor work [CORE-06] (0.250292ms)
+✖ GET /clients/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06] (0.243333ms)
+✖ GET /clients/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06] (0.217167ms)
+✖ GET /clients/:param1/partners/:param3/consent :: anonymous denies before data or vendor work [CORE-06] (0.243666ms)
+✖ GET /clients/:param1/partners/:param3/consent :: forged denies before data or vendor work [CORE-06] (0.252041ms)
+✖ GET /clients/:param1/product-orders :: anonymous denies before data or vendor work [CORE-06] (0.218334ms)
+✖ GET /clients/:param1/product-orders :: forged denies before data or vendor work [CORE-06] (0.193042ms)
+✖ GET /clients/:param1/wearables :: anonymous denies before data or vendor work [CORE-06] (0.210125ms)
+✖ GET /clients/:param1/wearables :: forged denies before data or vendor work [CORE-06] (0.177875ms)
+✖ GET /clients/:param1/wearables/garmin/cycle :: anonymous denies before data or vendor work [CORE-06] (0.185667ms)
+✖ GET /clients/:param1/wearables/garmin/cycle :: forged denies before data or vendor work [CORE-06] (0.171209ms)
+✖ GET /clients/:param1/wearables/sync-status :: anonymous denies before data or vendor work [CORE-06] (0.192416ms)
+✖ GET /clients/:param1/wearables/sync-status :: forged denies before data or vendor work [CORE-06] (0.179458ms)
+✖ GET /panels :: anonymous denies before data or vendor work [CORE-06] (0.227792ms)
+✖ GET /panels :: forged denies before data or vendor work [CORE-06] (0.204ms)
+✖ GET /panels/:param1 :: anonymous denies before data or vendor work [CORE-06] (0.187625ms)
+✖ GET /panels/:param1 :: forged denies before data or vendor work [CORE-06] (0.181916ms)
+✖ GET /partners/:param1/clients :: anonymous denies before data or vendor work [CORE-06] (0.173ms)
+✖ GET /partners/:param1/clients :: forged denies before data or vendor work [CORE-06] (0.164709ms)
+✖ GET /partners/:param1/clients/:param3/care-plans :: anonymous denies before data or vendor work [CORE-06] (0.184625ms)
+✖ GET /partners/:param1/clients/:param3/care-plans :: forged denies before data or vendor work [CORE-06] (0.169167ms)
+✖ GET /partners/:param1/clients/:param3/panels :: anonymous denies before data or vendor work [CORE-06] (0.246417ms)
+✖ GET /partners/:param1/clients/:param3/panels :: forged denies before data or vendor work [CORE-06] (0.174167ms)
+✖ GET /partners/:param1/clients/:param3/product-orders :: anonymous denies before data or vendor work [CORE-06] (0.1655ms)
+✖ GET /partners/:param1/clients/:param3/product-orders :: forged denies before data or vendor work [CORE-06] (0.163042ms)
+✖ GET /partners/:param1/coach-workspace :: anonymous denies before data or vendor work [CORE-06] (0.78325ms)
+✖ GET /partners/:param1/coach-workspace :: forged denies before data or vendor work [CORE-06] (0.201125ms)
+✖ GET /partners/:param1/metrics :: anonymous denies before data or vendor work [CORE-06] (0.209917ms)
+✖ GET /partners/:param1/metrics :: forged denies before data or vendor work [CORE-06] (0.176041ms)
+✖ GET /partners/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06] (0.204208ms)
+✖ GET /partners/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06] (0.18225ms)
+✖ GET /users :: anonymous denies before data or vendor work [CORE-06] (0.178917ms)
+✖ GET /users :: forged denies before data or vendor work [CORE-06] (0.168ms)
+✖ GET /users/by-email :: anonymous denies before data or vendor work [CORE-06] (0.176833ms)
+✖ GET /users/by-email :: forged denies before data or vendor work [CORE-06] (0.186417ms)
+✖ POST /clients/:param1/ai/qa :: anonymous denies before data or vendor work [CORE-06] (1.330458ms)
+✖ POST /clients/:param1/ai/qa :: forged denies before data or vendor work [CORE-06] (0.416333ms)
+✖ POST /clients/:param1/ai/recommendations :: anonymous denies before data or vendor work [CORE-06] (0.416084ms)
+✖ POST /clients/:param1/ai/recommendations :: forged denies before data or vendor work [CORE-06] (0.339667ms)
+✖ POST /clients/:param1/ai/summary :: anonymous denies before data or vendor work [CORE-06] (0.422167ms)
+✖ POST /clients/:param1/ai/summary :: forged denies before data or vendor work [CORE-06] (0.3325ms)
+✖ POST /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06] (2.233625ms)
+✖ POST /clients/:param1/panels :: forged denies before data or vendor work [CORE-06] (0.754083ms)
+✖ POST /clients/:param1/wearables/garmin/oauth/complete :: anonymous denies before data or vendor work [CORE-06] (0.206916ms)
+✖ POST /clients/:param1/wearables/garmin/oauth/complete :: forged denies before data or vendor work [CORE-06] (0.183458ms)
+✖ POST /clients/:param1/wearables/garmin/oauth/start :: anonymous denies before data or vendor work [CORE-06] (0.18625ms)
+✖ POST /clients/:param1/wearables/garmin/oauth/start :: forged denies before data or vendor work [CORE-06] (0.176333ms)
+✖ POST /integrations/:param1/reconcile :: anonymous denies before data or vendor work [CORE-06] (0.333583ms)
+✖ POST /integrations/:param1/reconcile :: forged denies before data or vendor work [CORE-06] (0.282084ms)
+✔ user lookup never returns password/hash fields [CORE-01] (0.481791ms)
+✔ user list redacts future credential-hash fields [CORE-01] (0.408084ms)
+✔ isolated demo login redacts credential-hash fields; not production auth [CORE-01] (0.479584ms)
+✖ revoked grant cannot be bypassed by an anonymous client/global result URL [CORE-06/COACH-04] (0.377042ms)
+ℹ tests 58
+ℹ suites 0
+ℹ pass 3
+ℹ fail 55
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73.704917
+
+✖ failing tests:
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /admin/wearables/clients :: anonymous denies before data or vendor work [CORE-06] (1.621667ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /admin/wearables/clients :: forged denies before data or vendor work [CORE-06] (0.364542ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/care-plans :: anonymous denies before data or vendor work [CORE-06] (0.254667ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/care-plans :: forged denies before data or vendor work [CORE-06] (0.233208ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06] (0.380916ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/panels :: forged denies before data or vendor work [CORE-06] (0.250292ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06] (0.243333ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06] (0.217167ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/partners/:param3/consent :: anonymous denies before data or vendor work [CORE-06] (0.243666ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/partners/:param3/consent :: forged denies before data or vendor work [CORE-06] (0.252041ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/product-orders :: anonymous denies before data or vendor work [CORE-06] (0.218334ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/product-orders :: forged denies before data or vendor work [CORE-06] (0.193042ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/wearables :: anonymous denies before data or vendor work [CORE-06] (0.210125ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/wearables :: forged denies before data or vendor work [CORE-06] (0.177875ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/wearables/garmin/cycle :: anonymous denies before data or vendor work [CORE-06] (0.185667ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/wearables/garmin/cycle :: forged denies before data or vendor work [CORE-06] (0.171209ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/wearables/sync-status :: anonymous denies before data or vendor work [CORE-06] (0.192416ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /clients/:param1/wearables/sync-status :: forged denies before data or vendor work [CORE-06] (0.179458ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /panels :: anonymous denies before data or vendor work [CORE-06] (0.227792ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /panels :: forged denies before data or vendor work [CORE-06] (0.204ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /panels/:param1 :: anonymous denies before data or vendor work [CORE-06] (0.187625ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /panels/:param1 :: forged denies before data or vendor work [CORE-06] (0.181916ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients :: anonymous denies before data or vendor work [CORE-06] (0.173ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 403
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients :: forged denies before data or vendor work [CORE-06] (0.164709ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 403
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients/:param3/care-plans :: anonymous denies before data or vendor work [CORE-06] (0.184625ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients/:param3/care-plans :: forged denies before data or vendor work [CORE-06] (0.169167ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients/:param3/panels :: anonymous denies before data or vendor work [CORE-06] (0.246417ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients/:param3/panels :: forged denies before data or vendor work [CORE-06] (0.174167ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients/:param3/product-orders :: anonymous denies before data or vendor work [CORE-06] (0.1655ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/clients/:param3/product-orders :: forged denies before data or vendor work [CORE-06] (0.163042ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/coach-workspace :: anonymous denies before data or vendor work [CORE-06] (0.78325ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/coach-workspace :: forged denies before data or vendor work [CORE-06] (0.201125ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/metrics :: anonymous denies before data or vendor work [CORE-06] (0.209917ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/metrics :: forged denies before data or vendor work [CORE-06] (0.176041ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06] (0.204208ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /partners/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06] (0.18225ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /users :: anonymous denies before data or vendor work [CORE-06] (0.178917ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 403
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /users :: forged denies before data or vendor work [CORE-06] (0.168ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 403
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /users/by-email :: anonymous denies before data or vendor work [CORE-06] (0.176833ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 403
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ GET /users/by-email :: forged denies before data or vendor work [CORE-06] (0.186417ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 403
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/ai/qa :: anonymous denies before data or vendor work [CORE-06] (1.330458ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 500
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/ai/qa :: forged denies before data or vendor work [CORE-06] (0.416333ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 500
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/ai/recommendations :: anonymous denies before data or vendor work [CORE-06] (0.416084ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 500
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/ai/recommendations :: forged denies before data or vendor work [CORE-06] (0.339667ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 500
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/ai/summary :: anonymous denies before data or vendor work [CORE-06] (0.422167ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 500
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/ai/summary :: forged denies before data or vendor work [CORE-06] (0.3325ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 500
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06] (2.233625ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 201
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/panels :: forged denies before data or vendor work [CORE-06] (0.754083ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 201
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/wearables/garmin/oauth/complete :: anonymous denies before data or vendor work [CORE-06] (0.206916ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 503
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/wearables/garmin/oauth/complete :: forged denies before data or vendor work [CORE-06] (0.183458ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 503
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/wearables/garmin/oauth/start :: anonymous denies before data or vendor work [CORE-06] (0.18625ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 503
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /clients/:param1/wearables/garmin/oauth/start :: forged denies before data or vendor work [CORE-06] (0.176333ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 503
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /integrations/:param1/reconcile :: anonymous denies before data or vendor work [CORE-06] (0.333583ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 400
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:7:3
+✖ POST /integrations/:param1/reconcile :: forged denies before data or vendor work [CORE-06] (0.282084ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 400
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:12:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/security/regression.test.mjs:38:1
+✖ revoked grant cannot be bypassed by an anonymous client/global result URL [CORE-06/COACH-04] (0.377042ms)
+  AssertionError [ERR_ASSERTION]: Expected denial 401; observed 200
+      at assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+      at TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:43:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,16 @@
+{
+  "kind": "alderley_first_synthetic_order",
+  "sampleId": "IMUSYN-CZ2S9LARXB4L",
+  "panel": "PerformanceBaseline",
+  "testPanel": "RBC+HB+HCT+MCV+MCH+MCHC+RDW+PLT+MPV+WCC+NEUT+LYMPH+MONO+EOS+BASO+IRON+FERR+TSAT+UIBC+TIBC+TRF+TEST+FTEST+FAI+SHBG+OEST+PROG+FSH+LH+PRL+DHEAS+CORT+TSH+FT3+FT4+VITD+AB12+FOL+MG+ZN+CU+HBA1+GLU+CHOL+HDL+LDL+NHDL+CHHD+TRIG+APOB+ALT+AST+ALP+GGT+BILI+TP+ALB+GLOB+UREA+CREA+EGFR+URIC+HSCRP+CK+LDH",
+  "sampleTaken": "2026-11-12T09:00:00Z",
+  "host": "hppcb8osge.execute-api.eu-west-2.amazonaws.com",
+  "payloadSha256": "a79b985e2abcf562562db6b805072edb0e3df10fd408e309c96a73b8867aba6d",
+  "sentAt": "2026-11-10T18:30:51.973Z",
+  "answeredAt": "2026-11-10T18:30:54.503Z",
+  "httpStatus": 201,
+  "outcome": "accepted",
+  "vendorMessage": "Order created successfully.",
+  "vendorSampleId": "IMUSYN-CZ2S9LARXB4L",
+  "approvedBy": "IMULAB Test"
+}

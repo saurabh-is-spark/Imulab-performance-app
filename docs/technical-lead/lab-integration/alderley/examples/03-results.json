@@ -1,0 +1,29 @@
+{
+  "sampleID": "IMU000000001",
+  "processedAt": "2026-09-29T15:18",
+  "sampleTakenAt": "2026-09-28T11:00",
+  "patientDetails": {
+    "dateOfBirth": "1990-01-01",
+    "sex": "M",
+    "firstName": "IMULAB",
+    "lastName": "SYNTHETIC"
+  },
+  "biomarkerResults": [
+    {
+      "biomarkerId": "BIC",
+      "biomarkerName": "Bicarbonate",
+      "result": "24.1",
+      "unit": "mmol/L",
+      "interpretation": "N",
+      "interpretationRule": "22.0 - 30.0"
+    },
+    {
+      "biomarkerId": "CL",
+      "biomarkerName": "Chloride",
+      "result": "101",
+      "unit": "mmol/L",
+      "interpretation": "N",
+      "interpretationRule": "98 - 107"
+    }
+  ]
+}

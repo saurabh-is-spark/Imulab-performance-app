@@ -1,0 +1,56 @@
+{
+  "candidate": "02c18568ec5b125913de437fb8dfa3582f55c3a7",
+  "postgres": "postgres (PostgreSQL) 18.4",
+  "results": [
+    {
+      "probe": "sql-malformed-record",
+      "id": "tl-null-revision",
+      "accepted": true,
+      "row": {
+        "revision": 1,
+        "data": {
+          "id": "tl-null-revision",
+          "revision": null
+        }
+      }
+    },
+    {
+      "probe": "sql-malformed-record",
+      "id": "tl-string-revision",
+      "accepted": true,
+      "row": {
+        "revision": 1,
+        "data": {
+          "id": "tl-string-revision",
+          "revision": "1"
+        }
+      }
+    },
+    {
+      "probe": "sql-malformed-record",
+      "id": "123",
+      "accepted": true,
+      "row": {
+        "revision": 1,
+        "data": {
+          "id": 123
+        }
+      }
+    },
+    {
+      "probe": "distinct-frozen-event-identities-collide",
+      "first": {
+        "duplicate": false
+      },
+      "second": {
+        "duplicate": true
+      }
+    },
+    {
+      "probe": "two-allocation-one-target",
+      "accepted": false,
+      "error": "UNIQUE_CONFLICT"
+    }
+  ],
+  "scope": "real disposable PostgreSQL; synthetic storage probes only"
+}

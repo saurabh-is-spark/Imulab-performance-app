@@ -1,0 +1,14 @@
+{
+  "pdf": "/Users/christymarshall/Desktop/IMULAB_app/output/pdf/IMULAB-App-Screens.pdf",
+  "jpeg_zip": "/Users/christymarshall/Desktop/IMULAB_app/output/IMULAB-App-Screens-JPEGs.zip",
+  "pages": 22,
+  "links": 111,
+  "one_screen_per_page": true,
+  "side_notes": false,
+  "dimensions": [
+    3840,
+    2160
+  ],
+  "visual_review": "Complete: all 22 screens and both page layouts inspected; final chart label and changed titles rechecked.",
+  "paired_slogans_removed": true
+}

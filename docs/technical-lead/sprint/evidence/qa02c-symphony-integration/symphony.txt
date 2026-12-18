@@ -1,0 +1,56 @@
+test_ambiguous_status_and_duplicate_id_fail (test_control.Gates) ... ok
+test_closed_without_tl_proof_is_blocked (test_control.Gates) ... ok
+test_disabled_scope_control_and_missing_canary (test_control.Gates) ... ok
+test_external_never_inferred_from_done_tl_ticket (test_control.Gates) ... ok
+test_manifest_preserves_all_rows (test_control.Gates) ... ok
+test_missing_reopened_review_cancelled_never_complete_dependency (test_control.Gates) ... ok
+test_no_program_fields_nested_or_top_level (test_control.Gates) ... ok
+test_no_tracker_tool_or_unsafe_approval_or_resume (test_control.Gates) ... ok
+test_persistent_receipt_prevents_redispatch (test_control.Gates) ... ok
+test_ready_when_all_gates_met (test_control.Gates) ... ok
+test_user_hold_and_existing_agents_reserved (test_control.Gates) ... ok
+test_accepted_commits_and_freeze_must_be_ancestors (test_integrity.CheckoutAndHistory) ... ok
+test_actual_head_required (test_integrity.CheckoutAndHistory) ... ok
+test_dirty_tracked_checkout_denied (test_integrity.CheckoutAndHistory) ... ok
+test_expected_branch_required (test_integrity.CheckoutAndHistory) ... ok
+test_missing_predecessor_commit_denied (test_integrity.CheckoutAndHistory) ... fatal: Needed a single revision
+ok
+test_remote_denied (test_integrity.CheckoutAndHistory) ... ok
+test_unknown_ignored_input_denied (test_integrity.CheckoutAndHistory) ... ok
+test_unmerged_freeze_denied_with_predecessor_present (test_integrity.CheckoutAndHistory) ... ok
+test_untracked_checkout_denied (test_integrity.CheckoutAndHistory) ... ok
+test_final_allowed_add_modify_delete_and_proof_hashed (test_integrity.FinalFiles) ... ok
+test_final_proof_deleted_denied (test_integrity.FinalFiles) ... ok
+test_final_review_marker_removed_denied (test_integrity.FinalFiles) ... ok
+test_fixture_evidence_cannot_complete_parent (test_integrity.FinalFiles) ... ok
+test_fixture_phase_rejects_runtime_change (test_integrity.FinalFiles) ... ok
+test_missing_application_test_groups_detected_after_tests (test_integrity.FinalFiles) ... ok
+test_nonzero_test_still_revalidates_final_paths (test_integrity.FinalFiles) ... ok
+test_test_created_ignored_unowned_file_denied (test_integrity.FinalFiles) ... ok
+test_test_created_symlink_denied (test_integrity.FinalFiles) ... ok
+test_test_deleted_tl_file_denied (test_integrity.FinalFiles) ... ok
+test_test_modified_metadata_denied (test_integrity.FinalFiles) ... ok
+test_test_modified_tl_file_denied (test_integrity.FinalFiles) ... ok
+test_fixture_acceptance_cannot_satisfy_dependency (test_integrity.Phases) ... ok
+test_fixture_subset_required_and_cannot_finish_parent (test_integrity.Phases) ... ok
+test_historical_start_preserved_while_implementation_can_be_released (test_integrity.Phases) ... ok
+test_implementation_requires_real_freeze_record (test_integrity.Phases) ... ok
+test_unknown_execution_phase_denied (test_integrity.Phases) ... ok
+test_verifying_receipt_does_not_revoke_admission_during_tests (test_integrity.Phases) ... ok
+test_after_run_ignores_task_ticket_for_receipt_selection (test_integrity.RunIdentity) ... ok
+test_before_after_lifecycle_uses_one_supervisor_binding (test_integrity.RunIdentity) ... ok
+test_binding_revalidated_after_tests (test_integrity.RunIdentity) ... ok
+test_binding_workspace_swap_denied (test_integrity.RunIdentity) ... ok
+test_receipt_run_id_swap_denied (test_integrity.RunIdentity) ... ok
+test_successful_review_stays_bound_and_cannot_replay (test_integrity.RunIdentity) ... ok
+test_fresh_hook_rejects_changed_source_before_tracker_access (test_integrity.SourcePins) ... ok
+test_manifest_tamper_denied_with_old_source_hash (test_integrity.SourcePins) ... ok
+test_missing_manifest_pin_denied (test_integrity.SourcePins) ... ok
+test_ownership_source_change_denied_by_fresh_pin (test_integrity.SourcePins) ... ok
+test_source_change_after_export_denied (test_integrity.SourcePins) ... ok
+test_unchanged_reviewed_sources_match (test_integrity.SourcePins) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 5.017s
+
+OK

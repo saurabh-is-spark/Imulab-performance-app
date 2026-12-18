@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "tl-hook-dashboard-observation-v1",
+  "observedAt": "2026-10-10T10:18:41Z",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "source": "Authenticated Chrome dashboard accessibility state",
+  "url": "https://supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks",
+  "configuredHookCards": [
+    {
+      "type": "Send Email",
+      "schema": "imulab_staging_controls",
+      "function": "deny_auth_email",
+      "state": "ENABLED"
+    }
+  ],
+  "customAccessTokenHookCardPresent": false,
+  "mutationsPerformed": false,
+  "limits": "Dashboard observation only. Database body/ACLs, signup/Data API state and installation privileges require separate fresh verification. Absence of a configured hook card is not proof that candidate database objects are absent."
+}

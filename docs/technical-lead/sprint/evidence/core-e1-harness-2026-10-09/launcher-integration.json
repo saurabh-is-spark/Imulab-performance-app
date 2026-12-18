@@ -1,0 +1,65 @@
+{
+  "sourceCommit": "b6d3aca85309fb3963f3fd4091d421e7994c3588",
+  "integrationCommit": "029aca3dde687ddc2dea64632b88fbdba80622f6",
+  "status": "ACCEPTED_TEST_ONLY_LAUNCHER",
+  "reviewer": "TL independently of CORE implementation",
+  "sourceReview": "Nine-file scope; clean startup, Node pin, kernel core limits, source/receipt validation before input, hidden TTY, private descriptor isolation, bounded redacted output and durable one-use ledger. No concrete blocker in reviewed source.",
+  "ownerTestsRunByTL": {
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0
+  },
+  "tlAdditionalGroups": [
+    {
+      "name": "Hard-linked, invalid UTF8 and FIFO approval bundles rejected",
+      "passed": true
+    },
+    {
+      "name": "Symlink target preserved and partial ledger claim remains consumed",
+      "passed": true
+    },
+    {
+      "name": "SIGTERM restores real pseudo-terminal and hides in-progress input",
+      "passed": true
+    }
+  ],
+  "subagentReview": "Started but hit usage limit before completion; no acceptance attributed, no retry issued. TL completed independent review/tests.",
+  "ownership": {
+    "passed": true,
+    "files": 9
+  },
+  "integratedFilesByteIdentical": true,
+  "hostCheck": {
+    "startup": "CLEAN",
+    "coreDumps": "HARD_AND_SOFT_DISABLED",
+    "managedCalls": 0
+  },
+  "sourceManifest": {
+    "schemaVersion": "core-e1-source-manifest-v1",
+    "source": {
+      "sourceCommit": "029aca3dde687ddc2dea64632b88fbdba80622f6",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "9d2592f0f48cdaaf0311b2038a81563fc32633ce2a75c5f5d8d78c8f085984cb",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "files": {
+        "imulab-backend/test/core/platform-e1/launch.sh": "a3500589a9754ded1205356d7441f190bca421a857b0296598ad7062157118da",
+        "imulab-backend/test/core/platform-e1/launcher.mjs": "d8d414bb9a199756022a562aed45f4a17d4c1136089ec6d775453cd79d85f62f",
+        "imulab-backend/test/core/platform-e1/approval-ledger.mjs": "a7472f42fdc17dd249249953d23909da383d90c8ac815a05eaa3008ff2ddf867",
+        "imulab-backend/test/core/platform-e1/terminal-input.mjs": "d1c1d913b2abc97f0888469e856a23c7bfcd52a62d065ceafd9c3ef0475e6922",
+        "imulab-backend/test/core/platform-e1/operator.mjs": "33ac7c05eba3b152aee69907056688aeabb7f66a247f4b7b7b6a91b45effd30f",
+        "imulab-backend/test/core/platform-e1/operator-policy.mjs": "103d6231c1ff29a5324e3caf5fe496871507bc8fab0a2385b66d29350a4224db",
+        "imulab-backend/test/core/platform-e1/private-input.mjs": "3cd34ecf634554e351707cd70d543eaccc66ee1eb85054d7b094e4c208a05713",
+        "imulab-backend/test/core/platform-e1/managed-transport.mjs": "cb8cd61c27df72eedf63605313c31bf978738bd023261ef9d3390cb6dadba137",
+        "imulab-backend/test/core/platform-e1/probe.mjs": "9d2592f0f48cdaaf0311b2038a81563fc32633ce2a75c5f5d8d78c8f085984cb",
+        "tests/security/platform-e1/protocol.json": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+        "imulab-backend/package-lock.json": "1fe0495ec4379b43a18a41944dae30cefb9886b3a90593b358adb276422c926b"
+      },
+      "nodeVersion": "v24.13.0",
+      "nodeExecutableSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287"
+    }
+  },
+  "realCredentialsUsed": false,
+  "managedCalls": 0,
+  "core05Accepted": false,
+  "remaining": "Actual synthetic fixture inputs, fresh managed receipts, TL managed release, separate cleanup inventory and QA provider-evidence review."
+}

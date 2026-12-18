@@ -1,0 +1,39 @@
+The following is a diff from the previous accessibility tree for Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 234-236
++											276 button 5 rows
++											277 pop-up button Export
++										278 table
++											279 row synthetic_fixture_inventory
++												280 column header
++													281 text synthetic_fixture_inventory
++											282 row {"alias":"A","operator":"postgres","subjects":[{"subject":"d9cba130-64e3-4a90-87c1-70a362e0b3d6","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												283 cell
++													284 container
++														285 text {"alias":"A","operator":"postgres","subjects":[{"subject":"d9cba130-64e3-4a90-87c1-70a362e0b3d6","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1}
++														286 button View full cell content
++											287 row {"alias":"B","operator":"postgres","subjects":[{"subject":"df80f9df-efc7-4500-99af-b558ce200f65","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												288 cell
++													289 container
++														290 text {"alias":"B","operator":"postgres","subjects":[{"subject":"df80f9df-efc7-4500-99af-b558ce200f65","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1}
++														291 button View full cell content
++											292 row {"alias":"canary","operator":"postgres","subjects":[],"user_count":0,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":0} View full cell content
++												293 cell
++													294 container
++														295 text {"alias":"canary","operator":"postgres","subjects":[],"user_count":0,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":0}
++														296 button View full cell content
++											297 row {"alias":"priorA","operator":"postgres","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												298 cell
++													299 container
++														300 text {"alias":"priorA","operator":"postgres","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1}
++														301 button View full cell content
++											302 row {"alias":"priorB","operator":"postgres","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												303 cell
++													304 container
++														305 text {"alias":"priorB","operator":"postgres","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T09:41:30.698947+00:00","session_row_count":0,"identity_row_count":1}
++														306 button View full cell content
+The focused UI element is 227 editor (settable) Editor content, Value:   'observed_at', transaction_timestamp(),
+  'operator', current_user
+) AS synthetic_fixture_inventory
+FROM inventory i
+ORDER BY i.alias;
+ROLLBACK;

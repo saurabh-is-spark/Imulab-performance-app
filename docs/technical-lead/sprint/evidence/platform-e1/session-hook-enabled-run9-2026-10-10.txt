@@ -1,0 +1,9 @@
+~					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Placeholder: Ask Google or type a URL
++									434 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									441 text ENABLED
++									442 pop-up button Open actions for Send Email hook
++									444 text Customize Access Token (JWT) Claims hook Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT. Type Postgres function Schema
++									445 text field (disabled) imulab_staging_session_claims
++									448 text field (disabled) custom_access_token_hook
++									451 text ENABLED
++									452 pop-up button Open actions for Customize Access Token (JWT) Claims hook

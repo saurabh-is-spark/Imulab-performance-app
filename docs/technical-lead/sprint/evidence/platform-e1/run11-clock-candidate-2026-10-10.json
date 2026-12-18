@@ -1,0 +1,31 @@
+{
+  "candidateCommit": "6a31912f1ce3696cca58d85c406222c8dd13d678",
+  "probeSha256": "dad4c2718da30f6c7d2461f0127a70deff45d0ada0dda2c8124df66b8468d240",
+  "initialResult": {
+    "tests": 39,
+    "passed": 34,
+    "failed": 5
+  },
+  "correctionResult": {
+    "tests": 4,
+    "passed": 4,
+    "failed": 0
+  },
+  "disposition": "38 distinct checks pass using retained initial and focused correction evidence; one operator-release pin assertion is intentionally still held until independent QA acceptance. Do not report all39 passing yet.",
+  "testCorrections": "Three new assertions compared the observed clock to the later cleanup clock; now compare the captured observation. JWT fixture cases now use actual issued iat rather than initial fixture time. Probe implementation unchanged between the two runs.",
+  "operatorPinUpdated": false,
+  "managedCalls": 0,
+  "managedRetryReleased": false,
+  "runtimeChanged": false,
+  "independentReview": "PENDING_QA",
+  "logs": [
+    {
+      "path": "run11-clock-local-initial-2026-10-10.tap",
+      "sha256": "17d1ef23ae24b409d4760d698cbc8e62bf502523384d32534bcf689cebf8c89c"
+    },
+    {
+      "path": "run11-clock-local-corrected-2026-10-10.tap",
+      "sha256": "27f95d304726d7b3d0b5c79612e7009b54c21b43841294d017275f19c3f43e13"
+    }
+  ]
+}

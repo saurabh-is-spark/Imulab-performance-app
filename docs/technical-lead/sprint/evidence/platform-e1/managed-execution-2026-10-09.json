@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-09",
+  "project": "rmypuzdijophgopiyixy",
+  "userDirection": "Complete email-denial, then synthetic login/current-session/refresh/logout; retain phone prerequisites and targeted LAB work",
+  "publicPreflight": {
+    "observedAt": "2026-10-09T13:57:40.780Z",
+    "check": "public_signing_key_reachability",
+    "credentialUsed": false,
+    "requestCount": 1,
+    "identityRequests": 0,
+    "httpStatus": 200,
+    "keyCount": 1,
+    "es256P256SigningKeyPresent": true,
+    "status": "OBSERVED_PUBLIC_METADATA_ONLY"
+  },
+  "browserAccess": {
+    "status": "RESTORED_AFTER_USER_FOREGROUND",
+    "failure": "Unable to load browser request-header policy",
+    "attempts": [
+      "tab inventory",
+      "one instructed retry",
+      "session reset and fresh inventory"
+    ],
+    "scope": "Chrome extension inventory fails before dashboard inspection",
+    "nativeAlternative": "Existing staging tab selected and reloaded; native AX exposes browser chrome only and screenshot blank. Managed settings/actions not verifiable.",
+    "userInputRequested": "Create two dedicated synthetic accounts through open Supabase form; user enters credentials under mandatory desktop credential-entry handoff.",
+    "userResponse": "User confirms the Supabase page is loaded.",
+    "currentObservation": "Exact Auth denial observed and saved; no matching synthetic account in completed filtered UI.",
+    "unsavedState": "Automatic approval review rejected leaving unsaved state; cancelled and opened separate logs tab, preserving existing state."
+  },
+  "bindingPresenceCheck": {
+    "supabaseCliAvailable": false,
+    "scopedEnvironmentBindingNames": [],
+    "secretValuesRead": false,
+    "scope": "current process SUPABASE_ and IMULAB_E1_ names only; not a claim about all OS secret stores"
+  },
+  "emailCanary": {
+    "status": "MANAGED_AUTH_HOOK_DENIAL_OBSERVED",
+    "syntheticAddress": "e1-email-canary-20261009@imulab.invalid",
+    "submissions": 1,
+    "retries": 0,
+    "path": "/auth/v1/invite",
+    "gatewayStatus": 403,
+    "gatewayTimeDisplayed": "2026-10-09 15:13:45 Europe/London",
+    "specificAuthError": [
+      "Email delivery is disabled in synthetic staging.",
+      "403: Email delivery is disabled in synthetic staging."
+    ],
+    "deliveryCount": null,
+    "preInventory": "Exact email filter returned no matching user; total estimate10 is not exact inventory",
+    "postInventory": "Completed dashboard exact-email filter has no matching user, no loading indicator, Refresh enabled. SQL session inventory remains not run.",
+    "acceptedNoEmailReceipt": false,
+    "evidence": "email-canary-managed-2026-10-09.json",
+    "receiptLimit": "QA accepted historical hook-path denial only; fresh timed run receipts remain required.",
+    "qaReviewCommit": "2a3058174304b39297a952d16d2f4c86ac7da960"
+  },
+  "login": "NOT_RUN",
+  "sessionRefresh": "NOT_RUN",
+  "logout": "NOT_RUN",
+  "core05Accepted": false,
+  "coreDispatch": {
+    "turnId": "01a120ef-9b1d-7e31-951f-d1421b42bdac",
+    "branch": "codex/sprint-core-e1-operator",
+    "scope": "test/core/platform-e1 only, protected FD operator and fixed-origin transport; offline implementation only",
+    "status": "COMPLETED_AND_ACCEPTED_FOR_TEST_ONLY_INTEGRATION",
+    "sourceBase": "daf59572aeebcfef12344c7c0ae0c28a3c1c4f39",
+    "sourceCommit": "c52215af097887f7bf191633e3be45a81d6610b9",
+    "integrationCommit": "00b267521e55ad5316789e799c1c363fb00f0c78",
+    "durationMs": 662893
+  },
+  "labDispatch": {
+    "turnId": "01a120ee-9d84-75d2-bea7-d55ec97c6673",
+    "sourceCommit": "3ef12420edd412df942977734dcdf3e74091f595",
+    "status": "DOCUMENT_REVIEW_ACCEPTED_AND_INTEGRATED",
+    "changedFiles": 1,
+    "ownershipPassed": true,
+    "durationMs": 254379,
+    "vendorCalls": 0,
+    "credentialAccess": false
+  },
+  "technicalOwnership": {
+    "browserConnection": "TL; user may need to restore desktop/browser access",
+    "protectedOperator": "CORE implementation, TL release, QA independent review",
+    "managedExecution": "TL, followed by QA evidence review",
+    "vendorAnswers": "Alderley; LAB owns technical reconciliation"
+  },
+  "newResourceCreated": false,
+  "newPaidService": false,
+  "runtimeChanged": false,
+  "mainChanged": false,
+  "actualCodingCost": "UNKNOWN",
+  "nativePreflight": {
+    "projectVerified": true,
+    "signupDisabled": true,
+    "manualLinkingDisabled": true,
+    "anonymousSigninDisabled": true,
+    "confirmEmailEnabled": true,
+    "emailHookEnabled": true,
+    "schema": "imulab_staging_controls",
+    "function": "deny_auth_email",
+    "catalogFreshness": "FRESH_QUERY_RESULT_DOWNLOADED_AND_INDEPENDENTLY_REVIEWED",
+    "originalUnsavedQueryPreserved": true,
+    "newVerificationQueryId": "cf5022a6-529a-456a-a0e2-57b89877a474",
+    "catalogEvidence": "email-preflight-managed-2026-10-09.json"
+  },
+  "launcherDispatch": {
+    "turnId": "01a12106-a462-7bf3-8cf5-0e9cf382913b",
+    "status": "COMPLETED_AND_TL_REVIEWED",
+    "scope": "Existing CORE test-only workflow; hidden credential prompts, clean startup and single-use approval ledger. No managed calls or secret discovery.",
+    "sourceCommit": "b6d3aca85309fb3963f3fd4091d421e7994c3588",
+    "integrationCommit": "029aca3dde687ddc2dea64632b88fbdba80622f6",
+    "durationMs": 932573
+  },
+  "fixtureProvisioning": {
+    "status": "USER_CREDENTIAL_ENTRY_PENDING",
+    "aliases": [
+      "A",
+      "B"
+    ],
+    "authority": "Existing synthetic staging authorisation; no new privilege or provider configuration approval",
+    "passwordsReadByTL": false
+  }
+}

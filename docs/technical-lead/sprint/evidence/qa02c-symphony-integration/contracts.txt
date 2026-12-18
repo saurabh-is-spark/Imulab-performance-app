@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: canonical panel projection agrees with the checked-in DTO and HTTP decoding
+ok 1 - canonical panel projection agrees with the checked-in DTO and HTTP decoding
+  ---
+  duration_ms: 72.58225
+  type: 'test'
+  ...
+# Subtest: isolated demo login agrees with the safe DTO; not trusted production auth
+ok 2 - isolated demo login agrees with the safe DTO; not trusted production auth
+  ---
+  duration_ms: 2.062375
+  type: 'test'
+  ...
+# Subtest: held cycle projection returns no cached details, without asserting authorization
+ok 3 - held cycle projection returns no cached details, without asserting authorization
+  ---
+  duration_ms: 0.392917
+  type: 'test'
+  ...
+# Subtest: production login is unavailable even when synthetic demo credentials match
+ok 4 - production login is unavailable even when synthetic demo credentials match
+  ---
+  duration_ms: 0.30975
+  type: 'test'
+  ...
+# Subtest: unknown route error agrees with the error DTO
+ok 5 - unknown route error agrees with the error DTO
+  ---
+  duration_ms: 0.078666
+  type: 'test'
+  ...
+# Subtest: interim denial assertions reject alternate status, extra data, credentials and redirects
+ok 6 - interim denial assertions reject alternate status, extra data, credentials and redirects
+  ---
+  duration_ms: 2.489875
+  type: 'test'
+  ...
+# Subtest: interim denial assertions still detect mutations and attempted SDK/network effects
+ok 7 - interim denial assertions still detect mutations and attempted SDK/network effects
+  ---
+  duration_ms: 2.919542
+  type: 'test'
+  ...
+# Subtest: all router signatures match the reviewed route fixture
+ok 8 - all router signatures match the reviewed route fixture
+  ---
+  duration_ms: 18.852292
+  type: 'test'
+  ...
+# Subtest: every BackendContract method is inventoried, including no-ops
+ok 9 - every BackendContract method is inventoried, including no-ops
+  ---
+  duration_ms: 129.411333
+  type: 'test'
+  ...
+# Subtest: provider alternate global route and request DTOs remain explicit
+ok 10 - provider alternate global route and request DTOs remain explicit
+  ---
+  duration_ms: 23.015875
+  type: 'test'
+  ...
+# Subtest: protected provider failures remain errors; never synthetic success
+ok 11 - protected provider failures remain errors; never synthetic success
+  ---
+  duration_ms: 59.705792
+  type: 'test'
+  ...
+# Subtest: reviewed stubs are unconditional, and remain excluded from functional coverage
+ok 12 - reviewed stubs are unconditional, and remain excluded from functional coverage
+  ---
+  duration_ms: 2.194458
+  type: 'test'
+  ...
+# Subtest: fixture store is temporary and outbound transports fail before a connection
+ok 13 - fixture store is temporary and outbound transports fail before a connection
+  ---
+  duration_ms: 3.002917
+  type: 'test'
+  ...
+# Subtest: QA-02-C changes only ten endpoint-specific interim expectations without removing future policy controls
+ok 14 - QA-02-C changes only ten endpoint-specific interim expectations without removing future policy controls
+  ---
+  duration_ms: 0.860125
+  type: 'test'
+  ...
+# Subtest: every protected route has six independent adversarial fixtures
+ok 15 - every protected route has six independent adversarial fixtures
+  ---
+  duration_ms: 16.709292
+  type: 'test'
+  ...
+# Subtest: critical surfaces and true session prerequisites are explicit
+ok 16 - critical surfaces and true session prerequisites are explicit
+  ---
+  duration_ms: 0.152875
+  type: 'test'
+  ...
+# Subtest: redaction detector catches nested secrets without printing values
+ok 17 - redaction detector catches nested secrets without printing values
+  ---
+  duration_ms: 0.188083
+  type: 'test'
+  ...
+# Subtest: TL-02 negative proposals remain blocked and carry explicit expected outcomes
+ok 18 - TL-02 negative proposals remain blocked and carry explicit expected outcomes
+  ---
+  duration_ms: 0.190042
+  type: 'test'
+  ...
+# Subtest: original audit reproducer stays byte-identical for historical evidence
+ok 19 - original audit reproducer stays byte-identical for historical evidence
+  ---
+  duration_ms: 0.227542
+  type: 'test'
+  ...
+# Subtest: real provider normalizes safe users and removes arbitrary stored fields
+ok 20 - real provider normalizes safe users and removes arbitrary stored fields
+  ---
+  duration_ms: 165.850792
+  type: 'test'
+  ...
+# Subtest: user transport preserves null and rejects unavailable lookup rather than fabricating a user
+ok 21 - user transport preserves null and rejects unavailable lookup rather than fabricating a user
+  ---
+  duration_ms: 42.287375
+  type: 'test'
+  ...
+# Subtest: real Garmin guard removes stale ready/connected/sync/admin data from HTTP responses
+ok 22 - real Garmin guard removes stale ready/connected/sync/admin data from HTTP responses
+  ---
+  duration_ms: 17.306875
+  type: 'test'
+  ...
+# Subtest: non-Garmin responses retain their own data instead of inheriting the Garmin hold
+ok 23 - non-Garmin responses retain their own data instead of inheriting the Garmin hold
+  ---
+  duration_ms: 10.942292
+  type: 'test'
+  ...
+# Subtest: server user enumeration stays unavailable; this is not verified actor authorization
+ok 24 - server user enumeration stays unavailable; this is not verified actor authorization
+  ---
+  duration_ms: 0.925084
+  type: 'test'
+  ...
+# Subtest: Garmin OAuth and callbacks stay unavailable before any mutation or outbound call
+ok 25 - Garmin OAuth and callbacks stay unavailable before any mutation or outbound call
+  ---
+  duration_ms: 1.187458
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 423.0745

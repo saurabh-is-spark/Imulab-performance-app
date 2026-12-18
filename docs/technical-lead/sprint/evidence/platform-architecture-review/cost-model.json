@@ -1,0 +1,211 @@
+{
+  "kind": "illustrative_constant_workload_budget_not_forecast",
+  "currency": "USD",
+  "tax_included": false,
+  "hours_per_month": 730,
+  "region": "Frankfurt",
+  "scenarios": [
+    {
+      "name": "S1",
+      "mau": 1000,
+      "api_m": 0.5,
+      "human_m": 0.4,
+      "peak_human_rps": 20,
+      "db_gb": 20,
+      "files_gb": 100,
+      "egress_gb": 100,
+      "logs_gb": 10,
+      "sb_compute_hour": 0.0822,
+      "rds_hour": 0.401,
+      "cpu": 1.5,
+      "memory": 3,
+      "lcu": 1,
+      "a_host": [
+        90,
+        180
+      ],
+      "a_stage": [
+        50,
+        120
+      ],
+      "a_recovery": [
+        20,
+        60
+      ],
+      "a_ops": [
+        40,
+        120
+      ],
+      "b_network": [
+        100,
+        180
+      ],
+      "b_stage": [
+        90,
+        150
+      ],
+      "b_recovery": [
+        20,
+        60
+      ],
+      "b_ops": [
+        40,
+        120
+      ]
+    },
+    {
+      "name": "S2",
+      "mau": 10000,
+      "api_m": 5,
+      "human_m": 3,
+      "peak_human_rps": 100,
+      "db_gb": 100,
+      "files_gb": 500,
+      "egress_gb": 1000,
+      "logs_gb": 50,
+      "sb_compute_hour": 0.2877,
+      "rds_hour": 0.801,
+      "cpu": 3,
+      "memory": 6,
+      "lcu": 2,
+      "a_host": [
+        180,
+        400
+      ],
+      "a_stage": [
+        50,
+        120
+      ],
+      "a_recovery": [
+        30,
+        120
+      ],
+      "a_ops": [
+        100,
+        250
+      ],
+      "b_network": [
+        120,
+        250
+      ],
+      "b_stage": [
+        90,
+        150
+      ],
+      "b_recovery": [
+        30,
+        120
+      ],
+      "b_ops": [
+        100,
+        250
+      ]
+    },
+    {
+      "name": "S3",
+      "mau": 100000,
+      "api_m": 50,
+      "human_m": 20,
+      "peak_human_rps": 500,
+      "db_gb": 1000,
+      "files_gb": 5000,
+      "egress_gb": 10000,
+      "logs_gb": 200,
+      "sb_compute_hour": 0.562,
+      "rds_hour": 1.602,
+      "cpu": 12,
+      "memory": 24,
+      "lcu": 10,
+      "a_host": [
+        500,
+        1500
+      ],
+      "a_stage": [
+        100,
+        250
+      ],
+      "a_recovery": [
+        200,
+        600
+      ],
+      "a_ops": [
+        300,
+        1000
+      ],
+      "b_network": [
+        200,
+        500
+      ],
+      "b_stage": [
+        100,
+        250
+      ],
+      "b_recovery": [
+        200,
+        600
+      ],
+      "b_ops": [
+        300,
+        1000
+      ]
+    }
+  ],
+  "totals": [
+    {
+      "scenario": "S1",
+      "platform": "A",
+      "monthly_low_usd": 1312.02,
+      "monthly_high_usd": 1592.02,
+      "sixty_month_low_usd": 78721.2,
+      "sixty_month_high_usd": 95521.2
+    },
+    {
+      "scenario": "S1",
+      "platform": "B",
+      "monthly_low_usd": 695.83,
+      "monthly_high_usd": 979.23,
+      "sixty_month_low_usd": 41749.8,
+      "sixty_month_high_usd": 58753.8
+    },
+    {
+      "scenario": "S2",
+      "platform": "A",
+      "monthly_low_usd": 1708.05,
+      "monthly_high_usd": 2238.05,
+      "sixty_month_low_usd": 102483.0,
+      "sixty_month_high_usd": 134283.0
+    },
+    {
+      "scenario": "S2",
+      "platform": "B",
+      "monthly_low_usd": 1309.22,
+      "monthly_high_usd": 1777.92,
+      "sixty_month_low_usd": 78553.2,
+      "sixty_month_high_usd": 106675.2
+    },
+    {
+      "scenario": "S3",
+      "platform": "A",
+      "monthly_low_usd": 3666.64,
+      "monthly_high_usd": 5916.64,
+      "sixty_month_low_usd": 219998.4,
+      "sixty_month_high_usd": 354998.4
+    },
+    {
+      "scenario": "S3",
+      "platform": "B",
+      "monthly_low_usd": 5648.88,
+      "monthly_high_usd": 7338.38,
+      "sixty_month_low_usd": 338932.8,
+      "sixty_month_high_usd": 440302.8
+    }
+  ],
+  "exclusions": [
+    "Supabase HA/private connectivity/Enterprise uplift not quoted",
+    "Cognito extra UserRead throughput for S3 not quoted",
+    "Warm cross-region failover and Cognito MRR not included on either side",
+    "Labor, coding agents, support retainer, audits, lab, Garmin, payments, clinical/content rights, mobile signing",
+    "Reserved-use discounts, tax, FX, inflation, volume growth, excess IOPS and large raw sensor/video workloads"
+  ],
+  "non_equivalence": "A has PITR and independent copies but no evidenced automatic primary failover; B includes two-AZ DB failover."
+}

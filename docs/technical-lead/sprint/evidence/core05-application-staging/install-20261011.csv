@@ -1,0 +1,2 @@
+installation_receipt
+"{""owner"":""postgres"",""state"":""metadata_verified_before_commit"",""database"":""postgres"",""project_ref"":""rmypuzdijophgopiyixy"",""roles_have_login"":false,""migration_versions"":[1,2,3],""server_version_num"":""170006"",""application_metadata_sha256"":""7248fa89942d082c04df64c57ee59d05e5ef47784077ccb292658791dc76a06b""}"

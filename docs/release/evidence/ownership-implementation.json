@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "owner": "QA",
+  "worktree": "/Users/christymarshall/Desktop/IMULAB_app",
+  "base": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "head": "3885ad0ada8083227bf1387b484980e80ed8c6eb",
+  "checkedFiles": 21,
+  "originalCoverage": 186,
+  "denied": [],
+  "tlReviewRequired": [],
+  "note": "Local path gate only; semantic contract/schema review and exact-commit acceptance evidence are still required."
+}

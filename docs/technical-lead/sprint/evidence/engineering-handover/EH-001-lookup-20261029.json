@@ -1,0 +1,36 @@
+{
+  "observedAtUtc": "2026-10-29T10:32:45.298411+00:00",
+  "hostname": "db.rmypuzdijophgopiyixy.supabase.co",
+  "lookupOptions": {
+    "family": 0,
+    "hints": "dns.ADDRCONFIG",
+    "all": true
+  },
+  "nodeVersion": "v24.13.0",
+  "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+  "sourceHead": "310f6ad03a93a7db2f419edb17220591d7d546dd",
+  "sourceClean": true,
+  "environmentKeyNames": [
+    "PATH",
+    "__CF_USER_TEXT_ENCODING"
+  ],
+  "executionContext": {
+    "runner": "Codex exec_command with require_escalated; standalone inline Node child supervised by Python",
+    "cwd": "/Users/christymarshall/.codex/worktrees/99f4/IMULAB_app",
+    "nodeExecutable": "/usr/local/bin/node",
+    "environmentReset": "/usr/bin/env -i PATH=/usr/bin:/bin immediately before Node",
+    "processTimeoutMs": 5000,
+    "lookupInvocationLimit": 1,
+    "sandboxNetworkRestriction": "Unsandboxed execution was requested and granted for this single lookup; the command completed. The network-restricted sandbox was not the execution context.",
+    "contextLimit": "Codex execution, not the user Terminal session. Host OS/network policy and process context may affect resolution; this observation does not prove equivalence to the user Terminal or identify the original failure cause. Environment key names were observed after the reset; their values were not inspected."
+  },
+  "addresses": [
+    {
+      "family": 6,
+      "address": "2a05:d014:128e:9500:b655:56f8:1c26:86c0"
+    }
+  ],
+  "errorCode": null,
+  "timeout": false,
+  "elapsedMs": 207.476
+}

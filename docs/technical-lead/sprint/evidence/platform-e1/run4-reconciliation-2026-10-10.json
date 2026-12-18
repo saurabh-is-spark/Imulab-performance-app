@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "tl-e1-run-reconciliation-v1",
+  "recordedAt": "2026-10-10T08:10:50.799Z",
+  "runId": "d4c66a71-a7e8-4398-bdd1-794b8d06e19a",
+  "approvalSha256": "6dc1782ecbf156d928edd29caf7bf8905d0c99c11ae554fafd7557aeb375442c",
+  "sourceCommit": "497e34c349aaf6fd0f5c6cecc96086e13649f928",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "report": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/run4-report-2026-10-10.json",
+    "sha256": "5028826d7c4dda2aec3edce2d15029711d6711ed8289c3a080b4a8bc1b50fc73",
+    "result": {
+      "schemaVersion": "core-e1-launcher-blocked-v1",
+      "status": "BLOCKED",
+      "reason": "TERMINAL_INPUT_TIMEOUT",
+      "managedCalls": 0,
+      "cleanup": "NOT_NEEDED",
+      "core05Accepted": false
+    }
+  },
+  "ledger": {
+    "runClaim": {
+      "file": "run-d4c66a71-a7e8-4398-bdd1-794b8d06e19a.json",
+      "sha256": "b217e1896372073b501390af0d1293af36bfabcab38f0adc94d58b356cd885dd",
+      "record": {
+        "schemaVersion": "core-e1-approval-claim-v1",
+        "approvalRecordSha256": "6dc1782ecbf156d928edd29caf7bf8905d0c99c11ae554fafd7557aeb375442c",
+        "runId": "d4c66a71-a7e8-4398-bdd1-794b8d06e19a",
+        "sourceCommit": "497e34c349aaf6fd0f5c6cecc96086e13649f928",
+        "claimedAtMs": 1791619463567,
+        "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+      }
+    },
+    "approvalClaim": {
+      "file": "approval-6dc1782ecbf156d928edd29caf7bf8905d0c99c11ae554fafd7557aeb375442c.json",
+      "sha256": "b217e1896372073b501390af0d1293af36bfabcab38f0adc94d58b356cd885dd",
+      "record": {
+        "schemaVersion": "core-e1-approval-claim-v1",
+        "approvalRecordSha256": "6dc1782ecbf156d928edd29caf7bf8905d0c99c11ae554fafd7557aeb375442c",
+        "runId": "d4c66a71-a7e8-4398-bdd1-794b8d06e19a",
+        "sourceCommit": "497e34c349aaf6fd0f5c6cecc96086e13649f928",
+        "claimedAtMs": 1791619463567,
+        "state": "CONSUMED_NO_AUTOMATIC_RETRY"
+      }
+    },
+    "outcome": {
+      "file": "outcome-6dc1782ecbf156d928edd29caf7bf8905d0c99c11ae554fafd7557aeb375442c.json",
+      "sha256": "bf566e81ad4acacc33d19bb12bf9be3f3c4ac6abb62d66064fc543f78f1405a8",
+      "record": {
+        "schemaVersion": "core-e1-launcher-outcome-v1",
+        "approvalRecordSha256": "6dc1782ecbf156d928edd29caf7bf8905d0c99c11ae554fafd7557aeb375442c",
+        "reportSha256": null,
+        "exitCode": null,
+        "recordedAtMs": 1791619583585,
+        "cleanup": "SEPARATE_OPERATOR_INVENTORY_REQUIRED"
+      }
+    }
+  },
+  "elapsedSinceClaimMs": 120018,
+  "postRunInventory": {
+    "path": "docs/technical-lead/sprint/evidence/platform-e1/inventory-after-run4-2026-10-10.json",
+    "observedAt": "2026-10-10T08:10:24.999271+00:00",
+    "sessionCounts": [
+      {
+        "alias": "A",
+        "count": 0
+      },
+      {
+        "alias": "B",
+        "count": 0
+      },
+      {
+        "alias": "canary",
+        "count": 0
+      }
+    ],
+    "sha256": "04d0e02baf01d5aa0dc43467a69293f50a5824bd88e6b2b223d37307debf36b9"
+  },
+  "classification": "Private-entry timeout before managed dispatch. No provider lifecycle result. One-use approval remains consumed and must not be retried/reset. Null ledger outcome is the reviewed pre-dispatch failure path.",
+  "inputStep": "Not recorded in redacted report. Safe Terminal status requested from user; do not infer the field from elapsed time.",
+  "nextAction": "Resolve the private-entry difficulty before issuing another timed approval. No automatic retry. Fresh actual receipts and a new exact-source approval are required for any next run.",
+  "core05Accepted": false,
+  "independentReview": {
+    "reviewer": "Independent run4_source_check subagent, separate from registered QA",
+    "scope": "Source/report/ledger consistency; local read only; no managed actions",
+    "result": "PASS: input timeout precedes dispatch; zero managed calls, null ledger outcome and consumed approval match source. Report/inventory hashes match; copied claims/identifiers consistent. No input-step inference or runtime acceptance."
+  },
+  "operatorFollowup": "User reports command not found. Which entry caused it is unresolved; TL asked only a safe category and warned against pasting credential-bearing output. No new run issued."
+}

@@ -1,0 +1,21 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "signup": {
+    "observedAt": "2026-10-09T15:25:29.024Z",
+    "state": "disabled",
+    "evidence": "signup-visible-2026-10-09.png"
+  },
+  "dataApi": {
+    "observedAt": "2026-10-09T15:27:36.062Z",
+    "state": "disabled",
+    "evidence": "data-api-visible-2026-10-09.txt"
+  },
+  "emailHook": {
+    "observedAt": "2026-10-09T15:28:22.009Z",
+    "state": "enabled-constant-denial",
+    "schema": "imulab_staging_controls",
+    "function": "deny_auth_email",
+    "reviewedBodyEvidence": "email-preflight-managed-2026-10-09.json"
+  },
+  "configurationChanged": false
+}

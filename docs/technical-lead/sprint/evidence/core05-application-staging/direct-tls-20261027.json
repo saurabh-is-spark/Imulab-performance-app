@@ -1,0 +1,21 @@
+{
+  "observedAtUtc": "2026-10-27T17:16:57.643Z",
+  "host": "db.rmypuzdijophgopiyixy.supabase.co",
+  "port": 5432,
+  "purpose": "Single credential-free connection and certificate check before any password entry",
+  "caSha256": "700723581420dd1ac98fd7e9ac529f0ef210eadcaf87fc868a3ad7d114c2f3b7",
+  "timeoutMs": 5000,
+  "connectionAttempts": 1,
+  "authenticationAttempts": 0,
+  "startupPacketsSent": 0,
+  "sqlQueries": 0,
+  "sslRequestBytes": 8,
+  "stage": "TLS_VERIFY",
+  "family": "IPv6",
+  "authorized": true,
+  "protocol": "TLSv1.3",
+  "peerCertificateSha256": "D8:5D:4C:D1:38:69:4A:BC:D5:56:6C:34:DB:A5:B4:D6:4B:2D:32:C4:D6:CF:E1:2B:16:79:A1:9B:39:61:7E:F3",
+  "status": "PASSED",
+  "elapsedMs": 482,
+  "socketDestroyed": true
+}

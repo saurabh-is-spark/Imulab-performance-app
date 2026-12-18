@@ -1,0 +1,25 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "signup": "disabled",
+  "dataApi": "disabled",
+  "emailHook": "enabled-constant-denial",
+  "observedAt": "2026-10-10T08:35:34.367Z",
+  "observations": [
+    {
+      "kind": "signup",
+      "observedAt": "2026-10-10T08:35:34.367Z",
+      "evidence": "run5-signup-2026-10-10.txt"
+    },
+    {
+      "kind": "dataApi",
+      "observedAt": "2026-10-10T08:35:49.438Z",
+      "evidence": "run5-data-api-2026-10-10.txt"
+    },
+    {
+      "kind": "emailHook",
+      "observedAt": "2026-10-10T08:35:57.204Z",
+      "evidence": "run5-hook-2026-10-10.txt"
+    }
+  ],
+  "scope": "Actual current dashboard flags; constant-denial body/ACL basis retained from prior independently reviewed evidence; not a fresh SMTP audit"
+}

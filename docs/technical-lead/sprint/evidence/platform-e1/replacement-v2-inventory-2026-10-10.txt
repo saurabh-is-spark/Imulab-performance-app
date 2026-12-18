@@ -1,0 +1,46 @@
+The following is a diff from the previous accessibility tree for Window: "Untitled query | SQL Editor | im…ing | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 437, 439-440, 451, 453-461
++											472 text 11 
++												473 container
++													474 text )
++													475 text ,
++													476 text  inventory 
++													477 text AS
++													478 text  
++													479 text (
++											480 button 5 rows
++										481 table
++											482 row synthetic_fixture_inventory
++												483 column header
++													484 text synthetic_fixture_inventory
++											485 row {"alias":"A","operator":"postgres","subjects":[{"subject":"d9cba130-64e3-4a90-87c1-70a362e0b3d6","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												486 cell
++													487 container
++														488 text {"alias":"A","operator":"postgres","subjects":[{"subject":"d9cba130-64e3-4a90-87c1-70a362e0b3d6","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1}
++														489 button View full cell content
++											490 row {"alias":"B","operator":"postgres","subjects":[{"subject":"df80f9df-efc7-4500-99af-b558ce200f65","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												491 cell
++													492 container
++														493 text {"alias":"B","operator":"postgres","subjects":[{"subject":"df80f9df-efc7-4500-99af-b558ce200f65","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1}
++														494 button View full cell content
++											495 row {"alias":"canary","operator":"postgres","subjects":[],"user_count":0,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":0} View full cell content
++												496 cell
++													497 container
++														498 text {"alias":"canary","operator":"postgres","subjects":[],"user_count":0,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":0}
++														499 button View full cell content
++											500 row {"alias":"priorA","operator":"postgres","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												501 cell
++													502 container
++														503 text {"alias":"priorA","operator":"postgres","subjects":[{"subject":"877d91bc-055f-4be0-b1aa-b8f6ea21dd4a","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1}
++														504 button View full cell content
++											505 row {"alias":"priorB","operator":"postgres","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1} View full cell content
++												506 cell
++													507 container
++														508 text {"alias":"priorB","operator":"postgres","subjects":[{"subject":"7072de1c-eb1f-442c-bd3f-756a769777ec","banned_until":null,"email_confirmed":true}],"user_count":1,"observed_at":"2026-10-10T08:46:42.824227+00:00","session_row_count":0,"identity_row_count":1}
++														509 button View full cell content
+The focused UI element is 435 editor (settable) Editor content, Value:   'observed_at', transaction_timestamp(),
+  'operator', current_user
+) AS synthetic_fixture_inventory
+FROM inventory i
+ORDER BY i.alias;
+ROLLBACK;

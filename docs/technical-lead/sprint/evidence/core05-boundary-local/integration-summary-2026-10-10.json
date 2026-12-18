@@ -1,0 +1,35 @@
+{
+  "kind": "LOCAL_SYNTHETIC_INTEGRATION_ONLY",
+  "sourceCommit": "36b3366959f37f8f04883cbbdd0d99b3fac7d837",
+  "candidateCommit": "0efac8b70f3845d0b8e108b9e2b13c8dbe74e4e3",
+  "qaSourceCommit": "0c98948cc41756c1a14284e0ea898b6fbdf9bde0",
+  "command": [
+    "/usr/local/bin/node",
+    "--test",
+    "--test-concurrency=1",
+    "imulab-backend/test/core/platform-e1/boundary-candidate/candidate.test.mjs",
+    "imulab-backend/test/core/platform-e1/boundary-candidate/verifier-errors.test.mjs"
+  ],
+  "exitCode": 0,
+  "wallSeconds": 3.228,
+  "stateDirectoryEmptyAndRemoved": true,
+  "outputSha256": "7f24eb8628d1db5a194a05c2e49073fbf945e374630e33ac54d9265cc537a0d5",
+  "sourceHashes": {
+    "candidate.mjs": "a047f8bcc769313ba3641874ac27c7ee1b06c2ef4e176ae781ea9cefc0f7dca9",
+    "candidate.test.mjs": "c29e72fc8e7e06e4a22fb522c8178647918b3578261fffd84034514f22070ead",
+    "fixture.mjs": "517b51011620fbc1efc42aca377a58e4c34331c75ee31ff362027d6bdbc12c1f",
+    "fixture.sql": "534dc26ea5bb3a7a5094f9df0689bbfe1e182e322cbe5ad37814f28f5a995ed0",
+    "hook-proposal.sql": "a474b4fc079308b58f8f43febca806dad6cdb473b72173163fc83e40779bdc76",
+    "local-only.mjs": "f139f8995275ea60a9219d592b163d2569cb176c26c7b46e1daf19ef25bf0fd4",
+    "verifier-errors.test.mjs": "0079bee7a97a15997326a3890bf3fbaababe918d98e112cbcf1b62047a1ff4c9"
+  },
+  "managedCalls": 0,
+  "runtimeAcceptance": false,
+  "reasonForRun": "Single combined focused suite at integrated corrected source; no unrelated baseline or managed replay.",
+  "tests": 75,
+  "pass": 75,
+  "fail": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "recordedAt": "2026-10-10T10:14:20.277664+00:00"
+}

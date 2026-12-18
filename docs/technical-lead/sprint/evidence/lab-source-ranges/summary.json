@@ -1,0 +1,49 @@
+{
+  "date": "2026-09-30",
+  "releaseBase": "a54a259ce3334f348afba6411326ffe5b2b444be",
+  "sourceCommits": [
+    "d2ec10142e937ea92c1fd68a30b784d71851221a",
+    "7d3ae41aee92a5cdc0908f7b7b3cb19f9a0b8e7c"
+  ],
+  "integrationCommit": "5f0d12ccc780c07a96679851220d08b342b2a3b7",
+  "independent": {
+    "baseline": {
+      "pass": 1,
+      "fail": 7
+    },
+    "candidate": {
+      "pass": 8,
+      "fail": 0
+    }
+  },
+  "integratedLabTests": {
+    "pass": 18,
+    "fail": 0
+  },
+  "backendCheck": "PASS",
+  "backendCoreTests": 16,
+  "sourceFilesByteIdentical": true,
+  "sourceFiles": [
+    {
+      "path": "imulab-backend/src/lab/check.mjs",
+      "sha256": "5f7ddfafb0185d9e94e390f4051035a27ca1d34da3f7aacbfbe3fdcf26ef3cff"
+    },
+    {
+      "path": "imulab-backend/src/lab/markerCatalog.mjs",
+      "sha256": "1f3812bf23203969d99ce33059dca3d32562761d76b8ad85676f6c4d81de69df"
+    },
+    {
+      "path": "imulab-backend/test/lab/source-ranges/HANDOFF.md",
+      "sha256": "6cc7842479b76768a7016f217c6d7c04ca51eba162b59c702dcad36834171a3a"
+    },
+    {
+      "path": "imulab-backend/test/lab/source-ranges/source-ranges.test.mjs",
+      "sha256": "0dad43524219a66748ffd19306946fbea8f5a55a7043c69abcfc9fe301380041"
+    }
+  ],
+  "probeSha256": "8d91111f16f8c5eb0cf67927e594847b2e3d0d02e8ce5c9200aa1611e2ae405f",
+  "baselineHashesPreserved": 7,
+  "frozenArtifactHashesPreserved": 7,
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "wholeLab02Accepted": false
+}

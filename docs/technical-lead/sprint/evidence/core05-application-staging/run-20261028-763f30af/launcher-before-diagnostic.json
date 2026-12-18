@@ -1,0 +1,1 @@
+{"schemaVersion":"core-application-preinput-diagnostic-v1","environmentNames":["OLDPWD","PATH","PWD","SHLVL","_","__CF_USER_TEXT_ENCODING"],"managedCalls":0,"passwordReads":0,"ledgerClaims":0,"stages":[{"stage":"HOST_GUARD","passed":false,"code":"CLEAN_STARTUP_REQUIRED"}]}

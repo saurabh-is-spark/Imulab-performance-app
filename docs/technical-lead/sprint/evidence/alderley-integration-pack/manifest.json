@@ -1,0 +1,47 @@
+{
+  "date": "2026-09-30",
+  "sourceDocuments": [
+    {
+      "path": "/Users/christymarshall/Downloads/IT-INT-001_Systems_Integration_Master.pdf",
+      "version": "1.0",
+      "revisionDate": "2026-06-16",
+      "sha256": "83d0ea09d9481ee3ed5cbd27f467086af567319cbfbf0bb14b55e4f8ee5819f6",
+      "pages": 12
+    },
+    {
+      "path": "/Users/christymarshall/Downloads/IT-INT-002_Systems_Integration_Intake_Form_Imulab.docx",
+      "version": "1.1",
+      "revisionDate": "2026-06-09",
+      "sha256": "4d9a392f87402b82d6488149f13f1fbf6714589275e7a639d1c70978bd52f68b",
+      "pages": 6
+    }
+  ],
+  "packVersion": "1.0",
+  "status": "READY_FOR_USER_TO_SHARE_FOR_MAPPING_REVIEW",
+  "vendorConfirmation": false,
+  "liveEndpointIssued": false,
+  "sentToAlderley": false,
+  "jsonBlocksMatchDownloads": 3,
+  "jsonExamples": "SYNTHETIC_MAPPING_ONLY_NOT_VENDOR_APPROVED",
+  "renderedPages": 6,
+  "allPagesVisuallyInspected": true,
+  "zipAllowlistChecked": true,
+  "files": {
+    "docs/technical-lead/lab-integration/alderley/IMULAB_Alderley_Integration_Pack.docx": "ff4cd3dbfb11f0e2c0fd6017bd70220d4afd1961f454beca33b47979e9612850",
+    "docs/technical-lead/lab-integration/alderley/README.md": "9909cf6e255cd665e8ed8eb75a415ab3498cf65397f2b02427574062c10e54fb",
+    "docs/technical-lead/lab-integration/alderley/examples/01-order.json": "4fdfd4682ed0ae1a21eb67a8bbd3f2ff644ae7014aca54522a9284ac28653f9a",
+    "docs/technical-lead/lab-integration/alderley/examples/02-status.json": "861cb9ee85298400d249b23f063a9dc60a6260c4f5cfced4875c8a8e26ff1632",
+    "docs/technical-lead/lab-integration/alderley/examples/03-results.json": "8dd916865a109c162ed5fcd5e0e14d230d57b3056a2c4324ebc5a17de6239e4e",
+    "docs/technical-lead/lab-integration/alderley/IMULAB_Alderley_Integration_Pack.zip": "3b6a34beff66843c3a07027b9b34a68c7b73c91342bc8ddcc04dc11502b48fdc"
+  },
+  "labSpecialistReview": {
+    "threadId": "01a0b53d-2b62-7202-9571-f44e45ad46b1",
+    "turnId": "01a0f206-aea0-7ef2-87e4-49f371b70203",
+    "status": "SYSTEM_USAGE_FAILURE_NO_REVIEW_RETURNED",
+    "durationMs": 75428,
+    "retryDispatched": false
+  },
+  "reviewCompletedBy": "TL using original source documents and frozen contracts",
+  "runtimeChangedByPack": false,
+  "frozenContractChanged": false
+}

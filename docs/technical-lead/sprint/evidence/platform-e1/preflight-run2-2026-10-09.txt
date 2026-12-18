@@ -1,0 +1,14 @@
++										314 switch Allow new users to sign up, Value: off
++										317 switch Allow manual linking, Value: off
++										322 switch Allow anonymous sign-ins, Value: off
++										327 switch Confirm email, Value: on
++									329 button (disabled) Save changes
++									333 button Email auth icon Email ENABLED
++													379 text ENABLED
++									316 text Data API is disabled
++									301 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									302 text field (disabled) Schema, Help: imulab_staging_controls
++									304 text Function
++									305 text field (disabled) Function, Help: deny_auth_email
++									308 text ENABLED
++									309 pop-up button Open actions for Send Email hook

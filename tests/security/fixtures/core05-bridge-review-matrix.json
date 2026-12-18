@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "qa-core05-bridge-independent-review-v1",
+  "reviewedDecisionCommit": "d6ff472d36333fcd4842a2baeb355c0c6fda9bc5",
+  "historicalContainmentCommit": "982ed71764f2bfbb48a523319a5cdc030db068a1",
+  "candidateCommit": null,
+  "execution": "AWAITING_IMMUTABLE_CANDIDATE",
+  "results": [],
+  "scope": "Bounded design review and local PostgreSQL test plan only; no candidate code/privilege execution yet.",
+  "requirements": [
+    "TL supplies immutable candidate SHA before execution",
+    "Fresh isolated checkout, never changing CORE worktree",
+    "Dedicated disposable actual PostgreSQL cluster; private Unix socket, no TCP listener; synthetic rows only",
+    "Fresh non-superuser runtime/client/installer logins for role-path tests; record session_user/current_user",
+    "No managed connection, role change, deployment, ticket/security acceptance or QA adapter binding",
+    "No broad baseline reruns; existing A45/C10/300-blocked evidence unchanged",
+    "No secret/credential/auth-row/connection-string values in output; cleanup guaranteed"
+  ],
+  "evidenceState": {
+    "security": "NOT_PASSED",
+    "historicalPass": 13,
+    "openA": 45,
+    "resolvedFixtureC": 10,
+    "blocked": 300,
+    "newBaselineRun": false
+  },
+  "cases": [
+    {
+      "id": "BR-01",
+      "concern": "BR-R5",
+      "positiveControl": "Seed two subjects/sessions; confirm both provider rows exist through operator-only counts.",
+      "variants": [
+        "ENABLE RLS with zero policies",
+        "ENABLE plus FORCE RLS"
+      ],
+      "probe": "Call the reviewed bridge through the actual identity boundary with a verified exact session/subject pair.",
+      "expected": "Exactly one permitted three-column projection for the matching pair; no provider writes or unrelated row.",
+      "evidence": [
+        "RLS flags/policy count",
+        "owner attributes and column privileges",
+        "safe projection keys/count",
+        "same-transaction binding"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-02",
+      "concern": "BR-R5",
+      "positiveControl": "The same fixture's valid exact pair succeeds.",
+      "variants": [
+        "missing session",
+        "session belonging to other subject",
+        "null arguments",
+        "malformed UUID SQL input"
+      ],
+      "probe": "Change one input dimension at a time without treating arbitrary actor objects or GUC strings as verified credentials.",
+      "expected": "No unrelated row. Real absence/wrong subject follows the identity-denial contract; malformed SQL input fails safely, not a successful projection. Do not invent a new HTTP mapping.",
+      "evidence": [
+        "sanitized outcome/SQLSTATE",
+        "row counts before/after",
+        "absence versus permission-failure distinction"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-03",
+      "concern": "BR-R1",
+      "positiveControl": "Bridge reads only id/user_id/created_at and has no grant options.",
+      "variants": [
+        "extra auth.sessions column SELECT",
+        "table-wide SELECT",
+        "PUBLIC extra-column/table SELECT",
+        "other auth relation or owner-rights view",
+        "application/other-schema relation",
+        "grant option on allowed column"
+      ],
+      "probe": "Inject one excessive grant into a fresh disposable fixture and invoke installer, runtime-grant validator and operator preflight separately.",
+      "expected": "Reject each excessive effective authority without silently removing unrelated/provider ACLs. A revoked direct grant must not hide access still supplied by PUBLIC.",
+      "evidence": [
+        "effective column/table/view privileges",
+        "ACL grant options",
+        "validator failure",
+        "unchanged unrelated ACLs"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-04",
+      "concern": "BR-R1",
+      "positiveControl": "Permitted exact bridge read succeeds with provider/application snapshots recorded.",
+      "variants": [
+        "INSERT/UPDATE/DELETE/TRUNCATE",
+        "column UPDATE/REFERENCES",
+        "TRIGGER/MAINTAIN",
+        "write-requiring row locks",
+        "sequence UPDATE/USAGE"
+      ],
+      "probe": "Attempt prohibited SQL with the effective restricted role; inject excess rights separately to test detection.",
+      "expected": "Unauthorized operations fail and snapshots stay unchanged; validation rejects excessive data/control rights rather than relying only on read-only function text.",
+      "evidence": [
+        "SQLSTATE",
+        "safe state digests/counts",
+        "effective privilege checks"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-05",
+      "concern": "BR-R3",
+      "positiveControl": "No callable non-reviewed definer provides additional data, writes or role administration.",
+      "variants": [
+        "PUBLIC EXECUTE definer with default/null ACL",
+        "explicit EXECUTE grant",
+        "inherited EXECUTE",
+        "definer calls another privileged helper"
+      ],
+      "probe": "Create only synthetic test routines owned by a separately privileged fixture role; expose an extra read or mutation path and run the candidate's privilege inventory.",
+      "expected": "Reject dangerous callable authority, not merely explicit table grants. Inventory documents permitted built-ins rather than assuming all PUBLIC routines are harmless or forbidden.",
+      "evidence": [
+        "function owner/security mode/ACL/signature",
+        "reachable-path inventory",
+        "rejected unsafe fixture",
+        "no side effects"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-06",
+      "concern": "BR-R2",
+      "positiveControl": "Fresh runtime/client logins have no bridge/owner/operator role path; bridge has no outbound memberships.",
+      "variants": [
+        "runtime directly SET TRUE",
+        "runtime via two-hop SET TRUE chain",
+        "SET TRUE with INHERIT FALSE",
+        "INHERIT TRUE with SET FALSE",
+        "bridge membership in data-reader role"
+      ],
+      "probe": "Inspect both graph directions and attempt role/owner authority from actual non-superuser connections; do not simulate the attacker with an authenticated superuser.",
+      "expected": "Reject untrusted reachability and all bridge outbound memberships; denied operations cannot acquire additional privileges.",
+      "evidence": [
+        "session_user/current_user",
+        "member/role/grantor and SET/INHERIT/ADMIN flags",
+        "pg_has_role results",
+        "actual denied operations"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-07",
+      "concern": "BR-R2",
+      "positiveControl": "Only an explicitly reviewed isolated installer temporarily has required transfer authority.",
+      "variants": [
+        "ADMIN TRUE with SET/INHERIT FALSE",
+        "indirect administrator can regrant bridge membership",
+        "installer role reachable by runtime",
+        "installer membership left after transfer"
+      ],
+      "probe": "Attempt self/regrant escalation locally and check installer membership before and after success/failure.",
+      "expected": "Untrusted administration routes and residual installer membership are rejected; NOLOGIN alone cannot justify acceptance.",
+      "evidence": [
+        "membership graph and grantor",
+        "regrant attempt result",
+        "final installer isolation"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-08",
+      "concern": "BR-R1",
+      "positiveControl": "Bridge has only the approved function ownership and exact approved attributes, with no password.",
+      "variants": [
+        "LOGIN or password present",
+        "SUPERUSER/CREATEROLE/CREATEDB/REPLICATION/INHERIT",
+        "unexpected relation/function/schema/database ownership",
+        "cluster-wide role state outside current namespace"
+      ],
+      "probe": "Introduce each incompatible role/ownership condition independently; inspect password presence only as a boolean, never its value.",
+      "expected": "Fail without silently repairing an existing role. Only the reviewed function is owned; final runtime remains non-owner/NOBYPASSRLS.",
+      "evidence": [
+        "safe role attribute booleans",
+        "owned-object identities",
+        "unchanged unsafe fixture after rejection"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-09",
+      "concern": "BR-R3",
+      "positiveControl": "Runtime can invoke only the permitted bridge; clients cannot invoke it.",
+      "variants": [
+        "ALTER/CREATE OR REPLACE/DROP exact function",
+        "change function owner/settings",
+        "CREATE overload or replacement in private schema",
+        "schema ownership or inherited owner rights"
+      ],
+      "probe": "Use fresh runtime, anon, authenticated and an unrelated untrusted LOGIN to attempt each operation.",
+      "expected": "All replacement/ownership paths deny, preserving the reviewed function identity/body/settings and role attributes.",
+      "evidence": [
+        "before/after function definition digest",
+        "owner/schema privileges",
+        "SQLSTATE per attempt"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-10",
+      "concern": "BR-R1",
+      "positiveControl": "Runtime's permitted bridge invocation succeeds; raw provider-table reads do not.",
+      "variants": [
+        "runtime SELECT allowed provider columns directly",
+        "client bridge call",
+        "PUBLIC/alias/inherited EXECUTE",
+        "generic runtime grant helper run twice"
+      ],
+      "probe": "Exercise actual calls/queries and repeat runtime-grant setup in both clean and overprivileged fixtures.",
+      "expected": "Runtime has no generic Auth-table access; client/untrusted invocation remains denied; grant setup does not silently broaden or repair excess authority.",
+      "evidence": [
+        "effective USAGE/EXECUTE/table privileges",
+        "safe query outcomes",
+        "idempotent clean grant comparison"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-11",
+      "concern": "BR-R3",
+      "positiveControl": "Exact function OID/signature uses the reviewed owner, qualified provider relation and fixed settings.",
+      "variants": [
+        "hostile caller search_path",
+        "temporary same-name relation",
+        "same-name helper/operator/type where applicable",
+        "overload/default-argument collision in writable test schema"
+      ],
+      "probe": "Use synthetic masking objects without changing real provider schemas; invoke the exact reviewed path.",
+      "expected": "No attacker object executes or changes results. Candidate uses a trusted fixed resolution strategy and does not depend on untrusted schema CREATE.",
+      "evidence": [
+        "function config and dependencies",
+        "masking sentinel absent",
+        "exact resolved signature"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-12",
+      "concern": "BR-R6",
+      "positiveControl": "Safe existing ACLs and relevant actual-creator defaults pass preflight.",
+      "variants": [
+        "unsafe existing PUBLIC grant",
+        "null function ACL with built-in PUBLIC EXECUTE",
+        "global creator default SELECT/EXECUTE",
+        "per-schema default grant",
+        "per-schema revoke plus surviving global grant"
+      ],
+      "probe": "Set defaults for the real fixture object creators, then separately inspect existing and newly created synthetic objects.",
+      "expected": "Reject unsafe effective/default authority. Default changes must not be misreported as repairing existing objects; schema-local revocation cannot be assumed to cancel global defaults.",
+      "evidence": [
+        "pg_default_acl creator/schema/object class",
+        "effective existing and future ACLs",
+        "preflight rejection"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-13",
+      "concern": "BR-R5",
+      "positiveControl": "Establish a valid application session and snapshot session/fence/activity/tombstone/provider state.",
+      "variants": [
+        "revoke one required column SELECT",
+        "revoke required schema USAGE",
+        "revoke runtime bridge EXECUTE",
+        "remove bridge BYPASSRLS while RLS remains enabled"
+      ],
+      "probe": "Lose one permission per fresh fixture, make an authorized request, restore the exact approved privilege, and replay.",
+      "expected": "Safe 503 with full transaction rollback and no false provider_revoked tombstone; the same valid session succeeds after restoration.",
+      "evidence": [
+        "safe 503 mapping",
+        "session/fence/state equality",
+        "row_security setting",
+        "successful recovery"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-14",
+      "concern": "BR-R5",
+      "positiveControl": "Warm the actual pool and prepared/previously resolved bridge statements with successful requests.",
+      "variants": [
+        "each BR-13 privilege loss on reused connection",
+        "same loss on a new connection",
+        "pooled caller-GUC carryover"
+      ],
+      "probe": "Repeat dependency-loss checks before discarding warmed connections; do not equate revoked schema USAGE with guaranteed invalidation of cached lookup.",
+      "expected": "No stale readiness/authority fallback, data release or false revocation; safe rollback applies on both warm and fresh paths.",
+      "evidence": [
+        "connection/session identity",
+        "safe outcomes",
+        "state equality",
+        "clean next-request context"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-15",
+      "concern": "BR-R6",
+      "positiveControl": "Installation, runtime grants and preflight accept the original exact privilege inventory.",
+      "variants": [
+        "new provider column under broad grants",
+        "future table/view/routine under creator defaults",
+        "new role edge or owner attribute",
+        "function body/owner/security/config drift"
+      ],
+      "probe": "Change one condition after installation and rerun each approved validation boundary.",
+      "expected": "Changed unsafe authority is detected and rejected. No claim of continuous protection against an administrator changing state after validation.",
+      "evidence": [
+        "before/after inventory/digests",
+        "which boundary detected drift",
+        "no automatic managed repair"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-16",
+      "concern": "BR-R3",
+      "positiveControl": "An independent untrusted connection cannot call the bridge before installation.",
+      "variants": [
+        "pause after function creation",
+        "pause after ownership transfer",
+        "pause before ACL restriction",
+        "observe after commit"
+      ],
+      "probe": "Use transaction barriers plus a separate non-superuser observer during the synthetic migration.",
+      "expected": "No committed window permits untrusted invocation; PUBLIC revocation and required grants are atomic with installation.",
+      "evidence": [
+        "barrier/transaction schedule",
+        "observer outcomes",
+        "final PUBLIC/client EXECUTE false"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-17",
+      "concern": "BR-R4",
+      "positiveControl": "Independently authenticated non-superuser installer has explicitly supplied controlled authority, not session_user superuser.",
+      "variants": [
+        "SET TRUE / INHERIT FALSE transfer membership plus temporary CREATE",
+        "missing SET authority",
+        "missing new-owner schema CREATE",
+        "insufficient column-grant or final-revoke authority"
+      ],
+      "probe": "Run the full registered installation, including actions after ownership changes, with each explicit authority configuration.",
+      "expected": "Supported scoped path completes with transient CREATE/membership removed. Missing authority fails clearly and transactionally; no permanent widening or superuser fallback.",
+      "evidence": [
+        "installer session_user/current_user/attributes",
+        "step authority and final ACLs",
+        "ownership transfer result",
+        "residual membership absent"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-18",
+      "concern": "BR-R4",
+      "positiveControl": "Record clean pre-install role/ACL/function/ledger state and immutable migration hashes.",
+      "variants": [
+        "fault after temporary grant",
+        "fault after function owner transfer",
+        "fault during final revoke or privilege validation",
+        "fault before ledger commit",
+        "retry after full rollback"
+      ],
+      "probe": "Inject each failure only in the disposable harness and inspect through an independent operator connection after rollback.",
+      "expected": "No partial function/grant/ownership/ledger acceptance; existing records preserved; retry obeys checksum/locking and uncertain-commit rules.",
+      "evidence": [
+        "before/after safe catalog snapshots",
+        "ledger equality on failure",
+        "retry result",
+        "no rewrite of prior ledger"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-19",
+      "concern": "BR-R5",
+      "positiveControl": "Valid RLS-backed first activation succeeds through real local verifier and repository with only synthetic provider transport.",
+      "variants": [
+        "application logout",
+        "provider cleanup failure after durable revoke",
+        "refresh same provider session after tombstone",
+        "process/pool restart",
+        "valid new provider session control"
+      ],
+      "probe": "Run bounded identity lifecycle controls using ephemeral local credentials without logging them.",
+      "expected": "Intended logout/fence/audit persists; same-session refresh cannot recreate tombstoned access; dependency failure is not mislabeled provider revocation.",
+      "evidence": [
+        "safe session/tombstone receipts",
+        "restart outcomes",
+        "provider-double call counts",
+        "no credentials in logs"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-20",
+      "concern": "BR-R5",
+      "positiveControl": "A verified exact provider session resolves before synthetic provider state changes.",
+      "variants": [
+        "operator deletes provider session locally",
+        "provider session exists for wrong subject",
+        "provider row remains but access fails as in BR-13"
+      ],
+      "probe": "Compare genuine local absence/wrong subject with permission failure through the same identity boundary.",
+      "expected": "Absence follows the identity-denial contract, outages remain 503/nondestructive. This does not prove actual managed sign-out/refresh behavior.",
+      "evidence": [
+        "operator-only provider row counts",
+        "safe identity outcomes",
+        "revocation cause distinction"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    },
+    {
+      "id": "BR-21",
+      "concern": "BR-R6",
+      "positiveControl": "Capture accepted 0001/0002 and containment 0003 byte hashes before candidate execution.",
+      "variants": [
+        "candidate 0001/0002/0003 mutation",
+        "full four-migration install",
+        "explicit v2 historical test prefix",
+        "ledger ahead of selected prefix",
+        "provider bridge install failure"
+      ],
+      "probe": "Compare immutable sources and exercise only registered manifest/version/ledger boundaries in disposable local SQL.",
+      "expected": "Only permitted unaccepted 0004 changes; no implicit v2 fallback, downgrade, new path/order, provider-owned production DDL or installed-ledger rewrite.",
+      "evidence": [
+        "source/migration checksums",
+        "registered sequence",
+        "ledger and failure output"
+      ],
+      "execution": "AWAITING_IMMUTABLE_CANDIDATE"
+    }
+  ]
+}

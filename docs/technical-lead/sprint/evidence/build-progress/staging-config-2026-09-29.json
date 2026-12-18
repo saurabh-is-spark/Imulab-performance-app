@@ -1,0 +1,61 @@
+{
+  "recordedAt": "2026-09-29T16:33:31.285895+00:00",
+  "observedDate": "2026-09-29",
+  "source": "Authenticated company Chrome Supabase dashboard; saved settings and reload verification during TL staging preflight",
+  "organization": {
+    "id": "jmqomwigqnlmtjjvqwot",
+    "name": "IMULAB Staging",
+    "plan": "Pro",
+    "spendCapEnabled": true,
+    "currentAndProjectedUsd": 25,
+    "billingPeriod": "2026-09-29 to 2026-10-29",
+    "settledInvoiceVerified": false
+  },
+  "project": {
+    "id": "rmypuzdijophgopiyixy",
+    "name": "imulab-staging",
+    "url": "https://rmypuzdijophgopiyixy.supabase.co",
+    "status": "Healthy",
+    "region": "eu-central-1",
+    "compute": "Micro",
+    "instance": "t3a.micro",
+    "githubConnected": false
+  },
+  "auth": {
+    "publicSignupEnabled": false,
+    "publicSignupReloadVerified": true,
+    "anonymousSignInEnabled": false,
+    "manualLinkingEnabled": false,
+    "emailProviderEnabled": true,
+    "confirmEmailEnabled": true,
+    "accessTokenExpirySeconds": 900,
+    "accessTokenExpiryReloadVerified": true,
+    "signingAlgorithm": "ECC (P-256)",
+    "refreshReuseDetectionEnabled": true,
+    "refreshReuseIntervalSeconds": 10,
+    "providerTimeboxHours": 0,
+    "providerInactivityHours": 0,
+    "mailDenialHookInstalledOrVerified": false,
+    "syntheticAccountsCreatedByThisTask": false,
+    "authLifecycleExercisedByThisTask": false
+  },
+  "dataApi": {
+    "enabled": false,
+    "disabledStatusVerified": true,
+    "automaticTableExposureAtCreation": false
+  },
+  "boundary": {
+    "databasePasswordEnteredByUser": true,
+    "passwordOrKeysReadOrRecorded": false,
+    "runtimeSecretStoreSetupVerified": false,
+    "managedRoleOrGrantChanges": false,
+    "bridgeInstalled": false,
+    "applicationDeployment": false,
+    "productionDeployment": false
+  },
+  "limits": [
+    "900-second token lifetime alone does not establish the application 12-hour absolute/30-minute idle checks",
+    "Public signup disabled does not establish outbound email denial; keep Auth lifecycle and synthetic bootstrap held",
+    "Dashboard default main/PRODUCTION project branch label is not Git main or IMULAB production"
+  ]
+}

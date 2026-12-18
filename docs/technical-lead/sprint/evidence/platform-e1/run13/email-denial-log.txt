@@ -1,0 +1,4 @@
++									1463 container 403: Email delivery is disabled in synthetic staging.
++										1464 text 403: EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.
++											1477 text Request started 10/10/2026, 20:02:52
++											1487 pop-up button Status 403

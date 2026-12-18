@@ -1,0 +1,43 @@
+{
+  "owner": "COMMERCE",
+  "date": "2026-09-21",
+  "branch": "codex/sprint-commerce-sis",
+  "integrationBase": "ce3fffd13306cd62dfb4e91d4fdcf7548250bc3d",
+  "contractFreeze": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+  "contractVersion": "1.0.0",
+  "scope": "COM-02/COM-03 fixture and specification preparation only",
+  "synchronization": "Clean fast-forward merge; existing owner work preserved",
+  "ownerSpecifications": {
+    "catalogueCheckout": 18,
+    "fullCartHandoff": 7,
+    "checkoutDestinations": 7,
+    "total": 32,
+    "runtimeStatus": "BLOCKED_RUNTIME_DEPENDENCIES"
+  },
+  "validation": {
+    "fixtureIntegrityChecks": { "passed": 13, "failed": 0, "mutationControlsIncluded": 7 },
+    "frozenSpecificationsNormalized": 117,
+    "normativeArtifactHashes": "MATCH",
+    "integratedCom01Checks": { "passed": 6, "failed": 0, "abnormalMarkerStatusCases": 90 },
+    "ownerPaths": "PASS",
+    "whitespace": "PASS",
+    "commerceRuntime": "NOT_RUN",
+    "providerOrDatabaseCalls": "NONE"
+  },
+  "approvedFixtureCounts": { "sis": 0, "nikeSis": 0, "clinicalMappings": 0, "processorContracts": 0 },
+  "parentTickets": { "COM-02": "NOT_COMPLETE", "COM-03": "NOT_COMPLETE" },
+  "remainingDependencies": [
+    "Accepted CORE-04 persistence",
+    "Accepted CORE-06 authorization for checkout; CORE-05 precedes it",
+    "Verified TL-03 supplier feed, terms and relevant clinical inputs",
+    "Explicit co-brand rights before Nike publication",
+    "COM-02 acceptance before COM-03 runtime",
+    "Approved processor, complete-cart, quote and URL contract",
+    "Separate runtime dispatch and implementation acceptance"
+  ],
+  "sharedImplementationPatch": null,
+  "migrationRequest": null,
+  "liveCatalogueEnabled": false,
+  "paymentsEnabled": false,
+  "productionOrDeploymentActions": false
+}

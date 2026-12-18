@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/imulab-symphony-launcher-check.py", line 136, in <module>
+    write_new(target, report)
+  File "/opt/imulab-symphony/control/tools/symphony/runner_core.py", line 54, in write_new
+    protected(path.parent, private=True)
+  File "/opt/imulab-symphony/control/tools/symphony/runner_core.py", line 39, in protected
+    raise ValueError('Supervisor data is not private')
+ValueError: Supervisor data is not private

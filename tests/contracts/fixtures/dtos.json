@@ -1,0 +1,16 @@
+{
+  "panel": {
+    "id": "panel-a",
+    "clientId": "athlete-a",
+    "name": "Synthetic panel",
+    "price": 0,
+    "date": "2026-01-01",
+    "markers": [
+      { "id": "marker-a", "key": "qa_allowed", "name": "Synthetic allowed", "value": 10, "unit": "qa", "status": "normal", "rawResult": "10", "numeric": true },
+      { "id": "private-a", "key": "qa_private", "name": "Synthetic private", "value": 20, "unit": "qa", "status": "normal", "rawResult": "20", "numeric": true }
+    ]
+  },
+  "safeUser": { "id": "athlete-a", "role": "client", "name": "Synthetic athlete-a", "email": "athlete-a@example.invalid", "linkedPartnerId": "coach-a" },
+  "cycle": { "clientId": "athlete-a", "provider": "garmin", "connected": false, "activeApis": [], "cycleSummary": null },
+  "error": { "error": "Route not found." }
+}

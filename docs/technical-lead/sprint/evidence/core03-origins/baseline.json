@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-09-30T11:30:35.540Z",
+  "root": "/Users/christymarshall/Desktop/IMULAB_app",
+  "boundary": "actual loopback server in disposable demo mode; no staging or authorization acceptance",
+  "providerTransportBlocked": true,
+  "realCredentialsInherited": false,
+  "results": [
+    {
+      "name": "native request has no grant and varies by Origin",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "exact allowed origin https://one.synthetic.invalid",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "exact allowed origin http://localhost:8081",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "reject nonallowlisted serialization https://one.synthetic.invalid.evil.invalid",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "reject nonallowlisted serialization http://localhost:8082",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "reject nonallowlisted serialization null",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "reject nonallowlisted serialization https://one.synthetic.invalid/",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "reject nonallowlisted serialization https://ONE.synthetic.invalid",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "duplicate Origin headers deny",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "allowed preflight fixed methods and headers",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Method\":\"TRACE\"}",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Method\":\"POST\",\"Access-Control-Request-Headers\":\"X-Private-Test\"}",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Method\":\"POST, GET\"}",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Headers\":\"Authorization\"}",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "preflight missing Origin denies",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "plain OPTIONS retains no-effect204 without grants",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "origin denial precedes oversized body handling",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "allowed origin accompanies safe JSON body error",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "simultaneous origins remain request-local",
+      "status": "FAIL",
+      "reason": "ERR_ASSERTION"
+    },
+    {
+      "name": "origin values absent from ordinary logs",
+      "status": "PASS",
+      "healthyAfter": true
+    }
+  ],
+  "passed": 1,
+  "failed": 19,
+  "childExited": true,
+  "temporaryRemoved": true
+}

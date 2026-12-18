@@ -1,0 +1,117 @@
+{
+  "recordedAt": "2026-10-08T15:13:53.757868+00:00",
+  "project": "rmypuzdijophgopiyixy",
+  "organization": "jmqomwigqnlmtjjvqwot",
+  "purpose": "Bind already approved constant-denial Send Email hook in synthetic staging",
+  "approvedSqlSha256": "17b40f820992be352c692e4c1f7cd0f245b3e60272f44540a2459c92bf84efcd",
+  "qaSource": "0fcc4cffbdecc2ecbe13f771bae2d2eee72bcc3c",
+  "previousInstallationRecord": "email-denial-managed-2026-10-03.json",
+  "binding": {
+    "status": "ENABLED_UI_VERIFIED",
+    "type": "postgres",
+    "schema": "imulab_staging_controls",
+    "function": "deny_auth_email(event jsonb)"
+  },
+  "uiAppliedStatements": [
+    "GRANT EXECUTE on existing function to supabase_auth_admin",
+    "GRANT USAGE on existing schema to supabase_auth_admin",
+    "REVOKE EXECUTE from authenticated, anon, public"
+  ],
+  "privilegeExpansion": false,
+  "postBindingReadOnlyVerification": {
+    "owner": "postgres",
+    "language": "sql",
+    "operator": "postgres",
+    "settings": [
+      "search_path=\"\""
+    ],
+    "arguments": "event jsonb",
+    "schema_acl": "{postgres=UC/postgres,supabase_auth_admin=U/postgres}",
+    "volatility": "i",
+    "function_acl": "{postgres=X/postgres,supabase_auth_admin=X/postgres}",
+    "constant_result": {
+      "error": {
+        "message": "Email delivery is disabled in synthetic staging.",
+        "http_code": 403
+      }
+    },
+    "effective_roles": [
+      {
+        "role": "pg_read_all_data",
+        "execute": false,
+        "grant_option": false,
+        "schema_usage": true,
+        "schema_create": false
+      },
+      {
+        "role": "pg_write_all_data",
+        "execute": false,
+        "grant_option": false,
+        "schema_usage": true,
+        "schema_create": false
+      },
+      {
+        "role": "postgres",
+        "execute": true,
+        "grant_option": true,
+        "schema_usage": true,
+        "schema_create": true
+      },
+      {
+        "role": "supabase_admin",
+        "execute": true,
+        "grant_option": true,
+        "schema_usage": true,
+        "schema_create": true
+      },
+      {
+        "role": "supabase_auth_admin",
+        "execute": true,
+        "grant_option": false,
+        "schema_usage": true,
+        "schema_create": false
+      },
+      {
+        "role": "supabase_etl_admin",
+        "execute": false,
+        "grant_option": false,
+        "schema_usage": true,
+        "schema_create": false
+      },
+      {
+        "role": "supabase_read_only_user",
+        "execute": false,
+        "grant_option": false,
+        "schema_usage": true,
+        "schema_create": false
+      }
+    ],
+    "function_source": "\n SELECT '{\"error\":{\"http_code\":403,\"message\":\"Email delivery is disabled in synthetic staging.\"}}'::jsonb;\n",
+    "security_definer": false
+  },
+  "signupConfiguration": {
+    "publicSignupEnabled": false,
+    "manualLinkingEnabled": false,
+    "anonymousSigninEnabled": false,
+    "confirmEmailEnabled": true
+  },
+  "managedEmailCanary": "NOT_RUN",
+  "identityLifecycle": "NOT_RUN",
+  "core05Accepted": false,
+  "outstanding": [
+    "Executable immutable CORE harness",
+    "Protected synthetic credential/fixture mechanism",
+    "Bounded managed no-delivery canary",
+    "Managed lifecycle and independent QA evidence"
+  ],
+  "providerOwnedSchemaChanged": false,
+  "roleCreationOrBypassGrant": false,
+  "productionChanged": false,
+  "authRowsRead": false,
+  "secretsReadOrLogged": false,
+  "screenshot": {
+    "file": "email-hook-enabled-2026-10-08.jpg",
+    "sha256": "96869ff84f08d7f37341ef023df0fd0f9bbb0cb437e35585d06dfb828c0dcd68"
+  },
+  "uiLabelNote": "Supabase labels the default project branch main PRODUCTION. The verified project is the pre-approved isolated IMULAB staging project, not the IMULAB production application or Git main."
+}

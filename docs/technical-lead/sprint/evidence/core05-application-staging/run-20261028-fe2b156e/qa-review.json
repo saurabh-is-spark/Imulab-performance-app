@@ -1,0 +1,18 @@
+{
+  "observedAtUtc": "2026-10-28T09:57:49.568233+00:00",
+  "threadId": "01a0b53e-0376-7561-83cc-0799b9378026",
+  "turnId": "01a181ee-9aa9-7c71-8871-3cee3c2a65ad",
+  "cursor": "4f4d65f3-7e0a-4333-aecc-a02c65e3da34:4",
+  "verdict": "FAILED_CONSUMED_CLEANUP_RECONCILED",
+  "applicationMilestoneAccepted": false,
+  "resultCanonicalSha256": "b435a45049f40a5e023ff3c183e3aa747c7e2a8cc8f7c6b88417c2fdf4feff47",
+  "findings": [
+    "ENOTFOUND before SQL, provisioning or application proof; underlying resolver cause unproven.",
+    "Canonical result hash matches outcome; all reviewed receipt hashes reconcile.",
+    "Hook disabled; baseline unchanged except timestamp; zero scoped sessions, connections and locks; restricted roles NOLOGIN and expired.",
+    "Credential denial and password clearing were not exercised, not passed.",
+    "Recorded source pins match accepted 310f6ad0.",
+    "No recovery required or retry authorised."
+  ],
+  "reviewType": "EVIDENCE_ONLY_NO_TESTS_CREDENTIALS_OR_MANAGED_CALLS"
+}

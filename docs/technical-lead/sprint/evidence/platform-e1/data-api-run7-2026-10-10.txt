@@ -1,0 +1,99 @@
+The following is a diff from the previous accessibility tree for Window: "Integrations | imulab-staging | IMULAB Staging | Supabase" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 760-770, 775-776, 778-780, 782, 784-785, 787, 791-811
+~0 standard window Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview, Secondary Actions: Raise
+~	1 container Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+~					757 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
++							813 container
++								814 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
++								815 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
++								816 pop-up button Show organizations
++								817 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								818 pop-up button Show organization projects
++								819 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
++								820 pop-up button Show project branches
++								821 button Connect
++								822 pop-up button Feedback
++								823 pop-up button Search...
++								824 button Help
++								825 button Advisor Center
++								826 button SQL Editor
++								827 button AI Assistant
++								828 pop-up button IMULABUK
++									829 image IMULABUK
++										830 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
++										831 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
++										832 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
++										833 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
++										834 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
++										835 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
++										836 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
++										837 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
++										838 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
++										839 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++							840 container
++								841 container
++									842 heading Integrations, Value: 4
++										843 text Integrations
++									844 link Explore all, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++									845 container
++										846 text INSTALLED ·  2
++									847 link Data API, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
++									848 link Vault, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/vault/overview
++									849 text RESOURCES
++									850 link Integrations docs, Value: supabase.com/docs/guides/integrations
++									851 link Build an integration, Value: supabase.com/docs/guides/integrations/build-a-supabase-oauth-integration
++								852 container
++									853 container breadcrumb
++										854 content list
++											855 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
++											856 container
++												857 link (disabled) Data API
++													858 text Data API
++												859 text INSTALLED
++									860 link Docs, Value: supabase.com/docs/guides/api
++									861 button (disabled) Installed
++									862 image
++									863 heading Data API, Value: 1
++										864 text Data API
++									865 text OFFICIAL Auto-generate an API directly from your database schema
++									866 container Secondary Actions: Cancel
++										867 link Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
++										868 link Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
++										869 link Docs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/docs
++									870 text The Supabase Data API exposes REST endpoints for your project's databases, including read replicas and load balancers. Configure the API base URL, custom domains, and PostgREST settings for your project.
++									871 heading API URL, Value: 2
++										872 text API URL
++									873 text RESTful endpoint for querying and managing your database Source
++									874 button Primary Database
++									875 text field https://rmypuzdijophgopiyixy.supabase.co/rest/v1/
++									876 button Copy
++									877 container
++										878 switch Enable Data API, Value: off
++										879 text Enable Data API When enabled you will be able to use any Supabase client library and PostgREST endpoints with any schema configured in the Settings tab.
++									880 container
++										881 image
++										882 text No schemas can be queried With this setting disabled, you will not be able to query any schemas via the Data API. You will see errors from the Postgrest endpoint
++										883 text /rest/v1/
++										884 text .
++									885 button (disabled) Cancel
++									886 button (disabled) Save
++									887 text TYPE
++									888 text OAuth App
++									889 text BUILT BY
++									890 text Supabase
++									891 text STATUS
++									892 text Installed
++									893 text LINKS
++									894 image
++									895 link Documentation, Value: supabase.com/docs/guides/api
++							896 container
++								897 button Close banner
++								898 text PREVIEW
++								899 text User growth
++								900 text Track how your user base is trending.
++								901 container
++									902 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
++								903 text Explorer & Notebooks
++								904 text New unified workspace for querying data and chatting with Assistant.
++								905 button Enable Explorer
+The focused UI element is 757 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview

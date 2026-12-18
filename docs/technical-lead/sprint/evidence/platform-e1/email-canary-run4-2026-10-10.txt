@@ -1,0 +1,15 @@
+													182 text 10 Oct 26 09:01:51
+													186 text 403
+													190 text /invite
+													195 text 10 Oct 26 09:01:51
+													199 text 403
+													203 text /invite
+													208 text 10 Oct 26 08:59:16
+													221 text 10 Oct 26 08:55:11
+									235 container 403: Email delivery is disabled in synthetic staging.
+										236 text 403: EMAIL DELIVERY IS DISABLED IN SYNTHETIC STAGING.
+											249 text Request started 10/10/2026, 09:01:51
+											254 pop-up button Path /invite
+											258 pop-up button Log ID 8e361795-db1b-445d-910e-6e964fc9be7d
+											259 pop-up button Status 403
+											260 pop-up button Auth Path /invite

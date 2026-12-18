@@ -1,0 +1,14 @@
+{
+  "observedAtUtc": "2026-10-28T09:31:03.022345+00:00",
+  "runId": "b3383fe4-5ce4-421c-b2e5-03dc6a08bed2",
+  "state": "EXPIRED_UNCLAIMED_NO_APPLICATION_ATTEMPT",
+  "userStatement": "I did not manage to do it can you set it up agaon",
+  "resultAbsent": true,
+  "claimAndOutcomeAbsent": true,
+  "launcherRetired": true,
+  "launcherSha256": "e065e735b9c4d963d7cd4c3750b22ee47a122e5a3299cda6a74bfeef8dc34cb7",
+  "hookRestoration": "DISABLED_CONFIRMED_DASHBOARD",
+  "newAttemptIssued": false,
+  "hookRestorationReceiptSha256": "9762ffb00ed5a4fe7161e61d3c3e549b4212a8565b932bf777f8f17741b24746",
+  "currentState": "PAUSED_AT_USER_REQUEST"
+}

@@ -1,0 +1,9 @@
+      - generic: pg_catalog.encode(pg_catalog.sha256(pg_catalog.convert_to(prosrc,'UTF8')),'hex') AS hook_body_sha256
+      - textbox "Editor content" [active]: END IF; END $verify$; SELECT 'CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF' AS package_status, pg_catalog.encode(pg_catalog.sha256(pg_catalog.convert_to(prosrc,'UTF8')),'hex') AS hook_body_sha256 FROM pg_catalog.pg_proc WHERE oid='imulab_staging_session_claims.custom_access_token_hook(jsonb)'::regprocedure; ROLLBACK;
+      - row "package_status hook_body_sha256":
+        - columnheader "package_status":
+        - columnheader "hook_body_sha256":
+          - generic: hook_body_sha256
+      - row "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF 52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046 View full cell content":
+        - gridcell "CANDIDATE_OBJECTS_MATCH_NOT_MANAGED_PROOF":
+        - gridcell "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046 View full cell content":

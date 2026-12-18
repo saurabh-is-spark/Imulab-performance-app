@@ -1,0 +1,153 @@
+{
+  "date": "2026-09-22",
+  "ticket": "CORE-04",
+  "status": "ACCEPTED",
+  "candidate": "4b09e458d6b66b40f492bb386977d5a1595d6aba",
+  "integrationMerge": "0b8122f28eb5c8903d646fa1d880f4c52663bd3b",
+  "testedIntegrationCommit": "65374f62af7a62a5c00bafac171f338e123c8803",
+  "scope": "Transactional repository, registered migrations and synthetic legacy migration foundation; no application route cutover or managed identity acceptance",
+  "resolvedFindings": [
+    "CORE04-R1",
+    "CORE04-R2",
+    "CORE04-R3"
+  ],
+  "candidateSuite": {
+    "tests": 33,
+    "pass": 33,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "integrationSuite": {
+    "tests": 323,
+    "pass": 323,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "includesPersistenceResults": 33
+  },
+  "qaContracts": {
+    "tests": 33,
+    "pass": 33,
+    "fail": 0
+  },
+  "backendCheck": "PASS",
+  "security": {
+    "pass": 13,
+    "fail": 45,
+    "blockedCases": 300,
+    "A_open": 45,
+    "B": 0,
+    "C_resolvedFixture": 10,
+    "all55ClassificationRecordsUnchanged": true,
+    "gate": "NOT_PASSED",
+    "waivers": []
+  },
+  "sql": {
+    "0001_repository.sql": "34b09e82bb2549e8c72e00e8c7dd3eb4e42f2678006abb6f36741456fa324926",
+    "0002_legacy_records.sql": "ba7e3de84d1f5f507ee4dc83c8f3046137a2f39b3022f7cd67ffd5fc86211b55"
+  },
+  "dependencies": {
+    "pg": "8.23.0",
+    "addedPackages": 14,
+    "existingLockEntriesUnchanged": true,
+    "versionsAndSRIEqualReviewedToolLock": true,
+    "backendLockSha256": "1fe0495ec4379b43a18a41944dae30cefb9886b3a90593b358adb276422c926b",
+    "install": "offline, ignore-scripts, no-audit, no-fund; existing local cache",
+    "openPoolPinnedImport": "PASS without connecting"
+  },
+  "proof": {
+    "postgres": "18.4",
+    "node": "v24.13.0",
+    "candidateDriverRoot": "/private/tmp/imulab-core04-tools",
+    "integrationDriverRoot": "/Users/christymarshall/Desktop/IMULAB_app/imulab-backend",
+    "isolation": "Disposable synthetic PostgreSQL, mode-0700 private Unix socket, no TCP listener, cleanup",
+    "authority": "Synthetic callbacks; no current identity/resource policy proof"
+  },
+  "integrity": {
+    "baselineHashes": 7,
+    "frozenArtifactHashes": 7,
+    "originalOwnershipAssignments": 186,
+    "ownerPathsReviewed": 15,
+    "mandatorySqlPathsReviewed": 2,
+    "sharedPackagePathsReviewed": 2,
+    "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+    "clientAndQaAndExistingApiSourcesUnchangedFrom": "07d7da0037f8026e261578448d3bcc2038522228",
+    "trackedSourceChangesAtTest": [],
+    "dirtyEvidenceExplanation": "Pre-existing unrelated untracked docs/commercial/ left untouched and excluded; QA correctly reports dirty=true. All tested source and dependency files match the named commit."
+  },
+  "limits": [
+    "No real data, ignored-store migration, cloud account/provisioning or paid resource touched.",
+    "Client lint/typecheck success reused only for byte-identical client tree; warnings remain 17 source plus one generated. Native remains release check.",
+    "Existing prototype routes remain guarded and unwired to SQL pending CORE-05/06 and TL projection/adapters.",
+    "Managed Supabase Auth/schema/logout/refresh acceptance needs separately approved isolated environment and real evidence.",
+    "No production or Symphony live dispatch enabled."
+  ],
+  "release": {
+    "newTicket": "CORE-05",
+    "notice": "CORE_05_RELEASE_NOTICE.md",
+    "held": [
+      "CORE-06",
+      "CORE-07",
+      "FE-02"
+    ],
+    "notification": "DELIVERED to CORE and QA on 2026-09-23",
+    "firstExecution": "CORE task turn failed with account usage limit; no CORE-05 implementation or proof claimed"
+  },
+  "files": [
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/backend-check.log",
+      "sha256": "ad58038c92c5e6bf73af2de01343caf7f4275384c65a206dbc0fe247cc46e252"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/candidate-probes.json",
+      "sha256": "748cf9d7356321e1e8b0de44e703e1c5fec191a0808fc162602eeb9e92f3434e"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/candidate-suite.log",
+      "sha256": "879d566d697a2699c1bf922824da321527c817efd3e6872c1ad46fa0a6eabcf3"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/combined-test-command.json",
+      "sha256": "d8edc2e546027dd8dcd144a9b7d9d21ae2974dfe175d5e479dca7c85e2639d32"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/combined-tests.log",
+      "sha256": "81e81ae1ab828e1c5d26c1c5f30ccf738387a0db36da6217ec074fab4b4b2dc8"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/contracts-summary.json",
+      "sha256": "ec148380d614d4e3c5281b05566b2be8b3898b7bd892386e977293c92e4c6357"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/contracts.log",
+      "sha256": "c074037fd06825660f7cc8a09a52cb1c295fc8beac4c14d91b23379f3ec5e6ef"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/correction-probes.mjs",
+      "sha256": "6db173779df7787dddb5feb1dbd0f2f23e4532799ee57b3b569b71f0a4be5a0b"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/integration-probes.json",
+      "sha256": "3324de290b821331d6cf1bccabfe5454f80c633295870cbadd49cec1189d1b76"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/security-classification.json",
+      "sha256": "163fc7b28308db23febee988971efe0f87311055a94cf24928abf50b4aee3abc"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/security-summary.json",
+      "sha256": "05fe4769cb67a9dccfa93f60718b8e2510f8f0bcca9573e9b73394ffa48817e8"
+    },
+    {
+      "path": "docs/technical-lead/sprint/evidence/core04-acceptance/security.log",
+      "sha256": "6157faa46d05abb1a9493b5d76b531a6cfc82e4eb68ca945d523b9fa2f89a36a"
+    }
+  ],
+  "acceptanceRecordCommit": "5263a2922f751ca49cfe45f8cae7fa1405a81515",
+  "publicationReview": {
+    "initialAttempt": "Automatic approval review usage limit prevented records commit on 22 September; no unsafe-action determination, no bypass.",
+    "acceptanceResolution": "Same approved tool retry succeeded on 23 September at 5263a29; CORE and QA messages delivered.",
+    "deliveryBookkeeping": "Subsequent delivery-status commit attempt was blocked by another usage-limit review failure; later commit history determines publication of this record."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pdf": "/Users/christymarshall/Desktop/IMULAB_app/output/pdf/IMULAB-App-Screens-With-Notes.pdf",
+  "jpeg_zip": "/Users/christymarshall/Desktop/IMULAB_app/output/IMULAB-App-Screens-With-Notes-JPEGs.zip",
+  "pages": 22,
+  "jpeg_dimensions": [
+    3840,
+    2160
+  ],
+  "bookmarks": 22,
+  "internal_links": 111,
+  "external_source_links": 5,
+  "approved_home_pixel_identical": true,
+  "range_distinctions_verified": true,
+  "max_notes_bottom": 752,
+  "pdf_mb": 17.11,
+  "zip_mb": 14.66,
+  "sha256": "916f4ffb252ce7517f1b867abaa95b2e45d942074310350743641eca42cc0253",
+  "visual_review": "Complete: all 22 screens and both page layouts inspected; final chart label and changed titles rechecked.",
+  "paired_slogans_removed": true
+}

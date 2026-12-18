@@ -1,0 +1,1058 @@
+{
+  "generatedAt": "2026-09-20T14:27:29.070Z",
+  "testedHead": "a00249438419d794dc2f8263dfc249fe33af369c",
+  "dirty": false,
+  "qaBase": "a0c4e29bf8c7a26e35878f6d595fc5f67296c431",
+  "reviewReference": "cffbb76354b166344c77c5082cf510a56e199081",
+  "historicalClassification": {
+    "path": "docs/technical-lead/sprint/evidence/tl02-reconciliation/security-classification.json",
+    "counts": {
+      "A": 45,
+      "B": 0,
+      "C": 10
+    },
+    "totalFailures": 55,
+    "note": "Historical evidence preserved; C10 fixture reconciliation awaits TL exact-diff acceptance, not a waiver."
+  },
+  "qa02": "NOT_PASSED",
+  "securityGate": "FAIL",
+  "waivers": [],
+  "runtimeChanged": false,
+  "sourceIdentity": {
+    "testedHead": "a00249438419d794dc2f8263dfc249fe33af369c",
+    "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+    "note": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+    "backendExecutableMjsMatchesReviewReference": true,
+    "wholeCheckoutMatchesReviewReference": false,
+    "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+    "originalAuditSha256": "545b0b12bbb312903eec1c9b5b529b875926842718141d0df2e878a54fa567d4"
+  },
+  "summaries": [
+    {
+      "timestamp": "2026-09-20T14:24:25.864Z",
+      "commit": "a00249438419d794dc2f8263dfc249fe33af369c",
+      "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+      "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+      "branch": "codex/sprint-qa-release",
+      "dirty": false,
+      "node": "v24.13.0",
+      "npm": "11.6.2",
+      "platform": "darwin/arm64",
+      "lockfileHashes": {
+        "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+        "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+      },
+      "releaseAuthorized": false,
+      "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+      "matrix": {
+        "total": 354,
+        "runnable": 54,
+        "blocked": 300
+      },
+      "integrationBlockers": [
+        "TL-02 1.0.0-rc.1: technical reconciliation complete, NOT_FROZEN; D-01 estate, D-02 identity authority, D-03 store selection and selected adapter binding remain pending.",
+        "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+        "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+        "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+        "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+      ],
+      "checks": [
+        {
+          "name": "contracts",
+          "status": "PASS",
+          "durationMs": 437,
+          "commandCount": 1,
+          "exits": [
+            0
+          ],
+          "log": "contracts.log"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-09-20T14:24:26.455Z",
+      "commit": "a00249438419d794dc2f8263dfc249fe33af369c",
+      "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+      "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+      "branch": "codex/sprint-qa-release",
+      "dirty": false,
+      "node": "v24.13.0",
+      "npm": "11.6.2",
+      "platform": "darwin/arm64",
+      "lockfileHashes": {
+        "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+        "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+      },
+      "releaseAuthorized": false,
+      "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+      "matrix": {
+        "total": 354,
+        "runnable": 54,
+        "blocked": 300
+      },
+      "integrationBlockers": [
+        "TL-02 1.0.0-rc.1: technical reconciliation complete, NOT_FROZEN; D-01 estate, D-02 identity authority, D-03 store selection and selected adapter binding remain pending.",
+        "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+        "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+        "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+        "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+      ],
+      "checks": [
+        {
+          "name": "security",
+          "status": "FAIL",
+          "durationMs": 91,
+          "commandCount": 1,
+          "exits": [
+            1
+          ],
+          "log": "security.log"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-09-20T14:24:26.640Z",
+      "commit": "a00249438419d794dc2f8263dfc249fe33af369c",
+      "historicalInventorySnapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+      "sourceIdentityNote": "commit is the tested HEAD; dirty reports uncommitted changes. historicalInventorySnapshot (formerly applicationSnapshot) is only the historical provider-inventory baseline, not the tested application revision.",
+      "branch": "codex/sprint-qa-release",
+      "dirty": false,
+      "node": "v24.13.0",
+      "npm": "11.6.2",
+      "platform": "darwin/arm64",
+      "lockfileHashes": {
+        "imulab-client/package-lock.json": "13511531eae124299a6bb394e088abd144ef3c9f020fc9b680f88afea9c980f6",
+        "imulab-backend/package-lock.json": "f0d0d86886b01a3f027e4435bd6c818f3897339bb60f0d1137845bfc067af5ec"
+      },
+      "releaseAuthorized": false,
+      "integrationStatus": "BLOCKED: QA-02 fixtures require real actor/session/grant integration",
+      "matrix": {
+        "total": 354,
+        "runnable": 54,
+        "blocked": 300
+      },
+      "integrationBlockers": [
+        "TL-02 1.0.0-rc.1: technical reconciliation complete, NOT_FROZEN; D-01 estate, D-02 identity authority, D-03 store selection and selected adapter binding remain pending.",
+        "CORE-05/CORE-06: real issued sessions, deterministic clock/expiry, revocation API and actor/resource authorization test adapter.",
+        "COACH-03/COACH-04: persisted two-coach/two-athlete grants, independent resource scopes and revoke propagation.",
+        "CORE-07/FE-02: strict authenticated HTTP transport and open-screen cache/export invalidation on revoke/account switch.",
+        "LAB-02/LAB-08: system provenance and published-review-only export fixtures; CORE-12/WEAR-06: AI and cycle revocation."
+      ],
+      "checks": [
+        {
+          "name": "lint-full",
+          "status": "PASS",
+          "durationMs": 3056,
+          "commandCount": 1,
+          "exits": [
+            0
+          ],
+          "log": "lint-full.log"
+        }
+      ],
+      "fullLint": {
+        "files": 128,
+        "errors": 0,
+        "trackedWarnings": 17,
+        "generatedWarnings": 0,
+        "otherWarnings": 0
+      }
+    }
+  ],
+  "testCounts": {
+    "contracts": {
+      "tests": 25,
+      "pass": 25,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "security": {
+      "tests": 58,
+      "pass": 13,
+      "fail": 45,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    }
+  },
+  "exactClassificationComparison": {
+    "allA45StillFailByExactId": true,
+    "allC10PassByExactId": true,
+    "allPrimaryStatusesAndEffectsMatchTLObservations": true,
+    "removedSkippedTodoOrWaived": 0
+  },
+  "assertions": [
+    {
+      "id": "GET /admin/wearables/clients :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /admin/wearables/clients :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/care-plans :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/care-plans :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /clients/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /clients/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /clients/:param1/partners/:param3/consent :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/partners/:param3/consent :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/product-orders :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/product-orders :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/wearables :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/wearables :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/wearables/garmin/cycle :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/wearables/garmin/cycle :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/wearables/sync-status :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /clients/:param1/wearables/sync-status :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /panels :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /panels :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /panels/:param1 :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /panels/:param1 :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /partners/:param1/clients :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 403,
+      "observedStatus": 403,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 2,
+      "heldCapability": "user-directory-locked",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "GET /partners/:param1/clients :: forged denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 403,
+      "observedStatus": 403,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 2,
+      "heldCapability": "user-directory-locked",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/care-plans :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/care-plans :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/panels :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/panels :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/product-orders :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/clients/:param3/product-orders :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/coach-workspace :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/coach-workspace :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/metrics :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/metrics :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "GET /partners/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /partners/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": true
+      }
+    },
+    {
+      "id": "GET /users :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 403,
+      "observedStatus": 403,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 3,
+      "heldCapability": "user-directory-locked",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "GET /users :: forged denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 403,
+      "observedStatus": 403,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 3,
+      "heldCapability": "user-directory-locked",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "GET /users/by-email :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 403,
+      "observedStatus": 403,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 3,
+      "heldCapability": "user-directory-locked",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "GET /users/by-email :: forged denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 403,
+      "observedStatus": 403,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 3,
+      "heldCapability": "user-directory-locked",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "POST /clients/:param1/ai/qa :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 500,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/ai/qa :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 500,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/ai/recommendations :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 500,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/ai/recommendations :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 500,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/ai/summary :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 500,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/ai/summary :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 500,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 1,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 201,
+      "effects": {
+        "stateChanged": true,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 201,
+      "effects": {
+        "stateChanged": true,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/complete :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 503,
+      "observedStatus": 503,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 2,
+      "heldCapability": "garmin-held",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/complete :: forged denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 503,
+      "observedStatus": 503,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 2,
+      "heldCapability": "garmin-held",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/start :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 503,
+      "observedStatus": 503,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 2,
+      "heldCapability": "garmin-held",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "POST /clients/:param1/wearables/garmin/oauth/start :: forged denies before data or vendor work [CORE-06]",
+      "category": "C",
+      "result": "PASS: interim fixture; TL review pending",
+      "expectedStatus": 503,
+      "observedStatus": 503,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      },
+      "uniformVariants": 2,
+      "heldCapability": "garmin-held",
+      "futureEnabledStatus": 401,
+      "futureEnabledExecution": "blocked"
+    },
+    {
+      "id": "POST /integrations/:param1/reconcile :: anonymous denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 400,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "POST /integrations/:param1/reconcile :: forged denies before data or vendor work [CORE-06]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 400,
+      "effects": {
+        "stateChanged": false,
+        "sdkCalls": 0,
+        "networkAttempts": 0,
+        "credentialFields": 0,
+        "privateMarkerSentinel": false
+      }
+    },
+    {
+      "id": "revoked grant cannot be bypassed by an anonymous client/global result URL [CORE-06/COACH-04]",
+      "category": "A",
+      "result": "FAIL: runtime policy remains open",
+      "expectedStatus": 401,
+      "observedStatus": 200,
+      "alternateUrls": [
+        {
+          "url": "/clients/athlete-a/panels",
+          "status": 200,
+          "privateMarkerSentinel": true
+        },
+        {
+          "url": "/clients/athlete-a/panels/panel-a",
+          "status": 200,
+          "privateMarkerSentinel": true
+        },
+        {
+          "url": "/panels/panel-a",
+          "status": 200,
+          "privateMarkerSentinel": true
+        },
+        {
+          "url": "/panels?clientId=athlete-a",
+          "status": 200,
+          "privateMarkerSentinel": true
+        }
+      ]
+    }
+  ],
+  "warnings": {
+    "files": 128,
+    "errors": 0,
+    "trackedWarnings": 17,
+    "generatedWarnings": 0,
+    "otherWarnings": 0,
+    "unchangedFrom": "docs/release/evidence/integration-compatibility.json",
+    "comparison": "Exact source file/line/rule/message comparison after normalizing absolute checkout paths.",
+    "owners": {
+      "TL": 10,
+      "ATHLETE": 2,
+      "COACH": 2,
+      "WEAR": 2,
+      "LAB": 1
+    },
+    "behavioralReview": 2,
+    "cleanupOrMemoization": 15,
+    "tlReportedGenerated": 1,
+    "generatedNote": "TL report only: .expo/types/router.d.ts unused-disable; absent from QA checkout, not copied/edited/suppressed. Default Expo lint is narrower."
+  },
+  "executionBoundary": "In-process router, temporary synthetic store, blocked outbound network, SDK stub; no listener, live vendor, deployment or runtime enablement.",
+  "reproduction": [
+    "node ops/qa/run.mjs contracts --output /tmp/imulab-qa02c-a002494/contracts",
+    "node ops/qa/run.mjs security --output /tmp/imulab-qa02c-a002494/security",
+    "node ops/qa/run.mjs lint-full --output /tmp/imulab-qa02c-a002494/lint"
+  ],
+  "rawLogs": [
+    {
+      "path": "/tmp/imulab-qa02c-a002494/contracts/contracts.log",
+      "sha256": "18ebf805557d4e40cf824c2e9e83057a9ca63074eb999f452ccc95e4ddbc2fe3"
+    },
+    {
+      "path": "/tmp/imulab-qa02c-a002494/security/security.log",
+      "sha256": "f1bb495aa369c2c2edc3e91e38273eaba4aee17c6d72bbb64effe27df0e8050c"
+    },
+    {
+      "path": "/tmp/imulab-qa02c-a002494/lint/lint-full.log",
+      "sha256": "9cb39bdbc5649df063d02ece0da6c91ff43b1b08814efa9bf92d4a3ed6a94121"
+    },
+    {
+      "path": "/tmp/imulab-qa02c-a002494/lint/lint-full.json",
+      "sha256": "f4d1ce2e7e70cb87a465bb8db4cf2dda06679760d42e17fd111ac4ea0196e0e4"
+    }
+  ],
+  "evidenceScope": "Focused checks only. Temporary raw logs are reproducible; no fresh full type/domain suite, hosted CI, device or production authorization claim."
+}

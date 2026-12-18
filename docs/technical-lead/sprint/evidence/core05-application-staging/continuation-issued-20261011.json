@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "core-application-binding-issued-v1",
+  "runId": "538e1270-6073-46e6-80e9-cfd44a9598d7",
+  "approvalSha256": "1b8837199a3daa57d7cb0ef8f9421fc9c02fc91797e957aa84992279343ee888",
+  "configurationSha256": "0951845473ca1636591a36473b2ce18a3dc6f85057c0a0059a2247e799744615",
+  "issuedAt": "2026-10-11T21:46:26.027Z",
+  "expiresAt": "2026-10-11T22:01:26.027Z",
+  "source": {
+    "commit": "e25c6b7bdcddeef9843366eb2bf678ed78717896",
+    "filesSha256": "f58e99306cb86e4e0d56c60968a118f3be3734206c558a349aa4cbe24b9ad6b9",
+    "dependenciesSha256": "210f7528bbe05100a572f0816a3b4a2cd6be7c625daf79cd6dd8a1913b443ac5",
+    "nodeSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287",
+    "nodeVersion": "v24.13.0"
+  },
+  "approvalPath": "/private/tmp/imulab-staging-check-538e1270/approval.json",
+  "launcherPath": "/private/tmp/imulab-staging-check-538e1270/start.sh",
+  "launcherSha256": "0bf3f2ac156b4af204517c4e28db9161d48e759cf9b25392d40e4b782f1b55a2",
+  "resultPath": "/private/tmp/imulab-staging-check-538e1270/result.json",
+  "state": "ISSUED_NOT_STARTED",
+  "managedCalls": 0,
+  "authorization": "User continue following the exact continuation approval request; then ready for private entry."
+}

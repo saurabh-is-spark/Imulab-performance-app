@@ -1,0 +1,25 @@
+{
+  "method": "Built-in image_gen",
+  "prompts": [
+    {
+      "name": "biology",
+      "prompt": "Use case: precise-object-edit. Asset: portrait mobile app background, no UI. Image 1 is the edit target, a charcoal knit border with a black empty center. Image 2 is the approved IMULAB sculpture, material and colour reference only. Preserve the empty near-black centre and the asymmetric peripheral fabric composition of image 1. Change the fabric to the opaque fine performance knit of image 2, tangible densely knitted yarn, plump sculptural fold, macro photographic detail, realistic fibre shadows and light. Keep fabric within approximately the outer 7% on sides, top 12%, bottom 12%; central 80% is very dark clean negative space for crisp UI. No text, no icons, no phone, no glow, no translucency, no plastic, no smooth CG surfaces. Portrait 2:3. All peripheral fabric is rich saturated vermilion red, matching the top Biology pebble. Dark red shadowed folds and clear fine red yarn highlights."
+    },
+    {
+      "name": "recovery",
+      "prompt": "Use case: precise-object-edit. Asset: portrait mobile app background, no UI. Image 1 is the edit target, a charcoal knit border with a black empty center. Image 2 is the approved IMULAB sculpture, material and colour reference only. Preserve the empty near-black centre and the asymmetric peripheral fabric composition of image 1. Change the fabric to the opaque fine performance knit of image 2, tangible densely knitted yarn, plump sculptural fold, macro photographic detail, realistic fibre shadows and light. Keep fabric within approximately the outer 7% on sides, top 12%, bottom 12%; central 80% is very dark clean negative space for crisp UI. No text, no icons, no phone, no glow, no translucency, no plastic, no smooth CG surfaces. Portrait 2:3. All peripheral fabric is deep glacier blue, matching the blue Recovery pebble. Deep navy folds and clear blue yarn highlights."
+    },
+    {
+      "name": "training",
+      "prompt": "Use case: precise-object-edit. Asset: portrait mobile app background, no UI. Image 1 is the edit target, a charcoal knit border with a black empty center. Image 2 is the approved IMULAB sculpture, material and colour reference only. Preserve the empty near-black centre and the asymmetric peripheral fabric composition of image 1. Change the fabric to the opaque fine performance knit of image 2, tangible densely knitted yarn, plump sculptural fold, macro photographic detail, realistic fibre shadows and light. Keep fabric within approximately the outer 7% on sides, top 12%, bottom 12%; central 80% is very dark clean negative space for crisp UI. No text, no icons, no phone, no glow, no translucency, no plastic, no smooth CG surfaces. Portrait 2:3. All peripheral fabric is warm natural ivory, matching the ivory Training pebble. Dense opaque fine beige yarn, not woolly or fluffy."
+    },
+    {
+      "name": "nutrition",
+      "prompt": "Use case: precise-object-edit. Asset: portrait mobile app background, no UI. Image 1 is the edit target, a charcoal knit border with a black empty center. Image 2 is the approved IMULAB sculpture, material and colour reference only. Preserve the empty near-black centre and the asymmetric peripheral fabric composition of image 1. Change the fabric to the opaque fine performance knit of image 2, tangible densely knitted yarn, plump sculptural fold, macro photographic detail, realistic fibre shadows and light. Keep fabric within approximately the outer 7% on sides, top 12%, bottom 12%; central 80% is very dark clean negative space for crisp UI. No text, no icons, no phone, no glow, no translucency, no plastic, no smooth CG surfaces. Portrait 2:3. All peripheral fabric is olive green, matching the olive Nutrition pebble. Dark forest folds and clear olive yarn highlights."
+    },
+    {
+      "name": "connected",
+      "prompt": "Use case: precise-object-edit. Asset: portrait mobile app background, no UI. Image 1 is the edit target, a charcoal knit border with a black empty center. Image 2 is the approved IMULAB sculpture, material and colour reference only. Preserve the empty near-black centre and the asymmetric peripheral fabric composition of image 1. Change the fabric to the opaque fine performance knit of image 2, tangible densely knitted yarn, plump sculptural fold, macro photographic detail, realistic fibre shadows and light. Keep fabric within approximately the outer 7% on sides, top 12%, bottom 12%; central 80% is very dark clean negative space for crisp UI. No text, no icons, no phone, no glow, no translucency, no plastic, no smooth CG surfaces. Portrait 2:3. The peripheral fabric is five distinct overlapping sculptural fine-knit folds: vermilion red, glacier blue, warm ivory, olive green, charcoal. Small upper-right layered folds and a wider lower-left layered edge, joined into one quiet composition surrounding a very large black negative space. Keep all five colours distinctly visible and tactile, not blended or rainbow. The left and right center edges are mostly black."
+    }
+  ]
+}

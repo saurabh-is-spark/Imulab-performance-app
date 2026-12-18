@@ -1,0 +1,44 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "source": "Supabase SQL Editor result",
+  "queryId": "4aace53e-29f0-46c3-8ed7-6217c7e2d9af",
+  "queryPath": "docs/technical-lead/sprint/checks/staging-e1-fixture-inventory.sql",
+  "result": {
+    "fixtures": [
+      {
+        "alias": "A",
+        "subjects": [
+          {
+            "subject": "3f675df1-2401-4d2d-901c-b377260243fa",
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "B",
+        "subjects": [
+          {
+            "subject": "66815a9e-65ef-433b-8edd-94d8722f162b",
+            "email_confirmed": true
+          }
+        ],
+        "user_count": 1,
+        "session_row_count": 0,
+        "identity_row_count": 1
+      },
+      {
+        "alias": "canary",
+        "subjects": [],
+        "user_count": 0,
+        "session_row_count": 0,
+        "identity_row_count": 0
+      }
+    ],
+    "operator": "postgres",
+    "observed_at": "2026-10-09T15:09:23.284634+00:00"
+  },
+  "scope": "Dedicated synthetic fixture metadata only; read-only; no password or token access"
+}

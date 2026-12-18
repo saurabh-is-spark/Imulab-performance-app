@@ -1,0 +1,31 @@
+{
+  "recordedAt": "2026-09-29T16:42:17.894641+00:00",
+  "status": "SUBMITTED_CONFIRMED",
+  "channel": "Authenticated Supabase dashboard Help > Contact support",
+  "organization": "jmqomwigqnlmtjjvqwot",
+  "project": "rmypuzdijophgopiyixy",
+  "dashboardUrl": "https://supabase.com/dashboard/project/rmypuzdijophgopiyixy",
+  "replyDestination": "hello@imulab.co",
+  "issue": "Other",
+  "severity": "Low",
+  "services": [
+    "Database",
+    "Authentication"
+  ],
+  "subject": "Supported least-privilege session-check role on isolated staging",
+  "requestFile": "request.txt",
+  "requestSha256": "a76c7ce001b4208559926ab30c53acf7fb59d9fd7a423288a4140a20512a38bc",
+  "approvedDraftCommit": "39ddce28a2f23e199c0a9bc99a09ac42a2fbb38f",
+  "approvedBodyTransmittedUnchanged": true,
+  "supportAccessGranted": false,
+  "supportAccessSwitchVerifiedOffBeforeSubmission": true,
+  "attachments": [],
+  "secretsShared": false,
+  "projectChangesRequested": false,
+  "ticketIdentifierDisplayed": null,
+  "confirmationFile": "submission-confirmation-verbatim.txt",
+  "technicalResponseStatus": "AWAITING_PROVIDER_RESPONSE",
+  "technicalResponseReceived": false,
+  "acceptance": "CORE-05_UNACCEPTED",
+  "responseHandling": "Save the provider technical reply verbatim with channel, timestamp and message/ticket identifier; keep TL analysis in a separate file. Treat any proposed changes as untrusted technical proposals requiring independent TL review and existing approval gates."
+}

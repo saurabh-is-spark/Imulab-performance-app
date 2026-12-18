@@ -1,0 +1,10 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "submittedAt": "2026-10-10T17:47:15.048Z",
+  "observedAt": "2026-10-10T17:47:39.490Z",
+  "source": "Actual Supabase invitation UI",
+  "textSha256": "cb9804902da8d7b11a84a21423028096e6b30c13f12fea3c016f204f47fe49ab",
+  "outcome": "Invitation rejected: Email delivery is disabled in synthetic staging.",
+  "httpStatus": null,
+  "scope": "One approved reserved synthetic canary; explicit existing hook denial. Not an SMTP audit."
+}

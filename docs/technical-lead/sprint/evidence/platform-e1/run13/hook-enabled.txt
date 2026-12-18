@@ -1,0 +1,148 @@
+Window: "Auth Hooks | Authentication | i…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Secondary Actions: Raise, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Placeholder: Ask Google or type a URL
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging check group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 container
+									71 heading Authentication, Value: 4
+										72 text Authentication
+									73 container Sidebar, Secondary Actions: Cancel
+										74 content list
+											75 text MANAGE
+											76 link Users, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+											77 link OAuth Apps, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/oauth-apps
+											78 text NOTIFICATIONS
+											79 link Emails, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/templates
+											80 text CONFIGURATION
+											81 link Policies, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/policies
+											82 link Sign In / Providers, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+											83 link Passkeys BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
+											84 link OAuth Server BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/oauth-server
+											85 link Sessions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/sessions
+											86 link Rate Limits, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/rate-limits
+											87 link Multi-Factor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/mfa
+											88 link URL Configuration, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/url-configuration
+											89 link Attack Protection, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/protection
+											90 link Auth Hooks BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+											91 link Audit Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/audit-logs
+											92 link Performance, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/performance
+								93 container
+									94 heading Auth Hooks, Value: 1
+										95 text Auth Hooks
+									96 text Customize your authentication flow
+									97 link Docs, Value: supabase.com/docs/guides/auth/auth-hooks
+									98 heading Hooks, Value: 2
+										99 text Hooks
+									100 pop-up button Add hook
+									101 image
+									102 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
+									103 text field (disabled) Schema Schema, Help: imulab_staging_controls
+									104 button Copy
+									105 text Function
+									106 text field (disabled) Function Function, Help: deny_auth_email
+									107 button Copy
+									108 image
+									109 text ENABLED
+									110 pop-up button Open actions for Send Email hook
+									111 image
+									112 text Customize Access Token (JWT) Claims hook Will be called by Supabase Auth each time a new JWT is created. It should return the claims you wish to be present in the JWT. Type Postgres function Schema
+									113 text field (disabled) imulab_staging_session_claims
+									114 button Copy
+									115 text Function
+									116 text field (disabled) custom_access_token_hook
+									117 button Copy
+									118 image
+									119 text ENABLED
+									120 pop-up button Open actions for Customize Access Token (JWT) Claims hook
+							121 text Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase
+			122 pop-up button Tab search
+			123 container
+				124 tab group
+					125 tab (settable, boolean) Untitled query | SQL Editor | imulab-staging | IMULAB Staging | Supabase - Memory usage - 377 MB, Value: off
+						126 button Close
+					127 tab (selected, settable, boolean) Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 360 MB, Value: on
+						128 button Close
+			129 button New tab
+			130 button Open Gemini in Chrome
+	131 close button
+	132 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	133 minimise button
+134 menu bar
+	135 Chrome
+	136 File
+	137 Edit
+	138 View
+	139 History
+	140 Bookmarks
+	141 Profiles
+	142 Tab
+	143 Window
+	144 Help
+
+The focused UI element is 28 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

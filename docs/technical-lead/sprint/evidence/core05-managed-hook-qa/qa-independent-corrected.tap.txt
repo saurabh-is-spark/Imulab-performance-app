@@ -1,0 +1,54 @@
+TAP version 13
+# Subtest: QA pinned hook package: independent approval, membership, ACL and rollback probes
+    # Subtest: metadata-only success is not account inventory; exact acknowledgement and missing source deny
+    ok 1 - metadata-only success is not account inventory; exact acknowledgement and missing source deny
+      ---
+      duration_ms: 57.237208
+      type: 'test'
+      ...
+    # Subtest: ordinary LOGIN cannot spoof operator authority even with the acknowledgement
+    ok 2 - ordinary LOGIN cannot spoof operator authority even with the acknowledgement
+      ---
+      duration_ms: 45.650292
+      type: 'test'
+      ...
+    # Subtest: transitive ADMIN-only provider-role membership is rejected, not treated as harmless NOINHERIT
+    ok 3 - transitive ADMIN-only provider-role membership is rejected, not treated as harmless NOINHERIT
+      ---
+      duration_ms: 49.154584
+      type: 'test'
+      ...
+    # Subtest: named provider roles retain only inherent USAGE; CREATE drift blocks verify and rollback
+    ok 4 - named provider roles retain only inherent USAGE; CREATE drift blocks verify and rollback
+      ---
+      duration_ms: 60.131958
+      type: 'test'
+      ...
+    # Subtest: predefined read-all USAGE exemption never permits hook EXECUTE
+    ok 5 - predefined read-all USAGE exemption never permits hook EXECUTE
+      ---
+      duration_ms: 42.903083
+      type: 'test'
+      ...
+    # Subtest: guarded rollback preserves an unexpected namespace type rather than cascading
+    ok 6 - guarded rollback preserves an unexpected namespace type rather than cascading
+      ---
+      duration_ms: 48.913667
+      type: 'test'
+      ...
+    1..6
+ok 1 - QA pinned hook package: independent approval, membership, ACL and rollback probes
+  ---
+  duration_ms: 1193.774333
+  type: 'test'
+  ...
+# QA cleanup: cluster/socket removed; zero external network attempts
+1..1
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1236.90075

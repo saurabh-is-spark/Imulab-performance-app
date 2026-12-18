@@ -1,0 +1,9 @@
+    - generic: Send Email hook
+    - textbox "Schema Schema" [disabled]: imulab_staging_controls
+    - generic: Enabled
+    - button "Open actions for Send Email hook":
+    - generic: Customize Access Token (JWT) Claims hook
+    - textbox "imulab_staging_session_claims" [disabled]
+    - textbox "custom_access_token_hook" [disabled]
+    - generic: Enabled
+    - button "Open actions for Customize Access Token (JWT) Claims hook":

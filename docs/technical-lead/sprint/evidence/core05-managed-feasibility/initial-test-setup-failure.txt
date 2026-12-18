@@ -1,0 +1,45 @@
+✔ CORE-05 managed-shaped nullable creation time permits valid sessions but never activates a null-time session (985.433459ms)
+ℹ postgres (PostgreSQL) 17.6
+✔ CORE-05 PUBLIC schema and TEMP privileges cannot be removed from just the bridge role (811.447542ms)
+ℹ postgres (PostgreSQL) 17.6
+✔ CORE-05 93 PUBLIC invoker routines remain effective after role-only revocation; invoker metadata is not a safety proof (836.769292ms)
+ℹ postgres (PostgreSQL) 17.6
+✖ CORE-05 managed-shaped non-bootstrap installer retains a real ADMIN path that only privileged cleanup removes (735.689084ms)
+ℹ postgres (PostgreSQL) 17.6
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3484.745375
+
+✖ failing tests:
+
+test at imulab-backend/test/core/sessions/bridge-feasibility.test.mjs:127:1
+✖ CORE-05 managed-shaped non-bootstrap installer retains a real ADMIN path that only privileged cleanup removes (735.689084ms)
+  error: CREATE DATABASE cannot run inside a transaction block
+      at /private/tmp/imulab-core04-tools/node_modules/pg-pool/index.js:45:11
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async TestContext.<anonymous> (file:///private/tmp/imulab-core05-managed-feasibility-dfc9108/imulab-backend/test/core/sessions/bridge-feasibility.test.mjs:132:3)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    length: 122,
+    severity: 'ERROR',
+    code: '25001',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'xact.c',
+    line: '3594',
+    routine: 'PreventInTransactionBlock'
+  }

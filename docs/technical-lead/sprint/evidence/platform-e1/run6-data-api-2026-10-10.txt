@@ -1,0 +1,182 @@
+Window: "Integrations | imulab-staging | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview, Secondary Actions: Raise
+	1 container Integrations | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co), URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview, Placeholder: Ask Google or type a URL
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging verification group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 container
+									71 heading Integrations, Value: 4
+										72 text Integrations
+									73 link Explore all, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									74 container
+										75 text INSTALLED ·  2
+									76 link Data API, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+									77 link Vault, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/vault/overview
+									78 text RESOURCES
+									79 link Integrations docs, Value: supabase.com/docs/guides/integrations
+									80 link Build an integration, Value: supabase.com/docs/guides/integrations/build-a-supabase-oauth-integration
+								81 container
+									82 container breadcrumb
+										83 content list
+											84 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+											85 container
+												86 link (disabled) Data API
+													87 text Data API
+												88 text INSTALLED
+									89 link Docs, Value: supabase.com/docs/guides/api
+									90 button (disabled) Installed
+									91 image
+									92 heading Data API, Value: 1
+										93 text Data API
+									94 text OFFICIAL Auto-generate an API directly from your database schema
+									95 container Secondary Actions: Cancel
+										96 link Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+										97 link Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
+										98 link Docs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/docs
+									99 text The Supabase Data API exposes REST endpoints for your project's databases, including read replicas and load balancers. Configure the API base URL, custom domains, and PostgREST settings for your project.
+									100 heading API URL, Value: 2
+										101 text API URL
+									102 text RESTful endpoint for querying and managing your database Source
+									103 button Primary Database
+									104 text field https://rmypuzdijophgopiyixy.supabase.co/rest/v1/
+									105 button Copy
+									106 container
+										107 switch Enable Data API, Value: off
+										108 text Enable Data API When enabled you will be able to use any Supabase client library and PostgREST endpoints with any schema configured in the Settings tab.
+									109 container
+										110 image
+										111 text No schemas can be queried With this setting disabled, you will not be able to query any schemas via the Data API. You will see errors from the Postgrest endpoint
+										112 text /rest/v1/
+										113 text .
+									114 button (disabled) Cancel
+									115 button (disabled) Save
+									116 text TYPE
+									117 text OAuth App
+									118 text BUILT BY
+									119 text Supabase
+									120 text STATUS
+									121 text Installed
+									122 text LINKS
+									123 image
+									124 link Documentation, Value: supabase.com/docs/guides/api
+							125 container
+								126 button Close banner
+								127 text PREVIEW
+								128 text User growth
+								129 text Track how your user base is trending.
+								130 container
+									131 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								132 text Explorer & Notebooks
+								133 text New unified workspace for querying data and chatting with Assistant.
+								134 button Enable Explorer
+							135 text Integrations | Supabase
+			136 pop-up button Tab search
+			137 container
+				138 tab group
+					139 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					140 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					141 tab (settable, boolean) Users | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 391 MB, Value: off
+					142 tab (settable, boolean) Google Docs, Value: off
+					143 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					144 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					145 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					146 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					147 tab (selected, settable, boolean) Integrations | imulab-staging | IMULAB Staging | Supabase - Memory usage - 349 MB, Value: on
+						148 button Close
+					149 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+					150 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 512 MB, Value: off
+					151 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 395 MB, Value: off
+					152 tab (settable, boolean) IMU LAB | Admin - Memory usage - 141 MB, Value: off
+					153 tab (settable, boolean) Advertise in ChatGPT | OpenAI Ads, Value: off
+					154 tab (settable, boolean) Research David Stalker, Value: off
+					155 tab (settable, boolean) Implement Multiagent App Build, Value: off
+					156 tab (settable, boolean) David Meeting Plan, Value: off
+					157 tab (settable, boolean) Mind Map (1).svg, Value: off
+					158 tab group  group 🔎 IMULAB bounded identity proof – 1 Tab, •  Users | Authentication | imulab-staging | IMUL… – Expanded
+					159 tab (settable, boolean) Value: off, Users | Authentication | imulab-staging | IMULAB Staging | Supabase – Part of group 🔎 IMULAB bounded identity proof - Memory usage - 280 MB
+					160 tab (settable, boolean) Discord | #general | Imulab - Memory usage - 328 MB, Value: off
+					161 tab (settable, boolean) Branches · imulabAdminSupport/imulab-backend - Memory usage - 198 MB, Value: off
+					162 tab (settable, boolean) imulabAdminSupport/imulab-admin - Memory usage - 350 MB, Value: off
+			163 button New tab
+			164 button Open Gemini in Chrome
+	165 close button
+	166 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	167 minimise button
+168 menu bar
+	169 Chrome
+	170 File
+	171 Edit
+	172 View
+	173 History
+	174 Bookmarks
+	175 Profiles
+	176 Tab
+	177 Window
+	178 Help
+
+The focused UI element is 28 HTML content Integrations | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview

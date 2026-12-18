@@ -1,0 +1,20 @@
+{
+  "runId": "db1c5aeb-896e-4c27-81ad-47c59b0be87a",
+  "reviewedAt": "2026-10-21T12:12:26.891755+00:00",
+  "reviewer": "TL",
+  "independentQa": "PENDING_NOT_REQUESTED_YET",
+  "inventoryUnchangedExceptTimestamp": true,
+  "providerSessions": 0,
+  "applicationSessions": 0,
+  "restrictedConnections": 0,
+  "restrictedLocks": 0,
+  "hookDisabled": true,
+  "emailDenialEnabled": true,
+  "restrictedRolesDisabledAndExpired": true,
+  "runtimeProvisioningAttempted": false,
+  "runtimeCredentialDenial": "NOT_RUN_NO_RUNTIME_CREDENTIAL_INSTALLED",
+  "originalHistoryUnchanged": true,
+  "conditionalRecovery": "NOT_ELIGIBLE_NO_RESIDUAL_SESSIONS",
+  "launcherRetired": true,
+  "accepted": false
+}

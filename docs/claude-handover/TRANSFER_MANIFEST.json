@@ -1,0 +1,331 @@
+{
+  "sourceCommit": "660278a99d0515951fa9d03fa0fa1422e9299753",
+  "sourceBranch": "codex/sprint-integration",
+  "targetBranch": "codex/claude-baseline",
+  "history": "All ancestors of source integration; other branch refs not copied",
+  "targetRepository": "IMULABUK/IMULAB-performance-app-claude",
+  "sourceTree": "e5216560ebd8323feb299a28b30507c9bf7d1222",
+  "runtimeChanges": [],
+  "frozenContractChanges": [],
+  "intentionalControlChange": ".github/workflows/qa-baseline.yml renamed to qa-baseline.yml.disabled in the copy only",
+  "excluded": [
+    "credentials and local environment",
+    "node_modules and databases",
+    "VM disks and personal tool homes",
+    "unrelated output and commercial drafts",
+    "original Downloads media",
+    "other branch refs"
+  ],
+  "designReferences": [
+    {
+      "path": "output/app-marker-search-v6/README.md",
+      "sha256": "d020d88d88e193e569c22f933c808aacb8028410625238dd2f4c1d381583429b"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/Manrope-Medium.ttf",
+      "sha256": "4ee4a99a35b729e54c2f97a6cefc7004d65061e602f1d8d56bf8a42fdd54b750"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/Manrope-Regular.ttf",
+      "sha256": "9940d8c1cad14de8c3347d6cfd98951aec2ae777ccae497b4749c8afb141812d"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/biology.jpg",
+      "sha256": "daa9c2420ffe28ca6e4a16a6a87bad417d8bd17a8818545007a090b19b3b1fb5"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/biology.webp",
+      "sha256": "61fef79d23c75d2b3b8de2e8ead9a40237cc54dbeabe171ea9c9589210a52c8c"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/home-art.jpg",
+      "sha256": "23da481478e983c3cd240920fb87e12126796076fc0cb4712609145de88ef7df"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/home-art.png",
+      "sha256": "1d29a5c40252cd050a4e1f0b2e5ddffe2052433d994df2bd35c84b56b4a28410"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/knit.jpg",
+      "sha256": "8d307edfeba6bd25cea7e4078ba4aa899a4eac27e7ca3ea2f087020cb5520473"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/knit.png",
+      "sha256": "6b10fd253695a457ac3d197ce0523a37be96c703c90f4eeb78a90f36ddc40c0c"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/maya.jpg",
+      "sha256": "dd27746f375379f949b05422ea68ea4d8eb3fcb5651d74616b99f9102a540f68"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/mind.jpg",
+      "sha256": "2ffa94ee66eb50a8d32ccd8d9583525b28fe6484a6f6c6961d1305763834e787"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/mind.webp",
+      "sha256": "8f50c04b44ae51052d7f5d25268dd33bfc74da010456943775bf3fa401103d42"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/nutrition.jpg",
+      "sha256": "f6e94392872bfa6c091e7b8613aeda1e806130f44ebf7bc9b00387151e17c28e"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/nutrition.webp",
+      "sha256": "914c93c2838921b41b59c900040a9604791f725cb1bc3b68118d448641ad3cc6"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/recovery.jpg",
+      "sha256": "bac3dc672ef2431509c8ad67e3b800cd75aca910df41230c7da53a7c4fceb6b7"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/recovery.webp",
+      "sha256": "885ba20a667f9689697f4bb0cde3aea06923f74d3662cb663544345d8218d7f1"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/training.jpg",
+      "sha256": "67bf119fc12bceb42a0989c202e7d9ddbf327d8e16ead4ae669183de5af53864"
+    },
+    {
+      "path": "output/app-marker-search-v6/assets/training.webp",
+      "sha256": "46e1708ea452c5dc7deb311c159e7212813fd6b9ae14b5655be0629fbf49b060"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/build.py",
+      "sha256": "821c53aba958ca80a37fc2b2ca284bc77d681a324e6e2d7397edc3db7b0866af"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/checks.json",
+      "sha256": "5bdd6e142c24d9539ffb109214399b711ada4acf15be722d42575a847553b71e"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/pages.json",
+      "sha256": "3d63dfe2f873a809cd968c55494016e857bd7a49a6b47fbcf9415f1fdd196697"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/palettes.json",
+      "sha256": "6fa2426f674b629a9648dfaa5dae5647f6eaf5071143f45e7a25b9e33c4df750"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/text-bounds.json",
+      "sha256": "35bcd4e3c01a32861b660979b7ed1e4b8ce8a15beee1de965037768fe411e7a5"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/verification.json",
+      "sha256": "0de6f4cd883a63d172bf124fa9001f8791c04eff2552f3420a5a9c4b56cc88a9"
+    },
+    {
+      "path": "output/app-marker-search-v6/source/verify.py",
+      "sha256": "31d4b87408e21ea675bdef131238e4322042beaeec3f3adac8f53afb5b2b5ea9"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/Manrope-Medium.ttf",
+      "sha256": "4ee4a99a35b729e54c2f97a6cefc7004d65061e602f1d8d56bf8a42fdd54b750"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/Manrope-Regular.ttf",
+      "sha256": "9940d8c1cad14de8c3347d6cfd98951aec2ae777ccae497b4749c8afb141812d"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/OFL-Manrope.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/biology.png",
+      "sha256": "c990b0028c7263ac7b8e590f99edb6126365942f5ac8f9a0d2d7e5a9aa523c6e"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/connected.png",
+      "sha256": "949b95b0bd56b1e9c60d0817e9cdfb9121ba4bec5e20ce518a1c4969cab60595"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/home-art.png",
+      "sha256": "1d29a5c40252cd050a4e1f0b2e5ddffe2052433d994df2bd35c84b56b4a28410"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/knit.png",
+      "sha256": "6b10fd253695a457ac3d197ce0523a37be96c703c90f4eeb78a90f36ddc40c0c"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/maya.jpg",
+      "sha256": "dd27746f375379f949b05422ea68ea4d8eb3fcb5651d74616b99f9102a540f68"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/nutrition.png",
+      "sha256": "0e1881ca58a5da2e4ea737e02797c88fa521876d425c3db5d8a471a288b90395"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/recovery.png",
+      "sha256": "b836328602943b2845b10b9f269c326c49583e2cab2566f72e898e715c7a92d4"
+    },
+    {
+      "path": "output/app-product-journey-v4/assets/training.png",
+      "sha256": "0cc10fb23025abb1cd7c288ee5dbaba18a8d53cc6bcdf08dedbff0bd6a5b8d9c"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/build_journey.py",
+      "sha256": "b5fb275668c0639bb1ed4210aa10ddf6d023b397248b6595fdceac87e9dbb834"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/export_both.py",
+      "sha256": "ef0a9a9f549b4302e9cf7fee8a49362f45a88b6e1e302d9bb705c4add0a75776"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/export_pages.py",
+      "sha256": "6d756da949c1938094d20faae110619de33b98d32d6a8edede3b415e1a087edc"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/fabric-prompts.json",
+      "sha256": "8e9cb8a87af5046453b3e0c38f6e46a92b86c41f73c2d5318dba643ade7d443d"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/final-checks.json",
+      "sha256": "37bd85dba167efc45b439ea42da05f67f259ae25d98172236d36a3cd261428ca"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/internal-links.json",
+      "sha256": "f831bedc5f97d55926ed2d9852d84b5c0689142d09e456a73b0fcc7b9ef9e883"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/layout-checks.json",
+      "sha256": "ded1e6ef568dc6513bc1879ec27bcccccc8f5357035aff96103b012e7e455f2a"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/package_and_check.py",
+      "sha256": "f909f8e445ed5c6a477464052bb1771940c91873f443f4b4aac151dbc29376e2"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/pages.json",
+      "sha256": "91017fd183a0d0dd4764fd719e5417215e6aa49bb677b72d3a84f005a8087d57"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/refine.py",
+      "sha256": "5e07a5276e981706a813d8a29d42e35688a4731ab79abd40036d0eb4566e6fb3"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/screens-only-checks.json",
+      "sha256": "23e9b8d678cdee1c505e06568c8f5d76992a5fb3b67d48766db626765c4bea3a"
+    },
+    {
+      "path": "output/app-product-journey-v4/source/shorten_copy.py",
+      "sha256": "31685d9e7e86140ce1ccd34ae291d41b573272a62c36acfedd4f29d5129b2121"
+    },
+    {
+      "path": "output/pdf/IMULAB-Whole-App-Search-Screens.pdf",
+      "sha256": "d1460e3247b6957a9736882b3903951b15bce93042fccc096c8d862635367b2f"
+    },
+    {
+      "path": "output/pdf/IMULAB-Whole-App-Search-With-Notes.pdf",
+      "sha256": "bbebaba098716b2b2bd0b86a651e2af94fd5836a981fc3d03ff8ef1da346980b"
+    },
+    {
+      "path": "sites/imulab-performance-demo/.openai/hosting.json",
+      "sha256": "9fdf71c41987fce0eaf4b23e57fc3db0207bc7cda2768ccbe12f0592c8e9bd7b"
+    },
+    {
+      "path": "sites/imulab-performance-demo/ARTWORK.md",
+      "sha256": "4b6bb7eaffce0ce3745e8f65665872afb0c69963901ed168f101a66eea74e6b0"
+    },
+    {
+      "path": "sites/imulab-performance-demo/README.md",
+      "sha256": "5c431c06d65d89c8a1fd2739b6193d3d1209b8c62894af616961cd5c7ff8113b"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/assets/imulab-fabric-cocoon-v2.png",
+      "sha256": "f8de973dea8fb53ac18b47d1086052f6a496afa5e24f9553564767a378e59628"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/assets/imulab-knit-layers-v2.png",
+      "sha256": "be2678ef5c49fc5d908c0033813ab368e9ac6d9ef36dd54c1e8f17474a31f5c6"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/assets/imulab-knit-layers-v3.png",
+      "sha256": "c2827f9cda44fbbe752b6f0d28c15b0de5f35ea985630297b4d9c8baa0d4f51d"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/index.html",
+      "sha256": "631ea374ec3a46ee7edd41342f9206e6b109288f3f860a8925405b5aed8368e3"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/motion.css",
+      "sha256": "9b556e7567cee10364ff0e22c8892786790220fdd8137a8bad511ef5940ca472"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/motion.js",
+      "sha256": "af8dda7311b47a58cd31d5e4c4d6da1eca8e619520bcf9bfee347a945d8393b0"
+    },
+    {
+      "path": "sites/imulab-performance-demo/dist/robots.txt",
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    }
+  ],
+  "agentResponses": [
+    {
+      "owner": "CORE",
+      "threadId": "01a0b53a-ba0d-7840-8637-2ff63c3023fa",
+      "turnId": "01a18df5-3bba-72d0-9df1-f1c536f348f5",
+      "durationMs": 44990
+    },
+    {
+      "owner": "ATHLETE",
+      "threadId": "01a0b53d-2642-7ca2-af31-1520f33b56e5",
+      "turnId": "01a18df5-42f9-75b2-8bb9-ec13b27ae721",
+      "durationMs": 33068
+    },
+    {
+      "owner": "LAB",
+      "threadId": "01a0b53d-2b62-7202-9571-f44e45ad46b1",
+      "turnId": "01a18df5-49f4-77f2-a52e-6f5670db468b",
+      "durationMs": 49709
+    },
+    {
+      "owner": "WEAR",
+      "threadId": "01a0b53d-2efc-74d3-81f8-9cb1d12c6d16",
+      "turnId": "01a18df5-5289-7f73-8b9c-2103de2487e1",
+      "durationMs": 45196
+    },
+    {
+      "owner": "COACH",
+      "threadId": "01a0b53d-31ee-7420-8ccc-c1a984ebb697",
+      "turnId": "01a18df5-5a2a-7ca2-aade-eba078d5d313",
+      "durationMs": 43466
+    },
+    {
+      "owner": "COMMERCE",
+      "threadId": "01a0b53d-f96e-7ab0-84a9-6447825b0790",
+      "turnId": "01a18df5-6209-7e51-a382-e22533999b4e",
+      "durationMs": 45451
+    },
+    {
+      "owner": "EXPERIENCE",
+      "threadId": "01a0b53d-fd7a-7862-b330-6bc313bb1a84",
+      "turnId": "01a18df5-6d6c-7033-9e52-c5413035a63e",
+      "durationMs": 46110
+    },
+    {
+      "owner": "QA",
+      "threadId": "01a0b53e-0376-7561-83cc-0799b9378026",
+      "turnId": "01a18df5-7653-7593-81c1-3aba2b9b3593",
+      "durationMs": 47081
+    },
+    {
+      "owner": "SYMPHONY",
+      "threadId": "01a0b573-3b7e-75c0-9d4e-38843e9925b5",
+      "turnId": "01a18df6-2caf-7882-a844-970d48830759",
+      "durationMs": 34559
+    },
+    {
+      "owner": "DESIGN",
+      "threadId": "01a0bf34-9302-74c1-8534-e2e941a539ca",
+      "turnId": "01a18df6-3582-71e2-a28b-f8ebb1266976",
+      "durationMs": 41788
+    },
+    {
+      "owner": "ENGINEERING",
+      "threadId": "01a1871d-1540-7693-8c12-f00aea7d2e66",
+      "turnId": "01a18df6-3b60-7033-8859-4dc208b3d1e4",
+      "durationMs": 22477
+    }
+  ],
+  "agentElapsedSecondsSum": 453.895,
+  "codingCashCost": "unknown; elapsed time is not a credit charge"
+}

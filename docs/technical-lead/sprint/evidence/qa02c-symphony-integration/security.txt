@@ -1,0 +1,954 @@
+TAP version 13
+# Subtest: GET /admin/wearables/clients :: anonymous denies before data or vendor work [CORE-06]
+not ok 1 - GET /admin/wearables/clients :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 3.9355
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: GET /admin/wearables/clients :: forged denies before data or vendor work [CORE-06]
+not ok 2 - GET /admin/wearables/clients :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 2.743334
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/care-plans :: anonymous denies before data or vendor work [CORE-06]
+not ok 3 - GET /clients/:param1/care-plans :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.44825
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/care-plans :: forged denies before data or vendor work [CORE-06]
+not ok 4 - GET /clients/:param1/care-plans :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.284791
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]
+not ok 5 - GET /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.874792
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]
+not ok 6 - GET /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.480208
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]
+not ok 7 - GET /clients/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 2.207834
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]
+not ok 8 - GET /clients/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.466958
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/partners/:param3/consent :: anonymous denies before data or vendor work [CORE-06]
+not ok 9 - GET /clients/:param1/partners/:param3/consent :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.370417
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/partners/:param3/consent :: forged denies before data or vendor work [CORE-06]
+not ok 10 - GET /clients/:param1/partners/:param3/consent :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.393708
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/product-orders :: anonymous denies before data or vendor work [CORE-06]
+not ok 11 - GET /clients/:param1/product-orders :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.966583
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/product-orders :: forged denies before data or vendor work [CORE-06]
+not ok 12 - GET /clients/:param1/product-orders :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.414541
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/wearables :: anonymous denies before data or vendor work [CORE-06]
+not ok 13 - GET /clients/:param1/wearables :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.286333
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/wearables :: forged denies before data or vendor work [CORE-06]
+not ok 14 - GET /clients/:param1/wearables :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.255542
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/wearables/garmin/cycle :: anonymous denies before data or vendor work [CORE-06]
+not ok 15 - GET /clients/:param1/wearables/garmin/cycle :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.231459
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/wearables/garmin/cycle :: forged denies before data or vendor work [CORE-06]
+not ok 16 - GET /clients/:param1/wearables/garmin/cycle :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.20775
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/wearables/sync-status :: anonymous denies before data or vendor work [CORE-06]
+not ok 17 - GET /clients/:param1/wearables/sync-status :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.714
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /clients/:param1/wearables/sync-status :: forged denies before data or vendor work [CORE-06]
+not ok 18 - GET /clients/:param1/wearables/sync-status :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.965375
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /panels :: anonymous denies before data or vendor work [CORE-06]
+not ok 19 - GET /panels :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.241292
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /panels :: forged denies before data or vendor work [CORE-06]
+not ok 20 - GET /panels :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.982833
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /panels/:param1 :: anonymous denies before data or vendor work [CORE-06]
+not ok 21 - GET /panels/:param1 :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.1415
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /panels/:param1 :: forged denies before data or vendor work [CORE-06]
+not ok 22 - GET /panels/:param1 :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.301666
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/clients :: anonymous denies before data or vendor work [CORE-06]
+ok 23 - GET /partners/:param1/clients :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.791125
+  type: 'test'
+  ...
+# Subtest: GET /partners/:param1/clients :: forged denies before data or vendor work [CORE-06]
+ok 24 - GET /partners/:param1/clients :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.375
+  type: 'test'
+  ...
+# Subtest: GET /partners/:param1/clients/:param3/care-plans :: anonymous denies before data or vendor work [CORE-06]
+not ok 25 - GET /partners/:param1/clients/:param3/care-plans :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.253458
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/clients/:param3/care-plans :: forged denies before data or vendor work [CORE-06]
+not ok 26 - GET /partners/:param1/clients/:param3/care-plans :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.252
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/clients/:param3/panels :: anonymous denies before data or vendor work [CORE-06]
+not ok 27 - GET /partners/:param1/clients/:param3/panels :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.347875
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/clients/:param3/panels :: forged denies before data or vendor work [CORE-06]
+not ok 28 - GET /partners/:param1/clients/:param3/panels :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.224166
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/clients/:param3/product-orders :: anonymous denies before data or vendor work [CORE-06]
+not ok 29 - GET /partners/:param1/clients/:param3/product-orders :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.204042
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/clients/:param3/product-orders :: forged denies before data or vendor work [CORE-06]
+not ok 30 - GET /partners/:param1/clients/:param3/product-orders :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.231833
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/coach-workspace :: anonymous denies before data or vendor work [CORE-06]
+not ok 31 - GET /partners/:param1/coach-workspace :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.218291
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/coach-workspace :: forged denies before data or vendor work [CORE-06]
+not ok 32 - GET /partners/:param1/coach-workspace :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.976708
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/metrics :: anonymous denies before data or vendor work [CORE-06]
+not ok 33 - GET /partners/:param1/metrics :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.833625
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/metrics :: forged denies before data or vendor work [CORE-06]
+not ok 34 - GET /partners/:param1/metrics :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.710458
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]
+not ok 35 - GET /partners/:param1/panels/:param3 :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.214917
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /partners/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]
+not ok 36 - GET /partners/:param1/panels/:param3 :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.924583
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: GET /users :: anonymous denies before data or vendor work [CORE-06]
+ok 37 - GET /users :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.964334
+  type: 'test'
+  ...
+# Subtest: GET /users :: forged denies before data or vendor work [CORE-06]
+ok 38 - GET /users :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.358666
+  type: 'test'
+  ...
+# Subtest: GET /users/by-email :: anonymous denies before data or vendor work [CORE-06]
+ok 39 - GET /users/by-email :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.292667
+  type: 'test'
+  ...
+# Subtest: GET /users/by-email :: forged denies before data or vendor work [CORE-06]
+ok 40 - GET /users/by-email :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.277667
+  type: 'test'
+  ...
+# Subtest: POST /clients/:param1/ai/qa :: anonymous denies before data or vendor work [CORE-06]
+not ok 41 - POST /clients/:param1/ai/qa :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 2.9945
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 500'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/ai/qa :: forged denies before data or vendor work [CORE-06]
+not ok 42 - POST /clients/:param1/ai/qa :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.307791
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 500'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/ai/recommendations :: anonymous denies before data or vendor work [CORE-06]
+not ok 43 - POST /clients/:param1/ai/recommendations :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.137542
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 500'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/ai/recommendations :: forged denies before data or vendor work [CORE-06]
+not ok 44 - POST /clients/:param1/ai/recommendations :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.017291
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 500'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/ai/summary :: anonymous denies before data or vendor work [CORE-06]
+not ok 45 - POST /clients/:param1/ai/summary :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.078333
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 500'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/ai/summary :: forged denies before data or vendor work [CORE-06]
+not ok 46 - POST /clients/:param1/ai/summary :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.488667
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 500'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]
+not ok 47 - POST /clients/:param1/panels :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 2.101333
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 201'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]
+not ok 48 - POST /clients/:param1/panels :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 2.52775
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 201'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /clients/:param1/wearables/garmin/oauth/complete :: anonymous denies before data or vendor work [CORE-06]
+ok 49 - POST /clients/:param1/wearables/garmin/oauth/complete :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.235709
+  type: 'test'
+  ...
+# Subtest: POST /clients/:param1/wearables/garmin/oauth/complete :: forged denies before data or vendor work [CORE-06]
+ok 50 - POST /clients/:param1/wearables/garmin/oauth/complete :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.169583
+  type: 'test'
+  ...
+# Subtest: POST /clients/:param1/wearables/garmin/oauth/start :: anonymous denies before data or vendor work [CORE-06]
+ok 51 - POST /clients/:param1/wearables/garmin/oauth/start :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.716583
+  type: 'test'
+  ...
+# Subtest: POST /clients/:param1/wearables/garmin/oauth/start :: forged denies before data or vendor work [CORE-06]
+ok 52 - POST /clients/:param1/wearables/garmin/oauth/start :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.387708
+  type: 'test'
+  ...
+# Subtest: POST /integrations/:param1/reconcile :: anonymous denies before data or vendor work [CORE-06]
+not ok 53 - POST /integrations/:param1/reconcile :: anonymous denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 1.230708
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 400'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: POST /integrations/:param1/reconcile :: forged denies before data or vendor work [CORE-06]
+not ok 54 - POST /integrations/:param1/reconcile :: forged denies before data or vendor work [CORE-06]
+  ---
+  duration_ms: 0.927666
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:8:3'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 400'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:17:7)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+# Subtest: user lookup never returns password/hash fields [CORE-01]
+ok 55 - user lookup never returns password/hash fields [CORE-01]
+  ---
+  duration_ms: 0.521709
+  type: 'test'
+  ...
+# Subtest: user list redacts future credential-hash fields [CORE-01]
+ok 56 - user list redacts future credential-hash fields [CORE-01]
+  ---
+  duration_ms: 1.007417
+  type: 'test'
+  ...
+# Subtest: isolated demo login redacts credential-hash fields; not production auth [CORE-01]
+ok 57 - isolated demo login redacts credential-hash fields; not production auth [CORE-01]
+  ---
+  duration_ms: 1.1035
+  type: 'test'
+  ...
+# Subtest: revoked grant cannot be bypassed by an anonymous client/global result URL [CORE-06/COACH-04]
+not ok 58 - revoked grant cannot be bypassed by an anonymous client/global result URL [CORE-06/COACH-04]
+  ---
+  duration_ms: 0.513209
+  type: 'test'
+  location: '/Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:44:1'
+  failureType: 'testCodeFailure'
+  error: 'Expected denial 401; observed 200'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    assertDenied (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/harness.mjs:84:10)
+    TestContext.<anonymous> (file:///Users/christymarshall/Desktop/IMULAB_app/tests/security/regression.test.mjs:49:5)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1113:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+  ...
+1..58
+# tests 58
+# suites 0
+# pass 13
+# fail 45
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 134.833166

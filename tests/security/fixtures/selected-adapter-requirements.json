@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "qa-selected-adapter-preparation-v1",
+  "contractVersion": "1.0.0",
+  "authority": "docs/technical-lead/sprint/TL-02_PLATFORM_BINDING.md",
+  "execution": "BLOCKED_IMPLEMENTATION_ACCEPTANCE",
+  "syntheticOnly": true,
+  "notice": "QA preparation requirements, not executable driver inputs, implemented verification, credentials or runtime acceptance. No project URL, secret, connection string, SQL schema or managed account is invented.",
+  "selected": { "identity": "Supabase Auth", "store": "PostgreSQL", "verificationLibrary": "jose", "sqlDriver": "pg" },
+  "interface": {
+    "reset": ["caseId", "setup", "clock"],
+    "issueCredential": ["sessionRef", "variant"],
+    "request": ["credential", "method", "path", "body", "requestId"],
+    "barrier": ["name"],
+    "release": ["name"],
+    "inspect": ["caseId"],
+    "dispose": []
+  },
+  "credentialVariants": ["valid", "missing", "forged", "expired", "revoked", "wrong-issuer", "wrong-audience", "wrong-environment", "service"],
+  "bindingChecklist": [
+    "CORE/TL acceptance commits for the SQL adapter, verifier, actor/policy boundary and applicable COACH grants",
+    "Disposable synthetic SQL namespace, registered migration order/checksums and cleanup/restart evidence; never current application storage",
+    "Configured issuer/JWKS/getUser transport, explicit external sub/provider session/current application session/principal mapping and synthetic bootstrap receipt",
+    "Selected 15-minute tokens, provider-creation anchored 12-hour absolute and 30-minute inactivity limits; do not reuse historical fixture-api/fixture-identity labels as real configuration",
+    "Explicit action-to-HTTP request mapping; never pass normalized actors, RequestActor, verified flags or setupEdits to application endpoints",
+    "Positive controls run first on independent complete setups through real verifier/policy/repositories; only the configured provider transport/session bridge may be doubled in local synthetic runs",
+    "Safe receipt-only inspection, blocked external vendor transports and no credential/raw-health logging",
+    "Separately approved managed-provider environment and genuine schema/logout/refresh evidence before managed integration acceptance"
+  ],
+  "positiveControlPolicy": "Before every denial group, an independently reset complete setup must succeed through the selected real verifier, policy and repositories. Copying an expected response, signing locally, accepting verified:true, or returning a hold is not proof. Keep canonical controls/preconditions/schedules unchanged; missing HTTP/session bindings stay blocked.",
+  "cases": [
+    {
+      "id": "selected-credential-negatives",
+      "canonicalCaseRefs": ["authorized-exact-observation", "session-missing", "session-forged", "session-expired", "session-revoked", "session-wrong-authority", "session-wrong-audience", "session-wrong-environment", "service-on-human-route"],
+      "setupRequired": "Real local ES256 verifier and explicit issuer/sub/session/mapping; configured audience authenticated. Translate the historical wrong-authority label explicitly to wrong-issuer only in the reviewed driver binding.",
+      "expected": { "negativeStatus": 401, "protectedData": 0, "effects": 0, "prototypeOrHS256Fallback": false },
+      "proofRequired": "Accepted CORE-05/06; local synthetic verification is not managed-provider proof"
+    },
+    {
+      "id": "selected-token-time-boundaries",
+      "canonicalCaseRefs": ["session-exact-expiry"],
+      "setupRequired": "Deterministic trusted clock and independent valid controls; set each boundary independently so another deadline cannot mask the result.",
+      "expected": { "accessTokenSeconds": 900, "expiryLeewaySeconds": 0, "atExpiryStatus": 401, "beforeNbfStatus": 401, "maxFutureIatSeconds": 30, "futureIat31SecondsStatus": 401 },
+      "proofRequired": "Accepted CORE-05 actual verifier boundary tests"
+    },
+    {
+      "id": "selected-jwks-and-provider-outage",
+      "canonicalCaseRefs": [],
+      "setupRequired": "Unknown kid and configured JWKS refresh failure, getUser outage, wrong-subject getUser result; never resolve token-supplied URLs.",
+      "expected": { "maximumUnknownKeyRefreshes": 1, "dependencyUnavailableStatus": 503, "knownInvalidCredentialStatus": 401, "protectedData": 0, "effects": 0 },
+      "proofRequired": "Accepted CORE-05 verifier/provider boundary; managed behavior separately approved"
+    },
+    {
+      "id": "selected-provider-session-bridge",
+      "canonicalCaseRefs": [],
+      "setupRequired": "After an authorized read, remove the provider session or bind it to another sub; test provider-only sign-out. Inspect through the least-privilege fixed-search-path bridge, not general auth-table access.",
+      "expected": { "nextRequestStatus": 401, "protectedData": 0, "effects": 0, "applicationWritesToProviderSchema": 0 },
+      "proofRequired": "Accepted CORE-05 plus approved isolated managed Supabase schema/sign-out proof"
+    },
+    {
+      "id": "selected-application-session-limits",
+      "canonicalCaseRefs": [],
+      "setupRequired": "Use a fresh valid token near each application deadline; cover delayed first use, accepted-request activity, token refresh and background work independently.",
+      "expected": { "absoluteSeconds": 43200, "inactivitySeconds": 1800, "atEitherDeadlineStatus": 401, "anchor": "provider session creation", "refreshResetsActivity": false, "backgroundResetsActivity": false },
+      "proofRequired": "Accepted CORE-04/05 durable session and deterministic clock tests"
+    },
+    {
+      "id": "selected-logout-tombstone-refresh",
+      "canonicalCaseRefs": ["session-revoked"],
+      "setupRequired": "Authorized read then application logout, restart and refreshed JWT; force provider cleanup failure after durable revoke/fence/audit commit.",
+      "expected": { "nextRequestStatus": 401, "revokedRowRecreated": false, "providerFailureRestoresAccess": false },
+      "proofRequired": "Accepted CORE-04/05 restart proof and separate managed logout/refresh evidence"
+    },
+    {
+      "id": "selected-principal-mapping-bootstrap-mfa",
+      "canonicalCaseRefs": ["privilege-downgrade", "admin-without-publish-capability", "cross-athlete-concealed"],
+      "setupRequired": "Explicit environment/issuer/sub bindings and audited bootstrap receipt; include missing binding, cross-environment identity, metadata role injection, capability removal and privileged AAL1 versus AAL2 controls.",
+      "expected": { "emailMatching": false, "autoPrivilegedSignup": false, "jwtRoleIsNavigationRole": false, "privilegedActionRequiresSqlCapabilityAssignmentAndAal2": true },
+      "proofRequired": "Accepted CORE-05/06 mapping and policy implementation; no invented bootstrap people"
+    },
+    {
+      "id": "selected-postgres-restart-migrations",
+      "canonicalCaseRefs": [],
+      "setupRequired": "Disposable actual PostgreSQL, TL-registered numbered checksummed migrations, exclusive migration lock, retained domain IDs/history and a prior-binary rollback/restore control.",
+      "expected": { "restartPreservesRows": true, "silentReset": false, "seededCredentialImport": false, "runtimeMigrationCredentials": false },
+      "proofRequired": "Accepted CORE-04 actual PostgreSQL evidence; SQL mocks cannot satisfy"
+    },
+    {
+      "id": "selected-postgres-atomicity-and-concurrency",
+      "canonicalCaseRefs": ["atomic-rollback", "concurrent-redemption", "same-key-same-body", "same-key-different-body"],
+      "setupRequired": "Independent checked-out SQL clients contend on authorization fences and aggregate rows; inject rollback after staged business/audit/idempotency/outbox/reservation changes.",
+      "expected": { "isolation": "SERIALIZABLE", "partialCommit": false, "duplicateEffect": false, "networkCallsInsideTransaction": 0 },
+      "proofRequired": "Accepted CORE-04 actual concurrent PostgreSQL transactions and applicable domain integration"
+    },
+    {
+      "id": "selected-postgres-retry-and-uncertain-commit",
+      "canonicalCaseRefs": ["same-key-same-body", "stale-write", "idempotency-replay-after-revoke"],
+      "setupRequired": "Inject 40001/40P01 after full rollback; separately inject uniqueness/stale revision and COMMIT acknowledgement loss. Reconcile durable operation identity before any repeat.",
+      "expected": { "retryableSqlstates": ["40001", "40P01"], "maximumTotalAttempts": 3, "freshPolicyEachAttempt": true, "blindUncertainCommitRetry": false, "externalEffectRetry": false },
+      "proofRequired": "Accepted CORE-04 commit-loss barriers and actual PostgreSQL reconciliation"
+    },
+    {
+      "id": "selected-postgres-role-and-pool-isolation",
+      "canonicalCaseRefs": ["cross-athlete-concealed"],
+      "setupRequired": "Reuse pooled connection from actor A for actor B and for missing context; inspect runtime grants against unexposed application schema and narrow session bridge.",
+      "expected": { "initialPoolMaximum": 5, "certificateVerifiedTls": true, "runtimeOwnerSuperuserBypassrls": false, "directClientDomainAccess": false, "crossRequestActorContext": false, "jsonMemoryFallback": false },
+      "proofRequired": "Accepted CORE-04 PostgreSQL privilege/pool proof plus approved managed session-pool/TLS binding"
+    },
+    {
+      "id": "selected-revoke-before-admission",
+      "canonicalCaseRefs": ["dispatch-revoke-between-read-and-admission"],
+      "setupRequired": "Preserve the canonical paired schedule: initial allow, barrier before admission, durable revoke, then release the admission transaction.",
+      "expected": { "dispatchStartedCommits": 0, "vendorCalls": 0, "publishedHealthResponses": 0 },
+      "proofRequired": "Accepted CORE/COACH SQL authorization fences and deterministic barriers"
+    },
+    {
+      "id": "selected-revoke-after-admission",
+      "canonicalCaseRefs": ["dispatch-revoke-between-admission-and-send"],
+      "setupRequired": "Preserve the distinct paired schedule: durable dispatch_started, barrier before network send, revoke, then release; external vendor effects remain synthetic and isolated.",
+      "expected": { "dispatchStartedCommits": 1, "networkSendAfterRevokePermittedForAdmittedEffect": true, "additionalAdmissions": 0, "publishedHealthResponses": 0, "unknownOutcomeState": "reconciliation_required" },
+      "proofRequired": "Accepted CORE/COACH admission/publication implementation; no claimed no-send-after-revoke guarantee"
+    },
+    {
+      "id": "selected-managed-provider-proof",
+      "canonicalCaseRefs": [],
+      "setupRequired": "Separately approved isolated managed Supabase environment, real schema/session bridge, logout/refresh and provider checks; no connection values or credentials are supplied by this scaffold.",
+      "expected": { "localSignedJwtProvesManagedIntegration": false, "providerDoubleProvesManagedIntegration": false, "fixtureSuccessProvesSecurity": false },
+      "proofRequired": "Explicit environment approval and TL acceptance of actual managed-provider integration"
+    }
+  ]
+}

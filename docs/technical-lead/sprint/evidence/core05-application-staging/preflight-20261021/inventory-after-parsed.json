@@ -1,0 +1,61 @@
+{
+  "fence": [
+    {
+      "enabled": true,
+      "revision": 1
+    }
+  ],
+  "roles": [
+    {
+      "name": "imulab_identity_operator",
+      "login": false,
+      "super": false,
+      "expires": "-infinity",
+      "inherit": false,
+      "createdb": false,
+      "bypassrls": false,
+      "createrole": false,
+      "replication": false
+    },
+    {
+      "name": "imulab_session_runtime",
+      "login": false,
+      "super": false,
+      "expires": "-infinity",
+      "inherit": false,
+      "createdb": false,
+      "bypassrls": false,
+      "createrole": false,
+      "replication": false
+    }
+  ],
+  "cleanup": {},
+  "database": "postgres",
+  "sessions": [],
+  "user_rows": 1,
+  "exact_user": 1,
+  "operations": {},
+  "assignments": 0,
+  "guard_locks": 0,
+  "observed_at": "2026-10-21T12:03:42.35708+00:00",
+  "capabilities": 0,
+  "history_rows": 1,
+  "mapping_rows": 1,
+  "exact_history": 1,
+  "exact_mapping": 1,
+  "hook_disabled": "DASHBOARD_RECEIPT_REQUIRED",
+  "schemaVersion": "core-application-managed-inventory-v1",
+  "bootstrap_rows": 1,
+  "principal_rows": 1,
+  "exact_bootstrap": 1,
+  "exact_principal": 1,
+  "identity_audits": {
+    "bootstrap_approved": 1
+  },
+  "hook_body_sha256": "52295ab0119ce9459fe70b8843ec7a83cfdf1ed441f3a8e13c78ccfdd0e03046",
+  "password_cleared": "ACKNOWLEDGED_ALTER_AND_FRESH_DENIAL_RECEIPTS_REQUIRED",
+  "restricted_locks": 0,
+  "provider_sessions": 0,
+  "repository_audits": 0,
+  "restricted_connections": 0
+}

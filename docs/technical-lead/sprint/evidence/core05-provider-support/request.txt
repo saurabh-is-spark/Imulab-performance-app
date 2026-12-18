@@ -1,0 +1,41 @@
+Subject: Supported least-privilege session-check role on isolated staging
+
+We are assessing isolated staging project rmypuzdijophgopiyixy (Micro, Frankfurt,
+PostgreSQL 17.6). No application or session bridge has been installed and we are
+not requesting any changes to this project through this support inquiry.
+
+Our Node API needs a private read-only function that checks the verified session
+ID and user ID in auth.sessions inside an application transaction. The proposed
+function owner is a dedicated NOLOGIN/NOSUPERUSER/NOCREATEROLE/NOCREATEDB/
+NOINHERIT/NOREPLICATION role with BYPASSRLS, no password, ownership only of that
+function and column SELECT only on auth.sessions.id, user_id and created_at.
+The application runtime must have neither bypass nor Auth-table access nor the
+ability to assume/administer that owner. Provider tables and RLS policies must
+remain unchanged.
+
+Catalog-only preflight shows postgres is not a superuser/bootstrap role; the
+bootstrap role is supabase_admin and postgres cannot SET it. In disposable
+upstream PostgreSQL 17.6, a matching customer CREATEROLE/BYPASSRLS operator creates
+a role with an automatic ADMIN-only membership granted by the bootstrap role.
+Its ordinary REVOKE cannot remove that original edge; the edge allows it to
+re-grant SET. Our current guard rejects retained memberships after transfer.
+
+1. Does Supabase support creating this exact dedicated owner and completing
+   ownership transfer with every temporary membership removed? Please identify
+   the supported customer procedure, or whether a Supabase-operated bootstrap
+   action is necessary and available. We have not tried managed CREATE/GRANT.
+
+2. PUBLIC currently has public-schema USAGE, database TEMPORARY and EXECUTE on
+   93 non-system routines (Auth 4, extensions 54, GraphQL 1, Realtime 15,
+   Storage 19), all marked SECURITY INVOKER. PostgreSQL role-only REVOKE does not
+   remove PUBLIC permissions. Our strict installer currently rejects these
+   effective permissions. Is altering these provider-default ACLs supported and
+   durable across provider upgrades, and what functions/features depend on them?
+   Please identify any documented supported isolation procedure that avoids
+   changing provider-wide ACLs. We will not revoke provider defaults or treat
+   SECURITY INVOKER alone as proof of safety without a reviewed solution.
+
+If either restriction is incompatible with a supported managed configuration,
+please say so explicitly. A reply will inform a local security/design review;
+it does not authorize managed role creation, grants, ACL changes, installation,
+data access or deployment. Please do not make project changes.

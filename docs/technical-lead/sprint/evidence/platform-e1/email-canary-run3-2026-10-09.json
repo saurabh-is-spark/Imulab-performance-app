@@ -1,0 +1,11 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "eventAt": "2026-10-09T20:24:02Z",
+  "observedAt": "2026-10-09T20:24:31.763Z",
+  "submittedAt": "2026-10-09T20:24:02.411Z",
+  "source": "Actual Supabase Auth log UI",
+  "textSha256": "6ed8cf03de1052bb36f14d8f0c1767e8ac1420a61e11ae217a35b4f466fd3203",
+  "screenshotSha256": "4411fb8e897279a112ebbd33cbfd4b6709f6c78ba26066bcb923ee52cb0b65f2",
+  "outcome": "403 Email delivery is disabled in synthetic staging.",
+  "scope": "Bounded hook-path no-delivery evidence, not SMTP audit. Existing reviewed constant-denial function body is the basis; no new body/ACL observation claimed."
+}

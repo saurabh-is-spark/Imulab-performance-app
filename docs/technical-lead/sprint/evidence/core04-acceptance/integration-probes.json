@@ -1,0 +1,47 @@
+{
+  "testedCommit": "65374f62af7a62a5c00bafac171f338e123c8803",
+  "postgres": "postgres (PostgreSQL) 18.4",
+  "results": [
+    {
+      "probe": "sql-malformed-record",
+      "id": "tl-null-revision",
+      "rejected": true,
+      "sqlstate": "23514"
+    },
+    {
+      "probe": "sql-malformed-record",
+      "id": "tl-string-revision",
+      "rejected": true,
+      "sqlstate": "23514"
+    },
+    {
+      "probe": "sql-malformed-record",
+      "id": "123",
+      "rejected": true,
+      "sqlstate": "23514"
+    },
+    {
+      "probe": "complete-event-identity",
+      "first": {
+        "duplicate": false
+      },
+      "second": {
+        "duplicate": false
+      },
+      "replay": {
+        "duplicate": true
+      },
+      "collisionRetained": true,
+      "businessRolledBack": true
+    },
+    {
+      "probe": "two-allocation-one-target",
+      "accepted": true,
+      "legs": 2,
+      "requiredQuantity": 2,
+      "newKeyReplaySameGroup": true,
+      "secondTargetCapacityDenied": true
+    }
+  ],
+  "scope": "real disposable PostgreSQL; synthetic storage only; no identity/provider policy proof"
+}

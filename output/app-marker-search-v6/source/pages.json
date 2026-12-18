@@ -1,0 +1,904 @@
+[
+  {
+    "id": "home",
+    "title": "Your performance",
+    "section": "Home",
+    "layer": "neutral",
+    "intro": "Open a layer, your plan or search.",
+    "notes": [
+      [
+        "Choose a layer",
+        "Tap the pebble, icon or label to enter its coloured fabric interior."
+      ],
+      [
+        "Look something up",
+        "Search genes, blood markers and wearable data directly from Home."
+      ],
+      [
+        "Open your plan",
+        "Find daily actions, follow-ups and appointments together."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "search",
+    "title": "Search your results",
+    "section": "Search / 1 of 7",
+    "layer": "neutral",
+    "intro": "Find a result while you need it.",
+    "notes": [
+      [
+        "Use familiar names",
+        "Search a gene, variant, rsID, marker name or recognised alternative name."
+      ],
+      [
+        "Choose the source",
+        "Filter personal results by blood, genetics or wearable data. General learning stays separate."
+      ],
+      [
+        "Return quickly",
+        "Recent searches reopen the result or show that a measurement is missing."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "search-genetics",
+    "title": "Find a genetic result",
+    "section": "Search / 2 of 7",
+    "layer": "biology",
+    "intro": "See the matching result before opening the detail.",
+    "notes": [
+      [
+        "Check the exact variant",
+        "MTHFR C677T and the reported C/T genotype appear together."
+      ],
+      [
+        "Check the source and status",
+        "The report, laboratory, date and pending interpretation are visible."
+      ],
+      [
+        "Keep learning separate",
+        "General information is labelled and opens its source; it is not presented as a personal finding."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending. Genetic data and laboratory names are fictional examples."
+  },
+  {
+    "id": "genetic-detail",
+    "title": "Understand the next step",
+    "section": "Search / 3 of 7",
+    "layer": "biology",
+    "intro": "A quick answer with an appropriate next action.",
+    "notes": [
+      [
+        "Read the reported finding",
+        "The genotype is preserved without a good/bad score or an invented nutrient level."
+      ],
+      [
+        "Open measured results",
+        "Review folate, active B12 and homocysteine separately from the genetic result."
+      ],
+      [
+        "Ask the clinical team",
+        "Send a question with the specific report before changing the plan."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending. A genetic variant alone does not establish a nutrient deficiency."
+  },
+  {
+    "id": "search-marker",
+    "title": "Look up a blood marker",
+    "section": "Search / 4 of 7",
+    "layer": "biology",
+    "intro": "Read the value, date and comparison at a glance.",
+    "notes": [
+      [
+        "Recognise the marker",
+        "Vitamin D also matches its laboratory name, 25-OH vitamin D."
+      ],
+      [
+        "Keep the ranges distinct",
+        "The source laboratory reference stays separate from the draft performance comparison."
+      ],
+      [
+        "Open the full result",
+        "View the range graphic and evidence status before deciding on a follow-up."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending."
+  },
+  {
+    "id": "search-wearable",
+    "title": "Return to an agreed action",
+    "section": "Search / 5 of 7",
+    "layer": "recovery",
+    "intro": "Use a quick lookup to return to your current plan.",
+    "notes": [
+      [
+        "Check your own baseline",
+        "The latest HRV reading is compared with the member's previous 28 days from the same device."
+      ],
+      [
+        "See the existing action",
+        "An agreed evening check-in is available alongside the result, with its coach and date."
+      ],
+      [
+        "Act without guessing",
+        "Open the current plan. The search does not silently rewrite it from one reading."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "search-empty",
+    "title": "When a result is missing",
+    "section": "Search / 6 of 7",
+    "layer": "biology",
+    "intro": "Make missing information clear.",
+    "notes": [
+      [
+        "Show what was searched",
+        "No match applies to the linked reports, not every test the member may have taken."
+      ],
+      [
+        "Avoid a false conclusion",
+        "A missing value is not displayed as normal or used to generate a recommendation."
+      ],
+      [
+        "Check or search again",
+        "Open existing blood reports or try another marker name."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "search-review",
+    "title": "Ask about a result",
+    "section": "Search / 7 of 7",
+    "layer": "biology",
+    "intro": "Keep the question and relevant result together.",
+    "notes": [
+      [
+        "Edit the question",
+        "A short starting question can be changed before it is sent."
+      ],
+      [
+        "Choose what to share",
+        "The recipient and selected report are shown before sending."
+      ],
+      [
+        "Keep the plan clear",
+        "The question does not automatically change treatment, supplements or training."
+      ]
+    ],
+    "status": "Product concept. Fictional member data. This screen previews a message; nothing is sent."
+  },
+  {
+    "id": "biology-hub",
+    "title": "Biology",
+    "section": "Biology",
+    "layer": "biology",
+    "intro": "Choose results, next steps or your history.",
+    "notes": [
+      [
+        "View your results",
+        "Open blood results and the original laboratory report."
+      ],
+      [
+        "Search a marker",
+        "The Search control remains available within every layer."
+      ],
+      [
+        "Compare over time",
+        "Move from a marker to its previous measurements."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "blood",
+    "title": "Blood results",
+    "section": "Biology",
+    "layer": "biology",
+    "intro": "Read each result alongside two distinct comparisons.",
+    "notes": [
+      [
+        "Scan your markers",
+        "Results and units stay aligned, with a marker showing their position."
+      ],
+      [
+        "Read both ranges",
+        "Standard reference and draft performance bands remain separate."
+      ],
+      [
+        "Open a result",
+        "Tap Vitamin D for full ranges, context and review status."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending."
+  },
+  {
+    "id": "marker",
+    "title": "Standard and performance",
+    "section": "Biology",
+    "layer": "biology",
+    "intro": "See where one result sits in each range.",
+    "notes": [
+      [
+        "Keep the laboratory range",
+        "The supplied standard interval remains visible."
+      ],
+      [
+        "Show selected performance ranges",
+        "These are additional, evidence-led comparisons only where supported and clinically reviewed."
+      ],
+      [
+        "Check this example",
+        "65 nmol/L is within the shown standard range and below the draft performance example."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending."
+  },
+  {
+    "id": "range-evidence",
+    "title": "Evidence and context",
+    "section": "Biology",
+    "layer": "biology",
+    "intro": "Understand why a performance range is shown.",
+    "notes": [
+      [
+        "See the review status",
+        "Draft examples are clearly separated from approved guidance."
+      ],
+      [
+        "Know when it applies",
+        "The intended population and clinical context belong with the evidence."
+      ],
+      [
+        "Return to the result",
+        "The measured value and laboratory interval stay unchanged."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending."
+  },
+  {
+    "id": "trend",
+    "title": "Blood trends",
+    "section": "Biology",
+    "layer": "biology",
+    "intro": "Compare like-for-like measurements across dates.",
+    "notes": [
+      [
+        "Follow the change",
+        "Ferritin moves from 49 to 24 \u00b5g/L in this example."
+      ],
+      [
+        "Read the reference lines",
+        "Lower limits appear on the plot; full intervals are listed beneath."
+      ],
+      [
+        "Add the follow-up",
+        "Save the requested clinical review to the Performance Plan."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending."
+  },
+  {
+    "id": "methylation",
+    "title": "Nutrient pathways",
+    "section": "Biology",
+    "layer": "biology",
+    "intro": "A concept for measured nutrients and genetic context.",
+    "notes": [
+      [
+        "Read measured markers",
+        "Active B12, folate and homocysteine keep their values, units and references."
+      ],
+      [
+        "Keep test types separate",
+        "A genetic variant is not a nutrient level or a direct methylation measurement."
+      ],
+      [
+        "Review before acting",
+        "Open the report and discuss the findings with the clinical team."
+      ]
+    ],
+    "status": "Illustrative results and laboratory intervals. Performance ranges are draft examples; clinical review pending. Methylation is a report concept, not a validated score."
+  },
+  {
+    "id": "recovery-hub",
+    "title": "Recovery",
+    "section": "Recovery",
+    "layer": "recovery",
+    "intro": "Open your recovery summary, routine or trends.",
+    "notes": [
+      [
+        "See the latest summary",
+        "Sleep, resting heart rate and HRV are brought together."
+      ],
+      [
+        "Build your routine",
+        "Return to your evening check-in and recovery habits."
+      ],
+      [
+        "Open your history",
+        "Compare readings from the same wearable and method."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "wearables",
+    "title": "Wearable overview",
+    "section": "Recovery",
+    "layer": "recovery",
+    "intro": "Last night alongside your own recent values.",
+    "notes": [
+      [
+        "Read the essentials",
+        "Sleep duration, resting heart rate and HRV are immediately visible."
+      ],
+      [
+        "Check dates and sync",
+        "The measurement period and latest sync sit beside the data."
+      ],
+      [
+        "Inspect a metric",
+        "Open HRV for its history and your personal baseline."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "hrv",
+    "title": "Wearable trends",
+    "section": "Recovery",
+    "layer": "recovery",
+    "intro": "One metric with a personal baseline.",
+    "notes": [
+      [
+        "Compare over time",
+        "Nightly RMSSD is shown in milliseconds."
+      ],
+      [
+        "Recognise gaps",
+        "A missing night remains empty rather than being estimated."
+      ],
+      [
+        "Share with context",
+        "Choose whether to include this information in your coach check-in."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "device",
+    "title": "Connected devices",
+    "section": "Recovery",
+    "layer": "recovery",
+    "intro": "See what your wearable shares with IMULAB.",
+    "notes": [
+      [
+        "Check the connection",
+        "See the connected device and last successful sync."
+      ],
+      [
+        "Control each data type",
+        "Sleep, heart rate, HRV and workouts have separate settings."
+      ],
+      [
+        "Change access",
+        "Update or disconnect the connection when needed."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "training-hub",
+    "title": "Training",
+    "section": "Training",
+    "layer": "training",
+    "intro": "Start a session or review your routine.",
+    "notes": [
+      [
+        "Find today's session",
+        "Open the workout agreed in your plan."
+      ],
+      [
+        "Keep a routine",
+        "See upcoming activity and recovery days."
+      ],
+      [
+        "Review progress",
+        "Return to completed sessions and your own feedback."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "session",
+    "title": "Today's session",
+    "section": "Training",
+    "layer": "training",
+    "intro": "Understand the workout before starting.",
+    "notes": [
+      [
+        "See time and effort",
+        "Duration, start time and intended effort are shown together."
+      ],
+      [
+        "Follow the stages",
+        "Warm-up, main session and cool-down are clear."
+      ],
+      [
+        "Start and record",
+        "Complete the session, then record how it felt."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "session-log",
+    "title": "Session feedback",
+    "section": "Training",
+    "layer": "training",
+    "intro": "Capture useful context for your coach.",
+    "notes": [
+      [
+        "Rate the effort",
+        "A simple scale records how hard the session felt."
+      ],
+      [
+        "Add a note",
+        "Share energy, discomfort or anything that affected the session."
+      ],
+      [
+        "Save the outcome",
+        "Feedback remains attached to that workout."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "nutrition-hub",
+    "title": "Nutrition",
+    "section": "Nutrition",
+    "layer": "nutrition",
+    "intro": "Open your food plan, habits or progress.",
+    "notes": [
+      [
+        "Find your plan",
+        "Access meals and any practitioner-reviewed supplement plan."
+      ],
+      [
+        "Build daily habits",
+        "Keep food choices and routines easy to return to."
+      ],
+      [
+        "Review change",
+        "Look back at check-ins with your practitioner."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "nutrition-plan",
+    "title": "Your nutrition plan",
+    "section": "Nutrition",
+    "layer": "nutrition",
+    "intro": "Food choices connected to your goals and routine.",
+    "notes": [
+      [
+        "Work around training",
+        "Meals and timing sit alongside the planned session."
+      ],
+      [
+        "Understand the choices",
+        "Review the goals, preferences and evidence behind the plan."
+      ],
+      [
+        "Get support",
+        "Book a nutrition consultation from this layer."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "meals",
+    "title": "Meals for the day",
+    "section": "Nutrition",
+    "layer": "nutrition",
+    "intro": "A practical food plan with room to adapt.",
+    "notes": [
+      [
+        "Open a meal",
+        "Check ingredients, portions and preparation."
+      ],
+      [
+        "Make a swap",
+        "Choose an alternative that respects your preferences."
+      ],
+      [
+        "Prepare ahead",
+        "Add selected ingredients to a shopping list."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "meal",
+    "title": "Meal details",
+    "section": "Nutrition",
+    "layer": "nutrition",
+    "intro": "See what you need before preparing a meal.",
+    "notes": [
+      [
+        "Check the ingredients",
+        "Quantities are visible for the selected serving."
+      ],
+      [
+        "Review allergens",
+        "Allergen and ingredient information belongs with the recipe."
+      ],
+      [
+        "Adapt the plan",
+        "Swap the meal or add its ingredients to your list."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "mind-hub",
+    "title": "Mental fitness",
+    "section": "Mental fitness",
+    "layer": "mind",
+    "intro": "Choose a practice, event preparation or Maya's introduction.",
+    "notes": [
+      [
+        "Start a daily practice",
+        "Open a guided visualisation from your current access."
+      ],
+      [
+        "Prepare for performance",
+        "Explore race-day and specific-goal packs."
+      ],
+      [
+        "Meet Maya",
+        "Read her background and see the ways to join."
+      ]
+    ],
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya."
+  },
+  {
+    "id": "maya",
+    "title": "Meet Maya",
+    "section": "Mental fitness",
+    "layer": "mind",
+    "intro": "Learn about Maya before choosing your access.",
+    "notes": [
+      [
+        "Read her introduction",
+        "Maya is a visualisation coach, speaker and author of Visualise."
+      ],
+      [
+        "Start what is included",
+        "Selected practices are available through the current plan."
+      ],
+      [
+        "Explore further access",
+        "Compare the proposed plans, events and coaching options."
+      ]
+    ],
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya."
+  },
+  {
+    "id": "practice",
+    "title": "Daily visualisation",
+    "section": "Mental fitness",
+    "layer": "mind",
+    "intro": "Focus on one guided practice.",
+    "notes": [
+      [
+        "Control playback",
+        "Play, pause and move back or forward by 15 seconds."
+      ],
+      [
+        "Follow the words",
+        "Open a transcript when listening is not convenient."
+      ],
+      [
+        "Return to the practice",
+        "Save it to your Performance Plan for another day."
+      ]
+    ],
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya."
+  },
+  {
+    "id": "mind-access",
+    "title": "Plans and access",
+    "section": "Mental fitness",
+    "layer": "mind",
+    "intro": "Understand what is included before upgrading.",
+    "notes": [
+      [
+        "Your current plan includes",
+        "An introduction and two selected practices in this example."
+      ],
+      [
+        "Choose more access",
+        "Daily adds the core library; Plus adds live online practice and replays."
+      ],
+      [
+        "Keep extras clear",
+        "Performance packs, in-person events and coaching are separate options."
+      ]
+    ],
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya. Prices and renewal terms are to be agreed."
+  },
+  {
+    "id": "mind-extras",
+    "title": "Events and coaching",
+    "section": "Mental fitness",
+    "layer": "mind",
+    "intro": "Explore additional ways to work with Maya.",
+    "notes": [
+      [
+        "Choose an add-on",
+        "Race-day and goal-specific packs can be one-off purchases."
+      ],
+      [
+        "Join a live event",
+        "See dates, locations, availability and tickets when confirmed."
+      ],
+      [
+        "Find personal support",
+        "Apply for one-to-one coaching or explore centre-based mental fitness sessions."
+      ]
+    ],
+    "status": "Proposed IMULAB collaboration and access model; subject to agreement with Maya. Quarterly events and Maya-trained centre coaches are proposed, not confirmed."
+  },
+  {
+    "id": "plan",
+    "title": "Your Performance Plan",
+    "section": "Your plan",
+    "layer": "neutral",
+    "intro": "Know the next action in each layer.",
+    "notes": [
+      [
+        "Bring your day together",
+        "Training, food, practice, recovery and clinical follow-up appear in one place."
+      ],
+      [
+        "Open the detail",
+        "Tap an item to return to its layer."
+      ],
+      [
+        "Book support",
+        "Choose a Performance Centre directly from your plan."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "progress",
+    "title": "Your progress",
+    "section": "Member",
+    "layer": "neutral",
+    "intro": "Review consistency and control sharing.",
+    "notes": [
+      [
+        "See what you completed",
+        "Review training, mental practices and daily check-ins."
+      ],
+      [
+        "Keep useful context",
+        "Your coach sees information that you choose to share."
+      ],
+      [
+        "Review permissions",
+        "Open sharing settings without leaving your progress page."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "sharing",
+    "title": "Sharing permissions",
+    "section": "Member",
+    "layer": "neutral",
+    "intro": "Decide what each coach can access.",
+    "notes": [
+      [
+        "Choose each category",
+        "Wearables, blood results and mental activity are separate permissions."
+      ],
+      [
+        "See the recipient",
+        "The named coach stays visible above the settings."
+      ],
+      [
+        "Keep booking separate",
+        "Purchasing a service does not automatically share your records."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "coach",
+    "title": "The coach view",
+    "section": "Coach",
+    "layer": "neutral",
+    "intro": "Shared information supports a more useful conversation.",
+    "notes": [
+      [
+        "See the wider context",
+        "Session completion, energy and sleep appear together."
+      ],
+      [
+        "Respect the clinical role",
+        "Blood-result follow-up remains with the clinical team."
+      ],
+      [
+        "Review together",
+        "The coach can discuss and propose a change to the plan."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "coach-proposal",
+    "title": "Agree a plan change",
+    "section": "Coach",
+    "layer": "neutral",
+    "intro": "A clear proposal before the agreed session changes.",
+    "notes": [
+      [
+        "Compare the sessions",
+        "Current and proposed duration are shown side by side."
+      ],
+      [
+        "Explain the adjustment",
+        "The coach adds a short personal message."
+      ],
+      [
+        "Let the member respond",
+        "Alex can accept or reply; the existing plan remains active meanwhile."
+      ]
+    ],
+    "status": "Product concept. Fictional member data."
+  },
+  {
+    "id": "centres",
+    "title": "Find a centre",
+    "section": "Booking / 1 of 5",
+    "layer": "neutral",
+    "intro": "Find a place and service that suit you.",
+    "notes": [
+      [
+        "Choose a location",
+        "Search a place and see the available services."
+      ],
+      [
+        "Compare availability",
+        "The next appointment helps the member choose."
+      ],
+      [
+        "Open the centre",
+        "View its location, services and online options."
+      ]
+    ],
+    "status": "Concept booking. Centres, services, prices and availability are examples. No payment or booking is made."
+  },
+  {
+    "id": "services",
+    "title": "Choose a service",
+    "section": "Booking / 2 of 5",
+    "layer": "neutral",
+    "intro": "Understand the service before selecting a time.",
+    "notes": [
+      [
+        "See what is included",
+        "Blood testing includes collection, laboratory work and a clinician report."
+      ],
+      [
+        "Explore other support",
+        "Nutrition, mental fitness coaching and assessments sit in the same flow."
+      ],
+      [
+        "Check the price",
+        "The selected service and total stay visible through checkout."
+      ]
+    ],
+    "status": "Concept booking. Centres, services, prices and availability are examples. No payment or booking is made. A Maya-trained coaching offer is proposed and subject to agreement."
+  },
+  {
+    "id": "appointment",
+    "title": "Choose a time",
+    "section": "Booking / 3 of 5",
+    "layer": "neutral",
+    "intro": "Select a date and available appointment.",
+    "notes": [
+      [
+        "Choose the day",
+        "Available dates remain easy to scan."
+      ],
+      [
+        "Choose the time",
+        "Slots show the centre's local timezone."
+      ],
+      [
+        "Review the details",
+        "Check the service and location before checkout."
+      ]
+    ],
+    "status": "Concept booking. Centres, services, prices and availability are examples. No payment or booking is made."
+  },
+  {
+    "id": "review",
+    "title": "Review and pay",
+    "section": "Booking / 4 of 5",
+    "layer": "neutral",
+    "intro": "A final check before confirming the booking.",
+    "notes": [
+      [
+        "Review the appointment",
+        "Service, centre, date and time are grouped together."
+      ],
+      [
+        "Check the total",
+        "The price and selected payment method are visible."
+      ],
+      [
+        "Confirm deliberately",
+        "The button clearly states that the action books and pays."
+      ]
+    ],
+    "status": "Concept booking. Centres, services, prices and availability are examples. No payment or booking is made."
+  },
+  {
+    "id": "confirmed",
+    "title": "Booking confirmed",
+    "section": "Booking / 5 of 5",
+    "layer": "neutral",
+    "intro": "Keep the appointment and next steps together.",
+    "notes": [
+      [
+        "See the confirmation",
+        "Time, place, price and booking reference are visible."
+      ],
+      [
+        "Prepare for the visit",
+        "Open directions, collection instructions and calendar options."
+      ],
+      [
+        "Manage the booking",
+        "Return to reschedule or cancel within the applicable terms."
+      ]
+    ],
+    "status": "Concept booking. Centres, services, prices and availability are examples. No payment or booking is made."
+  },
+  {
+    "id": "booked-plan",
+    "title": "Back in your plan",
+    "section": "Your plan",
+    "layer": "neutral",
+    "intro": "The appointment appears alongside daily actions.",
+    "notes": [
+      [
+        "Find the booking",
+        "Open the confirmed appointment from the Performance Plan."
+      ],
+      [
+        "Continue the day",
+        "Meals and mental practice remain easy to reach."
+      ],
+      [
+        "Return to results",
+        "After testing, open Biology to view the new report."
+      ]
+    ],
+    "status": "Concept booking. Centres, services, prices and availability are examples. No payment or booking is made."
+  }
+]

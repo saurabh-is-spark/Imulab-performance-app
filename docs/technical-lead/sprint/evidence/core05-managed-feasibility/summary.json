@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-09-29T16:33:31.285895+00:00",
+  "candidate": "dfc91087b7850244b5203e2448fd77091b2f2e6d",
+  "ownerTestCommit": "975adda5c2dd8293b8fec1666cd33142544902fc",
+  "ownerTestSha256": "90ae77ba9f3b53401bc86cd6bf039edb7003491ef767a8e3257401e6161b4bb5",
+  "originalOwnerDraftSha256": "d08fa0e402fee0cf2249fbf7508c1a2811638a31e56f4ca3d451bd085aa4cc33",
+  "tlTestOnlyCorrection": "Split CREATE ROLE and CREATE DATABASE into separate SQL calls; multi-statement CREATE DATABASE fails with 25001. No runtime change.",
+  "source": "CORE-authored focused tests; independently reviewed/executed by TL after specialist usage interruption",
+  "postgres": "17.6",
+  "serverVersionNumber": 170006,
+  "passed": 4,
+  "failed": 0,
+  "durationMs": 3541.034459,
+  "unchangedCandidateBlobs": 75,
+  "transport": "Private 0700 PostgreSQL Unix sockets; existing QA-derived network guard loaded; synthetic provider transport only",
+  "clustersBefore": [],
+  "clustersAfter": [],
+  "findings": [
+    "Nullable created_at is supported; null creation timestamps fail closed without activating a session",
+    "PUBLIC schema/TEMP rights persist after role-specific revocation; candidate rejects and preserves state",
+    "93 modeled PUBLIC invoker routines persist after role-specific revocation; invoker wrapper can reach a separately granted definer; candidate rejects",
+    "Non-bootstrap CREATEROLE operator retains bootstrap ADMIN membership; can re-grant SET and assume bridge; ordinary revoke cannot remove original edge; bootstrap cleanup removes it; runtime cannot assume/administer roles"
+  ],
+  "limits": [
+    "Local PostgreSQL 17.6 with synthetic provider-shaped fixtures, not managed installation or Auth lifecycle proof",
+    "Actual managed catalog observations are separately recorded",
+    "Current immutable runtime remains unintegrated and CORE-05 unaccepted",
+    "No managed DDL, grant, function or provider-owned object changed"
+  ]
+}

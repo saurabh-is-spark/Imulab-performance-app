@@ -1,0 +1,17 @@
+{
+  "observedAtUtc": "2026-10-28T09:57:49.568233+00:00",
+  "threadId": "01a0b53a-ba0d-7840-8637-2ff63c3023fa",
+  "turnId": "01a181ed-62b6-7f92-8bd6-5bf018fcf4ec",
+  "cursor": "bf92988f-aeaa-436a-af80-f237532cc4ab:1",
+  "connectionPath": "checkedOwner -> pg Pool/Client -> net.Socket.connect(5432, hostname) -> dns.lookup",
+  "lookupOptions": {
+    "family": 0,
+    "hints": "dns.ADDRCONFIG",
+    "all": true
+  },
+  "confirmed": "ENOTFOUND identifies name-resolution failure before TCP/TLS, socket verification, authentication or SQL.",
+  "unknown": "Why resolution failed; hostname existence, current IPv6/router availability and credential validity are not established.",
+  "oldTlsReceiptLimit": "27 October verified IPv6 TLS connectivity only; matching resolver options are not recorded.",
+  "smallestNextProposal": "One bounded credential-free dns.lookup of the pinned host with the actual driver options and pinned Node under the same launcher environment. No TCP connection or passwords. Stop on failure. Lookup success alone is not connectivity proof or permission for a managed retry.",
+  "reviewType": "READ_ONLY_NO_PROBES_EDITS_OR_TESTS"
+}

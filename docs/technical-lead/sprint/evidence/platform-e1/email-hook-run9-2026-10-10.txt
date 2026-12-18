@@ -1,0 +1,7 @@
+~					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks, Placeholder: Ask Google or type a URL
++									377 pop-up button Add hook
++									379 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
++									380 text field (disabled) Schema, Help: imulab_staging_controls
++									383 text field (disabled) Function, Help: deny_auth_email
++									386 text ENABLED
++									387 pop-up button Open actions for Send Email hook

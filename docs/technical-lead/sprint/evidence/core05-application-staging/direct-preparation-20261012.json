@@ -1,0 +1,19 @@
+{
+  "state": "HELD_NO_EXECUTABLE_APPROVAL",
+  "runId": "5ab11197-73b8-4dff-8ea2-5f3954b9a302",
+  "requestId": "079e261b-2a44-42cc-bc3d-57411937e1df",
+  "sourceCommit": "66b0d7536b2dc29b1d00ccb6dd3d3986742c4863",
+  "filesSha256": "08be7cd1e241f257b63b70806e8b92b2fa5ae02bae3f600f84f9907d5c650362",
+  "configurationSha256": "202683b0efbee36fa3dbeb72ca0a5c19a88a200fd26aa5205469d43b3bd46873",
+  "mappingSha256": "c9c9f8cda39f60a4485c0f25f0fa6c6a9d9057d6ec4675181b3f21180c871081",
+  "heldTemplateSha256": "2b5c1157f2b2a0e335ed21fa6d83a314ef08b336732b8a93df44dec4f97371d4",
+  "manifestSha256": "6184d669e9a8c77a56aaf4d920e0422807123d56afa37b86e71c496e2a060550",
+  "priorIdsExplicitlyExcluded": [
+    "538e1270-6073-46e6-80e9-cfd44a9598d7",
+    "7373e02f-9943-49d7-9a11-de57a4cd3bc3",
+    "b872dc81-b0a9-4bfb-8dda-25a6db144882",
+    "d2dc20d2-f385-4058-bcfa-6892df742f94",
+    "da5ba51b-315b-48d6-8832-681c31b60c2a"
+  ],
+  "managedCalls": 0
+}

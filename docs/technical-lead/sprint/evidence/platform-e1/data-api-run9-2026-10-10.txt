@@ -1,0 +1,4 @@
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview, Placeholder: Ask Google or type a URL
+										107 switch Enable Data API, Value: off
+										108 text Enable Data API When enabled you will be able to use any Supabase client library and PostgREST endpoints with any schema configured in the Settings tab.
+										111 text No schemas can be queried With this setting disabled, you will not be able to query any schemas via the Data API. You will see errors from the Postgrest endpoint

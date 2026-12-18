@@ -1,0 +1,302 @@
+- link:
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link:
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - generic: Back to organization home
+  - link:
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - generic: IMULAB Staging
+    - generic: Pro
+  - button:
+  - link:
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic: imulab-staging
+  - button:
+  - link:
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic: main
+    - generic: Production
+  - button:
+  - button:
+    - generic: Connect
+  - button:
+    - generic: Feedback
+  - button:
+    - paragraph: Search...
+    - generic: ⌘K
+  - button:
+    - generic: Help
+  - button:
+    - generic: Advisor Center
+  - button:
+    - generic: SQL Editor
+  - button:
+    - generic: AI Assistant
+  - button:
+- navigation:
+  - list:
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/editor
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/sql
+  - list:
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/database/schemas
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/storage/files
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/functions
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/compute
+      - generic: Compute
+      - generic: New
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+  - list:
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/advisors/security
+      - generic: Advisors
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/observability
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/logs
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+  - list:
+    - link:
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/settings/general
+- button:
+- main:
+  - heading [level=4]: Authentication
+  - menu:
+    - list:
+      - generic: Manage
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+        - menuitem:
+          - generic: Users
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/oauth-apps
+        - menuitem:
+          - generic: OAuth Apps
+      - generic: Notifications
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/templates
+        - menuitem:
+          - generic: Emails
+      - generic: Configuration
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/database/policies
+        - menuitem:
+          - generic: Policies
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/providers
+        - menuitem:
+          - generic: Sign In / Providers
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
+        - menuitem:
+          - generic: Passkeys
+          - generic: Beta
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/oauth-server
+        - menuitem:
+          - generic: OAuth Server
+          - generic: Beta
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/sessions
+        - menuitem:
+          - generic: Sessions
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/rate-limits
+        - menuitem:
+          - generic: Rate Limits
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/mfa
+        - menuitem:
+          - generic: Multi-Factor
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/url-configuration
+        - menuitem:
+          - generic: URL Configuration
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/protection
+        - menuitem:
+          - generic: Attack Protection
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+        - menuitem:
+          - generic: Auth Hooks
+          - generic: Beta
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/audit-logs
+        - menuitem:
+          - generic: Audit Logs
+      - link:
+        - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/performance
+        - menuitem:
+          - generic: Performance
+  - separator [disabled]:
+  - main:
+    - heading [level=3]: Users
+    - combobox:
+      - generic: Email address
+    - textbox:
+      - /placeholder: Search by email
+    - button:
+      - generic: All columns
+    - button [disabled]:
+      - generic: Sorted by user ID
+    - button:
+    - button:
+      - generic: Add user
+    - grid:
+      - row:
+        - columnheader
+        - columnheader:
+          - paragraph: UID
+        - columnheader:
+          - paragraph: Display name
+        - columnheader:
+          - paragraph: Email
+        - columnheader:
+          - paragraph: Phone
+        - columnheader:
+          - paragraph: Providers
+        - columnheader:
+          - paragraph: Provider type
+        - columnheader:
+          - paragraph: Created at
+      - row:
+        - gridcell:
+          - checkbox
+        - gridcell:
+          - paragraph: 3f675df1-2401-4d2d-901c-b377260243fa
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: e1-athlete-a-20261009@imulab.invalid
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Email
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Fri 09 Oct 2026 16:05:25 GMT+0100
+      - row:
+        - gridcell:
+          - checkbox
+        - gridcell:
+          - paragraph: d9cba130-64e3-4a90-87c1-70a362e0b3d6
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: e1-athlete-a-20261010-v2@imulab.invalid
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Email
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Sat 10 Oct 2026 09:44:19 GMT+0100
+      - row:
+        - gridcell:
+          - checkbox
+        - gridcell:
+          - paragraph: 877d91bc-055f-4be0-b1aa-b8f6ea21dd4a
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: e1-athlete-a-20261010@imulab.invalid
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Email
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Sat 10 Oct 2026 09:26:13 GMT+0100
+      - row:
+        - gridcell:
+          - checkbox
+        - gridcell:
+          - paragraph: 66815a9e-65ef-433b-8edd-94d8722f162b
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: e1-athlete-b-20261009@imulab.invalid
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Email
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Fri 09 Oct 2026 16:05:49 GMT+0100
+      - row:
+        - gridcell:
+          - checkbox
+        - gridcell:
+          - paragraph: df80f9df-efc7-4500-99af-b558ce200f65
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: e1-athlete-b-20261010-v2@imulab.invalid
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Email
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Sat 10 Oct 2026 09:45:14 GMT+0100
+      - row:
+        - gridcell:
+          - checkbox
+        - gridcell:
+          - paragraph: 7072de1c-eb1f-442c-bd3f-756a769777ec
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: e1-athlete-b-20261010@imulab.invalid
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Email
+        - gridcell:
+          - paragraph: "-"
+        - gridcell:
+          - paragraph: Sat 10 Oct 2026 09:29:48 GMT+0100
+    - generic: "Total: 10 users (estimated)"
+    - button:
+- button:
+- generic: Preview
+- paragraph: User growth
+- paragraph: Track how your user base is trending.
+- paragraph:
+  - generic: select
+  - generic: date_trunc('week', last_sign_in_at) as week,
+  - generic: count(distinct id) as active_users
+- paragraph: Explorer & Notebooks
+- paragraph: New unified workspace for querying data and chatting with Assistant.
+- button:
+  - generic: Enable Explorer
+- alert: Users | Authentication | imulab-staging | IMULAB Staging | Supabase
+- dialog "Invite a new user" [active]:
+  - heading "Invite a new user" [level=2]
+  - generic: User email
+  - textbox "User email": <redacted>
+  - button "Cancel":
+    - generic: Cancel
+  - button "Invite user":
+    - generic: Invite user
+  - button "Close":
+    - generic: Close

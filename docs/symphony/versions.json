@@ -1,0 +1,12 @@
+{
+  "verified_at": "2026-09-18",
+  "symphony_source_commit": "be10a1b79df723d6d7612b5651c8522704dafb2e",
+  "symphony_binary_url": "https://github.com/openai/symphony/releases/download/nightly/symphony-nightly-macos_arm64",
+  "symphony_binary_sha256": "96cea8e769bd5225c2b5a26abca3dd3368bd769d5c045917f4cc078d1f86dc40",
+  "codex_version": "0.155.0-alpha.9",
+  "codex_source_commit": "434535bddfaf405a032f57be3c1096dd25ff6312",
+  "codex_binary_sha256": "2e0918e73319f9a57126a1bf04dcc778e1ff5c1804cac1cbff08ba0853f1c97b",
+  "codex_binary_path_at_verification": "/Applications/ChatGPT.app/Contents/Resources/codex",
+  "verified_standard_model": "gpt-6-astra",
+  "policy": "No automatic upgrades. A changed binary requires schema review, no-programme regression tests and a new tracked canary before this manifest is updated. The nightly URL is mutable; checksum mismatch must stop installation."
+}

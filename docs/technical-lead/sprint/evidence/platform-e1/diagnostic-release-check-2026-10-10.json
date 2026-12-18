@@ -1,0 +1,13 @@
+{
+  "sourceCommit": "29f94003ea38b16da39756d1f1257b800c0a7ece",
+  "harnessSha256": "a1d20ec1e498e94b50dc8c3b9ef7aad38213705a8ef8c98b13e54e00436e3012",
+  "operatorDelta": "One literal digest replacement only",
+  "sourceManifestPassed": true,
+  "oldRun9BundleRejected": "SOURCE_BINDING_MISMATCH",
+  "validationTime": "Original approval time plus 100ms, local validation only; demonstrates source rejection independently of expiry",
+  "managedCalls": 0,
+  "credentialsRead": false,
+  "approvalForNewManagedAttempt": false,
+  "qaDiagnosticSource": "4ea90cf9c1c8bf0d3a99ea210d890f7cd8ad50b8",
+  "note": "No operator dispatch or private-input function invoked; existing 15-test result reused."
+}

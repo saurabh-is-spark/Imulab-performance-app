@@ -1,0 +1,93 @@
+{
+  "cleanup": {
+    "quiescent": true,
+    "unit": "imulab-4d8cbd711159430a8e9d17a83bba29ca-model.service"
+  },
+  "credentials_used": false,
+  "effective_thread": {
+    "activePermissionProfile": {
+      "extends": null,
+      "id": "symphony-bound"
+    },
+    "approvalPolicy": "on-request",
+    "approvalsReviewer": "user",
+    "cwd": "/var/lib/imulab-symphony/workspaces/GH-2147483643",
+    "model": "gpt-6-astra",
+    "runtimeWorkspaceRoots": [
+      "/var/lib/imulab-symphony/workspaces/GH-2147483643"
+    ],
+    "sandbox": {
+      "excludeSlashTmp": true,
+      "excludeTmpdirEnvVar": true,
+      "networkAccess": false,
+      "type": "workspaceWrite",
+      "writableRoots": [
+        "/var/lib/imulab-symphony/actor-tmp/4d8cbd711159430a8e9d17a83bba29ca/model"
+      ]
+    }
+  },
+  "inference": false,
+  "live_dispatch": false,
+  "notifications": [
+    "configWarning",
+    "remoteControl/status/changed"
+  ],
+  "passed": true,
+  "process": {
+    "cgroup": "/system.slice/imulab-4d8cbd711159430a8e9d17a83bba29ca-model.service",
+    "pid": 2998,
+    "uid": 999,
+    "unit": "imulab-4d8cbd711159430a8e9d17a83bba29ca-model.service"
+  },
+  "protected_records_unchanged": true,
+  "requests": [
+    {
+      "method": "initialize",
+      "params": {
+        "capabilities": {
+          "experimentalApi": true
+        },
+        "clientInfo": {
+          "name": "imulab_bound_runner",
+          "version": "1"
+        }
+      }
+    },
+    {
+      "method": "thread/start",
+      "params": {
+        "approvalPolicy": "on-request",
+        "approvalsReviewer": "user",
+        "cwd": "/var/lib/imulab-symphony/workspaces/GH-2147483643",
+        "dynamicTools": [],
+        "experimentalRawEvents": false,
+        "model": "gpt-6-astra",
+        "permissions": "symphony-bound",
+        "runtimeWorkspaceRoots": [
+          "/var/lib/imulab-symphony/workspaces/GH-2147483643"
+        ]
+      }
+    }
+  ],
+  "response_result_keys": [
+    "activePermissionProfile",
+    "approvalPolicy",
+    "approvalsReviewer",
+    "cwd",
+    "disabledPluginIds",
+    "instructionSources",
+    "model",
+    "modelProvider",
+    "multiAgentMode",
+    "reasoningEffort",
+    "runtimeWorkspaceRoots",
+    "sandbox",
+    "serviceTier",
+    "thread"
+  ],
+  "run_id": "4d8cbd711159430a8e9d17a83bba29ca",
+  "runner_disabled": true,
+  "scope": "LOCAL initialize and fresh thread/start ONLY; no turn, inference, GitHub admission or credential access",
+  "seconds": 0.523,
+  "thread_created": true
+}

@@ -1,0 +1,54 @@
+{
+  "candidateCommit": "5a07ba0e421a177ee67712bdf4a21b2dcdcb1789",
+  "reviewedAtUtc": "2026-09-25T11:43:11.642669+00:00",
+  "sourceMethod": "git archive of immutable commit; no runtime merge",
+  "sourceSnapshot": "/private/tmp/imulab-core05-review-5a07ba0",
+  "tooling": {
+    "node": "v24.13.0",
+    "postgres": "18.4",
+    "pg": "8.23.0"
+  },
+  "tests": {
+    "candidateSuite": {
+      "pass": 90,
+      "fail": 0,
+      "skip": 0,
+      "log": "candidate-tests.txt"
+    },
+    "tlIndependentAdversarial": {
+      "pass": 7,
+      "fail": 0,
+      "skip": 0,
+      "log": "independent-tests.txt",
+      "source": "independent-probes.mjs"
+    },
+    "backendCheck": "PASS; syntax, lab canonical and existing CORE check",
+    "tlPackagePatchDryRun": "PASS; patch remains unapplied"
+  },
+  "migrationSha256": {
+    "0001_repository.sql": "34b09e82bb2549e8c72e00e8c7dd3eb4e42f2678006abb6f36741456fa324926",
+    "0002_legacy_records.sql": "ba7e3de84d1f5f507ee4dc83c8f3046137a2f39b3022f7cd67ffd5fc86211b55",
+    "0003_trusted_sessions.sql": "cb96f40eeb72db48548108bd4d49d0b16eccfe5f1b4670b36c6b24fa25588347",
+    "0004_provider_session_bridge.sql": "fb6b5cfac52876c9d2c83445fe7f822df71d5ac5fbf2a2c181ee7e9e1d6ea961"
+  },
+  "scope": {
+    "baselineHashesPreserved": 7,
+    "frozenContractHashesPreserved": 7,
+    "originalOwnershipAssignments": 186,
+    "fullCandidateCoreOwnedPaths": 23,
+    "newChangeCoreOwnedPaths": 15,
+    "diffWhitespace": "PASS",
+    "data": "synthetic only",
+    "transport": "disposable local private Unix sockets; no TCP listener"
+  },
+  "findings": {
+    "extraCaller": "Found by TL before submission; fixed in this SHA; independent probe passes",
+    "nonSuperuserInstaller": "Reproduced retained bootstrap ADMIN edge; migration rejects and rolls back. Negative pass only, no managed compatibility proof."
+  },
+  "qaIndependent": "IN_PROGRESS",
+  "core05Acceptance": "NOT_ACCEPTED",
+  "managedOperation": "NOT_AUTHORIZED_OR_RUN",
+  "runtimeIntegrated": false,
+  "downstreamReleased": false,
+  "main": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe"
+}

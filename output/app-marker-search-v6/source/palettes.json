@@ -1,0 +1,62 @@
+{
+  "biology": {
+    "name":"Biology", "colour":"Red", "icon":"droplet", "heading":"Your biology", "cta":"View your results",
+    "dark":"15 8 7", "panel":"34 24 22", "pale":"241 229 222", "paper":"245 238 233", "deep":"48 28 25", "onPaper":"92 61 54", "line":"145 121 113", "iconDark":"102 48 36",
+    "titles":{"plan":"Your results","habits":"Your next steps","progress":"Your trends"},
+    "descriptions":{"plan":"Blood tests and markers","habits":"Review and follow-ups","progress":"Changes over time"},
+    "summary":"Open a marker to see your result and laboratory reference range. Where a performance range is used, it is shown separately.",
+    "rows":[["Latest blood test","View your laboratory report"],["Marker detail","Standard and performance ranges"],["Review","Discuss your results with your clinician"]],
+    "checks":["Review your results","Arrange your follow-up"],
+    "inline":{"plan":["Latest blood test","Your laboratory report.","Open a marker to see its ranges."],"habits":["Your next steps","Review your results.","Arrange a follow-up when needed."],"progress":["Your trends","Compare your previous results.","Keep the sample dates and units in view."]},
+    "progressSummary":"Review how your measured results change over time. Sample dates and units stay alongside each marker.",
+    "progressRows":[["Blood results","Compare sample dates"],["Marker history","View each measurement"],["Review","Discuss changes with your clinician"]]
+  },
+  "nutrition": {
+    "name":"Nutrition", "colour":"Olive", "icon":"leaf", "heading":"Your daily plan", "cta":"Open today’s plan",
+    "dark":"11 16 9", "panel":"27 30 23", "pale":"236 235 221", "paper":"240 238 226", "deep":"38 44 32", "onPaper":"81 90 72", "line":"125 133 113", "iconDark":"54 75 40",
+    "titles":{"plan":"Your plan","habits":"Your habits","progress":"Your progress"},
+    "descriptions":{"plan":"Meals and supplements","habits":"Your daily routine","progress":"Changes over time"},
+    "summary":"Your plan brings your meals and daily routines together. You can swap a meal or leave a note for your coach.",
+    "rows":[["Breakfast · 07:30","Oats, yoghurt and berries"],["Lunch · 12:30","Rice, chicken and vegetables"],["Dinner · 19:00","Salmon, potatoes and greens"]],
+    "checks":["Plan tomorrow’s meals","Record how you feel after training"],
+    "inline":{"plan":["Breakfast · 07:30","Oats, yoghurt and berries.","Swap a meal or leave a note for your coach."],"habits":["Today","Plan tomorrow’s meals.","Record how you feel after training."],"progress":["Your check-ins","Energy levels and training notes.","See what changes over time."]},
+    "progressSummary":"Review your check-ins with your coach to see what changes over time.",
+    "progressRows":[["Monday · 19 October","Steady energy"],["Tuesday · 20 October","Afternoon dip"],["Wednesday · 21 October","Not recorded yet"]]
+  },
+  "mind": {
+    "name":"Mental fitness", "colour":"Violet", "icon":"brain", "heading":"Your mental fitness", "cta":"Explore your practice",
+    "dark":"12 9 15", "panel":"30 25 36", "pale":"236 227 240", "paper":"244 237 246", "deep":"43 31 49", "onPaper":"79 64 88", "line":"135 121 145", "iconDark":"86 59 103",
+    "titles":{"plan":"Your practice","habits":"Your routine","progress":"Your progress"},
+    "descriptions":{"plan":"Daily visualisations","habits":"Build a daily practice","progress":"Sessions and check-ins"},
+    "summary":"Choose a guided practice for your day or prepare for an upcoming event. Keep your sessions together in your performance plan.",
+    "rows":[["Daily practice","A short guided visualisation"],["Event preparation","Prepare for your next performance"],["Live sessions","Explore upcoming sessions"]],
+    "checks":["Choose today’s practice","Record how the session felt"],
+    "inline":{"plan":["Daily practice","A guided visualisation.","Choose a session for today or your next event."],"habits":["Your routine","Make time for your practice.","Record how each session feels."],"progress":["Your practice history","Sessions and check-ins.","Review your routine with your coach."]},
+    "progressSummary":"See your completed practices and personal check-ins together. Choose what you share with your coach.",
+    "progressRows":[["Your sessions","Completed practices"],["Check-ins","Your notes after each session"],["Coach sharing","Choose what to share"]]
+  },
+  "recovery": {
+    "name":"Recovery", "colour":"Blue", "icon":"moon", "heading":"Your recovery", "cta":"View your recovery",
+    "dark":"7 12 17", "panel":"22 30 40", "pale":"225 234 243", "paper":"236 242 247", "deep":"25 38 50", "onPaper":"53 73 90", "line":"112 132 150", "iconDark":"42 69 98",
+    "titles":{"plan":"Your recovery","habits":"Your routine","progress":"Your trends"},
+    "descriptions":{"plan":"Sleep and rest","habits":"Your evening routine","progress":"Sleep and HRV"},
+    "summary":"Bring your wearable summaries and evening routine together. View individual trends with their dates and device source.",
+    "rows":[["Sleep","Your nightly summary"],["Wearables","Connected device trends"],["Routine","Your evening plan"]],
+    "checks":["Review your sleep summary","Complete your evening check-in"],
+    "inline":{"plan":["Your recovery","Sleep and wearable summaries.","Open each trend to see its source and dates."],"habits":["Your evening routine","Keep your routine together.","Add a note about how you feel."],"progress":["Your trends","Sleep and HRV history.","Compare like-for-like device measurements."]},
+    "progressSummary":"Follow your sleep and HRV measurements over time. Keep the device source and measurement dates visible.",
+    "progressRows":[["Sleep history","Nightly measurements"],["HRV","Trends from the same device"],["Check-ins","How you felt each day"]]
+  },
+  "training": {
+    "name":"Training", "colour":"Ochre", "icon":"activity", "heading":"Your training", "cta":"Open today’s session",
+    "dark":"16 11 5", "panel":"36 29 18", "pale":"242 229 202", "paper":"247 240 224", "deep":"47 36 19", "onPaper":"91 72 40", "line":"147 128 93", "iconDark":"110 77 24",
+    "titles":{"plan":"Your session","habits":"Your routine","progress":"Your progress"},
+    "descriptions":{"plan":"Today’s training","habits":"Build consistency","progress":"Workload and performance"},
+    "summary":"See your planned session, then record how it felt. Your coach can review your feedback alongside your training history.",
+    "rows":[["Warm-up","Prepare for your session"],["Main session","Your planned workout"],["Review","Log how the session felt"]],
+    "checks":["Review today’s session","Complete your post-session notes"],
+    "inline":{"plan":["Today’s session","Your planned workout.","Open the session for its steps and duration."],"habits":["Your routine","Build consistency.","Record your session and how it felt."],"progress":["Training history","Workload and session notes.","Review your progress with your coach."]},
+    "progressSummary":"Review your completed sessions and feedback with your coach. See how your training changes over time.",
+    "progressRows":[["Training log","Completed sessions"],["Workload","Your training over time"],["Session notes","Your feedback for your coach"]]
+  }
+}

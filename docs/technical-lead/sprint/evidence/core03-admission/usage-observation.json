@@ -1,0 +1,12 @@
+{
+  "observedAt": "2026-09-30T16:23:13Z",
+  "scope": "Account-wide; not attributable task spend",
+  "ordinaryUsageAllowed": true,
+  "fiveHourUsedPercent": 26,
+  "weeklyUsedPercent": 27,
+  "creditBalance": "0",
+  "resetCredits": 0,
+  "tlPurchasedOrResetCredits": false,
+  "taskCodingCashCost": "UNKNOWN",
+  "infrastructureChangeThisSlice": false
+}

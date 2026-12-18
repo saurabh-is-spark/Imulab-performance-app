@@ -1,0 +1,12 @@
+✔ anchor collector: one millisecond after local clock is diagnostic, never source/runtime acceptance (6.076875ms)
+✔ anchor collector: after both independent clocks is diagnostic, never source/runtime acceptance (1.604959ms)
+✔ anchor collector: after issuance second only is diagnostic, never source/runtime acceptance (1.3375ms)
+✔ session-anchor: diagnostic collection does not relax ordinary JWT temporal validation (7.158417ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 55.176

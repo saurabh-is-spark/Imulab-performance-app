@@ -1,0 +1,600 @@
+$ node tests/security/audit-probe.mjs
+{
+  "snapshot": "ed91dcdd59e6525d4892ef0ec22870cf6a624561",
+  "runtimeMode": "production",
+  "scope": "Independent two-athlete synthetic fixture; in-process read probes, real provider projection code and fake HTTP transport; no listener or live vendor",
+  "resultKind": "OBSERVATION ONLY: not trusted-session or functional integration evidence",
+  "originalReproducer": "tests/security/fixtures/audit-probe.mjs retained unchanged for a6f4acf",
+  "observations": [
+    {
+      "method": "GET",
+      "path": "/panels",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 2,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/clients/athlete-a/panels",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 1,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "authorization": "absent",
+      "status": 403,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/users/by-email",
+      "authorization": "absent",
+      "status": 403,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/partners/coach-a/clients",
+      "authorization": "absent",
+      "status": 403,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/admin/wearables/clients",
+      "authorization": "absent",
+      "status": 200,
+      "itemCount": 0,
+      "credentialFieldCount": 0
+    },
+    {
+      "method": "GET",
+      "path": "/clients/athlete-a/wearables/garmin/cycle",
+      "authorization": "absent",
+      "status": 200,
+      "credentialFieldCount": 0,
+      "cachedCycleExposed": false
+    },
+    {
+      "path": "/clients/athlete-a/panels",
+      "authorization": "forged",
+      "status": 200
+    },
+    {
+      "path": "/partners/coach-a/clients/athlete-a/panels",
+      "scope": "systems",
+      "status": 200,
+      "itemCount": 0
+    },
+    {
+      "revokedPartnerStatus": 200,
+      "revokedPartnerResultCount": 0,
+      "alternativeAnonymousStatus": 200,
+      "alternativeAnonymousClientResultCount": 1
+    }
+  ],
+  "providerMethodCount": 63,
+  "routes": [
+    {
+      "name": "authenticate",
+      "method": "POST",
+      "path": "/auth/login",
+      "routePresence": "present",
+      "coverage": "demo-only",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getUserByEmail",
+      "method": "GET",
+      "path": "/users/by-email",
+      "routePresence": "present",
+      "coverage": "disabled-server",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPanelsByClientId",
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPanelById",
+      "method": "GET",
+      "path": "/panels/audit",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPanelForClientById",
+      "method": "GET",
+      "path": "/clients/3/panels/audit",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPanelForPartnerById",
+      "method": "GET",
+      "path": "/partners/2/panels/audit",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPanelsForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/panels",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPanels",
+      "method": "GET",
+      "path": "/clients/3/panels",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getUsersByRole",
+      "method": "GET",
+      "path": "/users",
+      "routePresence": "present",
+      "coverage": "disabled-server",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "updateUserProfilePhoto",
+      "method": "PUT",
+      "path": "/users/audit/profile-photo",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "linkClientToPartnerByIds",
+      "method": "POST",
+      "path": "/admin/links",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "linkClientToPartner",
+      "method": "POST",
+      "path": "/clients/link-partner",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "assignClientToPartner",
+      "method": "POST",
+      "path": "/admin/links",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getClientsByPartnerId",
+      "method": "GET",
+      "path": "/partners/2/clients",
+      "routePresence": "present",
+      "coverage": "disabled-server",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerClientInvites",
+      "method": "GET",
+      "path": "/partners/2/client-invites",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "createPartnerClientInvite",
+      "method": "POST",
+      "path": "/partners/2/client-invites",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerMetrics",
+      "method": "GET",
+      "path": "/partners/2/metrics",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "createPanelForClient",
+      "method": "POST",
+      "path": "/clients/3/panels",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getProductsCatalog",
+      "method": "GET",
+      "path": "/catalog/products",
+      "routePresence": "present",
+      "coverage": "stub",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getCarePlansForClient",
+      "method": "GET",
+      "path": "/clients/3/care-plans",
+      "routePresence": "present",
+      "coverage": "stub",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getCarePlansForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/care-plans",
+      "routePresence": "present",
+      "coverage": "stub",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "createAutoCarePlanDraft",
+      "method": "POST",
+      "path": "/partners/2/clients/3/care-plans/auto-draft",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "rebuildCarePlanDraftWithAi",
+      "method": "POST",
+      "path": "/partners/2/care-plans/audit/ai-rebuild",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "updatePartnerCarePlanDraft",
+      "method": "PATCH",
+      "path": "/partners/2/care-plans/audit",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "sendCarePlanToClient",
+      "method": "POST",
+      "path": "/partners/2/care-plans/audit/send",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "respondToCarePlan",
+      "method": "POST",
+      "path": "/clients/3/care-plans/audit/response",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "purchaseCarePlanProducts",
+      "method": "POST",
+      "path": "/clients/3/care-plans/audit/purchase",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getProductOrdersForClient",
+      "method": "GET",
+      "path": "/clients/3/product-orders",
+      "routePresence": "present",
+      "coverage": "stub",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getProductOrdersForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/product-orders",
+      "routePresence": "present",
+      "coverage": "stub",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerCommissionSummary",
+      "method": "GET",
+      "path": "/partners/2/commissions/summary",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerCommissionLedger",
+      "method": "GET",
+      "path": "/partners/2/commissions/ledger",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getAdminCommissionLedger",
+      "method": "GET",
+      "path": "/admin/commissions/ledger",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "markCommissionsPaid",
+      "method": "POST",
+      "path": "/admin/commissions/mark-paid",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerCoachWorkspace",
+      "method": "GET",
+      "path": "/partners/2/coach-workspace",
+      "routePresence": "present",
+      "coverage": "placeholder",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "updatePartnerCoachProfile",
+      "method": "PATCH",
+      "path": "/partners/2/coach-profile",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "updatePartnerPayoutBankDetails",
+      "method": "PATCH",
+      "path": "/partners/2/payout-bank-details",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerNotifications",
+      "method": "GET",
+      "path": "/partners/2/notifications",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "markPartnerNotificationsRead",
+      "method": "POST",
+      "path": "/partners/2/notifications/mark-read",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "sendAdminEmailBroadcast",
+      "method": "POST",
+      "path": "/admin/email-broadcasts",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getAdminEmailBroadcasts",
+      "method": "GET",
+      "path": "/admin/email-broadcasts",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getPartnerDirectoryProfile",
+      "method": "GET",
+      "path": "/partners/2/directory-profile",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "preparePartnerDirectoryProfile",
+      "method": "POST",
+      "path": "/partners/2/directory-profile/prepare",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getWebsiteDirectoryExport",
+      "method": "GET",
+      "path": "/website-directory/export",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "updatePartnerSubscriptionPlan",
+      "method": "PUT",
+      "path": "/partners/2/subscription",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getDataSharingConsent",
+      "method": "GET",
+      "path": "/clients/3/partners/2/consent",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "upsertDataSharingConsent",
+      "method": "PUT",
+      "path": "/clients/3/partners/2/consent",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "revokeDataSharingConsent",
+      "method": "POST",
+      "path": "/clients/3/partners/2/consent/revoke",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "sharePanelWithPartner",
+      "method": "POST",
+      "path": "/clients/3/panels/audit/share",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getAuditEventsForClient",
+      "method": "GET",
+      "path": "/clients/3/audit-events",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getAuditEventsForPartnerClient",
+      "method": "GET",
+      "path": "/partners/2/clients/3/audit-events",
+      "routePresence": "missing",
+      "coverage": "missing",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getWearableProviders",
+      "method": "GET",
+      "path": "/wearables/providers",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getWearableProviderFlags",
+      "method": "GET",
+      "path": "/wearables/flags",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getWearableInsightForClient",
+      "method": "GET",
+      "path": "/clients/3/wearables",
+      "routePresence": "present",
+      "coverage": "held-projection",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "connectWearableProviderForClient",
+      "outcome": "Garmin rejected before HTTP",
+      "coverage": "disabled-before-http",
+      "intendedBackendPath": "/clients/3/wearables/garmin/connect",
+      "routePresence": "missing",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/connect",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "disconnectWearableProviderForClient",
+      "outcome": "Garmin rejected before HTTP",
+      "coverage": "disabled-before-http",
+      "intendedBackendPath": "/clients/3/wearables/garmin/disconnect",
+      "routePresence": "missing",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/disconnect",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "beginWearableCloudConnection",
+      "outcome": "Garmin rejected before HTTP",
+      "coverage": "disabled-before-http",
+      "intendedBackendPath": "/clients/3/wearables/garmin/oauth/start",
+      "routePresence": "present",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/oauth/start",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "completeWearableCloudConnection",
+      "outcome": "Garmin rejected before HTTP",
+      "coverage": "disabled-before-http",
+      "intendedBackendPath": "/clients/3/wearables/garmin/oauth/complete",
+      "routePresence": "present",
+      "alternateProvider": {
+        "provider": "oura",
+        "path": "/clients/3/wearables/oura/oauth/complete",
+        "routePresence": "missing"
+      }
+    },
+    {
+      "name": "getWearableSyncStatusesForClient",
+      "method": "GET",
+      "path": "/clients/3/wearables/sync-status",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getWearableAdminSnapshots",
+      "method": "GET",
+      "path": "/admin/wearables/clients",
+      "routePresence": "present",
+      "coverage": "stub",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getClientAiSummary",
+      "method": "POST",
+      "path": "/clients/3/ai/summary",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getClientAiRecommendations",
+      "method": "POST",
+      "path": "/clients/3/ai/recommendations",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "getClientAiQaAnswer",
+      "method": "POST",
+      "path": "/clients/3/ai/qa",
+      "routePresence": "present",
+      "coverage": "routed-unverified",
+      "outcome": "Captured with representative response; route presence compared from source; operation not executed"
+    },
+    {
+      "name": "logOnboardingPolicyAcceptance",
+      "coverage": "noop",
+      "outcome": "No HTTP request"
+    }
+  ]
+}

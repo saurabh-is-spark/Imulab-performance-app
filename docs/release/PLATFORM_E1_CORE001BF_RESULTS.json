@@ -1,0 +1,132 @@
+{
+  "candidate": "001bf2766cc6505e8a1db5b09f7048d5aa3be38a",
+  "generatedAt": "2026-10-09T10:17:45.067Z",
+  "evidenceClass": "local_injected",
+  "node": "v24.13.0",
+  "status": "OFFLINE_CHECKS_PASS_NOT_MANAGED_RELEASE",
+  "results": [
+    {
+      "id": "QA-E1-CONTROLS-AND-REDACTION",
+      "observations": {
+        "modes": [
+          {
+            "mode": "observe",
+            "status": "OBSERVED_NOT_ACCEPTED",
+            "transportCalls": 16,
+            "syntheticResidual": 0
+          },
+          {
+            "mode": "logout-local",
+            "status": "OBSERVED_NOT_ACCEPTED",
+            "transportCalls": 22,
+            "syntheticResidual": 0
+          },
+          {
+            "mode": "logout-global",
+            "status": "OBSERVED_NOT_ACCEPTED",
+            "transportCalls": 22,
+            "syntheticResidual": 0
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-EVERY-PREFLIGHT-GATE",
+      "observations": {
+        "blockedGates": [
+          "projectReviewed",
+          "signupDisabled",
+          "dataApiDisabled",
+          "noEmailCanaryPassed",
+          "protectedBindingsReviewed",
+          "fixtureAllowlistReviewed",
+          "cleanupApproved"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-FIXED-ORIGIN-AND-SECRET-ERRORS",
+      "observations": {
+        "originVariantsBlocked": 4,
+        "resolverErrorRedacted": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-IDENTITY-ISOLATION",
+      "observations": {
+        "conflictingEmailAndSubjectBlocked": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-SOURCE-COMMIT-TYPE-LEAK",
+      "observations": {
+        "status": "BLOCKED",
+        "transportCalls": 0,
+        "syntheticPrivateValueDisclosed": false,
+        "scope": "Programmatic config object; not a remotely exploitable JSON-only input or real credential"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-UNEXPECTED-REFRESH-MUTATION",
+      "observations": {
+        "status": "BLOCKED",
+        "reason": "EXPECTED_REVOCATION_NOT_OBSERVED",
+        "cleanup": "OPERATOR_RECONCILIATION_REQUIRED",
+        "syntheticResidual": 1,
+        "scope": "In-memory provider deliberately issues an unexpected new session on the negative refresh probe"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-CLEANUP-INVALID-TOKEN-IS-NOT-REVOCATION",
+      "observations": {
+        "status": "BLOCKED",
+        "cleanup": "OPERATOR_RECONCILIATION_REQUIRED",
+        "syntheticResidual": 3,
+        "scope": "Provider rejects cleanup bearer authentication without deleting synthetic sessions"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "QA-E1-UNCERTAIN-CLEANUP-AND-BOUNDS",
+      "observations": {
+        "uncertaintyBlocks": true,
+        "transportCalls": 16
+      },
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "probes": 8,
+    "pass": 8,
+    "needsFix": 0
+  },
+  "sourceIntegrity": {
+    "verifiedFiles": 8,
+    "unchangedBeforeAndAfter": true
+  },
+  "qaSourceSha256": {
+    "review-14f5c87.mjs": "12d6719228b1bf7e939e0d601c525f5244cd3f5ca1caf330b46e2c9c01c373dd",
+    "offline-review-guard.mjs": "f9c5583d2d3672003be6918f3a764e90b897b5e923d00c31109f70f418cd1585"
+  },
+  "managedCalls": 0,
+  "networkAttempts": 0,
+  "persistentFixturesCreated": 0,
+  "limits": [
+    "No managed provider behavior claimed",
+    "No P0/P1 exploit established by these offline counterexamples",
+    "Programmatic config coercion and injected provider outcomes are synthetic",
+    "Original-session-start and transaction-current authority remain BLOCKED",
+    "Canonical QA counts and all release holds unchanged"
+  ],
+  "command": "node tests/security/platform-e1/review-14f5c87.mjs '/private/tmp/imulab-qa-e1-001bf27.zOfDVV' /private/tmp/imulab-qa-e1-001bf27-review.json 001bf2766cc6505e8a1db5b09f7048d5aa3be38a",
+  "exitCode": 0,
+  "originalReviewCommit": "9afa54b605cdd43da8c2877f400fc9ca012b3306",
+  "disposition": "ACCEPTABLE_FOR_TEST_ONLY_INTEGRATION",
+  "candidateSuiteRerunByQaInDelta": false
+}

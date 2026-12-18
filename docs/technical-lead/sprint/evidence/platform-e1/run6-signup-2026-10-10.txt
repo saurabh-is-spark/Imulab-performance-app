@@ -1,0 +1,230 @@
+Window: "Sign In / Providers | Authentica…ing | IMULAB Staging | Supabase", App: Google Chrome.
+0 standard window URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Secondary Actions: Raise, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+	1 container URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Google Chrome – Christy (imulab.co)
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop-up button View site information
+					9 text field (settable) Address and search bar, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers, Placeholder: Ask Google or type a URL
+					10 button Install Supabase Studio
+					11 button Bookmark this tab
+				12 pop-up button Extensions
+				13 button Work
+				14 pop-up button Finish update
+			15 toolbar Bookmarks
+				16 toolbar Saved tab groups
+					17 saved tab group button  🔎 IMULAB staging verification group – Opened
+					18 saved tab group button  🔎 IMULAB bounded identity proof group – Opened
+					19 button Tab groups
+				20 splitter Separator
+				21 bookmark button Corporate Health
+				22 bookmark button Inbox (922) - hello@imulab.co - Imulab Mail
+				23 pop-up button Menu containing hidden bookmarks
+				24 bookmark folder button All Bookmarks
+				25 splitter Separator
+			26 container
+				27 scroll area
+					28 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+						29 container
+							30 link Skip to content, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers#main
+							31 container
+								32 link Supabase Back to organization home, Value: supabase.com/dashboard/organizations
+								33 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								34 pop-up button Show organizations
+								35 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								36 pop-up button Show organization projects
+								37 link main PRODUCTION, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+								38 pop-up button Show project branches
+								39 button Connect
+								40 pop-up button Feedback
+								41 pop-up button Search...
+								42 button Help
+								43 button Advisor Center
+								44 button SQL Editor
+								45 button AI Assistant
+								46 pop-up button IMULABUK
+									47 image IMULABUK
+							48 container
+								49 container
+									50 content list
+										51 link Project Overview, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+										52 link Table Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/editor
+										53 link SQL Editor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/sql
+									54 content list
+										55 link Database, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/schemas
+										56 link Authentication, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+										57 link Storage, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/storage/files
+										58 link Edge Functions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/functions
+										59 link Compute NEW, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/compute
+										60 link Realtime, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+									61 content list
+										62 link Advisors, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/advisors/security
+										63 link Observability, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/observability
+										64 link Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/logs
+										65 link Integrations, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/integrations
+									66 content list
+										67 link Project Settings, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/settings/general
+								68 pop-up button Sidebar control
+							69 container
+								70 container
+									71 heading Authentication, Value: 4
+										72 text Authentication
+									73 container Sidebar, Secondary Actions: Cancel
+										74 content list
+											75 text MANAGE
+											76 link Users, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/users
+											77 link OAuth Apps, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/oauth-apps
+											78 text NOTIFICATIONS
+											79 link Emails, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/templates
+											80 text CONFIGURATION
+											81 link Policies, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/database/policies
+											82 link Sign In / Providers, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+											83 link Passkeys BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/passkeys
+											84 link OAuth Server BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/oauth-server
+											85 link Sessions, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/sessions
+											86 link Rate Limits, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/rate-limits
+											87 link Multi-Factor, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/mfa
+											88 link URL Configuration, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/url-configuration
+											89 link Attack Protection, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/protection
+											90 link Auth Hooks BETA, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+											91 link Audit Logs, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/audit-logs
+											92 link Performance, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/performance
+								93 container
+									94 heading Sign In / Providers, Value: 1
+										95 text Sign In / Providers
+									96 text Configure authentication providers and login methods for your users
+									97 container Secondary Actions: Cancel
+										98 link Supabase Auth, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers
+										99 link Third-Party Auth, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/third-party
+									100 heading User Signups, Value: 2
+										101 text User Signups
+									102 container
+										103 switch Allow new users to sign up, Value: off
+										104 text Allow new users to sign up If this is disabled, new users will not be able to sign up to your application
+									105 container
+										106 switch Allow manual linking, Value: off
+										107 text Allow manual linking Enable
+										108 link manual linking APIs, Value: supabase.com/docs/guides/auth/auth-identity-linking#manual-linking-beta
+										109 text for your project
+									110 container
+										111 switch Allow anonymous sign-ins, Value: off
+										112 text Allow anonymous sign-ins Enable
+										113 link anonymous sign-ins, Value: supabase.com/docs/guides/auth/auth-anonymous
+										114 text for your project
+									115 container
+										116 switch Confirm email, Value: on
+										117 text Confirm email Users will need to confirm their email address before signing in for the first time
+									118 button (disabled) Save changes
+									119 heading Auth Providers, Value: 2
+										120 text Auth Providers
+									121 text Authenticate your users through a suite of providers and login methods
+									122 button Email auth icon Email ENABLED
+									123 button Phone auth icon Phone DISABLED
+									124 button SAML 2.0 auth icon SAML 2.0 DISABLED
+									125 button Web3 Wallet auth icon Web3 Wallet DISABLED
+									126 button Apple auth icon Apple DISABLED
+									127 button Azure auth icon Azure DISABLED
+									128 button Bitbucket auth icon Bitbucket DISABLED
+									129 button Discord auth icon Discord DISABLED
+									130 button Facebook auth icon Facebook DISABLED
+									131 button Figma auth icon Figma DISABLED
+									132 button GitHub auth icon GitHub DISABLED
+									133 button GitLab auth icon GitLab DISABLED
+									134 button Google auth icon Google DISABLED
+									135 button Kakao auth icon Kakao DISABLED
+									136 button KeyCloak auth icon KeyCloak DISABLED
+									137 button LinkedIn (OIDC) auth icon LinkedIn (OIDC) DISABLED
+									138 button Notion auth icon Notion DISABLED
+									139 button Twitch auth icon Twitch DISABLED
+									140 button X / Twitter (OAuth 2.0) auth icon X / Twitter (OAuth 2.0) DISABLED
+									141 button Twitter (Deprecated) auth icon Twitter (Deprecated) DISABLED
+									142 button Slack (OIDC) auth icon Slack (OIDC) DISABLED
+									143 button Slack (Deprecated) auth icon Slack (Deprecated) DISABLED
+									144 button Spotify auth icon Spotify DISABLED
+									145 button WorkOS auth icon WorkOS DISABLED
+									146 button Zoom auth icon Zoom DISABLED
+									147 heading Custom Providers, Value: 2
+										148 text Custom Providers
+									149 text NEW
+									150 text Configure OAuth/OIDC providers for this project using your own issuer or endpoints.
+									151 link Docs, Value: supabase.com/docs/guides/auth/custom-oauth-providers
+									152 container
+										153 text field (settable) Search custom providers
+										154 image
+									155 pop-up button Provider Type
+									156 pop-up button Status
+									157 button New Provider
+									158 container
+										159 table
+											160 row
+												161 column header
+													162 button NAME
+												163 column header
+													164 button IDENTIFIER
+												165 column header
+													166 button TYPE
+												167 column header
+													168 text ENABLED
+												169 column header
+											170 row
+												171 cell 0-4
+													172 text No custom providers found
+							173 container
+								174 button Close banner
+								175 text PREVIEW
+								176 text User growth
+								177 text Track how your user base is trending.
+								178 container
+									179 text select date_trunc('week', last_sign_in_at) as week, count(distinct id) as active_users
+								180 text Explorer & Notebooks
+								181 text New unified workspace for querying data and chatting with Assistant.
+								182 button Enable Explorer
+							183 text Sign In / Providers | Authentication | Supabase
+			184 pop-up button Tab search
+			185 container
+				186 tab group
+					187 tab (settable, boolean) Open ChatGPT Desktop - Memory usage - 270 MB, Value: off
+					188 tab group  group 🔐 Symphony GitHub credentials – 1 Tab, •  Confirm access – Collapsed
+					189 tab (settable, boolean) Users | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 391 MB, Value: off
+					190 tab (settable, boolean) Google Docs, Value: off
+					191 tab (settable, boolean) Eurofins Clinical Diagnostics Laboratory Update Newsletters, Value: off
+					192 tab (settable, boolean) Free Cloud Computing Services - AWS Free Tier, Value: off
+					193 tab (settable, boolean) Amazon Web Services Sign-In - Memory usage - 242 MB, Value: off
+					194 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 440 MB, Value: off
+					195 tab (selected, settable, boolean) Value: on, Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase - Memory usage - 457 MB
+						196 button Close
+					197 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 473 MB, Value: off
+					198 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 512 MB, Value: off
+					199 tab (settable, boolean) Review GitHub Access Plan - Memory usage - 395 MB, Value: off
+					200 tab (settable, boolean) IMU LAB | Admin - Memory usage - 141 MB, Value: off
+					201 tab (settable, boolean) Advertise in ChatGPT | OpenAI Ads, Value: off
+					202 tab (settable, boolean) Research David Stalker, Value: off
+					203 tab (settable, boolean) Implement Multiagent App Build, Value: off
+					204 tab (settable, boolean) David Meeting Plan, Value: off
+					205 tab (settable, boolean) Mind Map (1).svg, Value: off
+					206 tab group  group 🔎 IMULAB bounded identity proof – 1 Tab, •  Users | Authentication | imulab-staging | IMUL… – Expanded
+					207 tab (settable, boolean) Value: off, Users | Authentication | imulab-staging | IMULAB Staging | Supabase – Part of group 🔎 IMULAB bounded identity proof - Memory usage - 280 MB
+					208 tab (settable, boolean) Discord | #general | Imulab - Memory usage - 328 MB, Value: off
+					209 tab (settable, boolean) Branches · imulabAdminSupport/imulab-backend - Memory usage - 198 MB, Value: off
+					210 tab (settable, boolean) imulabAdminSupport/imulab-admin - Memory usage - 350 MB, Value: off
+			211 button New tab
+			212 button Open Gemini in Chrome
+	213 close button
+	214 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	215 minimise button
+216 menu bar
+	217 Chrome
+	218 File
+	219 Edit
+	220 View
+	221 History
+	222 Bookmarks
+	223 Profiles
+	224 Tab
+	225 Window
+	226 Help
+
+The focused UI element is 28 HTML content Sign In / Providers | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/providers

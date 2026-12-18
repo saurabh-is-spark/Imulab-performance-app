@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-09",
+  "sourceCommit": "14f5c87e15ce87b1e374425cb25f791c37617cfb",
+  "parentCommit": "7a38992d20b3060d0cd09ad97bbcf1eec5d5398f",
+  "branch": "codex/sprint-core-e1",
+  "preservedBy": "TL, owner-authored files unchanged after usage failure",
+  "scope": "test-only preparation",
+  "files": {
+    "imulab-backend/test/core/platform-e1/fixture.mjs": "190ecba958e35c7b7fc86d31ba603098473beafdff831ef6419ecb1ddc9a1469",
+    "imulab-backend/test/core/platform-e1/offline.mjs": "ecdc2b551f768c53bf77abcce55e964e0a1d578255699f3742617e9c64f50df4",
+    "imulab-backend/test/core/platform-e1/probe.mjs": "4afcc7835406115cd688c2bcd22ccc4d05c730c4788798279e020c8381d870e2",
+    "imulab-backend/test/core/platform-e1/probe.test.mjs": "b5150bfd5565d24343ae6f8712729f9df310e274a28db04e99e00d5e80144a06"
+  },
+  "validation": {
+    "command": "node --test imulab-backend/test/core/platform-e1/probe.test.mjs",
+    "tests": 15,
+    "passed": 15,
+    "failed": 0,
+    "managedCalls": 0,
+    "offlineModes": [
+      "observe",
+      "logout-local",
+      "logout-global"
+    ]
+  },
+  "independentQA": {
+    "commit": "9afa54b",
+    "result": "3 P2 issues;5 of8 groups pass; no P0/P1 exploit established"
+  },
+  "managedExecutionReleased": false,
+  "CORE05Accepted": false,
+  "integrationAccepted": false,
+  "limitations": [
+    "Managed provider/API behavior not proven",
+    "Protected credential binding/operator entry point not supplied",
+    "Original session-start provenance unproven",
+    "Transaction-current provider authority unproven",
+    "CORE handoff interrupted; no completion claim"
+  ],
+  "review": "CORE_E1_HARNESS_REVIEW_2026-10-09.md"
+}

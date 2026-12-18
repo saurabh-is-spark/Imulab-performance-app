@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-09-29T16:03:37.342085+00:00",
+  "provider": "Supabase",
+  "account": "IMULABUK",
+  "browserAccess": "RESTORED",
+  "authenticatedOrganizationInventory": "No organizations; Create an organization shown",
+  "preparedOrganization": {
+    "name": "IMULAB Staging",
+    "type": "Company",
+    "companySize": "UI default 1-10; unverified",
+    "plan": "Pro",
+    "quotedMonthlyBaseUsd": 25,
+    "spendCap": true
+  },
+  "workflow": "Create organization advanced to required billing information; no completed creation observed",
+  "userAction": "Complete actual business billing information directly on the existing Supabase tab; no details in chat",
+  "paymentSubmitted": false,
+  "organizationCreated": false,
+  "projectCreated": false,
+  "managedQueriesRun": false,
+  "managedPrivilegeChanges": false,
+  "releaseCommit": "2f886d63502ecaaa08ef593afa9405c38189d37f",
+  "candidateCommit": "dfc91087b7850244b5203e2448fd77091b2f2e6d",
+  "limits": [
+    "No payment details, secure iframe URLs, credentials or billing address retained",
+    "Micro/eu-central-1 and compute-credit quote still require project-form verification",
+    "No additional baseline spending approval requested"
+  ]
+}

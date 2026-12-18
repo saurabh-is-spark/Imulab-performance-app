@@ -1,0 +1,39 @@
+{
+  "recordedAt": "2026-09-29T16:09:50.839283+00:00",
+  "organization": {
+    "id": "jmqomwigqnlmtjjvqwot",
+    "name": "IMULAB Staging",
+    "plan": "Pro",
+    "spendCapEnabled": true,
+    "billingCycle": "2026-09-29/2026-10-29",
+    "currentCostUsd": 25,
+    "projectedCostUsd": 25,
+    "settledInvoiceVerified": false,
+    "existingProjects": 0
+  },
+  "projectForm": {
+    "name": "imulab-staging",
+    "compute": "Micro 1GB shared",
+    "hourlyComputeUsd": 0.01344,
+    "monthlyComputeApproxUsd": 10,
+    "region": "eu-central-1",
+    "regionLabel": "Central EU (Frankfurt)",
+    "dataApiEnabled": false,
+    "automaticTableExposure": false,
+    "automaticRlsEventTrigger": false,
+    "githubIntegrationSelected": false,
+    "passwordEnteredByAgent": false,
+    "created": false
+  },
+  "includedMonthlyComputeCreditUsd": 10,
+  "computeCreditSource": "https://supabase.com/docs/guides/platform/manage-your-usage/compute",
+  "userHandoff": "Generate/save/enter the database password privately and submit the prepared form; browser credential policy requires user action",
+  "managedQueriesRun": 0,
+  "managedPrivilegeChanges": 0,
+  "applicationDeployed": false,
+  "notes": [
+    "User reported billing step done; organization and plan verified through dashboard",
+    "Distinct IMULAB organization visible in selector; not modified or investigated",
+    "No credentials, billing address, payment method or secure iframe content retained"
+  ]
+}

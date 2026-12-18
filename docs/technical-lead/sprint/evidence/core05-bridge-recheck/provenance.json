@@ -1,0 +1,22 @@
+{
+  "date": "2026-09-29T09:18:01.466726+00:00",
+  "originalQaCommit": "c611bd46f92b30fc55f91d79c6eb7da9ae1b8211",
+  "originalQaHarnessUncommitted": true,
+  "originalQaHarnessSha256": "45cbe696c048686ec41f4b8d5ec176e00b6a206b4da6c9bbf6f88dc75a9aed9d",
+  "tlAdaptations": [
+    "Explicit immutable candidate parameter and repository-root parameter",
+    "Correct TEMP expectation to same-connection 42501/app503/no mutation/recovery",
+    "Relabel execution as TL rather than QA task acceptance"
+  ],
+  "originalRunClassification": {
+    "pass": 5,
+    "confirmedRuntimeDefects": [
+      "Missing MAINTAIN privilege rejection",
+      "Missing invoker guard configuration validation"
+    ],
+    "testExpectationIssue": "TEMP result42501 was safe denial; independently proved app503/rollback/recovery"
+  },
+  "initialToolFailure": "Missing pinned native PostgreSQL symlinks; zero clusters started; not eight product failures; repaired17 package-confined links using reviewed installed script",
+  "managedConnections": 0,
+  "coreRuntimeIntegrated": false
+}

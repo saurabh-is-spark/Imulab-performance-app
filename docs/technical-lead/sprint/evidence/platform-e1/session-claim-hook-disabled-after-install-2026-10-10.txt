@@ -1,0 +1,12 @@
+Relevant post-install UI excerpts, observed 2026-10-10T10:58:55.858Z
+					29 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks
+								34 link IMULAB Staging PRO, Value: supabase.com/dashboard/org/jmqomwigqnlmtjjvqwot
+								36 link imulab-staging, Value: supabase.com/dashboard/project/rmypuzdijophgopiyixy
+									99 heading Hooks, Value: 2
+									101 pop-up button Add hook
+									103 text Send Email hook Will be called by Supabase Auth each time an email message needs to be sent. Type Postgres function Schema
+									104 text field (disabled) Schema, Help: imulab_staging_controls
+									107 text field (disabled) Function, Help: deny_auth_email
+									110 text ENABLED
+									111 pop-up button Open actions for Send Email hook
+The focused UI element is 29 HTML content Auth Hooks | Authentication | imulab-staging | IMULAB Staging | Supabase, URL: supabase.com/dashboard/project/rmypuzdijophgopiyixy/auth/hooks

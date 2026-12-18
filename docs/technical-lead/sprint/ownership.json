@@ -1,0 +1,1303 @@
+{
+  "applicationBaseline": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe",
+  "source": "docs/technical-lead/OWNERSHIP.md",
+  "sourceSha256": "26dfc2ea0ab27b57080c3756164cdc57b070fdec6755ebd00a7ab43c2825b484",
+  "existingFiles": {
+    ".gitignore": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/.env.example": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/package-lock.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/package.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/src/handlers/panelHandlers.mjs": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/src/router.mjs": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/.env.example": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/.gitignore": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/.vscode/extensions.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/.vscode/settings.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app.config.js": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app/(protected)/(admin)/_layout.tsx": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app/(protected)/(client)/_layout.tsx": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app/(protected)/(partner)/_layout.tsx": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app/(protected)/(partner)/clients/_layout.tsx": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app/(protected)/_layout.tsx": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/app/_layout.tsx": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/eas.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/eslint.config.js": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/lib/mockDb.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/lib/roleRouting.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/lib/types.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/package-lock.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/package.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/api.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/backend.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/contracts.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/providers/httpBackend.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/providers/hybridBackend.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/providers/mockBackend.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/tsconfig.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/data/.gitkeep": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/claudeClient.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/env.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/handlers/authHandlers.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/http.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/db.mjs": {
+      "owner": "CORE",
+      "tlReview": true
+    },
+    "imulab-backend/src/lab/performanceBaselineSeed.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/seed.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/src/server.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-backend/testClaudeConnection.mjs": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(admin)/email-broadcast.tsx": {
+      "owner": "CORE",
+      "tlReview": false
+    },
+    "imulab-client/app/(auth)/login.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(auth)/signup.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/coach-history.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/coach.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/index.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/onboarding.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/profile-preview.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/profile.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/privacy-policy.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/app/index.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/android-icon-background.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/android-icon-foreground.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/android-icon-monochrome.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/favicon.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/icon.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/partial-react-logo.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/react-logo.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/react-logo@2x.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/react-logo@3x.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/assets/images/splash-icon.png": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/auth/AuthContext.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/AnimatedEntrance.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/AnimatedTabIcon.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/AppErrorBoundary.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/AppLaunchScreen.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/AskJamesHeaderButton.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/AuroraBackground.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/Card.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/CinematicHero.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/ClientBackHeaderButton.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/EditorialPillTabs.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/FloatingTabBarBackground.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/FlowStepper.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/HomeMotionReel.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/PremiumTabBar.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/PressableScale.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/ProductImage.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/ScreenScaffold.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/SkeletonBlock.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/components/SlidingPillTabBar.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/docs/DESIGN_UX_PRINCIPLES.md": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/docs/NORTH_STAR.md": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/apiBaseUrl.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/editorialStackOptions.tsx": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/openingVideoSource.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/sentry.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/support.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/tabBarAnchor.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/tabBarStyles.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/lib/theme.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/services/clientOnboarding.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/services/demoProfilePreview.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/services/jamesHistoryStorage.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/services/nutrition.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-client/services/skipClientOnboarding.ts": {
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    "imulab-backend/src/handlers/labOrderHandlers.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/handlers/labWebhookHandlers.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/adapters/alderley.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/adapters/registry.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/canonical.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/check.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/ids.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/mapToPanel.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/markerCatalog.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/lab/upsert.mjs": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/order-blood-test.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/panel/[id].tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/results.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/retest-calendar.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/retest-alerts.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/panel.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/components/HealthScoreBadge.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/components/MarkerCard.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/components/MarkerRangeBar.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/components/MarkersImprovementModal.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/components/TrendChart.tsx": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/docs/CLINICAL_OVERSIGHT_LEAN.md": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/markerInsights.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/markerKeys.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/markerRange.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/markerSystems.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/markerTrends.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/markerValue.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/panelPdf.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/retestCalendar.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-client/lib/testCatalog.ts": {
+      "owner": "LAB",
+      "tlReview": false
+    },
+    "imulab-backend/src/garmin.mjs": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-backend/src/handlers/garminAuthHandlers.mjs": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-backend/src/handlers/garminWebhookHandlers.mjs": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-backend/src/handlers/wearableHandlers.mjs": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-backend/src/store.mjs": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-backend/src/workers/garminQueueWorker.mjs": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(admin)/wearables.tsx": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/device-health.tsx": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/garmin-debug.tsx": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/docs/garmin-backend-contract.md": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/docs/garmin-integration-plan.md": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/lib/deviceHealth.ts": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/lib/garminContract.ts": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/lib/wearableProviders.ts": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/services/cycleInsights.ts": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/services/deviceHealth.ts": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/services/nativeCycleSync.ts": {
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(admin)/assign-client.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(admin)/index.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/consent-center.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/link-partner.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/plans.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/share-results.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(client)/stack.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/clients/client-results.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/clients/index.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/clients/plan-review.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/clients/recommend-plan.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/dashboard.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/index.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/settings.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/components/AuditTimeline.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/components/CoachRecruitModal.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/components/ProgrammeSectionCard.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/components/WellnessDisclaimer.tsx": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/docs/DIET_NUTRITION_PLAN_BRAINSTORM.md": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/lib/allergyRisk.ts": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/lib/imulabPulse.ts": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/services/allergyRiskCheck.ts": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(admin)/payouts.tsx": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/app/(protected)/(partner)/products.tsx": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/docs/AFFILIATE_GYM_COACH_PROGRAM.md": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/docs/COACH_REFERRAL_BLOOD_TEST.md": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/docs/ORG_ONBOARDING_COACH_VS_GYM.md": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/docs/PRODUCT_ORDERS_API.md": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/lib/currency.ts": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/lib/openExternalCheckout.ts": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-backend/README.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/MVP_TRACKER.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/PARKING_LOT.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/README.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/docs/APP_STORE_PRIVACY.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/docs/EAS_PREVIEW_BUILD.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/docs/HAPPY_PATH_DEMO_SCRIPT.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/docs/LAUNCH_CONFIDENCE.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/docs/QA_TESTFLIGHT_CHECKLIST.md": {
+      "owner": "QA",
+      "tlReview": false
+    },
+    "imulab-client/docs/SENTRY_SETUP.md": {
+      "owner": "QA",
+      "tlReview": false
+    }
+  },
+  "newExactFiles": {
+    "imulab-backend/src/handlers/coachHandlers.mjs": {
+      "owner": "COACH",
+      "tlReview": false
+    },
+    "imulab-client/services/commerce.ts": {
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    "imulab-client/services/mentalPerformance.ts": {
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    "imulab-client/services/expertSessions.ts": {
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    "imulab-client/lib/mentalPerformanceTypes.ts": {
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    "imulab-client/lib/expertSessionTypes.ts": {
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    "imulab-client/config/backendPolicy.js": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-client/services/providers/garminHold.ts": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "WORKFLOW.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/ACCESS_PROGRAMS.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/CANARY_WORKFLOW.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/README.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/SAFE_TEST.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/TL_REVIEW_CORRECTIONS.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/VALIDATION.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/backlog.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/canary-result.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/control.example.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/issues.import.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/versions.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/app_server.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/canary_hooks.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/codex-config.toml": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/control.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/hooks.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/integrity.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/run.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/smoke.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/test_control.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/test_integrity.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/verify.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/INFRASTRUCTURE_REVIEW.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/STAGING_PROPOSAL.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/ACTIVATION_PREPARATION.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/preflight-result.json": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/preflight.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/test_preflight.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "imulab-backend/src/persistence/migrations/0001_repository.sql": {
+      "owner": "CORE",
+      "tlReview": true
+    },
+    "imulab-backend/src/persistence/migrations/0002_legacy_records.sql": {
+      "owner": "CORE",
+      "tlReview": true
+    },
+    "imulab-backend/src/persistence/migrations/0003_trusted_sessions.sql": {
+      "owner": "CORE",
+      "tlReview": true
+    },
+    "imulab-backend/src/persistence/migrations/0004_provider_session_bridge.sql": {
+      "owner": "CORE",
+      "tlReview": true
+    },
+    "tools/symphony/test_canary_hooks.py": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "docs/symphony/CANARY_RUNNER_CONTRACT.md": {
+      "owner": "TL",
+      "tlReview": true
+    },
+    "tools/symphony/github_intake.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Narrow TL-owned isolated runner credential intake and denial evidence, 24 September 2026. No application ownership reassignment."
+    },
+    "tools/symphony/test_github_intake.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Narrow TL-owned isolated runner credential intake and denial evidence, 24 September 2026. No application ownership reassignment."
+    },
+    "tools/symphony/probe_linux.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Narrow TL-owned isolated runner credential intake and denial evidence, 24 September 2026. No application ownership reassignment."
+    },
+    "tools/symphony/model_proxy.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony model transport broker and negative policy tests. No application path grant."
+    },
+    "tools/symphony/test_model_proxy.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony model transport broker and negative policy tests. No application path grant."
+    },
+    "docs/symphony/runner.example.json": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/runner_core.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/runner_adapter.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/runner_probe.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/bound_protocol.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/bound_io.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/test_bound_runner.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "tools/symphony/test_runner_lifecycle.py": {
+      "owner": "TL",
+      "tlReview": true,
+      "reason": "Exact isolated Symphony runner implementation and synthetic verification, 24 September 2026. No application grant or live dispatch."
+    },
+    "imulab-backend/test/core/platform-e1/probe.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "Run12 local collection repair only: exact window cue in private one-use ledger, focused offline tests, operator pin after QA. Preserve runtime, managed schedule, deadlines, credentials, authority and cleanup. No managed retry released."
+    },
+    "imulab-backend/test/core/platform-e1/probe.test.mjs": {
+      "owner": "CORE",
+      "tlReview": true,
+      "scope": "10 October returned to CORE for bounded session-anchor observation mode under PHONE_AUTH_FOCUSED_ATTEMPT.md. No runtime or managed execution release."
+    },
+    "imulab-backend/test/core/platform-e1/operator.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "Run12 local collection repair only: exact window cue in private one-use ledger, focused offline tests, operator pin after QA. Preserve runtime, managed schedule, deadlines, credentials, authority and cleanup. No managed retry released."
+    },
+    "imulab-backend/test/core/platform-e1/terminal-input.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "10 October run10 follow-through: local private-field format feedback/correction and focused tests only. Preserve accepted predicates, deadlines, no-echo, one-use approval and cleanup. Independent QA required. No managed or runtime release."
+    },
+    "imulab-backend/test/core/platform-e1/operator-policy.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "10 October run10 follow-through: local private-field format feedback/correction and focused tests only. Preserve accepted predicates, deadlines, no-echo, one-use approval and cleanup. Independent QA required. No managed or runtime release."
+    },
+    "imulab-backend/test/core/platform-e1/launcher.test.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "10 October run10 follow-through: local private-field format feedback/correction and focused tests only. Preserve accepted predicates, deadlines, no-echo, one-use approval and cleanup. Independent QA required. No managed or runtime release."
+    },
+    "imulab-backend/test/core/platform-e1/LAUNCHER.md": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "10 October run10 follow-through: local private-field format feedback/correction and focused tests only. Preserve accepted predicates, deadlines, no-echo, one-use approval and cleanup. Independent QA required. No managed or runtime release."
+    },
+    "imulab-backend/test/core/platform-e1/session-anchor-candidate/rejection-diagnostic.test.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "Run11 scoped non-authorizing source collector: both cross-clock comparisons diagnostic only; mandatory structural/JWT/session/refresh checks, pending source authority, cleanup and window unchanged. Exact local tests. No runtime/frozen/hook or managed release."
+    },
+    "imulab-backend/test/core/platform-e1/session-anchor-candidate/session-anchor.test.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "Run11 scoped non-authorizing source collector: both cross-clock comparisons diagnostic only; mandatory structural/JWT/session/refresh checks, pending source authority, cleanup and window unchanged. Exact local tests. No runtime/frozen/hook or managed release."
+    },
+    "imulab-backend/test/core/platform-e1/approval-ledger.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "Run12 local collection repair only: exact window cue in private one-use ledger, focused offline tests, operator pin after QA. Preserve runtime, managed schedule, deadlines, credentials, authority and cleanup. No managed retry released."
+    },
+    "imulab-backend/test/core/platform-e1/session-anchor-candidate/inventory-observer.test.mjs": {
+      "owner": "TL",
+      "tlReview": true,
+      "scope": "Run12 local collection repair only: exact window cue in private one-use ledger, focused offline tests, operator pin after QA. Preserve runtime, managed schedule, deadlines, credentials, authority and cleanup. No managed retry released."
+    }
+  },
+  "newPrefixes": [
+    {
+      "prefix": "docs/technical-lead/",
+      "owner": "TL",
+      "tlReview": true
+    },
+    {
+      "prefix": "contracts/",
+      "owner": "TL",
+      "tlReview": true
+    },
+    {
+      "prefix": "imulab-backend/src/auth/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/persistence/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/profiles/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/authorization/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/audit/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/admin/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/core/",
+      "owner": "CORE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/profile/",
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/auth/",
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/test/athlete/",
+      "owner": "ATHLETE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/reviews/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/retesting/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/lab/adapters/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/lab/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/reviews/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/app/(protected)/(admin)/reviews/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/app/(protected)/(admin)/results/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/test/lab/",
+      "owner": "LAB",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/wearables/",
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/wearables/",
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/test/wearables/",
+      "owner": "WEAR",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/coach/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/consents/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/plans/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/coach/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/plans/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/coach/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/plans/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/test/coach/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/test/plans/",
+      "owner": "COACH",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/commerce/",
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/commerce/",
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/commerce/",
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/test/commerce/",
+      "owner": "COMMERCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/mental/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/src/experts/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/mental/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-backend/test/experts/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/mental-performance/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/features/expert-access/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/app/(protected)/(client)/mental/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "imulab-client/app/(protected)/(client)/experts/",
+      "owner": "EXPERIENCE",
+      "tlReview": false
+    },
+    {
+      "prefix": "tests/security/",
+      "owner": "QA",
+      "tlReview": false
+    },
+    {
+      "prefix": "tests/e2e/",
+      "owner": "QA",
+      "tlReview": false
+    },
+    {
+      "prefix": "tests/contracts/",
+      "owner": "QA",
+      "tlReview": false
+    },
+    {
+      "prefix": ".github/workflows/",
+      "owner": "QA",
+      "tlReview": false
+    },
+    {
+      "prefix": "ops/",
+      "owner": "QA",
+      "tlReview": false
+    },
+    {
+      "prefix": "docs/release/",
+      "owner": "QA",
+      "tlReview": false
+    }
+  ],
+  "rules": [
+    "All new client app _layout.tsx files are TL-owned.",
+    "Migration files require explicit assignment and TL review; do not infer from a parent prefix.",
+    "Unknown paths fail closed.",
+    "Runtime role/capability, flag, callback and checkout policy changes require semantic TL review independent of path."
+  ]
+}

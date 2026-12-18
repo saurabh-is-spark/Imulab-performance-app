@@ -1,0 +1,10 @@
+✔ current configured adapter credentials: valid, missing and invalid synthetic inputs (1.202625ms)
+✔ current adapter/store/panel path preserves nonnumeric values after reload (19.65325ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 59.993542

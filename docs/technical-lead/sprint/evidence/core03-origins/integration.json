@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-09-30T11:40:02.723Z",
+  "root": "/Users/christymarshall/Desktop/IMULAB_app",
+  "boundary": "actual loopback server in disposable demo mode; no staging or authorization acceptance",
+  "providerTransportBlocked": true,
+  "realCredentialsInherited": false,
+  "results": [
+    {
+      "name": "native request has no grant and varies by Origin",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "exact allowed origin https://one.synthetic.invalid",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "exact allowed origin http://localhost:8081",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "reject nonallowlisted serialization https://one.synthetic.invalid.evil.invalid",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "reject nonallowlisted serialization http://localhost:8082",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "reject nonallowlisted serialization null",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "reject nonallowlisted serialization https://one.synthetic.invalid/",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "reject nonallowlisted serialization https://ONE.synthetic.invalid",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "duplicate Origin headers deny",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "allowed preflight fixed methods and headers",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Method\":\"TRACE\"}",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Method\":\"POST\",\"Access-Control-Request-Headers\":\"X-Private-Test\"}",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Method\":\"POST, GET\"}",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "invalid preflight {\"Access-Control-Request-Headers\":\"Authorization\"}",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "preflight missing Origin denies",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "plain OPTIONS retains no-effect204 without grants",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "origin denial precedes oversized body handling",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "allowed origin accompanies safe JSON body error",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "simultaneous origins remain request-local",
+      "status": "PASS",
+      "healthyAfter": true
+    },
+    {
+      "name": "origin values absent from ordinary logs",
+      "status": "PASS",
+      "healthyAfter": true
+    }
+  ],
+  "passed": 20,
+  "failed": 0,
+  "childExited": true,
+  "temporaryRemoved": true
+}

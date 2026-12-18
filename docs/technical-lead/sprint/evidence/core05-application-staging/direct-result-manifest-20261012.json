@@ -1,0 +1,49 @@
+{
+  "runId": "5ab11197-73b8-4dff-8ea2-5f3954b9a302",
+  "artifacts": [
+    {
+      "file": "direct-approval-20261012.json",
+      "sha256": "8ac0555ed99e77e05ffe5b66d14e98c5c6c99873bb79daa439a55acf98e79e54"
+    },
+    {
+      "file": "direct-issued-20261012.json",
+      "sha256": "2a80bc66cbe3d5245180104a889f35b520047ecf0707a993045e0593dfb7301e"
+    },
+    {
+      "file": "direct-launch-20261012.sh",
+      "sha256": "3d0a040391480d6c9688a819f5402c57f384f9ad5a68ce0b33f365990a668965"
+    },
+    {
+      "file": "direct-result-20261012.json",
+      "sha256": "55eeba1149cd3ac6fcb4ac88955ab8a909bc8ba4fbc1ea7dc06d5b5df72f69e9"
+    },
+    {
+      "file": "direct-run-claim-20261012.json",
+      "sha256": "b75ab52c7980c76701d1ee29e493170a7c6a052758b00f4b8456391a6cd0e26d"
+    },
+    {
+      "file": "direct-approval-claim-20261012.json",
+      "sha256": "b75ab52c7980c76701d1ee29e493170a7c6a052758b00f4b8456391a6cd0e26d"
+    },
+    {
+      "file": "direct-outcome-20261012.json",
+      "sha256": "90600426c4cabbc11933944380c4545cac645a5e676199d7fc6f42ebf953b70e"
+    },
+    {
+      "file": "direct-retirement-20261012.json",
+      "sha256": "88e89ad4984c5a7b8e1eb9dcbbd05f2d8f0a67146b90efac6363f761f1a82e22"
+    },
+    {
+      "file": "direct-reconcile-20261012.sql",
+      "sha256": "8ab4854b9d4e05cef6d1231cf4fad2786acb359bbbee676623c1e1a2db9fb0b8"
+    },
+    {
+      "file": "direct-reconcile-20261012.csv",
+      "sha256": "3219f28221c49eb173703ed5a875b4b8e9d78d71b7700613ade6be16826807b5"
+    },
+    {
+      "file": "direct-reconcile-20261012.json",
+      "sha256": "8c680f234e2333b60f52de4bddea309303bdd331413774607ff430bc2e9989f8"
+    }
+  ]
+}

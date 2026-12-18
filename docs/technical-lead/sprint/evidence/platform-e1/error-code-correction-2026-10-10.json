@@ -1,0 +1,56 @@
+{
+  "classification": "LOCAL_TEST_TOOL_CORRECTION_NOT_MANAGED_ACCEPTANCE",
+  "observedManagedRun": "d023f34b-b8e3-4cbb-b979-a0955eae2624",
+  "supportedFormatEvidence": [
+    {
+      "url": "https://github.com/supabase/auth/blob/master/internal/api/apierrors/apierrors.go",
+      "finding": "HTTPError uses numeric code for HTTP status and error_code for the machine-readable reason."
+    },
+    {
+      "url": "https://github.com/supabase/auth/blob/master/internal/api/errors.go",
+      "finding": "Versioned error handling supports both legacy HTTPError and the newer string code response."
+    }
+  ],
+  "checkedDate": "2026-10-10",
+  "limits": "Public upstream source, not proof of deployed provider revision or retained run6 HTTP body. Managed status/code observations are unchanged.",
+  "reproduction": {
+    "command": "node --test --test-name-pattern='legacy numeric|error-code compatibility' imulab-backend/test/core/platform-e1/probe.test.mjs",
+    "beforeFix": {
+      "pass": 0,
+      "fail": 2,
+      "exitCode": 1
+    },
+    "cause": "Numeric code shadowed error_code through nullish coalescing; recognised session errors became generic provider uncertainty."
+  },
+  "change": "Read the machine-readable field according to response shape; only existing allowlisted strings count, duplicate fields must agree or numeric code must equal actual HTTP status. Unknown, malformed and conflicting fields remain uncertainty. No message matching.",
+  "checks": {
+    "command": "node --test imulab-backend/test/core/platform-e1/probe.test.mjs imulab-backend/test/core/platform-e1/operator.test.mjs imulab-backend/test/core/platform-e1/launcher.test.mjs",
+    "pass": 46,
+    "fail": 0,
+    "skipped": 0,
+    "exitCode": 0,
+    "durationMs": 3669.742584,
+    "scope": "Local/injected only; pre-commit source gate was exercised, committed receipt/TTY path to be checked separately after commit."
+  },
+  "probeSha256": "0d9ef81c613182beed64db151b42e6940b60e73f56c4352bb44f56cd6e3b9bde",
+  "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+  "core05Accepted": false,
+  "managedCallsThisCorrection": 0,
+  "remaining": [
+    "Independent QA review of correction and actual run6 evidence",
+    "Bounded managed execution of remaining logout assertions with new approval",
+    "Existing CORE-05 transaction-current authority and original-session-start gates"
+  ],
+  "sourceCommit": "c25fa2dc6da6791471b88a0e5b86016458287345",
+  "postCommitChecks": {
+    "receiptAndTtyGate": {
+      "pass": 1,
+      "fail": 0,
+      "exitCode": 0,
+      "durationMs": 2943.134458
+    },
+    "ownership": "PASS: 8 scoped TL files; accepted baseline hashes intact",
+    "pinnedBootstrapManifest": "PASS: corrected committed probe and exact Node hash",
+    "mainUnchanged": "a6f4acf9d9e49ba9ba23afc608fbeafdf6f252fe"
+  }
+}

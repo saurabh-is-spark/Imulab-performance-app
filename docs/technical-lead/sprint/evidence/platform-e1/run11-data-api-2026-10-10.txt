@@ -1,0 +1,180 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "IMULAB Staging Pro":
+    - /url: /dashboard/org/jmqomwigqnlmtjjvqwot
+    - generic: IMULAB Staging
+    - generic: Pro
+  - button "Show organizations":
+  - link "imulab-staging":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "imulab-staging"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/rmypuzdijophgopiyixy
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: ⌘K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "IMULABUK":
+    - img "IMULABUK"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/advisors/security
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "Integrations" [level=4]
+  - complementary:
+    - link "Explore all":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+      - text: Explore all
+    - generic: Installed · 2
+    - link "Data API":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+      - generic: Data API
+    - link "Vault":
+      - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations/vault/overview
+      - generic: Vault
+    - generic: Resources
+    - link "Integrations docs":
+      - /url: https://supabase.com/docs/guides/integrations
+      - text: Integrations docs
+    - link "Build an integration":
+      - /url: https://supabase.com/docs/guides/integrations/build-a-supabase-oauth-integration
+      - text: Build an integration
+  - separator [disabled]:
+  - main:
+    - navigation "breadcrumb":
+      - list:
+        - link "Integrations":
+          - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations
+        - link "Data API" [disabled]
+        - generic: Installed
+    - link "Docs":
+      - /url: https://supabase.com/docs/guides/api
+      - generic: Docs
+    - button "Installed" [disabled]:
+      - generic: Installed
+    - heading "Data API" [level=1]
+    - generic: Official
+    - generic: Auto-generate an API directly from your database schema
+    - navigation:
+      - menu:
+        - link "Overview":
+          - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/overview
+        - link "Settings":
+          - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/settings
+        - link "Docs":
+          - /url: /dashboard/project/rmypuzdijophgopiyixy/integrations/data_api/docs
+    - paragraph: The Supabase Data API exposes REST endpoints for your project's databases, including read replicas and load balancers. Configure the API base URL, custom domains, and PostgREST settings for your project.
+    - heading "API URL" [level=2]
+    - generic: RESTful endpoint for querying and managing your database
+    - generic: Source
+    - button "Primary database":
+      - generic: Primary database
+    - textbox: https://rmypuzdijophgopiyixy.supabase.co/rest/v1/
+    - button "Copy":
+      - generic: Copy
+    - switch "Enable Data API"
+    - checkbox
+    - generic: Enable Data API
+    - generic: When enabled you will be able to use any Supabase client library and PostgREST endpoints with any schema configured in the Settings tab.
+    - alert:
+      - paragraph: No schemas can be queried
+      - paragraph: With this setting disabled, you will not be able to query any schemas via the Data API.
+      - paragraph:
+        - text: You will see errors from the Postgrest endpoint
+        - code: /rest/v1/
+        - text: .
+    - button "Cancel" [disabled]:
+      - generic: Cancel
+    - button "Save" [disabled]:
+      - generic: Save
+    - complementary:
+      - generic: Type
+      - generic: OAuth App
+      - generic: Built by
+      - generic: Supabase
+      - generic: Status
+      - generic: Installed
+      - generic: Links
+      - link "Documentation":
+        - /url: https://supabase.com/docs/guides/api
+        - text: Documentation
+- button "Close banner":
+- generic: Preview
+- paragraph: User growth
+- paragraph: Track how your user base is trending.
+- paragraph:
+  - generic: select
+  - generic: date_trunc('week', last_sign_in_at) as week,
+  - generic: count(distinct id) as active_users
+- paragraph: Explorer & Notebooks
+- paragraph: New unified workspace for querying data and chatting with Assistant.
+- button "Enable Explorer":
+  - generic: Enable Explorer
+- alert: Integrations | Supabase

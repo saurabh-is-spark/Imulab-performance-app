@@ -1,0 +1,13 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "signup": "disabled",
+  "dataApi": "disabled",
+  "emailHook": "enabled-constant-denial",
+  "observedAt": "2026-10-10T09:40:35.422Z",
+  "evidence": [
+    "signup-run8-2026-10-10.txt",
+    "data-api-run8-2026-10-10.txt",
+    "email-hook-run8-2026-10-10.txt"
+  ],
+  "scope": "Actual UI flags; existing reviewed constant-denial body/ACL basis. No setting changed."
+}

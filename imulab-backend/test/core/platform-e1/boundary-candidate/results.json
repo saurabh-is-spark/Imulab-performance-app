@@ -1,0 +1,67 @@
+{
+  "recordedDate": "2026-10-10",
+  "classification": "LOCAL_SYNTHETIC_EXPERIMENT_NOT_ACCEPTANCE",
+  "base": "40fa1e8926393dfdd181776989018ad40b831678",
+  "toolRoot": "/private/tmp/imulab-boundary-tools-20261010",
+  "postgres": "17.6",
+  "serverVersionNumber": 170006,
+  "pg": "8.23.0",
+  "node": "24.13.0",
+  "command": "CORE04_TOOL_ROOT=/private/tmp/imulab-boundary-tools-20261010 CORE04_POSTGRES_BIN=/private/tmp/imulab-boundary-tools-20261010/node_modules/@embedded-postgres/darwin-arm64/native/bin node --test --test-concurrency=1 imulab-backend/test/core/platform-e1/boundary-candidate/candidate.test.mjs",
+  "sqlSuiteSourceCommit": "0ead556a7fa7222fc9ae5c8c1a5a137829fa2567",
+  "sqlSuiteCandidateSha256": "7e80c1e69562e06511eeaa075b0903e1cf9b47eff83aafff0e3f8e230033c8a4",
+  "sqlSuiteRerunAfterVerifierFix": false,
+  "passed": 69,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "leafCases": 64,
+  "durationMs": 3104.275042,
+  "groups": {
+    "orderingAndRetries": 12,
+    "fencesAdmissionAndTime": 25,
+    "uncertaintyAndBounds": 17,
+    "invokerHook": 10
+  },
+  "sha256": {
+    "candidate.mjs": "a047f8bcc769313ba3641874ac27c7ee1b06c2ef4e176ae781ea9cefc0f7dca9",
+    "candidate.test.mjs": "c29e72fc8e7e06e4a22fb522c8178647918b3578261fffd84034514f22070ead",
+    "fixture.mjs": "517b51011620fbc1efc42aca377a58e4c34331c75ee31ff362027d6bdbc12c1f",
+    "fixture.sql": "534dc26ea5bb3a7a5094f9df0689bbfe1e182e322cbe5ad37814f28f5a995ed0",
+    "hook-proposal.sql": "a474b4fc079308b58f8f43febca806dad6cdb473b72173163fc83e40779bdc76",
+    "local-only.mjs": "f139f8995275ea60a9219d592b163d2569cb176c26c7b46e1daf19ef25bf0fd4",
+    "verifier-errors.test.mjs": "0079bee7a97a15997326a3890bf3fbaababe918d98e112cbcf1b62047a1ff4c9"
+  },
+  "verifierMappingRegression": {
+    "command": "node --test imulab-backend/test/core/platform-e1/boundary-candidate/verifier-errors.test.mjs",
+    "runs": 1,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "durationMs": 45.079625,
+    "poolCalls": 0,
+    "providerCalls": 0,
+    "protectedWorkCalls": 0,
+    "externalNetworkAttempts": 0,
+    "clusterCreated": false
+  },
+  "cleanup": {
+    "clusterDirectoryRemoved": true,
+    "socketDirectoryRemoved": true,
+    "activeTransactionsAfterEachLeaf": 0,
+    "remainingHelperClusters": [],
+    "externalNetworkAttempts": 0
+  },
+  "managedCalls": 0,
+  "runtimeChanges": 0,
+  "core05Accepted": false,
+  "limitations": [
+    "Local injected provider and synthetic credentials only; no managed lifecycle proof",
+    "SQL-reader snapshot comparison, not held bridge installer or managed privilege acceptance",
+    "Hook proposal does not prove deployed issuance ordering, immutable source semantics or supported privileges",
+    "Provider exact-token/session assertion remains an explicit model assumption",
+    "No distributed provider logout atomicity through COMMIT or general cross-store equivalence",
+    "D-02/D-03 remain frozen; G1/G2 and dependent acceptance gates remain open"
+  ]
+}

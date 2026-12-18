@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "core-application-operator-preflight-v1",
+  "projectRef": "rmypuzdijophgopiyixy",
+  "observedAtMs": 1793180169381,
+  "receipts": {
+    "hooks-before.json": "5c4d85e24c71114c4762537d69af564f82d2be2a1c40d82012fcc37cb5678df1",
+    "signup-before.json": "ed913089b150f5904c3f30610de67e65a1e3633113c2876b075620c93079a386",
+    "data-api-before.json": "99bc1f15da261e1eccab7605c339037133e1bb48b10ba26db5313488a544f4dc",
+    "installation-before.json": "c1c9b6bb164cadcdc9d91578a15bc6528d0d15832628e194520a87f2da1d1763",
+    "installation-editor-rejected.json": "725e0191968ccfa7120095faaec36dd3dc2192e7438c445c9b27ff8fa81dae24",
+    "hook-verification-before.json": "ef7a590ae602cdda951bbb835f5bd1e617e8067cb7c3f5c30b867e1f34b37b69",
+    "identity-inventory-before.json": "9b43d624f7cff99a50b1d1c9f54fc4350cf1b6f7a002137003fb14c81279c359",
+    "inventory-before-parsed.json": "15193946c9befa4ed98d93ad5af5ce4f78d7e0344a9fe39ce59f5cd1b6015489",
+    "hook-enabled.json": "bca96036e79f6880804ae3b46a5a3e5f37f354cf466a3b91a8fee1df8c53ceeb",
+    "local-preflight.json": "431816679a34f3c1332f4f2cf787d92113dae44c5c7bf82a0ffe698a8c3980a2"
+  },
+  "manualSqlSubmissions": 4,
+  "successfulReviewedReadOnlySubmissions": 3,
+  "extraRejectedEditorSubmission": {
+    "operation": "read-only installation preflight",
+    "result": "42601 syntax error at BEGIN before execution",
+    "cause": "Editor fill appended at the old query position. Cleared the editor and submitted the exact reviewed script.",
+    "managedApplicationAttempt": false,
+    "runtimeOrPrivilegeChanges": false
+  },
+  "hookSaveSubmissions": 1,
+  "signupDisabled": true,
+  "emailDenialEnabled": true,
+  "dataApiDisabled": true,
+  "initialProviderSessions": 0,
+  "initialApplicationSessions": 0,
+  "baselineMatchesLastAcceptedInventoryExceptTimestamp": true,
+  "restrictedRolesInitiallyDisabled": true,
+  "reviewedSourceUnchanged": true,
+  "noRunClaimBeforeIssuance": true,
+  "userReadiness": "User confirmed ready on 28 October after clarifying newer synthetic A e1-athlete-a-20261010-v2@imulab.invalid.",
+  "authorizationContext": "User specifically approved the exact operation on 27 October, did not execute it, explicitly requested setup again on 28 October, then confirmed ready. Expired unclaimed launcher retired and hook restored before fresh preparation. No prior managed attempt or automatic retry.",
+  "approvedBy": "user:2026-10-28:application-session-reissue",
+  "cleanupPackage": "Reviewed recovery 310f6ad0 with independent QA 4b29c358; conditional recovery remains held."
+}

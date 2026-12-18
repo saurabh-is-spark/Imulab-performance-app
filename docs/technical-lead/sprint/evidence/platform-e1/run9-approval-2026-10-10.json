@@ -1,0 +1,48 @@
+{
+  "approval": {
+    "schemaVersion": "core-e1-operator-approval-v1",
+    "runId": "a6e75036-1cbe-47cc-937e-033277a4f09b",
+    "projectRef": "rmypuzdijophgopiyixy",
+    "mode": "session-anchor",
+    "issuedAtMs": 1791632359352,
+    "expiresAtMs": 1791633259352,
+    "source": {
+      "sourceCommit": "3aa0ef62cfbafb55ee442413fce7d6e28763577e",
+      "frozenCommit": "8b85aeac9c4516fd1c5d944c69f2667056fc67fb",
+      "harnessSha256": "5fb23eda5767a008e463821866d650695811f72edbe8c68b4ba62a954fbac2ec",
+      "protocolSha256": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+      "files": {
+        "imulab-backend/test/core/platform-e1/launch.sh": "a3500589a9754ded1205356d7441f190bca421a857b0296598ad7062157118da",
+        "imulab-backend/test/core/platform-e1/launcher.mjs": "f633b90b3a7dff784fc56c40d5fe7ee54bf45134373c0ec0c88430688f3e0a9e",
+        "imulab-backend/test/core/platform-e1/approval-ledger.mjs": "a7472f42fdc17dd249249953d23909da383d90c8ac815a05eaa3008ff2ddf867",
+        "imulab-backend/test/core/platform-e1/terminal-input.mjs": "1e40e5fcbb6b06165b21c264d0d5d5b5267c0f22aeb41014f60f5e85e378cba9",
+        "imulab-backend/test/core/platform-e1/operator.mjs": "61ca54e8924e3fa7248af5b7ee76b0e0cd4e69f142fab258ddb889c315afc3d8",
+        "imulab-backend/test/core/platform-e1/operator-policy.mjs": "759ce2ad6d7243b615bd8298b2ed239e7a275fef16d5058b429c9c93227ef4ce",
+        "imulab-backend/test/core/platform-e1/private-input.mjs": "3cd34ecf634554e351707cd70d543eaccc66ee1eb85054d7b094e4c208a05713",
+        "imulab-backend/test/core/platform-e1/managed-transport.mjs": "b93aa9f2ce0191523c402e646b5bb3fde389cf86986ca0cc9f210e948bde642c",
+        "imulab-backend/test/core/platform-e1/probe.mjs": "5fb23eda5767a008e463821866d650695811f72edbe8c68b4ba62a954fbac2ec",
+        "tests/security/platform-e1/protocol.json": "ebe9713b8209d941d90ee082954abcff3154ae45cac3692d76e87251298e1efa",
+        "imulab-backend/package-lock.json": "1fe0495ec4379b43a18a41944dae30cefb9886b3a90593b358adb276422c926b"
+      },
+      "nodeVersion": "v24.13.0",
+      "nodeExecutableSha256": "aed3321cf1a2ad333514339e8f7fc58a01ed9b6ac0d1325cd052260004928287"
+    },
+    "identities": {
+      "A": "219b35ca783c5f9fc7c2dcc8ff16b9bedbe9908d45dc4f13091bc289c3954cbf",
+      "B": "c3170e6f123441aa6b9cae37f7c1c14e4b79a8f48bab811fe88edc2640f899cc"
+    },
+    "receipts": {
+      "preflight": "3b9c74d4101d46ed7b4c009e9d63f4253b9468df555a0ce8dea2bcc0c21db2c3",
+      "noEmail": "0b6309df7bd653bc582a88ae4a5b2659263dcc6595c031b5b23ef0bfeea998b2",
+      "inventoryBefore": "811106b9ca9e347cb6b77f8196b3aab171047aac6c083410096a6dd7defca820",
+      "sessionAnchorHook": "a8efe21897f690358ddbd0aeb3c330bfc6a5856c7845876d68b9bfb95fe0051e"
+    },
+    "cleanup": "separate-operator-inventory-required"
+  },
+  "approvalSha256": "63df0a2a4edb536e45ca469d5e85573ef43997a374c6f52c426f5691d65fef96",
+  "executionStatus": "NOT_RUN",
+  "authority": "TL releases exactly one reviewed session-anchor run from actual fresh receipts. User continued the scoped activation request and confirmed readiness; separately approved one reserved email-denial canary. Disable hook and independently inventory afterward. No runtime/CORE05/phone acceptance.",
+  "bundlePath": "/private/tmp/imulab-e1-run9-a6e75036-1cbe-47cc-937e-033277a4f09b.json",
+  "reportPath": "/private/tmp/imulab-e1-run9-report-a6e75036-1cbe-47cc-937e-033277a4f09b.json",
+  "receiptFreshnessDeadline": "2026-10-10T11:49:53.291000+00:00"
+}

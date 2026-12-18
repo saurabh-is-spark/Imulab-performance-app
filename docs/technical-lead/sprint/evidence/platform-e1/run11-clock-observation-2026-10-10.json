@@ -1,0 +1,13 @@
+{
+  "projectRef": "rmypuzdijophgopiyixy",
+  "purpose": "Single read-only follow-up to AFTER_VALIDATOR_CLOCK; no login or retry",
+  "sentAtMs": 1791655928577,
+  "receivedAtMs": 1791655929073,
+  "elapsedMonotonicMs": 496.12808399647474,
+  "providerUtc": "2026-10-10 18:12:08.958531+00",
+  "providerUnixMs": 1791655928958,
+  "sqlSha256": "9d14e6f3d5b82fd3d7df1a4af268399e2d1fad95c752fa35ce0a564bfd1e173c",
+  "providerMinusLocalLowerBoundMs": -115,
+  "providerMinusLocalUpperBoundMs": 381,
+  "limitation": "Measured afterward through browser/UI latency; cannot establish the failing B1 value or historical skew. No setting was changed."
+}

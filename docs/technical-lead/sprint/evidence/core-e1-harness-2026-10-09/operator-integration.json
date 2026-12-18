@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-09",
+  "sourceCommit": "c52215af097887f7bf191633e3be45a81d6610b9",
+  "integrationCommit": "00b267521e55ad5316789e799c1c363fb00f0c78",
+  "disposition": "ACCEPTED_FOR_TEST_ONLY_INTEGRATION",
+  "scope": "protected-FD operator and fixed-origin HTTPS transport",
+  "changedFiles": {
+    "imulab-backend/test/core/platform-e1/OPERATOR.md": "4f0233b163ced273935fa11b30e6dd5ad860a3fc7cea41952f0dbf6b717a86cd",
+    "imulab-backend/test/core/platform-e1/managed-transport.mjs": "cb8cd61c27df72eedf63605313c31bf978738bd023261ef9d3390cb6dadba137",
+    "imulab-backend/test/core/platform-e1/operator-policy.mjs": "6d05d8ae4d64c99f69166e5b38534510334673efcbaa4a6baec83e5b480f57f6",
+    "imulab-backend/test/core/platform-e1/operator.mjs": "1ffaffd012b63d2cbfc7009e944fae4834d84b54e5235967640f02af9700f394",
+    "imulab-backend/test/core/platform-e1/operator.test.mjs": "1d54c43c77e088e9497af9fed53d0aabaf06cd6cdeb3150f8230a60822cccae9",
+    "imulab-backend/test/core/platform-e1/private-input.mjs": "3cd34ecf634554e351707cd70d543eaccc66ee1eb85054d7b094e4c208a05713"
+  },
+  "ownerTurnId": "01a120ef-9b1d-7e31-951f-d1421b42bdac",
+  "ownerDurationMs": 662893,
+  "ownership": {
+    "owner": "CORE",
+    "passed": true,
+    "files": 6
+  },
+  "integrationTests": {
+    "command": "node --test imulab-backend/test/core/platform-e1/operator.test.mjs",
+    "passed": 12,
+    "failed": 0
+  },
+  "independentReview": {
+    "reviewer": "/root/operator_independent_review",
+    "candidate": "c52215af097887f7bf191633e3be45a81d6610b9",
+    "disposition": "ACCEPTABLE_FOR_TEST_ONLY_INTEGRATION",
+    "independentOfflineGroupsPassed": 4,
+    "selectedOwnerIntegrationSmokePassed": 1,
+    "remainingConcreteDefects": 0,
+    "networkAttempts": 0,
+    "findingClosed": "Native HTTP/HTTPS debug logging could print synthetic credential markers. Final candidate rejects NODE_DEBUG and NODE_DEBUG_NATIVE before private input.",
+    "positiveControls": [
+      "committed manifest",
+      "private FD reaches approval validation",
+      "mocked native HTTPS response bytes and 204"
+    ],
+    "limits": "Local injected evidence only; no managed release or actual credentials used"
+  },
+  "acceptedProbeUnchanged": true,
+  "qaProtocolUnchanged": true,
+  "managedIdentityCalls": 0,
+  "credentialValuesUsed": false,
+  "managedExecutionReleased": false,
+  "core05Accepted": false,
+  "remaining": [
+    "Trusted clean launcher startup and single-use approval ledger",
+    "Actual current preflight and email-denial canary evidence",
+    "Protected dedicated synthetic identity credentials and before/after inventory",
+    "Managed Auth lifecycle execution and independent QA"
+  ],
+  "actualCodingCost": "UNKNOWN"
+}
