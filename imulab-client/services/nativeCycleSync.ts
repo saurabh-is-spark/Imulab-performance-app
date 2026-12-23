@@ -238,7 +238,7 @@ async function syncIosCycleProfile(clientId: string): Promise<NativeCycleProfile
 
   for (const sample of samples) {
     const dateIso = toIsoDate(sample.startDate);
-    if (sample.metadataMenstrualCycleStart) {
+    if (sample.metadata.HKMenstrualCycleStart) {
       explicitCycleStarts.push(dateIso);
     }
     if (sample.value !== CategoryValueMenstrualFlow.none) {

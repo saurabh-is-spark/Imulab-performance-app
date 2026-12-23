@@ -341,10 +341,10 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   heroImage: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   heroDim: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     /* Unify colour still + blur toward a monochrome shell. */
     backgroundColor: "rgba(0, 0, 0, 0.36)",
   },
@@ -377,7 +377,7 @@ const styles = StyleSheet.create({
     fontFamily: theme.fonts.body,
   },
   layer: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     zIndex: 2,
   },
   kbWrap: {

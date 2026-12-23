@@ -376,10 +376,10 @@ const styles = StyleSheet.create({
     backgroundColor: theme.colors.background,
   },
   heroImage: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   heroShade: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: theme.colors.heroScrim,
   },
   heroGlowTop: {

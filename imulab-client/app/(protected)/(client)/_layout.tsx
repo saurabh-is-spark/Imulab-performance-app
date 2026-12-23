@@ -1,7 +1,7 @@
-import type { BottomTabBarProps } from "@react-navigation/bottom-tabs";
+import type { BottomTabBarProps } from "expo-router/js-tabs";
 import { Redirect, Tabs, usePathname } from "expo-router";
 import { useEffect, useState } from "react";
-import { Pressable, Text, View } from "react-native";
+import { Pressable, Text, View, type ColorValue } from "react-native";
 import { useAuth } from "../../../auth/AuthContext";
 import { AppLaunchScreen } from "../../../components/AppLaunchScreen";
 import { AnimatedTabIcon } from "../../../components/AnimatedTabIcon";
@@ -20,7 +20,7 @@ import {
   seedSkipClientOnboardingIfNeeded,
 } from "../../../services/skipClientOnboarding";
 
-function getClientTabIcon(routeName: string, focused: boolean, color: string, size: number) {
+function getClientTabIcon(routeName: string, focused: boolean, color: ColorValue, size: number) {
   const icons = clientTabIcons[routeName];
   const name = (icons && (focused ? icons.active : icons.inactive)) ?? "ellipse-outline";
   const iconSize = focused ? Math.round(size * 1.12) : Math.round(size * 0.96);

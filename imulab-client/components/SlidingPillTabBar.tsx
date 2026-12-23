@@ -1,11 +1,12 @@
-import type { BottomTabBarProps } from "@react-navigation/bottom-tabs";
-import { BottomTabBarHeightCallbackContext } from "@react-navigation/bottom-tabs";
-import { getLabel } from "@react-navigation/elements";
 import {
-  CommonActions,
+  BottomTabBarHeightCallbackContext,
+  type BottomTabBarProps,
+} from "expo-router/js-tabs";
+import {
+  getLabel,
   NavigationContext,
   NavigationRouteContext,
-} from "@react-navigation/native";
+} from "expo-router/react-navigation";
 import * as Haptics from "expo-haptics";
 import {
   useContext,
@@ -111,7 +112,8 @@ function SlidingTabPill({
 export function SlidingPillTabBar({
   state,
   descriptors,
-  navigation,
+  emitter,
+  navigateToTab,
 }: BottomTabBarProps) {
   const onHeightChange = useContext(BottomTabBarHeightCallbackContext);
   const segments = useSegments();
@@ -276,7 +278,7 @@ export function SlidingPillTabBar({
   const makeOnPress = (route: (typeof state.routes)[0], routeIndex: number) => {
     return () => {
       const focused = routeIndex === state.index;
-      const event = navigation.emit({
+      const event = emitter.emit({
         type: "tabPress",
         target: route.key,
         canPreventDefault: true,
@@ -285,16 +287,13 @@ export function SlidingPillTabBar({
         if (Platform.OS !== "web") {
           void Haptics.selectionAsync();
         }
-        navigation.dispatch({
-          ...CommonActions.navigate(route),
-          target: state.key,
-        });
+        navigateToTab(route.key);
       }
     };
   };
 
   const makeOnLongPress = (route: (typeof state.routes)[0]) => () => {
-    navigation.emit({
+    emitter.emit({
       type: "tabLongPress",
       target: route.key,
     });
@@ -463,7 +462,7 @@ const styles = StyleSheet.create({
     overflow: "hidden",
   },
   pillFill: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(255, 255, 255, 0.055)",
     borderWidth: StyleSheet.hairlineWidth,
     borderColor: "rgba(255, 255, 255, 0.09)",
