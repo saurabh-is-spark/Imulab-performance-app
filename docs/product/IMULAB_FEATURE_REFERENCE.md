@@ -65,7 +65,7 @@ Header "Biology with Dr Karan Rajan". A short note says he explains what each re
 
 Below these are an outstanding-task line (return the microbiome kit), a retest reminder ("Blood retest due 12 February") and a "Book your retest now and save 15%" button. A learning card, "Why your lab range and your performance range differ" (6 min, Dr Karan), appears in one variant.
 
-Eight layout options (BIO-A to BIO-H) and four "system" variants (SYS-1 to SYS-4) explore the same content. Examples are a full-bleed portrait, a tile row, a dotted-leader list, a "Meet Dr Karan" intro and a "Read by" card. Only the content is settled. The final layout is a design choice still open.
+Eight layout options (BIO-A to BIO-H) and four "system" variants (SYS-1 to SYS-4) explore the same content. Examples are a full-bleed portrait, a tile row, a dotted-leader list, a "Meet Dr Karan" intro and a "Read by" card. The chosen layout is `app-screens/02-Biology.png`. Dr Karan is an educator and a GP reviews results, so do not use "Read by Dr Karan".
 
 ### Blood results (DESIGN)
 - Summary: 62 in range, 3 to look at. A legend separates "Lab range" (grey) from "Performance" (gold).
@@ -77,13 +77,13 @@ Eight layout options (BIO-A to BIO-H) and four "system" variants (SYS-1 to SYS-4
 - Marker detail shows both ranges and evidence status. Draft examples are labelled apart from approved guidance and carry the intended population and context.
 - Trends compare like-for-like measurements over time. Ferritin falling from 49 to 24 µg/L is the example. Lower limits are plotted and full intervals listed. The user can save a clinical follow-up to the plan.
 - Nutrient pathways (concept): active B12, folate and homocysteine keep their own values, units and references. A genetic variant is never presented as a nutrient level or a methylation score.
-- Active B12 and homocysteine receive no performance interval.
+- Active B12 and homocysteine receive no performance interval. Homocysteine is suspended, so hide it in the app even though the image shows it.
 - The three draft performance intervals are vitamin D 90 to 120 nmol/L, ferritin 50 to 150 µg/L and folate 10 to 20 µg/L. They are authorised draft examples, not clinically validated universal targets.
 
 ### What exists in code (CODE)
 - Client screens for results, panel detail, order blood test, retest calendar, and share results.
 - Backend lab adapters, canonical ingestion and a marker catalogue. Source values, units, ranges and flags are preserved without overwriting.
-- Alderley is the primary laboratory. Inuvi is a possible later connector. Acculabs is not a live target. The Alderley connection is GATED on vendor answers (API-key header format, synthetic sample rules, charges, callback authentication, correction identity).
+- Alderley is the primary laboratory. Inuvi is a possible later connector. Acculabs is not a live target. The Alderley connection has its API-key header confirmed and has accepted two synthetic orders. It is still GATED on the remaining vendor answers (charges, callback authentication, correction identity).
 
 ## 5. Nutrition layer
 
@@ -117,7 +117,7 @@ DESIGN:
 - Apparel card: "Adizero heat set in the chamber, 12 members at 32°C, core temperature 0.4°C lower, sweat loss down 6% against the control kit", with "See how it fared" and "Shop now". Source note says chamber findings are from the Raynes Park trial. This is example content and not an approved claim.
 - Training week view: a day strip (M to S with session type letters), today's session, coach link, apparel and the Fabian video.
 - Session screen: time, effort, stages (warm-up, main, cool-down), start and record.
-- Session feedback: effort scale, a note about energy or discomfort, saved against the workout.
+- Session feedback: a 1 to 5 effort scale, a note about energy or discomfort, saved against the workout.
 
 ## 8. Recovery layer
 
@@ -189,7 +189,7 @@ CODE (admin role): dashboard, assign client to partner, payouts, wearables and e
 - Roles `client`, `partner`, `admin`, with Expo Router role-gated layouts. Panel reads are ownership-aware.
 - Login and signup screens, secure launch with Face ID or passcode, session re-lock when leaving the foreground.
 - Backend modes `mock` (default), `http` and `hybrid`.
-- Stack: Expo SDK 54, React Native 0.81, TypeScript, Node API, Supabase Auth, PostgreSQL, object storage. Authorisation and domain rules belong in the API.
+- Stack: Expo SDK 58, React Native 0.88, TypeScript. The existing Node API and Supabase sign-in are being replaced by our own Express API and login, with PostgreSQL in Docker (see `ACTION_PLAN.md`). Authorisation and domain rules belong in the API.
 
 ## 15. Delivery status
 
@@ -201,7 +201,7 @@ CODE (admin role): dashboard, assign client to partner, payouts, wearables and e
 | Local application-session composition | Accepted with synthetic transport. |
 | Managed application-session proof (CORE-05) | Not accepted. Last staging run failed at DNS. Next run held for permission. |
 | CORE-06 policy and revocation, CORE-07 client transport, CORE-08 server profile | Not started or pending prerequisites. |
-| FE-02 and FE-03 client work | FE-02 held until CORE-07 is accepted. |
+| FE-02 and FE-03 client work | Superseded by our own login, `ACTION_PLAN.md` Phase 4. |
 | Coach, wearable, commerce, expert, mental specs | Specifications and fixtures only. No persistence or vendor integration. |
 | Live lab, Garmin, payments, expert content | Gated on external approvals. |
 | Security gate | Not passed (historic 13 pass, 45 fail, 300 blocked). |
@@ -215,3 +215,16 @@ Next product checkpoint: an invited synthetic athlete signs in on a phone, saves
 - Handover: `docs/claude-handover/MASTER_HANDOVER.md` and `docs/claude-handover/agents/`.
 - Milestone map: `docs/technical-lead/sprint/ATHLETE_JOURNEY_MILESTONE.md`.
 - Client README: `imulab-client/README.md`.
+
+## 17. Additions and corrections, 23 December 2026
+
+Found by comparing this document with every current image.
+
+- Look: `app-screens/` is the chosen look. Layer order is Biology, Nutrition, Mind, Training, Recovery.
+- Tabs: Home, Plan, Community, You. Mind also has its own Practice, Explore, Live and Centre tabs.
+- Content missing above: Search "Learn" tab, evening check-in, "Why this plan?", habits and routine pages, online consultations, and coach client tabs (Overview, Evidence, Plan, Check-ins).
+- Drawn for wide screens only, so they need phone layouts: coach client view, plan proposal, admin revenue.
+- Sample values differ between images (vitamin D 74 or 65, HRV 64 or 48). Use one fictional member, Alex Morgan.
+- Buttons with no designed destination: all 65 markers, full genetic report, microbiome, supplement shop and basket, meal swap, shopping list, coach finder and invite, event detail, forum thread and composer, athlete application, settings.
+- Existing features with no new design, to restyle and keep: login, signup, onboarding, app lock, consent centre, Ask James, supplement stack, order test, retest calendar, PDF export.
+- Dr Karan's photo came from the web. Show initials until its rights are cleared.
