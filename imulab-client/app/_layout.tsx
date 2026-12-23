@@ -21,6 +21,8 @@ function RootLayout() {
     "DM Sans Bold": DMSans_700Bold,
     "DM Mono": DMMono_400Regular,
     "DM Mono Medium": DMMono_500Medium,
+    Manrope: require("../assets/knit/fonts/Manrope-Regular.ttf"),
+    "Manrope Medium": require("../assets/knit/fonts/Manrope-Medium.ttf"),
   });
 
   useEffect(() => {

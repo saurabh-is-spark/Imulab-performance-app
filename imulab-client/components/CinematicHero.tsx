@@ -84,14 +84,14 @@ const styles = StyleSheet.create({
     backgroundColor: theme.colors.cardSecondary,
   },
   image: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(3, 10, 16, 0.56)",
   },
   topGlow: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(69, 133, 166, 0.13)",
   },
   sweep: {

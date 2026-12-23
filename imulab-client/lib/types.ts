@@ -103,6 +103,14 @@ export interface ClientFemaleHealthProfile {
   cycleSymptoms?: string[];
 }
 
+export type HealthQuestionId = "allergies" | "medicines" | "pregnancy" | "conditions";
+
+/** Safety answers. A missing question means "not answered", which is never the same as "none". */
+export interface HealthScreening {
+  answers: Partial<Record<HealthQuestionId, string[]>>;
+  details: Partial<Record<HealthQuestionId, string>>;
+}
+
 export interface ClientOnboardingProfile {
   clientId: string;
   createdAt: string;
@@ -115,6 +123,7 @@ export interface ClientOnboardingProfile {
   heightCm?: number;
   weightKg?: number;
   femaleHealth?: ClientFemaleHealthProfile;
+  healthScreening?: HealthScreening;
   primarySport?: ClientPrimarySport;
   trainingPhase?: ClientTrainingPhase;
   dietStyle?: ClientDietStyle;
@@ -156,6 +165,9 @@ export interface Marker {
   numeric?: boolean;
 }
 
+/** Server report state (TL-02 blood-result contract). Null when the source did not say. */
+export type PanelReportState = "partial" | "final" | "corrected";
+
 export interface Panel {
   id: string;
   clientId: string;
@@ -163,6 +175,30 @@ export interface Panel {
   price: number;
   date: string;
   markers: Marker[];
+  reportState?: PanelReportState | null;
+  /** Review is a separate state from the result; "unreviewed" until a practitioner records a review. */
+  review?: { status: "unreviewed" | "reviewed" };
+}
+
+/** Panels the server will order from the laboratory (LAB-06). The catalogue's variants map to one of these. */
+export type OrderablePanel = "ProEdge" | "StrongState" | "PowerForm";
+
+/** The server's truthful order state: pending and sending are open, ordered means the laboratory accepted, failed means it rejected. */
+export type LabOrderState = "pending" | "sending" | "ordered" | "failed";
+
+export interface LabOrder {
+  id: string;
+  labId: string;
+  externalSampleId: string;
+  panelName: string;
+  state: LabOrderState;
+  attempts: number;
+  lastAttemptAt: string | null;
+  message: string;
+  /** Only for a failed order: the laboratory's reason, as the server sanitised it. */
+  detail: string | null;
+  createdAt: string;
+  updatedAt: string;
 }
 
 /** `none` = linked for plans & affiliate; no blood markers shared until client widens consent. */

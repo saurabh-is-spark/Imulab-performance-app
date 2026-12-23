@@ -193,7 +193,7 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(0,0,0,0.82)",
   },
   sheetWrap: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     justifyContent: "center",
     alignItems: "center",
   },
@@ -222,14 +222,14 @@ const styles = StyleSheet.create({
     backgroundColor: theme.colors.surfaceDark,
   },
   heroImage: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   heroScrim: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(10, 10, 10, 0.62)",
   },
   heroGrain: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     borderBottomWidth: 1,
     borderBottomColor: "rgba(212,188,98,0.22)",
   },

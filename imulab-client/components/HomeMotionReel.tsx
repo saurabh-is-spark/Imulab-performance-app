@@ -65,13 +65,13 @@ const styles = StyleSheet.create({
     marginBottom: theme.spacing.lg,
   },
   frameUnder: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   frameOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(4, 10, 16, 0.54)",
   },
   content: {

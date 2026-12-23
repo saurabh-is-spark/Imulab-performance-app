@@ -1,7 +1,7 @@
-import type { BottomTabBarProps } from "@react-navigation/bottom-tabs";
+import type { BottomTabBarProps } from "expo-router/js-tabs";
 import { BlurView } from "expo-blur";
 import { Redirect, Tabs } from "expo-router";
-import { Platform, StyleSheet, View } from "react-native";
+import { Platform, StyleSheet, View, type ColorValue } from "react-native";
 import { AnimatedTabIcon } from "../../../components/AnimatedTabIcon";
 import { SlidingPillTabBar } from "../../../components/SlidingPillTabBar";
 import {
@@ -48,7 +48,7 @@ function PartnerTabHeaderBackground() {
   );
 }
 
-function getPartnerTabIcon(routeName: string, focused: boolean, color: string, size: number) {
+function getPartnerTabIcon(routeName: string, focused: boolean, color: ColorValue, size: number) {
   const icons = partnerTabIcons[routeName];
   const name = (icons && (focused ? icons.active : icons.inactive)) ?? "ellipse-outline";
   const iconSize = focused ? Math.round(size * 1.12) : Math.round(size * 0.96);

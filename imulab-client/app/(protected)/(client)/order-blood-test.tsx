@@ -13,7 +13,8 @@ import { IMULAB_RETEST_CATALOG } from "../../../lib/testCatalog";
 import { TAB_BAR_BOTTOM_PADDING } from "../../../lib/tabBarStyles";
 import { theme } from "../../../lib/theme";
 import type { Product } from "../../../lib/types";
-import { getDataSharingConsent, getPanelsByClientId, getProductsCatalog, createPanelForClient } from "../../../services/api";
+import { getDataSharingConsent, getPanelsByClientId, getProductsCatalog, placeLabOrder } from "../../../services/api";
+import { ClientRequestError } from "../../../lib/authenticatedClient";
 import type { CycleTimingInsight } from "../../../services/cycleInsights";
 import { getCycleTimingInsightForClient } from "../../../services/cycleInsights";
 
@@ -129,14 +130,36 @@ export default function OrderBloodTestScreen() {
     void loadCycleInsight();
   }, [user]);
 
+  /** Why the laboratory order was not placed, in the athlete's words. */
+  function orderRefusal(error: unknown): string {
+    if (error instanceof ClientRequestError) {
+      if (error.code === "CONFLICT" && error.serverCode === "PROFILE_INCOMPLETE") return "Add your name, date of birth and sex to your profile before ordering a test.";
+      if (error.code === "CONFLICT" && error.serverCode === "ORDER_IN_PROGRESS") return "An order is already on its way to the laboratory. Check your results screen before placing another.";
+      if (error.code === "ACCESS_DENIED") return "Ordering is not switched on for your account yet.";
+      if (error.code === "AUTH_REQUIRED" || error.code === "SESSION_EXPIRED") return "Please sign in again to order a test.";
+      return "The laboratory order could not be placed right now. Nothing was ordered.";
+    }
+    return error instanceof Error && error.message ? error.message : "The laboratory order could not be placed right now.";
+  }
+
   async function openPurchase(url: string, id: string, panelName?: string) {
     setOpeningId(id);
     try {
-      if (user?.role === "client") {
+      if (user?.role === "client" && panelName) {
+        // The laboratory order comes first and its real state decides whether checkout opens: a refused or
+        // rejected order never proceeds as if it were placed. Outside server mode the legacy mint stays best effort.
+        let placed = null;
         try {
-          await createPanelForClient(user.id, panelName);
-        } catch {
-          // Lab order mint is best-effort; Shopify checkout still proceeds.
+          placed = await placeLabOrder(user.id, panelName);
+        } catch (error) {
+          if (error instanceof ClientRequestError || (error instanceof Error && error.message.includes("cannot be ordered"))) {
+            Alert.alert("Order not placed", orderRefusal(error));
+            return;
+          }
+        }
+        if (placed?.state === "failed") {
+          Alert.alert("Order not accepted", placed.detail ? `The laboratory did not accept this order: ${placed.detail}` : "The laboratory did not accept this order.");
+          return;
         }
       }
       await openExternalCheckout(url);
@@ -501,10 +524,10 @@ const styles = StyleSheet.create({
     overflow: "hidden",
   },
   testImage: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   imageShade: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(0, 0, 0, 0.55)",
   },
   testName: {

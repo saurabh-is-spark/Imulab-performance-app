@@ -118,7 +118,7 @@ const styles = StyleSheet.create({
     backgroundColor: theme.colors.orbC,
   },
   vignette: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: "rgba(6, 6, 6, 0.78)",
   },
 });

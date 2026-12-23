@@ -4,6 +4,7 @@ import type {
   ClientWearableProvider,
   ClientWearableSetupTiming,
 } from "../lib/types";
+import { healthQuestionsFor, sanitizeHealthScreening } from "../lib/healthScreening";
 import { profileLimitProblems } from "../lib/profileLimits";
 import { localFromServer, toServerProfileFields } from "./serverProfile";
 import { serverProfileStore, serverSessionMode } from "./serverSession";
@@ -191,6 +192,10 @@ function sanitizeProfile(
           cycleSymptoms: sanitizeStringArray(value.femaleHealth.cycleSymptoms),
         }
       : undefined,
+    healthScreening: sanitizeHealthScreening(
+      value?.healthScreening,
+      healthQuestionsFor({ biologicalSex: value?.biologicalSex, cyclePattern: value?.femaleHealth?.cyclePattern })
+    ),
     primarySport: value?.primarySport,
     trainingPhase: value?.trainingPhase,
     dietStyle: value?.dietStyle,

@@ -1,10 +1,10 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useEffect, useRef } from "react";
-import { Animated } from "react-native";
+import { Animated, type ColorValue } from "react-native";
 
 interface AnimatedTabIconProps {
   name: string;
-  color: string;
+  color: ColorValue;
   size: number;
   focused: boolean;
 }
@@ -38,7 +38,7 @@ export function AnimatedTabIcon({
 
   return (
     <Animated.View style={{ transform: [{ scale }, { translateY }] }}>
-      <Ionicons name={name as never} size={size} color={color} />
+      <Ionicons name={name as never} size={size} color={color as string} />
     </Animated.View>
   );
 }

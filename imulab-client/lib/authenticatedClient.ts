@@ -97,7 +97,9 @@ export function createAuthenticatedClient(options: AuthenticatedClientOptions) {
 
   async function request<T>(path: string, init: RequestOptions = {}): Promise<T> {
     // Only same-origin absolute paths: a caller can never aim the credential at another host.
-    if (!/^\/[A-Za-z0-9/_-]*$/.test(path)) throw new ClientRequestError("REJECTED");
+    // Same-origin absolute path, no query, fragment, percent-encoding or credential characters. Colons and dots
+    // are allowed inside a segment because server record identifiers carry them; dot segments are not.
+    if (!/^\/[A-Za-z0-9/_.:-]*$/.test(path) || /\/\/|\/\.\.?(\/|$)/.test(path)) throw new ClientRequestError("REJECTED");
     const token = options.getToken();
     if (typeof token !== "string" || !TOKEN_PATTERN.test(token)) throw new ClientRequestError("AUTH_REQUIRED");
 

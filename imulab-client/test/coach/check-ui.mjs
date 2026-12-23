@@ -60,7 +60,7 @@ async function renderScreen(relativePath, apiOverrides = {}) {
     if (specifier === "expo-router") return { useRouter: () => ({ push: (destination) => destinations.push(destination) }) };
     if (specifier === "expo-image") return { Image: "Image" };
     if (specifier === "expo-secure-store") return { getItemAsync: async () => "1" };
-    if (specifier === "@react-navigation/elements") return { useHeaderHeight: () => 0 };
+    if (specifier === "expo-router/react-navigation") return { useHeaderHeight: () => 0 };
     if (specifier === "@expo/vector-icons") return { Ionicons: "Ionicons" };
     if (specifier.endsWith("/auth/AuthContext")) return { useAuth: () => ({ user: coach }) };
     if (specifier.endsWith("/services/api")) return api;

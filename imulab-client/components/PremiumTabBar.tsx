@@ -1,8 +1,8 @@
 import * as Haptics from "expo-haptics";
 import { useCallback, useRef } from "react";
 import { Animated, Platform } from "react-native";
-import { PlatformPressable } from "@react-navigation/elements";
-import type { BottomTabBarButtonProps } from "@react-navigation/bottom-tabs";
+import { PlatformPressable } from "expo-router/react-navigation";
+import type { BottomTabBarButtonProps } from "expo-router/js-tabs";
 
 /**
  * Tab bar button with haptic feedback + light press scale (for custom layouts).

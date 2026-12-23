@@ -1,9 +1,9 @@
-import { HeaderBackButton } from "@react-navigation/elements";
-import { useNavigation } from "@react-navigation/native";
+import { HeaderBackButton } from "expo-router/react-navigation";
+import { useNavigation } from "expo-router";
 import type {
   NativeStackHeaderBackProps,
   NativeStackNavigationOptions,
-} from "@react-navigation/native-stack";
+} from "expo-router";
 import { BlurView } from "expo-blur";
 import { Platform, StyleSheet, View } from "react-native";
 import { theme } from "./theme";

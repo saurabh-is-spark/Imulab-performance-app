@@ -13,8 +13,8 @@ This build includes:
 
 ## Tech Stack
 
-- Expo SDK 54
-- React Native 0.81
+- Expo SDK 58
+- React Native 0.88
 - Expo Router
 - TypeScript
 - React Navigation
