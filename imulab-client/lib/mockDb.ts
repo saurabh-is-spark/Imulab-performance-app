@@ -155,7 +155,7 @@ export const users: User[] = [
   },
   {
     id: "3",
-    name: "John Doe",
+    name: "Alex Morgan",
     email: "client@imulab.com",
     password: "client123",
     role: "client",
@@ -195,7 +195,7 @@ export const users: User[] = [
   },
   {
     id: "10",
-    name: "Morgan Skip",
+    name: "Alex Morgan (quick demo)",
     email: "skip@imulab.com",
     password: "skip123",
     role: "client",
@@ -204,6 +204,20 @@ export const users: User[] = [
 ];
 
 export const panels: Panel[] = [
+  {
+    // Demo only: the fictional example from the knit design, for the skip account. Performance ranges are draft examples, not clinically validated.
+    id: "p-skip-design",
+    clientId: "10",
+    name: "Performance blood panel",
+    price: 0,
+    date: "2026-10-12",
+    markers: [
+      { id: "skip-ferritin", key: "ferritin", name: "Ferritin", value: 24, unit: "µg/L", status: "low", referenceRange: "30-400 µg/L", optimalRange: "50-150 µg/L" },
+      { id: "skip-vitd", key: "vitamin_d", name: "Vitamin D", value: 65, unit: "nmol/L", status: "borderline", referenceRange: "50-150 nmol/L", optimalRange: "90-120 nmol/L" },
+      { id: "skip-folate", key: "folate", name: "Folate", value: 6.8, unit: "µg/L", status: "borderline", referenceRange: "3-25 µg/L", optimalRange: "10-20 µg/L" },
+      { id: "skip-b12", key: "active_b12", name: "Active B12", value: 95.4, unit: "pmol/L", status: "optimal", referenceRange: "37-171 pmol/L" },
+    ],
+  },
   {
     id: "p1",
     name: "ProEdge",

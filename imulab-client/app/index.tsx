@@ -13,7 +13,7 @@ export default function Index() {
   }
 
   if (isBootstrapping && !hasRedirected.current) {
-    return <AppLaunchScreen showBranding={false} />;
+    return <AppLaunchScreen />;
   }
 
   if (!user) {

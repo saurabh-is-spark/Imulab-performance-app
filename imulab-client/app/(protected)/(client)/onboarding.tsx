@@ -1,3 +1,4 @@
+import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import type { NativeSyntheticEvent, NativeScrollEvent } from "react-native";
@@ -17,8 +18,12 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAuth } from "../../../auth/AuthContext";
 import { Card } from "../../../components/Card";
-import { ScreenScaffold } from "../../../components/ScreenScaffold";
 import { theme } from "../../../lib/theme";
+import { KnitFrame } from "../../../features/knit/KnitFrame";
+import { knit } from "../../../features/knit/tokens";
+import { HealthQuestionField } from "../../../features/knit/HealthQuestionField";
+import { emptyHealthScreening, healthQuestionsFor, isHealthAnswered, type HealthQuestion } from "../../../lib/healthScreening";
+import { dietOptions, goalOptions, sportOptions } from "../../../lib/profileOptions";
 import type {
   ClientBiologicalSex,
   ClientDietStyle,
@@ -27,6 +32,8 @@ import type {
   ClientWearableProvider,
   FemaleContraceptionStatus,
   FemaleCyclePattern,
+  HealthQuestionId,
+  HealthScreening,
 } from "../../../lib/types";
 import {
   ageYearsFromDateOfBirthIso,
@@ -34,6 +41,21 @@ import {
   saveClientOnboardingProfile,
 } from "../../../services/clientOnboarding";
 import { logOnboardingPolicyAcceptance } from "../../../services/api";
+
+const palette = {
+  text: knit.white,
+  textSecondary: knit.muted,
+  textMuted: "#B9BDB3",
+  accent: knit.gold,
+  primary: knit.white,
+  accentMuted: knit.card,
+  border: knit.line,
+  borderSubtle: knit.line,
+  card: knit.card,
+  background: knit.night,
+  backgroundAlt: knit.card,
+  danger: knit.amber,
+};
 
 type SetupStep =
   | "privacy"
@@ -47,6 +69,7 @@ type SetupStep =
   | "contraception"
   | "post_menopause_info"
   | "cycle_symptoms"
+  | `health_${HealthQuestionId}`
   | "primary_sport"
   | "diet_style"
   | "goals"
@@ -78,51 +101,6 @@ const contraceptionOptions: { value: FemaleContraceptionStatus; label: string }[
   { value: "hormonal", label: "Hormonal" },
   { value: "non_hormonal", label: "Non-hormonal" },
   { value: "unsure", label: "Unsure" },
-];
-
-const sportOptions: { value: ClientPrimarySport; label: string }[] = [
-  { value: "hyrox", label: "HYROX" },
-  { value: "running", label: "Running" },
-  { value: "cycling", label: "Cycling" },
-  { value: "triathlon", label: "Triathlon" },
-  { value: "crossfit", label: "CrossFit" },
-  { value: "strength_training", label: "Strength training" },
-  { value: "football", label: "Football" },
-  { value: "rugby", label: "Rugby" },
-  { value: "combat_sports", label: "Combat sports" },
-  { value: "general_fitness", label: "General fitness" },
-  { value: "swimming", label: "Swimming" },
-  { value: "skiing", label: "Skiing" },
-  { value: "endurance", label: "Endurance" },
-];
-
-const dietOptions: { value: ClientDietStyle; label: string }[] = [
-  { value: "balanced", label: "Balanced" },
-  { value: "keto", label: "Keto" },
-  { value: "low_carb", label: "Low carb" },
-  { value: "high_carb", label: "High carb" },
-  { value: "mediterranean", label: "Mediterranean" },
-  { value: "plant_focused", label: "Plant-focused" },
-  { value: "vegetarian", label: "Vegetarian" },
-  { value: "vegan", label: "Vegan" },
-  { value: "pescatarian", label: "Pescatarian" },
-  { value: "carnivore", label: "Carnivore" },
-  { value: "gluten_free", label: "Gluten-free" },
-  { value: "dairy_free", label: "Dairy-free" },
-  { value: "intermittent_fasting", label: "Intermittent fasting" },
-  { value: "other", label: "Other" },
-];
-
-const goalOptions = [
-  "Improve energy",
-  "Improve recovery",
-  "Improve body composition",
-  "Improve endurance",
-  "Improve strength/power",
-  "Improve sleep quality",
-  "Reduce inflammation markers",
-  "Improve hormone balance",
-  "Other",
 ];
 
 const issueOptions = [
@@ -170,6 +148,11 @@ const OPTIONAL_STEPS: SetupStep[] = [
   "irregular_cycle_info",
 ];
 
+/** The health question a step shows, or undefined for every other step. */
+function healthQuestionFor(step: SetupStep, draft: DraftState): HealthQuestion | undefined {
+  return healthQuestionsFor(draft).find((question) => `health_${question.id}` === step);
+}
+
 type DraftState = {
   privacyAccepted: boolean;
   /** User scrolled the policy text to the end before agreeing. */
@@ -196,6 +179,7 @@ type DraftState = {
   irregularCycleNotes: string;
   postMenopauseNotes: string;
   cycleSymptoms: string[];
+  healthScreening: HealthScreening;
   primarySport?: ClientPrimarySport;
   dietStyle?: ClientDietStyle;
   dietStyleOther: string;
@@ -388,6 +372,7 @@ function buildDraft(profile: ClientOnboardingProfile | null): DraftState {
     irregularCycleNotes: profile?.femaleHealth?.irregularCycleNotes ?? "",
     postMenopauseNotes: profile?.femaleHealth?.postMenopauseNotes ?? "",
     cycleSymptoms: profile?.femaleHealth?.cycleSymptoms ?? [],
+    healthScreening: profile?.healthScreening ?? emptyHealthScreening(),
     primarySport: profile?.primarySport,
     dietStyle: profile?.dietStyle,
     dietStyleOther: profile?.dietStyleOther ?? "",
@@ -436,6 +421,8 @@ function buildStepFlow(draft: DraftState): SetupStep[] {
     }
   }
 
+  flow.push(...healthQuestionsFor(draft).map((question) => `health_${question.id}` as const));
+
   flow.push(
     "primary_sport",
     "diet_style",
@@ -456,6 +443,8 @@ function buildStepFlow(draft: DraftState): SetupStep[] {
 }
 
 function isStepComplete(step: SetupStep, draft: DraftState): boolean {
+  const health = healthQuestionFor(step, draft);
+  if (health) return isHealthAnswered(health, draft.healthScreening);
   switch (step) {
     case "privacy":
       return draft.privacyAccepted;
@@ -534,6 +523,9 @@ function getValidationMessage(
   step: SetupStep,
   draft: DraftState
 ): { title: string; body: string } | null {
+  if (healthQuestionFor(step, draft)) {
+    return { title: "Answer needed", body: "Choose an answer. You can pick “Prefer not to say”." };
+  }
   switch (step) {
     case "privacy":
       if (!draft.privacyPolicyReadToEnd) {
@@ -665,7 +657,7 @@ By ticking “I agree” below, you confirm that you have read this notice and o
 
 export default function ClientOnboardingScreen() {
   const router = useRouter();
-  const { user } = useAuth();
+  const { user, signOut } = useAuth();
   const insets = useSafeAreaInsets();
 
   const policyLoggedRef = useRef(false);
@@ -731,10 +723,10 @@ export default function ClientOnboardingScreen() {
 
   if (!user) {
     return (
-      <ScreenScaffold>
+      <KnitFrame>
         <Text style={styles.heroTitle}>Let&apos;s get you set up</Text>
         <Text style={styles.heroSubtitle}>Sign in first to continue setup.</Text>
-      </ScreenScaffold>
+      </KnitFrame>
     );
   }
 
@@ -797,6 +789,7 @@ export default function ClientOnboardingScreen() {
                     : [],
               }
             : undefined,
+        healthScreening: draft.healthScreening,
         primarySport: draft.primarySport,
         dietStyle: draft.dietStyle,
         dietStyleOther:
@@ -870,7 +863,15 @@ export default function ClientOnboardingScreen() {
   }
 
   function handleBack() {
-    if (saving || normalizedStepIndex === 0) return;
+    if (saving) return;
+    if (normalizedStepIndex === 0) {
+      // The first step has nowhere to go back to, so this is the way out for someone who does not want to continue.
+      Alert.alert("Sign out?", "You can come back and finish setting up later.", [
+        { text: "Stay", style: "cancel" },
+        { text: "Sign out", style: "destructive", onPress: () => void signOut() },
+      ]);
+      return;
+    }
     setStepError(null);
     setStepIndex((prev) => Math.max(prev - 1, 0));
   }
@@ -900,6 +901,8 @@ export default function ClientOnboardingScreen() {
         style={[styles.optionButton, selected && styles.optionButtonActive]}
         onPress={onPress}
         activeOpacity={0.86}
+        accessibilityRole="button"
+        aria-selected={selected}
       >
         <Text style={[styles.optionText, selected && styles.optionTextActive]}>{label}</Text>
         <View
@@ -916,18 +919,32 @@ export default function ClientOnboardingScreen() {
   }
 
   function renderStepContent(step: SetupStep) {
+    const health = healthQuestionFor(step, draft);
+    if (health) {
+      return (
+        <View style={styles.stepContent}>
+          <Text style={styles.questionTitle}>{health.title}</Text>
+          <Text style={styles.questionSubtitle}>{health.help}</Text>
+          <HealthQuestionField
+            question={health}
+            screening={draft.healthScreening}
+            onChange={(healthScreening) => {
+              setStepError(null);
+              setDraft((prev) => ({ ...prev, healthScreening }));
+            }}
+          />
+        </View>
+      );
+    }
+
     switch (step) {
       case "privacy":
         return (
           <View
-            style={[
-              styles.privacyStep,
-              { paddingBottom: Math.max(insets.bottom, 24) + theme.spacing.md },
-            ]}
+            style={styles.privacyStep}
           >
             <View>
-              <Text style={styles.privacyEyebrow}>IMULAB</Text>
-              <Text style={styles.privacyTitle}>Your data. Your control.</Text>
+              <Text style={styles.privacyTitle}>Your data.{"\n"}Your control.</Text>
               <Text style={styles.privacySubtitle}>
                 Scroll the notice, tick to agree, then tap Continue.
               </Text>
@@ -1030,7 +1047,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={[styles.input, styles.dobField]}
                 placeholder="DD"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 keyboardType="number-pad"
                 maxLength={2}
                 value={draft.dobDay}
@@ -1042,7 +1059,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={[styles.input, styles.dobField]}
                 placeholder="MM"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 keyboardType="number-pad"
                 maxLength={2}
                 value={draft.dobMonth}
@@ -1054,7 +1071,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={[styles.input, styles.dobField]}
                 placeholder="YYYY"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 keyboardType="number-pad"
                 maxLength={4}
                 value={draft.dobYear}
@@ -1168,7 +1185,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={styles.input}
                 placeholder="Height (cm)"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 keyboardType="decimal-pad"
                 value={draft.heightCm}
                 onChangeText={(value) => setDraft((prev) => ({ ...prev, heightCm: value }))}
@@ -1178,7 +1195,7 @@ export default function ClientOnboardingScreen() {
                 <TextInput
                   style={[styles.input, styles.halfInput]}
                   placeholder="Feet"
-                  placeholderTextColor={theme.colors.textMuted}
+                  placeholderTextColor={palette.textMuted}
                   keyboardType="number-pad"
                   value={draft.heightFeet}
                   onChangeText={(value) => setDraft((prev) => ({ ...prev, heightFeet: value }))}
@@ -1186,7 +1203,7 @@ export default function ClientOnboardingScreen() {
                 <TextInput
                   style={[styles.input, styles.halfInput]}
                   placeholder="Inches"
-                  placeholderTextColor={theme.colors.textMuted}
+                  placeholderTextColor={palette.textMuted}
                   keyboardType="decimal-pad"
                   value={draft.heightInches}
                   onChangeText={(value) =>
@@ -1258,7 +1275,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={styles.input}
                 placeholder="Weight (kg)"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 keyboardType="decimal-pad"
                 value={draft.weightKg}
                 onChangeText={(value) => setDraft((prev) => ({ ...prev, weightKg: value }))}
@@ -1268,7 +1285,7 @@ export default function ClientOnboardingScreen() {
                 <TextInput
                   style={[styles.input, styles.halfInput]}
                   placeholder="Stones"
-                  placeholderTextColor={theme.colors.textMuted}
+                  placeholderTextColor={palette.textMuted}
                   keyboardType="decimal-pad"
                   value={draft.weightStones}
                   onChangeText={(value) =>
@@ -1278,7 +1295,7 @@ export default function ClientOnboardingScreen() {
                 <TextInput
                   style={[styles.input, styles.halfInput]}
                   placeholder="Pounds (0–13)"
-                  placeholderTextColor={theme.colors.textMuted}
+                  placeholderTextColor={palette.textMuted}
                   keyboardType="decimal-pad"
                   value={draft.weightPoundsUk}
                   onChangeText={(value) =>
@@ -1335,7 +1352,7 @@ export default function ClientOnboardingScreen() {
             <TextInput
               style={styles.input}
               placeholder="Average cycle length (days)"
-              placeholderTextColor={theme.colors.textMuted}
+              placeholderTextColor={palette.textMuted}
               keyboardType="number-pad"
               value={draft.averageCycleLengthDays}
               onChangeText={(value) =>
@@ -1403,7 +1420,7 @@ export default function ClientOnboardingScreen() {
             <TextInput
               style={[styles.input, styles.multilineInput]}
               placeholder="Share a short note about your cycle pattern."
-              placeholderTextColor={theme.colors.textMuted}
+              placeholderTextColor={palette.textMuted}
               multiline
               value={draft.irregularCycleNotes}
               onChangeText={(value) =>
@@ -1430,7 +1447,7 @@ export default function ClientOnboardingScreen() {
             <TextInput
               style={styles.input}
               placeholder="Details (optional): contraception type, menopause, medical reason"
-              placeholderTextColor={theme.colors.textMuted}
+              placeholderTextColor={palette.textMuted}
               value={draft.contraceptionDetail}
               onChangeText={(value) =>
                 setDraft((prev) => ({ ...prev, contraceptionDetail: value }))
@@ -1449,7 +1466,7 @@ export default function ClientOnboardingScreen() {
             <TextInput
               style={[styles.input, styles.multilineInput]}
               placeholder="Add a short menopause note so we can personalise guidance."
-              placeholderTextColor={theme.colors.textMuted}
+              placeholderTextColor={palette.textMuted}
               multiline
               value={draft.postMenopauseNotes}
               onChangeText={(value) =>
@@ -1489,7 +1506,7 @@ export default function ClientOnboardingScreen() {
             <TextInput
               style={styles.input}
               placeholder="Search sports…"
-              placeholderTextColor={theme.colors.textMuted}
+              placeholderTextColor={palette.textMuted}
               value={sportSearch}
               onChangeText={setSportSearch}
             />
@@ -1520,7 +1537,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={[styles.input, styles.multilineInput]}
                 placeholder="Describe your diet (optional)"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 multiline
                 value={draft.dietStyleOther}
                 onChangeText={(value) =>
@@ -1552,7 +1569,7 @@ export default function ClientOnboardingScreen() {
               <TextInput
                 style={[styles.input, styles.multilineInput]}
                 placeholder="Other goals (optional)"
-                placeholderTextColor={theme.colors.textMuted}
+                placeholderTextColor={palette.textMuted}
                 multiline
                 value={draft.goalNotesOther}
                 onChangeText={(value) =>
@@ -1596,7 +1613,7 @@ export default function ClientOnboardingScreen() {
             <TextInput
               style={[styles.input, styles.multilineInput]}
               placeholder="Your own words (optional)"
-              placeholderTextColor={theme.colors.textMuted}
+              placeholderTextColor={palette.textMuted}
               multiline
               value={draft.issuesFreeText}
               onChangeText={(value) =>
@@ -1613,8 +1630,8 @@ export default function ClientOnboardingScreen() {
             <Text style={styles.questionSubtitle}>Optional notes for context.</Text>
             <TextInput
               style={[styles.input, styles.multilineInput]}
-              placeholder="Injuries, scheduling constraints, travel, medications, etc."
-              placeholderTextColor={theme.colors.textMuted}
+              placeholder="Injuries, scheduling constraints, travel, etc."
+              placeholderTextColor={palette.textMuted}
               multiline
               value={draft.notes}
               onChangeText={(value) => setDraft((prev) => ({ ...prev, notes: value }))}
@@ -1808,58 +1825,49 @@ export default function ClientOnboardingScreen() {
 
   if (loading) {
     return (
-      <ScreenScaffold contentContainerStyle={styles.centered}>
-        <ActivityIndicator size="large" color={theme.colors.primary} />
+      <KnitFrame contentStyle={styles.centered}>
+        <ActivityIndicator size="large" color={palette.primary} />
         <Text style={styles.heroTitle}>Let&apos;s get you set up</Text>
         <Text style={styles.heroSubtitle}>Loading your profile setup...</Text>
-      </ScreenScaffold>
+      </KnitFrame>
     );
   }
 
   if (buildingProfile) {
     return (
-      <ScreenScaffold contentContainerStyle={styles.centered}>
-        <ActivityIndicator size="large" color={theme.colors.primary} />
+      <KnitFrame contentStyle={styles.centered}>
+        <ActivityIndicator size="large" color={palette.primary} />
         <Text style={styles.heroTitle}>Building your profile</Text>
         <Text style={styles.heroSubtitle}>
           Creating your personalised dashboard. This will only take a moment.
         </Text>
-      </ScreenScaffold>
+      </KnitFrame>
     );
   }
 
   return (
-    <ScreenScaffold contentContainerStyle={styles.container}>
+    <KnitFrame contentStyle={styles.container}>
       <KeyboardAvoidingView
         style={styles.keyboardAwareWrap}
         behavior={Platform.OS === "ios" ? "padding" : "height"}
         keyboardVerticalOffset={Platform.OS === "ios" ? 10 : 0}
       >
-        <View style={styles.titleBlock}>
-          <Text style={styles.screenTitle}>Let&apos;s get you set up</Text>
-          {currentStep === "privacy" ? (
-            <Text style={styles.screenSubtitle}>Please read the following carefully.</Text>
-          ) : null}
-        </View>
-
+        <Text style={styles.brand} maxFontSizeMultiplier={1.3}>IMULAB</Text>
+        <View style={[styles.panel, { marginBottom: Math.max(insets.bottom, knit.gutter) }]}>
         <View style={styles.headerRow}>
-          <View style={styles.progressMetaRow}>
-            {isCurrentStepOptional ? <Text style={styles.optionalTag}>Optional</Text> : null}
-          </View>
-          <TouchableOpacity
-            style={[styles.backTextButton, normalizedStepIndex === 0 && styles.backTextButtonDisabled]}
-            onPress={handleBack}
-            disabled={normalizedStepIndex === 0 || saving}
-            activeOpacity={0.86}
-          >
-            <Text style={styles.backTextButtonLabel}>Back</Text>
-          </TouchableOpacity>
+          <Pressable style={styles.backTextButton} onPress={handleBack} disabled={saving} accessibilityRole="button">
+            {normalizedStepIndex === 0 ? null : <Ionicons name="chevron-back" size={18} color={knit.muted} />}
+            <Text style={styles.backTextButtonLabel}>{normalizedStepIndex === 0 ? "Sign out" : "Back"}</Text>
+          </Pressable>
+          {isCurrentStepOptional ? <Text style={styles.optionalTag}>Optional</Text> : null}
         </View>
-
-        <View style={styles.header}>
-          <View style={styles.progressTrack}>
-            <View style={[styles.progressFill, { width: `${progressPercent}%` }]} />
-          </View>
+        <View
+          style={styles.progressTrack}
+          accessibilityRole="progressbar"
+          accessibilityLabel="Setup progress"
+          accessibilityValue={{ min: 0, max: 100, now: Math.round(progressPercent) }}
+        >
+          <View style={[styles.progressFill, { width: `${progressPercent}%` }]} />
         </View>
 
         <View style={styles.questionWrap}>
@@ -1880,12 +1888,7 @@ export default function ClientOnboardingScreen() {
         </View>
 
         {currentStep !== "privacy" ? (
-          <View
-            style={[
-              styles.footerActions,
-              { paddingBottom: Math.max(insets.bottom, 16) + 8 },
-            ]}
-          >
+          <View style={styles.footerActions}>
             {stepError ? <Text style={styles.stepErrorText}>{stepError}</Text> : null}
             <TouchableOpacity
               style={[styles.primaryButton, saving && styles.primaryButtonDisabled]}
@@ -1902,138 +1905,59 @@ export default function ClientOnboardingScreen() {
               </Text>
             </TouchableOpacity>
           </View>
-        ) : (
-          <View style={{ height: Math.max(insets.bottom, 8) }} />
-        )}
+        ) : null}
+        </View>
       </KeyboardAvoidingView>
-    </ScreenScaffold>
+    </KnitFrame>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    minHeight: 0,
-    paddingTop: 0,
-    paddingBottom: 0,
-  },
+  container: { flex: 1, paddingHorizontal: knit.gutter, paddingBottom: 0 },
   keyboardAwareWrap: {
     flex: 1,
     minHeight: 0,
   },
-  titleBlock: {
-    marginBottom: theme.spacing.sm,
-    gap: 2,
-  },
-  screenTitle: {
-    color: theme.colors.text,
-    fontSize: theme.fontSize.lg,
-    fontWeight: "800",
-    letterSpacing: 0.1,
-    fontFamily: theme.fonts.body,
-  },
-  screenSubtitle: {
-    color: theme.colors.textMuted,
-    fontSize: theme.fontSize.xs,
-    lineHeight: 18,
-    fontFamily: theme.fonts.body,
-  },
+  panel: { flex: 1, borderRadius: 26, backgroundColor: knit.ink, overflow: "hidden", paddingHorizontal: knit.inset },
+  brand: { height: 28, marginLeft: 10, color: knit.white, fontFamily: knit.fonts.regular, fontSize: 15, letterSpacing: 2.6 },
   centered: {
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
     gap: theme.spacing.md,
   },
-  headerRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    marginBottom: theme.spacing.xs,
-    gap: theme.spacing.sm,
-  },
-  progressMetaRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: theme.spacing.xs,
-  },
-  header: {
-    marginBottom: theme.spacing.sm,
-  },
-  progressText: {
-    color: theme.colors.textMuted,
-    fontSize: theme.fontSize.xs,
-    fontWeight: "700",
-    letterSpacing: 0.2,
-    fontFamily: theme.fonts.body,
-  },
+  headerRow: { minHeight: knit.touch, flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   optionalTag: {
-    color: theme.colors.textMuted,
+    color: palette.textMuted,
     fontSize: 10,
-    fontWeight: "700",
     letterSpacing: 0.4,
     textTransform: "uppercase",
     borderWidth: 1,
-    borderColor: theme.colors.border,
+    borderColor: palette.border,
     borderRadius: theme.borderRadius.full,
     paddingVertical: 2,
     paddingHorizontal: 8,
     overflow: "hidden",
+    fontFamily: knit.fonts.medium,
   },
-  backTextButton: {
-    paddingVertical: 4,
-    paddingHorizontal: 6,
-    borderRadius: theme.borderRadius.full,
-  },
-  backTextButtonDisabled: {
-    opacity: 0.45,
-  },
-  backTextButtonLabel: {
-    color: theme.colors.textSecondary,
-    fontSize: theme.fontSize.xs,
-    fontWeight: "700",
-    fontFamily: theme.fonts.body,
-  },
-  progressTrack: {
-    height: 4,
-    borderRadius: theme.borderRadius.full,
-    backgroundColor: theme.colors.card,
-    overflow: "hidden",
-  },
-  progressFill: {
-    height: "100%",
-    borderRadius: theme.borderRadius.full,
-    backgroundColor: theme.colors.primary,
-  },
-  questionWrap: {
-    flex: 1,
-    minHeight: 0,
-    borderRadius: theme.borderRadius.lg,
-    borderWidth: 1,
-    borderColor: theme.colors.border,
-    backgroundColor: theme.colors.card,
-  },
+  backTextButton: { minHeight: knit.touch, paddingRight: 16, flexDirection: "row", alignItems: "center", gap: 7 },
+  backTextButtonLabel: { color: knit.muted, fontSize: 12, fontFamily: knit.fonts.regular },
+  progressTrack: { height: 2, borderRadius: 1, backgroundColor: knit.line, overflow: "hidden" },
+  progressFill: { height: "100%", backgroundColor: knit.gold },
+  questionWrap: { flex: 1, minHeight: 0 },
   scroll: {
     flex: 1,
   },
-  scrollContent: {
-    padding: theme.spacing.lg + 2,
-    paddingBottom: theme.spacing.xxl * 2,
-  },
+  scrollContent: { paddingTop: 22, paddingBottom: 24 },
   stepContent: {
     gap: theme.spacing.lg,
   },
-  questionTitle: {
-    color: theme.colors.text,
-    fontSize: theme.fontSize.xxl,
-    fontWeight: "800",
-    lineHeight: 38,
-    fontFamily: theme.fonts.body,
-  },
+  questionTitle: { color: knit.white, fontSize: 28, lineHeight: 35, fontFamily: knit.fonts.medium },
   questionSubtitle: {
-    color: theme.colors.textMuted,
+    color: palette.textMuted,
     fontSize: theme.fontSize.sm,
     lineHeight: 20,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   optionStack: {
     gap: theme.spacing.sm,
@@ -2046,79 +1970,76 @@ const styles = StyleSheet.create({
   dayButton: {
     minWidth: 44,
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
+    borderColor: palette.borderSubtle,
     borderRadius: theme.borderRadius.md,
-    backgroundColor: theme.colors.card,
+    backgroundColor: palette.card,
     alignItems: "center",
     justifyContent: "center",
     paddingVertical: 10,
     paddingHorizontal: theme.spacing.sm,
   },
   dayButtonActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accentMuted,
+    borderColor: palette.accent,
+    backgroundColor: palette.accentMuted,
   },
   dayButtonText: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.xs,
-    fontWeight: "700",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   dayButtonTextActive: {
-    color: theme.colors.text,
+    color: palette.text,
   },
   optionButton: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
-    backgroundColor: theme.colors.card,
+    borderColor: palette.borderSubtle,
+    backgroundColor: palette.card,
     borderRadius: theme.borderRadius.md,
     paddingVertical: theme.spacing.md + 2,
     paddingHorizontal: theme.spacing.md,
     gap: theme.spacing.md,
   },
   optionButtonActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accentMuted,
+    borderColor: palette.accent,
+    backgroundColor: palette.accentMuted,
   },
   optionText: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
-    fontWeight: "700",
     flex: 1,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   optionTextActive: {
-    color: theme.colors.text,
+    color: palette.text,
   },
   optionIndicator: {
     width: 20,
     height: 20,
     borderRadius: 999,
     borderWidth: 1.5,
-    borderColor: theme.colors.borderSubtle,
+    borderColor: palette.borderSubtle,
     backgroundColor: "transparent",
   },
   optionIndicatorActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accent,
+    borderColor: palette.accent,
+    backgroundColor: palette.accent,
   },
   optionIndicatorCheck: {
-    color: theme.colors.background,
+    color: palette.background,
     fontSize: 12,
-    fontWeight: "900",
     lineHeight: 14,
     textAlign: "center",
+    fontFamily: knit.fonts.medium,
   },
   fieldLabel: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.xs,
-    fontWeight: "700",
     letterSpacing: 0.3,
     textTransform: "uppercase",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   unitRow: {
     flexDirection: "row",
@@ -2127,24 +2048,23 @@ const styles = StyleSheet.create({
   unitButton: {
     flex: 1,
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
+    borderColor: palette.borderSubtle,
     borderRadius: theme.borderRadius.md,
-    backgroundColor: theme.colors.card,
+    backgroundColor: palette.card,
     paddingVertical: theme.spacing.sm,
     alignItems: "center",
   },
   unitButtonActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accentMuted,
+    borderColor: palette.accent,
+    backgroundColor: palette.accentMuted,
   },
   unitButtonText: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
-    fontWeight: "700",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   unitButtonTextActive: {
-    color: theme.colors.text,
+    color: palette.text,
   },
   inlineInputs: {
     flexDirection: "row",
@@ -2155,14 +2075,14 @@ const styles = StyleSheet.create({
   },
   input: {
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
-    backgroundColor: theme.colors.backgroundAlt,
+    borderColor: palette.borderSubtle,
+    backgroundColor: palette.backgroundAlt,
     borderRadius: theme.borderRadius.md,
-    color: theme.colors.text,
+    color: palette.text,
     paddingVertical: theme.spacing.sm + 4,
     paddingHorizontal: theme.spacing.md,
     fontSize: theme.fontSize.sm,
-    fontFamily: theme.fonts.mono,
+    fontFamily: knit.fonts.regular,
   },
   multilineInput: {
     minHeight: 120,
@@ -2170,9 +2090,9 @@ const styles = StyleSheet.create({
   },
   summaryCard: {
     padding: theme.spacing.md,
-    backgroundColor: theme.colors.card,
+    backgroundColor: palette.card,
     borderWidth: 1,
-    borderColor: theme.colors.border,
+    borderColor: palette.border,
   },
   summaryRow: {
     flexDirection: "row",
@@ -2180,21 +2100,19 @@ const styles = StyleSheet.create({
     alignItems: "center",
     paddingVertical: 6,
     borderBottomWidth: 1,
-    borderBottomColor: theme.colors.borderSubtle,
+    borderBottomColor: palette.borderSubtle,
   },
   summaryLabel: {
-    color: theme.colors.textMuted,
+    color: palette.textMuted,
     fontSize: theme.fontSize.xs,
-    fontWeight: "700",
     textTransform: "uppercase",
     letterSpacing: 0.4,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   summaryValue: {
-    color: theme.colors.text,
+    color: palette.text,
     fontSize: theme.fontSize.sm,
-    fontWeight: "700",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   confirmRow: {
     marginTop: theme.spacing.sm,
@@ -2203,50 +2121,36 @@ const styles = StyleSheet.create({
     gap: theme.spacing.sm,
     borderRadius: theme.borderRadius.md,
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
-    backgroundColor: theme.colors.card,
+    borderColor: palette.borderSubtle,
+    backgroundColor: palette.card,
     padding: theme.spacing.sm,
   },
   confirmRowActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accentMuted,
+    borderColor: palette.accent,
+    backgroundColor: palette.accentMuted,
   },
   checkbox: {
     width: 18,
     height: 18,
     borderRadius: 5,
     borderWidth: 1.5,
-    borderColor: theme.colors.borderSubtle,
+    borderColor: palette.borderSubtle,
     backgroundColor: "transparent",
     marginTop: 1,
   },
   checkboxActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accent,
+    borderColor: palette.accent,
+    backgroundColor: palette.accent,
   },
   confirmText: {
     flex: 1,
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
     lineHeight: 20,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
-  footerActions: {
-    marginTop: theme.spacing.sm,
-    flexDirection: "column",
-    alignItems: "stretch",
-    flexShrink: 0,
-    gap: theme.spacing.xs,
-  },
-  primaryButton: {
-    flex: 1,
-    minHeight: 48,
-    borderRadius: theme.borderRadius.full,
-    backgroundColor: theme.colors.primary,
-    alignItems: "center",
-    justifyContent: "center",
-    paddingVertical: theme.spacing.sm + 4,
-  },
+  footerActions: { paddingTop: 6, paddingBottom: 9, gap: 8 },
+  primaryButton: { minHeight: 51, borderRadius: 13, backgroundColor: knit.white, alignItems: "center", justifyContent: "center" },
   primaryButtonDisabled: {
     opacity: 0.7,
   },
@@ -2259,102 +2163,40 @@ const styles = StyleSheet.create({
     elevation: 20,
   },
   stepErrorText: {
-    color: theme.colors.danger,
+    color: palette.danger,
     fontSize: theme.fontSize.xs,
     lineHeight: 18,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
     paddingHorizontal: 2,
   },
   primaryButtonText: {
-    color: theme.colors.background,
+    color: palette.background,
     fontSize: theme.fontSize.sm,
-    fontWeight: "800",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   heroTitle: {
-    color: theme.colors.text,
+    color: palette.text,
     fontSize: theme.fontSize.xl,
-    fontWeight: "800",
     textAlign: "center",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   heroSubtitle: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
     lineHeight: 22,
     textAlign: "center",
     maxWidth: 320,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
-  privacyEyebrow: {
-    color: theme.colors.textMuted,
-    fontSize: theme.fontSize.xs,
-    textTransform: "uppercase",
-    letterSpacing: 1,
-    fontFamily: theme.fonts.body,
-  },
-  privacyTitle: {
-    color: theme.colors.text,
-    fontSize: 22,
-    lineHeight: 26,
-    fontWeight: "800",
-    marginTop: theme.spacing.xs,
-    fontFamily: theme.fonts.body,
-  },
+  privacyTitle: { color: knit.white, fontSize: 28, lineHeight: 35, fontFamily: knit.fonts.medium },
   privacySubtitle: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
     lineHeight: 20,
     marginTop: theme.spacing.sm,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
-  privacyList: {
-    marginTop: theme.spacing.lg,
-    gap: theme.spacing.md,
-  },
-  privacyRow: {
-    flexDirection: "row",
-    gap: theme.spacing.sm,
-    alignItems: "flex-start",
-  },
-  privacyIcon: {
-    width: 22,
-    height: 22,
-    borderRadius: 6,
-    borderWidth: 1,
-    borderColor: theme.colors.border,
-    backgroundColor: theme.colors.card,
-    alignItems: "center",
-    justifyContent: "center",
-    marginTop: 2,
-  },
-  privacyIconTick: {
-    color: theme.colors.primary,
-    fontSize: 13,
-    fontFamily: theme.fonts.body,
-  },
-  privacyCopy: {
-    flex: 1,
-  },
-  privacyItemTitle: {
-    color: theme.colors.text,
-    fontSize: theme.fontSize.sm,
-    fontWeight: "700",
-    fontFamily: theme.fonts.body,
-  },
-  privacyItemBody: {
-    color: theme.colors.textSecondary,
-    fontSize: theme.fontSize.xs,
-    lineHeight: 18,
-    marginTop: 2,
-    fontFamily: theme.fonts.body,
-  },
-  privacyStep: {
-    flex: 1,
-    minHeight: 0,
-    padding: theme.spacing.md,
-    gap: theme.spacing.sm,
-  },
+  privacyStep: { flex: 1, minHeight: 0, paddingTop: 18, paddingBottom: 9, gap: 12 },
   privacyConsentRow: {
     flexDirection: "row",
     alignItems: "flex-start",
@@ -2362,24 +2204,21 @@ const styles = StyleSheet.create({
     gap: theme.spacing.sm,
     borderRadius: theme.borderRadius.md,
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
-    backgroundColor: theme.colors.card,
+    borderColor: palette.borderSubtle,
+    backgroundColor: palette.card,
     padding: theme.spacing.sm,
   },
   privacyConsentRowActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accentMuted,
-  },
-  privacyConsentRowDisabled: {
-    opacity: 0.55,
+    borderColor: palette.accent,
+    backgroundColor: palette.accentMuted,
   },
   policyScrollFrame: {
     flex: 1,
     minHeight: 120,
     borderRadius: theme.borderRadius.md,
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
-    backgroundColor: theme.colors.card,
+    borderColor: palette.borderSubtle,
+    backgroundColor: palette.card,
     overflow: "hidden",
   },
   policyScroll: {
@@ -2390,25 +2229,24 @@ const styles = StyleSheet.create({
     paddingBottom: theme.spacing.lg,
   },
   policyScrollText: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.xs,
     lineHeight: 18,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   policyScrollHint: {
     paddingHorizontal: theme.spacing.sm,
     paddingVertical: theme.spacing.xs,
-    color: theme.colors.textMuted,
+    color: palette.textMuted,
     fontSize: theme.fontSize.xs,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   policyScrollReady: {
     paddingHorizontal: theme.spacing.sm,
     paddingVertical: theme.spacing.xs,
-    color: theme.colors.accent,
+    color: palette.accent,
     fontSize: theme.fontSize.xs,
-    fontWeight: "600",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   policyReadButton: {
     marginTop: theme.spacing.sm,
@@ -2419,11 +2257,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: theme.spacing.md,
   },
   policyReadButtonText: {
-    color: theme.colors.accent,
+    color: palette.accent,
     fontSize: theme.fontSize.xs,
-    fontWeight: "700",
     textDecorationLine: "underline",
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.medium,
   },
   dobRow: {
     flexDirection: "row",
@@ -2433,9 +2270,9 @@ const styles = StyleSheet.create({
     marginTop: theme.spacing.sm,
   },
   dobSlash: {
-    color: theme.colors.textMuted,
+    color: palette.textMuted,
     fontSize: theme.fontSize.xl,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   dobField: {
     flex: 1,
@@ -2444,53 +2281,53 @@ const styles = StyleSheet.create({
   },
   wearableDetailIntro: {
     marginTop: theme.spacing.md,
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
     lineHeight: 20,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   wearableBulletList: {
     marginTop: theme.spacing.sm,
     gap: theme.spacing.xs,
   },
   wearableBullet: {
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.sm,
     lineHeight: 20,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   wearableDetailFoot: {
     marginTop: theme.spacing.sm,
-    color: theme.colors.textMuted,
+    color: palette.textMuted,
     fontSize: theme.fontSize.xs,
     lineHeight: 18,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   privacyConsentCheckbox: {
     width: 20,
     height: 20,
     borderRadius: 6,
     borderWidth: 1,
-    borderColor: theme.colors.borderSubtle,
-    backgroundColor: theme.colors.backgroundAlt,
+    borderColor: palette.borderSubtle,
+    backgroundColor: palette.backgroundAlt,
     alignItems: "center",
     justifyContent: "center",
     marginTop: 2,
   },
   privacyConsentCheckboxActive: {
-    borderColor: theme.colors.accent,
-    backgroundColor: theme.colors.accent,
+    borderColor: palette.accent,
+    backgroundColor: palette.accent,
   },
   privacyConsentTick: {
-    color: theme.colors.background,
+    color: palette.background,
     fontSize: 13,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
   privacyConsentText: {
     flex: 1,
-    color: theme.colors.textSecondary,
+    color: palette.textSecondary,
     fontSize: theme.fontSize.xs,
     lineHeight: 18,
-    fontFamily: theme.fonts.body,
+    fontFamily: knit.fonts.regular,
   },
 });

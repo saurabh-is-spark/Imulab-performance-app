@@ -1,17 +1,12 @@
-import type { BottomTabBarProps } from "expo-router/js-tabs";
 import { Redirect, Tabs, usePathname } from "expo-router";
 import { useEffect, useState } from "react";
-import { Pressable, Text, View, type ColorValue } from "react-native";
+import { Pressable, Text, View } from "react-native";
 import { useAuth } from "../../../auth/AuthContext";
 import { AppLaunchScreen } from "../../../components/AppLaunchScreen";
-import { AnimatedTabIcon } from "../../../components/AnimatedTabIcon";
 import { AskJamesHeaderButton } from "../../../components/AskJamesHeaderButton";
 import { ClientBackHeaderButton } from "../../../components/ClientBackHeaderButton";
-import { SlidingPillTabBar } from "../../../components/SlidingPillTabBar";
-import {
-  premiumTabBarOptions,
-  clientTabIcons,
-} from "../../../lib/tabBarStyles";
+import { KnitTabBar } from "../../../features/knit/KnitTabBar";
+import { premiumTabBarOptions } from "../../../lib/tabBarStyles";
 import { theme } from "../../../lib/theme";
 import { homeRouteForRole } from "../../../lib/roleRouting";
 import { isClientOnboardingComplete, isOnboardingCompleteCached } from "../../../services/clientOnboarding";
@@ -19,15 +14,6 @@ import {
   SKIP_CLIENT_EMAIL,
   seedSkipClientOnboardingIfNeeded,
 } from "../../../services/skipClientOnboarding";
-
-function getClientTabIcon(routeName: string, focused: boolean, color: ColorValue, size: number) {
-  const icons = clientTabIcons[routeName];
-  const name = (icons && (focused ? icons.active : icons.inactive)) ?? "ellipse-outline";
-  const iconSize = focused ? Math.round(size * 1.12) : Math.round(size * 0.96);
-  return (
-    <AnimatedTabIcon name={name} size={iconSize} color={color} focused={focused} />
-  );
-}
 
 export default function ClientTabsLayout() {
   const { user, signOut } = useAuth();
@@ -91,7 +77,7 @@ export default function ClientTabsLayout() {
   const gateComplete = setupComplete || cachedComplete;
 
   if (checkingSetup && !cachedComplete) {
-    return <AppLaunchScreen subtitle="Preparing your setup..." />;
+    return <AppLaunchScreen subtitle="Preparing your setup" />;
   }
 
   if (!gateComplete && !onSetupRoute) {
@@ -104,11 +90,7 @@ export default function ClientTabsLayout() {
 
   return (
     <Tabs
-      tabBar={(props: BottomTabBarProps) => {
-        const focusedName = props.state.routes[props.state.index]?.name;
-        if (focusedName === "onboarding") return null;
-        return <SlidingPillTabBar {...props} />;
-      }}
+      tabBar={props => <KnitTabBar {...props} />}
       screenOptions={{
         ...premiumTabBarOptions,
         headerStyle: { backgroundColor: theme.colors.background },
@@ -151,16 +133,23 @@ export default function ClientTabsLayout() {
         name="index"
         options={{
           title: "Home",
-          tabBarIcon: ({ focused, color, size }) =>
-            getClientTabIcon("index", focused, color, size),
+          headerShown: false,
         }}
       />
+      <Tabs.Screen name="performance-plan" options={{ href: null, title: "Your Performance Plan", headerShown: false }} />
+      <Tabs.Screen name="community" options={{ title: "Community", headerShown: false }} />
+      <Tabs.Screen name="you" options={{ title: "You", headerShown: false }} />
+      <Tabs.Screen name="settings" options={{ title: "Settings", headerShown: false }} />
+      <Tabs.Screen name="health-details" options={{ title: "Health answers", headerShown: false }} />
+      <Tabs.Screen name="profile-edit" options={{ title: "Edit your details", headerShown: false }} />
+      <Tabs.Screen name="search" options={{ title: "Search", headerShown: false }} />
+      <Tabs.Screen name="not-available" options={{ title: "Not available yet", headerShown: false }} />
+      <Tabs.Screen name="layer/[id]" options={{ href: null, title: "Layer", headerShown: false }} />
       <Tabs.Screen
         name="results"
         options={{
-          title: "Blood Test Results",
-          tabBarIcon: ({ focused, color, size }) =>
-            getClientTabIcon("results", focused, color, size),
+          title: "Blood results",
+          headerShown: false,
         }}
       />
       <Tabs.Screen
@@ -180,8 +169,6 @@ export default function ClientTabsLayout() {
         options={{
           /** Hub for practitioner-led programme: care items today; room for diet / training later */
           title: "Your plan",
-          tabBarIcon: ({ focused, color, size }) =>
-            getClientTabIcon("stack", focused, color, size),
         }}
       />
       <Tabs.Screen name="plans" options={{ href: null, title: "Care plan" }} />
@@ -191,7 +178,7 @@ export default function ClientTabsLayout() {
       />
       <Tabs.Screen
         name="profile"
-        options={{ href: null, title: "Profile" }}
+        options={{ href: null, title: "Profile", headerShown: false }}
       />
 
       <Tabs.Screen

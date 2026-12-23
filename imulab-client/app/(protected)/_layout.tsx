@@ -7,7 +7,7 @@ export default function ProtectedLayout() {
 
   // Wait while auth is loading
   if (isBootstrapping) {
-    return <AppLaunchScreen subtitle="Validating secure access..." />;
+    return <AppLaunchScreen subtitle="Checking your session" />;
   }
 
   // Session must contain both token and profile.

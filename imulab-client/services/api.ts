@@ -31,6 +31,10 @@ import type {
   WebsiteDirectoryExport,
 } from "../lib/types";
 import { authenticateWithDevFallback, backend } from "./backend";
+import { serverOrdersApi, serverResultsApi } from "./serverSession";
+import { orderablePanelFor } from "./ordersApi";
+import { newIdempotencyKey } from "./serverProfile";
+import type { LabOrder } from "../lib/types";
 import { rejectGarmin } from "./providers/garminHold";
 import type {
   AdminCommissionLedgerRow,
@@ -68,7 +72,10 @@ export async function getUserByEmail(email: string): Promise<SessionUser | null>
 // PANELS
 // ======================
 
+// In server mode an athlete's own panels come from the reviewed authenticated routes; the legacy backend
+// routes for panels are classified unavailable there, so they are never tried.
 export async function getPanelsByClientId(clientId: string): Promise<Panel[]> {
+  if (serverResultsApi) return serverResultsApi.list(clientId);
   return backend.getPanelsByClientId(clientId);
 }
 
@@ -80,6 +87,7 @@ export async function getPanelForClientById(
   panelId: string,
   clientId: string
 ): Promise<Panel | null> {
+  if (serverResultsApi) return serverResultsApi.read(clientId, panelId);
   return backend.getPanelForClientById(panelId, clientId);
 }
 
@@ -174,6 +182,27 @@ export async function createPanelForClient(
   panelName?: string
 ): Promise<Panel> {
   return backend.createPanelForClient(clientId, panelName);
+}
+
+/**
+ * Places a laboratory order. In server mode this is the truthful LAB-06 route: the answer is the order's
+ * real state (ordered, pending or failed), never a panel. Outside server mode the legacy backend mints
+ * its prototype panel and null is returned, so callers can tell the two apart. A catalogue name that is
+ * not an orderable family is refused before anything is sent.
+ */
+export async function placeLabOrder(clientId: string, catalogueName?: string): Promise<LabOrder | null> {
+  if (!serverOrdersApi) {
+    await backend.createPanelForClient(clientId, catalogueName);
+    return null;
+  }
+  const panel = orderablePanelFor(catalogueName);
+  if (!panel) throw new Error("This test cannot be ordered from the laboratory yet.");
+  return serverOrdersApi.place(clientId, panel, newIdempotencyKey());
+}
+
+export async function getLabOrdersForClient(clientId: string): Promise<LabOrder[]> {
+  if (!serverOrdersApi) return [];
+  return serverOrdersApi.list(clientId);
 }
 
 // ======================

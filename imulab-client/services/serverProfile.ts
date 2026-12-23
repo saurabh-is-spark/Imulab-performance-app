@@ -87,11 +87,11 @@ export function toServerProfileFields(local: Record<string, unknown>): Record<st
   return toServerProfile(local) as unknown as Record<string, unknown>;
 }
 
-const LOCAL_ONLY_FIELDS = ["femaleHealth", "wearablePreferences"] as const;
+const LOCAL_ONLY_FIELDS = ["femaleHealth", "healthScreening", "wearablePreferences"] as const;
 
 /**
  * Builds the local profile shape from a saved server profile. Server fields come only from the server;
- * the two local-only sections are carried over. The server record exists only after the final onboarding
+ * the local-only sections are carried over. The server record exists only after the final onboarding
  * save, so its presence marks completion and its time is the completion time.
  */
 export function localFromServer(saved: SavedProfile, local: Record<string, unknown> | null): Record<string, unknown> | null {
